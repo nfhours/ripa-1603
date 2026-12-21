@@ -19,10 +19,6 @@
    "note_img": "на странице начинается 2 статей — привязка к статье неоднозначна",
    "title_printed": "Abondanza.",
    "text_scan": 27,
-   "img": [
-    "0026_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§ABONDANZA.",
     "DONNA gratiosa,che hauendo d' vna bella ghirlanda di vaghi fiori cinta la fronte,& il vestimento di color verde,ricamato d'oro, cõ la destra mano tenga il corno della douitia pieno di molti,& diuersi frutti,vue, oliue, & altri ; & col sinistro braccio stringa vn fascio di spighe di grano, di miglio, panico, legumi , & somiglianti, dal quale si vederanno molte di dette spighe vscite cadere, & sparse anço per terra.",
@@ -72,7 +68,12 @@
       15
      ]
     }
-   ]
+   ],
+   "img": [
+    "0026_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r2",
@@ -93,10 +94,6 @@
    "note_img": "на странице начинается 2 статей — привязка к статье неоднозначна",
    "title_printed": "Accidia .",
    "text_scan": 29,
-   "img": [
-    "0028_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§ACCIDIA.",
     "DONNA vecchia, brutta,mal vestita, che stia à sedere, & che tenghi la guancia appoggiata sopra alla sinistra mano , dalla quale penda vna cartella con vn motto , che dichi : TORPET INERS, & il gomito di detta mano sia posato sopra il ginocchio , tenendo il capo chino , & che sia cinto con vn panno di color nero , & nella destra mano vn pesce detto Torpedine.",
@@ -157,7 +154,12 @@
      "text": "TORPET·INERS",
      "caption": true
     }
-   ]
+   ],
+   "img": [
+    "0028_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r3",
@@ -263,10 +265,6 @@
    "img_scan": null,
    "title_printed": "Adulatione .",
    "text_scan": 32,
-   "img": [
-    "0031_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§ADVLATIONE.",
     "DONNA allegra con fronte raccolta , sarà vestita di cangiante, & il vestimento sarà tutto dipinto di Camaleonti, con la destra mano terrà vn mantice d'accendere il fuoco, & con la sinistra vna corda.",
@@ -316,7 +314,12 @@
       15
      ]
     }
-   ]
+   ],
+   "img": [
+    "0031_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r6",
@@ -550,10 +553,6 @@
    "img_scan": 34,
    "title_printed": "Agricoltura .",
    "text_scan": 35,
-   "img": [
-    "0034_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§AGRICOLTVRA.",
     "DOnna vestita di verde,con vna ghirlanda di spighe di grano in capo, nella sinistra mano tenga il circolo de i dodici segni celesti, abbracciando con la destra vn arboscello,che fiorisca , mirandolo fisso , a piedi vi sarà vn aratro.",
@@ -603,7 +602,12 @@
       15
      ]
     }
-   ]
+   ],
+   "img": [
+    "0034_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r12",
@@ -621,10 +625,6 @@
    "img_scan": null,
    "title_printed": "Allegrezza.",
    "text_scan": 37,
-   "img": [
-    "0036_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§ALLEGREZZA.",
     "GIOVANETTA con fronte carnosa , liscia , & grande , sara vestita di bianco, & detto vestimento dipinto di verdi fronde , & fiori rossi, & gialli , con vna ghirlanda in capo di varij fiori , nella mano destra tenga vn vaso di cristallo , pieno di vino rubicondo , & nella sinistra vna gran tazza d'oro.Sia d'aspetto gratioso,& bello,& prontamente mostri di ballare in vn prato pieno di fiori.",
@@ -683,7 +683,12 @@
      "line": 2,
      "text": "ALLEGREZZA."
     }
-   ]
+   ],
+   "img": [
+    "0036_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r13",
@@ -817,10 +822,6 @@
    "img_scan": null,
    "title_printed": "AMBITIONE.",
    "text_scan": 39,
-   "img": [
-    "0039_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§AMBITIONE.",
     "VNA donna giouane vestita di verde con fregi d'hellera, in atto di salire vn'asprissima rupe, la quale in cima habbia alcuni scettri, & corone di più sorte, & in sua compagnia vi sia vn leone con la testa alta .",
@@ -875,7 +876,12 @@
      "line": 2,
      "text": "AMBITIONE."
     }
-   ]
+   ],
+   "img": [
+    "0039_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r17",
@@ -934,10 +940,6 @@
    "img_scan": null,
    "title_printed": "Amicitia.",
    "text_scan": 42,
-   "img": [
-    "0041_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§AMICITIA.",
     "DONNA vestita di bianco, ma rozzamente,mostri quasi la sinistra spalla,& il petto ignudo,con la destra mano mostri il cuore,nel quale vi sarà vn motto in lettere d'oro così, LONGE, ET PROPE: & nell'estremo della veste vi sarà scritto, MORS, ET VITA. Sarà scapigliata , & in capo terrà vna ghirlanda di mortella , & di fiori di pomi granati intrecciati insieme, nella fronte vi sarà scritto .",
@@ -1002,7 +1004,12 @@
      "line": 2,
      "text": "AMICITIA"
     }
-   ]
+   ],
+   "img": [
+    "0041_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r19",
@@ -1100,10 +1107,6 @@
    "img_scan": null,
    "title_printed": "AMOR DI VIRTV.",
    "text_scan": 44,
-   "img": [
-    "0044_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§AMOR DI VIRTV.",
     "VN fanciullo ignudo , alato , in capo tiene vna ghirlanda d'alloro , & tre altre nelle mani , perche tra tutti gl'altri amori,quali variamente da i Poeti si dipingono , quello della virtù tutti gli altri supera di nobiltà , come la virtù istessa è più nobile di ogn'altra cosa , & si dipinge con la ghirlanda d'alloro, per segno dell'honore che si deue ad essa virtù, Et per mostrare che l'amor d'essa non è corruttibile , anzi come l'alloro sempre verdeggia, & come corona, ò ghirlanda ch'è di figura sferica non ha giamai alcun termine . Si può ancor dire,che la ghirlanda della testa significhi la Prudenza, & l'altre virtù Morali, ò Cardinali, che sono Giustitia , Prudenza, Fortezza, e Temperanza , & per mostrare doppiamente la virtù con la figura circolare , & con il numero ternario , che è perfetto delle corone ."
@@ -1134,7 +1137,12 @@
      "line": 2,
      "text": "AMOR DI VIRTV."
     }
-   ]
+   ],
+   "img": [
+    "0044_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r22",
@@ -1399,10 +1407,6 @@
    "img_scan": null,
    "title_printed": "ANIMA RAGIONEVOLE E BEATA.",
    "text_scan": 47,
-   "img": [
-    "0047_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§ANIMA RAGIONEVOLE E BEATA.",
     "DONZELLA gratiosissima , hauerà il volto coperto con vn finissimo , e trasparente velo, il vestimento chiaro , & lucente , à gl'homeri vn paro d'ale , & nella cima del capo vna stella .",
@@ -1445,7 +1449,12 @@
      "line": 2,
      "text": "ANIMA RAGIONEVOLE E BEATA."
     }
-   ]
+   ],
+   "img": [
+    "0047_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r29",
@@ -1551,10 +1560,6 @@
    "img_scan": null,
    "title_printed": "ARDIRE MAGNANIMO, E GENEROSO.",
    "text_scan": 50,
-   "img": [
-    "0050_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§ARDIRE MAGNANIMO & generoso.",
     "VN giouine di statura robusta , e fiera in viso, hauerà il destro braccio armato col quale cacci per forza con gagliarda attitudine la lingua ad vn gran leone , che gli stia sotto le ginocchia . Il restante del corpo sarà disarmato, & in molte parti ignudo . Il che allude al generoso ardire di Lisimaco figliuolo d'Agatocle nobile di Macedonia, & vn de successori d'Alessandro Magno, che per hauer dato il veleno al suo Maestro Callistene filosofo, dimandatoli da lui, per leuarsi dalla miseria della prigionia , in cui l'haueua confinato Alessandro ; fù dato à diuorare ad vn leone, ma con l'ingegno superò la fiera,& confidatosi nella sua forza , il destro braccio, che egli secretamente s'era armato, cacciò in bocca al leone , & dalla gola li trasse per forza la lingua,restandone la fiera subitamente morta . Per lo quale fatto fu da indi in poi nel numero de più cari del Re Alessandro , & ciò gli fu scala per salire al gouerno delli stati,& all'eternità della gloria . Volendo rappresentare questa figura à cauallo in qualche mascherata, o in altro,se gli farà la lingua in mano,& il leone morto sopra il cimiero ."
@@ -1585,7 +1590,12 @@
      "line": 2,
      "text": "ARDIRE MAGNANIMO, E GENEROSO."
     }
-   ]
+   ],
+   "img": [
+    "0050_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r32",
@@ -1693,10 +1703,6 @@
    "note_img": "на странице начинается 2 статей — привязка к статье неоднозначна",
    "title_printed": "ARMONIA.",
    "text_scan": 51,
-   "img": [
-    "0051_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§ARMONIA.",
     "Come dipinta in Firenze dal gran Duca Ferdinando.",
@@ -1722,7 +1728,12 @@
       3
      ]
     }
-   ]
+   ],
+   "img": [
+    "0051_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r35",
@@ -2068,10 +2079,6 @@
    "img_scan": null,
    "title_printed": "Auaritia.",
    "text_scan": 57,
-   "img": [
-    "0056_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§AVARITIA.",
     "DONNA pallida, & brutta con capelli negri, sarà macilente,& in habito di serua, & le si legga in fronte la parola πλοῦτος cioè Pluto il quale fu creso Dio delle ricchezze . Sarà cinta di vna catena d' oro , trahendosene dietro per terra gran parte . Mostrerà le mammelle ignude piene di latte, & hauerà vn fanciullino quasi di dietro , magro , & di stracci non à bastanza vestito , che con la destra mostri di scacciarlo, per non dargli il latte delle mammelle, alle quali hauerà la man sinistra in atto di tenerle strette.",
@@ -2164,7 +2171,12 @@
      "line": 2,
      "text": "AVARITIA."
     }
-   ]
+   ],
+   "img": [
+    "0056_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r43",
@@ -2375,10 +2387,6 @@
    "img_scan": null,
    "title_printed": "AVTTORITA O POTESTA.",
    "text_scan": 60,
-   "img": [
-    "0060_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§AVTTORITA, O POTESTA.",
     "VNA Matrona, che sedendo in vna nobil sedia, sia vestita d'habito ricco,& sontuoso fregiato tutto di varie gioie di grande stima,con la destra mano alzata tenghi due chiaui eleuate; con la sinistra vn scettro & da vna banda vi sieno libri, & dall'altra l'armi.",
@@ -2416,7 +2424,12 @@
       9
      ]
     }
-   ]
+   ],
+   "img": [
+    "0060_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r48",
@@ -2571,10 +2584,6 @@
    "img_scan": null,
    "title_printed": "BELLEZZA.",
    "text_scan": 66,
-   "img": [
-    "0066_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§BELLEZZA.",
     "DO N N A che habbia ascosa la testa fra le nuuole, & il resto sia poco visibile, per lo splendore, che la circonda, porga vna mano fuor dello splendore, con la quale terrà vn giglio sporgendo con l'altra mano vna palla, & vn compasso. Si dipinge la Bellezza con la testa ascosa fra le nuuole, perche non è cosa, della quale più difficilmente si possa parlare con mortal lingua, & che meno si possa conoscere con l'intelletto humano, quanto la bellezza, la quale, nelle cose create, non è altro, metaforicamente parlando, che vn splendore, che deriua dalla luce della faccia di Dio, come difiniscono i Platonici, essendo la prima bellezza vna cosa con esso, la quale poi communicandosi in qualche modo d'idea per benignità di lui alle sue creature, è cagione, che esse intendano in qualche parte la bellezza: ma come quelli, che guardano se stessi nello specchio, subito si scordano, come disse S. Giacomo nell'Epistola Canonica così noi guardando la bellezza nelle cose mortali, non molto potiamo alzarci à vedere quella pura, & semplice chiarezza, dalla quale tutte le chiarezze hanno origine, come disse Dante nel 13. del Par. ¶Ciò che non muore, & ciò che può morire Non è se non splendor di quella idea, / Che partorisce amando il nostro Sire.",
@@ -2602,7 +2611,12 @@
       4
      ]
     }
-   ]
+   ],
+   "img": [
+    "0066_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r50",
@@ -2669,10 +2683,6 @@
    "img_scan": null,
    "title_printed": "BENIGNITA.",
    "text_scan": 69,
-   "img": [
-    "0069_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§BENIGNITA.",
     "DONNA vestita d'azurro stellato d'oro con ambedue le mani si prema le mammelle, dalle quali n'esca copia di latte, che diuersi animali lo beono, alla sinistra banda vi sarà vn'altare col fuoco acceso.",
@@ -2704,7 +2714,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0069_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r52",
@@ -3022,10 +3037,6 @@
    "img_scan": null,
    "title_printed": "CAPRICCIO.",
    "text_scan": 74,
-   "img": [
-    "0074_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§CAPRICCIO.",
     "GIouinetto vestito di varij colori in capo porterà vn cappelletto simile al vestimento, sopra il quale vi faranno penne diuerse, nella destra mano terrà vn mantice, & nella sinistra vn sperone.",
@@ -3062,7 +3073,12 @@
      "line": 2,
      "text": "CAPRICCIO."
     }
-   ]
+   ],
+   "img": [
+    "0074_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r59",
@@ -4509,10 +4525,6 @@
    "img_scan": null,
    "title_printed": "CARITA.",
    "text_scan": 90,
-   "img": [
-    "0090_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§CARITA.",
     "DONNA vestita d'habito rosso, che nella mano destra tenga vn core ardente, & con la sinistra abbracci vn fanciullo.",
@@ -4568,7 +4580,13 @@
      "text": "CARITA.",
      "caption": true
     }
-   ]
+   ],
+   "img": [
+    "0089_1.webp",
+    "0090_1.webp"
+   ],
+   "bind_method": "надпись у гравюры + колонтитул + описание фигуры; заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r90",
@@ -4801,10 +4819,6 @@
    "img_scan": null,
    "title_printed": "CHIAREZZA.",
    "text_scan": 94,
-   "img": [
-    "0094_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§CHIAREZZA.",
     "VNA giouane ignuda, circondata di molto splendore da tutte le bande , & che tenga in mano il Sole.",
@@ -4832,7 +4846,12 @@
       4
      ]
     }
-   ]
+   ],
+   "img": [
+    "0094_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r95",
@@ -4956,10 +4975,6 @@
    "img_scan": null,
    "title_printed": "COGNITIONE.",
    "text_scan": 96,
-   "img": [
-    "0096_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§COGNITIONE.",
     "DOnna che stando à sedere tenghi vna torcia accesa,& appresso haurà vn libro aperto,che con il dito indice della destra mano l'accenni.",
@@ -4985,7 +5000,12 @@
       3
      ]
     }
-   ]
+   ],
+   "img": [
+    "0096_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r98",
@@ -5141,10 +5161,6 @@
    "img_scan": 96,
    "title_printed": "COMPVNTIONE.",
    "text_scan": 99,
-   "img": [
-    "0099_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§COMPVNTIONE.",
     "DONNA vestita di cilitio, adolorata , con la bocca aperta in atto di parlare,con gl'occhi riuolti al Cielo,che versino copiose lagrime, con vna corona di pungenti spine in capo,tenendo con la sinistra manovn cuore parimenti coronato di spine,terrà la destra mano alta, & il dito indice dritto verso il cielo.",
@@ -5178,7 +5194,12 @@
       7
      ]
     }
-   ]
+   ],
+   "img": [
+    "0099_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r102",
@@ -5282,7 +5303,12 @@
      "line": 2,
      "text": "COLLERICO PER IL FVOCO."
     }
-   ]
+   ],
+   "img": [
+    "0100_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r104",
@@ -5334,7 +5360,12 @@
      "line": 2,
      "text": "SANGVIGNO PER L' ARIA."
     }
-   ]
+   ],
+   "img": [
+    "0102_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r105",
@@ -5377,7 +5408,12 @@
       5
      ]
     }
-   ]
+   ],
+   "img": [
+    "0103_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r106",
@@ -5424,7 +5460,12 @@
       7
      ]
     }
-   ]
+   ],
+   "img": [
+    "0104_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r107",
@@ -5934,10 +5975,6 @@
    "img_scan": 109,
    "title_printed": "CONSERVATIONE.",
    "text_scan": 109,
-   "img": [
-    "0109_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§CONSERVATIONE.",
     "Di Pier Leone Casella.",
@@ -5969,7 +6006,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0109_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r118",
@@ -6337,10 +6379,6 @@
    "img_scan": 113,
    "title_printed": "Contrasto.",
    "text_scan": 114,
-   "img": [
-    "0113_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§CONTRASTO",
     "GIOVANE armato, con vna trauersina rossa sotto il corsaletto, tenga vna spada ignuda in atto di volerla spingere contro alcun nemico,con vna gatta a'piedi da vna parte,& dall'altra vn cane .",
@@ -6374,7 +6412,12 @@
       7
      ]
     }
-   ]
+   ],
+   "img": [
+    "0113_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r126",
@@ -6618,10 +6661,6 @@
    "img_scan": null,
    "title_printed": "CORRETTIONE.",
    "text_scan": 117,
-   "img": [
-    "0117_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§CORRETTIONE.",
     "DONNA d'età matura, che nella mano destra tenga vn lituo con vn fascetto di scritture, & la sinistra in atto di ammonire .",
@@ -6671,7 +6710,12 @@
       8
      ]
     }
-   ]
+   ],
+   "img": [
+    "0117_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r132",
@@ -6883,10 +6927,6 @@
    "img_scan": null,
    "title_printed": "CREPVSCVLO DELLA MATTINA.",
    "text_scan": 121,
-   "img": [
-    "0121_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§CREPVSCVLO DELLA MATTINA.",
     "FANCIVLLO di carnagione bruna, c'habbia l'ali a gli omeri del medesimo colore, stando in atto di volare in alto, hauerà in cima del capo vna grande, & rilucente stella, & che con la sinistra mano tenghi vn'vrna riuolta all'ingiù versando con essa minutissime gocciole d'acqua & có la destra vna facella accesa, riuolta da la parte di dietro, e per l'aria vna rondinella.",
@@ -6932,7 +6972,12 @@
       13
      ]
     }
-   ]
+   ],
+   "img": [
+    "0121_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r137",
@@ -6948,10 +6993,6 @@
    "img_scan": 122,
    "title_printed": "CREPVSCVLO DELLA SERA.",
    "text_scan": 122,
-   "img": [
-    "0122_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§CREPVSCVLO DELLA SERA.",
     "FANCIVLLO ancor'egli, e parimente alato, & di carnagione bruna, starà in atto di volare all'ingiù verso l'Occidente, in capo hauerà vna grande, & rilucente stella, con la destra mano terrà vna frezza in atto di lanciarla, & si veda per l'aria, che n'habbia gettate dell'altre, & che caschino all'ingiù, & con la sinistra mano tenghi vna nottola con l'ali aperte.",
@@ -6983,7 +7024,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0122_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r138",
@@ -7342,10 +7388,6 @@
    "img_scan": null,
    "title_printed": "DESIDERIO VERS'IDDIO.",
    "text_scan": 127,
-   "img": [
-    "0127_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§DESIDERIO VERSO IDDIO.",
     "GIOVANETTO vestito di rosso, & giallo, i quali colori significano desiderio. Sarà alato, per significare la prestezza con cui l'animo inferuorato subitamente vola a pensieri celesti, dal petto l'esca vna fiamma, perche è quella fiamma, che Christo N.S. venne a portar'in terra.",
@@ -7373,7 +7415,12 @@
       4
      ]
     }
-   ]
+   ],
+   "img": [
+    "0127_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r146",
@@ -7600,7 +7647,12 @@
       2
      ]
     }
-   ]
+   ],
+   "img": [
+    "0130_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r151",
@@ -7805,7 +7857,12 @@
      "par": 0,
      "src": "колонтитул"
     }
-   ]
+   ],
+   "img": [
+    "0132_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r155",
@@ -7934,7 +7991,12 @@
       7
      ]
     }
-   ]
+   ],
+   "img": [
+    "0134_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r158",
@@ -7993,10 +8055,6 @@
    "img_scan": null,
    "title_printed": "DOLORE.",
    "text_scan": 135,
-   "img": [
-    "0135_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§DOLORE.",
     "HVOMO mezzo ignudo con le mani,& piedi incatenati,& circondato da vn serpente, che fieramente gli morda il lato manco, farà in vista molto malinconoso.",
@@ -8026,7 +8084,12 @@
       5
      ]
     }
-   ]
+   ],
+   "img": [
+    "0135_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r160",
@@ -8110,7 +8173,12 @@
       3
      ]
     }
-   ]
+   ],
+   "img": [
+    "0137_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r162",
@@ -8165,7 +8233,12 @@
       10
      ]
     }
-   ]
+   ],
+   "img": [
+    "0138_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r163",
@@ -8266,7 +8339,12 @@
       5
      ]
     }
-   ]
+   ],
+   "img": [
+    "0140_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r165",
@@ -9065,10 +9143,6 @@
    "img_scan": 152,
    "title_printed": "EQVINOTTIO DELLA PRIMAVERA.",
    "text_scan": 152,
-   "img": [
-    "0152_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§EQVINOTTIO DELLA PRIMAVERA.",
     "GIOVANE di giusta statura,vestito dalla parte destra da alto,& a basso di color bianco,& dall'altro lato di color negro,cinto in mezzo con vna cintura alquanto larga, di color turchino,seguita senza nodi con alcune stelle, à vso di circolo, terrà sotto il braccio destro con bella gratia vn'ariete,& con la sinistra mano vn mazzo di varij fiori,& alli piedi hauera due alette del color del vestimento, cioè dal lato bianco bianche,& dal lato negro nere .",
@@ -9110,7 +9184,12 @@
       11
      ]
     }
-   ]
+   ],
+   "img": [
+    "0152_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r176",
@@ -9126,10 +9205,6 @@
    "img_scan": 153,
    "title_printed": "EQVINOTIO DELL' AVTVNNO.",
    "text_scan": 153,
-   "img": [
-    "0153_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§EQVINOTIO DELL' AVTVNNO.",
     "HVOMO d'età virile vestito nella guisa dell'altro,& cinto parimēte dal cerchio con le stelle , & turchino,terrà con la destra mano il segno della libra,cioè vn paro di bilance egualmente pendenti con due globi,vno per lato in dette bilance, la metà di ciascun globo sarà bianco, & l'altra metà negro, voltando l'vno al rouerscio dell'altro,& con la sinistra mano alcuni rami di più frutti,& vue, & alli piedi l'ali, come dicemmo all'Equinotio di sopra .",
@@ -9157,7 +9232,12 @@
       4
      ]
     }
-   ]
+   ],
+   "img": [
+    "0153_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r177",
@@ -9220,10 +9300,6 @@
    "img_scan": null,
    "title_printed": "ESILIO.",
    "text_scan": 155,
-   "img": [
-    "0155_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§ESILIO.",
     "Come depinto dal R.F.Ignatio Perugino Vescouo d' Alatri.",
@@ -9255,7 +9331,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0155_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r179",
@@ -9271,10 +9352,6 @@
    "img_scan": 155,
    "title_printed": "ETICA.",
    "text_scan": 156,
-   "img": [
-    "0156_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§ETICA.",
     "DONNA di aspetto graue , terrà con la sinistra mano l'istromento detto archipendolo,& dal lato destro hauerà vn leone imbrigliato.",
@@ -9304,7 +9381,12 @@
       5
      ]
     }
-   ]
+   ],
+   "img": [
+    "0156_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r180",
@@ -9653,7 +9735,12 @@
       30
      ]
     }
-   ]
+   ],
+   "img": [
+    "0161_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r185",
@@ -9958,7 +10045,12 @@
      "text": "FAMA CHIARA.",
      "caption": true
     }
-   ]
+   ],
+   "img": [
+    "0165_1.webp"
+   ],
+   "bind_method": "надпись у гравюры + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r192",
@@ -10406,7 +10498,12 @@
       12
      ]
     }
-   ]
+   ],
+   "img": [
+    "0172_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r201",
@@ -10542,7 +10639,12 @@
       8
      ]
     }
-   ]
+   ],
+   "img": [
+    "0174_1.webp"
+   ],
+   "bind_method": "колонтитул FEDE NELL'AMICITIA, но на гравюре ключ и собака, как у Fedeltà",
+   "bind_conf": "по описанию"
   },
   {
    "id": "r204",
@@ -10587,7 +10689,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0176_1.webp"
+   ],
+   "bind_method": "колонтитул FELICITA подходит трём статьям; трон, кадуцей и рог изобилия - только у r204",
+   "bind_conf": "по описанию"
   },
   {
    "id": "r205",
@@ -10804,7 +10911,12 @@
      "text": "MENS·EST·FIRMISSIMA.",
      "caption": true
     }
-   ]
+   ],
+   "img": [
+    "0178_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r210",
@@ -11590,10 +11702,6 @@
    "img_scan": null,
    "title_printed": "FILOSOFIA.",
    "text_scan": 185,
-   "img": [
-    "0185_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§FILOSOFIA.",
     "DONNA giouane, e bella in atto d'hauer gran pensieri, ricoperta con vn vestimento stracciato in diuerse parti, talche apparisca la carne ignuda in molti luoghi, conforme al verso del Petrarca vsurpato dalla plebe , che dice : ¶Pouera, e nuda vai Filosofia.",
@@ -11651,7 +11759,12 @@
       19
      ]
     }
-   ]
+   ],
+   "img": [
+    "0185_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r228",
@@ -11667,10 +11780,6 @@
    "img_scan": 186,
    "title_printed": "FLAGELLO DI DIO.",
    "text_scan": 186,
-   "img": [
-    "0186_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§FLAGELLO DI DIO.",
     "HVOMO vestito di color rosso, nella mano destra tenga vna sferza, & nella sinistra vn fulmine, essendo l'aria torbida , & il terreno doue stà pieno di locuste,si prende il sesso per lo vigore,& per la possanza sopra i colpeuoli,& scelerati.",
@@ -11702,7 +11811,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0186_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r229",
@@ -11719,10 +11833,6 @@
    "img_scan": null,
    "title_printed": "Fortezza.",
    "text_scan": 189,
-   "img": [
-    "0188_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§FORTEZZA.",
     "DONNA armata , & vestita di color lionato, il qual color significa fortezza,per esser somigliante à quello del leone,s'appoggia questa donna,ad vna colonna,perche delle parti dell'edifitio,questa è la più forte,che l'altre sostiene; à i piedi di essa figura,vi giacerà vn leone,animale da gliEgittij adoperato in questo proposito,come si legge in molti scritti.",
@@ -11771,7 +11881,12 @@
      "line": 2,
      "text": "FORTEZZA."
     }
-   ]
+   ],
+   "img": [
+    "0188_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r230",
@@ -12348,7 +12463,12 @@
      "text": "FORZA D' AMORE SI NELL' ACQVA come in Terra.",
      "caption": true
     }
-   ]
+   ],
+   "img": [
+    "0193_1.webp"
+   ],
+   "bind_method": "надпись у гравюры + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r243",
@@ -12501,7 +12621,12 @@
      "text": "FRAVDE.",
      "caption": true
     }
-   ]
+   ],
+   "img": [
+    "0195_1.webp"
+   ],
+   "bind_method": "надпись у гравюры + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r246",
@@ -12706,7 +12831,12 @@
      "par": 0,
      "src": "подпись гравюры"
     }
-   ]
+   ],
+   "img": [
+    "0197_1.webp"
+   ],
+   "bind_method": "надпись у гравюры + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r250",
@@ -12835,7 +12965,12 @@
      "par": 0,
      "src": "подпись гравюры"
     }
-   ]
+   ],
+   "img": [
+    "0199_1.webp"
+   ],
+   "bind_method": "надпись у гравюры + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r253",
@@ -12898,7 +13033,12 @@
      "text": "FVRTO.",
      "caption": true
     }
-   ]
+   ],
+   "img": [
+    "0201_1.webp"
+   ],
+   "bind_method": "надпись у гравюры + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r254",
@@ -12955,10 +13095,6 @@
    "img_scan": null,
    "title_printed": "GELOSIA.",
    "text_scan": 203,
-   "img": [
-    "0203_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§GELOSIA.",
     "DONNA con vna veste di torchino à onde, dipinta tutta d'occhi, e d'orecchie,con l'ali alle spalle, con vn gallo nel braccio sinistro, & nella destra mano con vn mazo di spine .",
@@ -13000,7 +13136,12 @@
       11
      ]
     }
-   ]
+   ],
+   "img": [
+    "0203_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r256",
@@ -13372,10 +13513,6 @@
    "note_img": "на странице начинается 2 статей — привязка к статье неоднозначна",
    "title_printed": "GIVDITIO.",
    "text_scan": 206,
-   "img": [
-    "0206_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§GIVDITIO.",
     "HVOMO ignudo, attempato à sedere sopra l'iride, ouero arco celeste , tenendo in mano la squadra , il regolo , il compasso , & l'archipendolo .",
@@ -13403,7 +13540,12 @@
       4
      ]
     }
-   ]
+   ],
+   "img": [
+    "0206_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r265",
@@ -13923,7 +14065,12 @@
      "line": 3,
      "text": "Nella Medaglia d'Adriano."
     }
-   ]
+   ],
+   "img": [
+    "0211_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r275",
@@ -14654,10 +14801,6 @@
    "note_img": "на странице начинается 4 статей — привязка к статье неоднозначна",
    "title_printed": "GRASSEZZA.",
    "text_scan": 219,
-   "img": [
-    "0219_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§GRASSEZZA.",
     "DONNA corpulenta con la destra mano tenga vn ramo d'oliuo, che habbia solo i frutti senza fronde , nella sinistra tenga vn granchio marino,il quale è soggetto molto alla grassezza,quando la Luna cresce, ò per particular dispositione tirata dalle qualità della Luna, ouero, perche quando essa è piena,& luminosa gli dà commodità, di procacciarsi più facilmente il cibo .",
@@ -14683,7 +14826,12 @@
       3
      ]
     }
-   ]
+   ],
+   "img": [
+    "0219_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r291",
@@ -14740,10 +14888,6 @@
    "img_scan": null,
    "title_printed": "HIPPOCRESIA.",
    "text_scan": 221,
-   "img": [
-    "0221_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§HIPPOCRESIA.",
     "DONNA con faccia,& mani leprose,vestita di pelle di pecora bianca , con vna Canna verde in mano , la quale habbia le sue foglie , & pennacchio : I piedi medesimamente saranno leprosi,& nudi,con vn lupo che esca di sotto alla veste di essa , & con vn Cigno vicino .",
@@ -14787,10 +14931,6 @@
    "img_scan": 221,
    "title_printed": "HIPPOCRESIA.",
    "text_scan": 221,
-   "img": [
-    "0221_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§HIPPOCRESIA.",
     "DOnna magra,& pallida,vestita d'habito di meza lana,di color bertino,rotto in molti luoghi con la testa china verso la spalla sinistra,hauerà in capo vn velo,che gli cuopra quasi tutta la fronte;terrà con la sinistra mano vna grossa,& lunga corona,& vn offitiuolo,& con la destra mano,con il braccio scoperto porgerà in atto publico vna moneta ad vn pouero,hauerà le gambe,& li piedi simili al lupo .",
@@ -14834,7 +14974,12 @@
      "text": "HIPPOCRESIA.",
      "caption": true
     }
-   ]
+   ],
+   "img": [
+    "0221_1.webp"
+   ],
+   "bind_method": "две статьи Hippocresia подряд; чётки, книжечка и монета нищему описаны у r293",
+   "bind_conf": "по описанию"
   },
   {
    "id": "r294",
@@ -15367,7 +15512,12 @@
       18
      ]
     }
-   ]
+   ],
+   "img": [
+    "0236_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r300",
@@ -15484,7 +15634,12 @@
      "line": 2,
      "text": "HERESIA."
     }
-   ]
+   ],
+   "img": [
+    "0238_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r302",
@@ -15850,7 +16005,12 @@
       10
      ]
     }
-   ]
+   ],
+   "img": [
+    "0242_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r309",
@@ -16320,7 +16480,12 @@
      "par": 0,
      "src": "колонтитул"
     }
-   ]
+   ],
+   "img": [
+    "0246_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r319",
@@ -16528,10 +16693,6 @@
    "img_scan": null,
    "title_printed": "INGANNO.",
    "text_scan": 250,
-   "img": [
-    "0250_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§INGANNO.",
     "HVOMO vestito d'oro, & dal mezo in giù finiranno le sue gambe in due code di serpente, à canto hauerà vna Pantera, con la testa frà le gambe. Ingannare è il far cosa spiaceuole ad alcuno, sotto contraria apparenza: però hà imagine di sembiante humano, & vestito d'oro, mà finisce in coda di serpente, mostrando in prima faccia l'ingannatore bontà, & cortesia, per allettare i semplici, & inuilupparli nell'orditura delle proprie insidie, come la Pantera, che occultando il capo, & mostrando il dosso, alletta con la bellezza della pelle varie fiere, le quali poi con subito empito prende, & diuora.",
@@ -16573,7 +16734,12 @@
       11
      ]
     }
-   ]
+   ],
+   "img": [
+    "0250_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r324",
@@ -16629,10 +16795,6 @@
    "img_scan": null,
    "title_printed": "INGIVSTITIA.",
    "text_scan": 252,
-   "img": [
-    "0252_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§Ingiustitia.",
     "DOnna vestita di bianco tutta macchiata, tenendo nella destra mano vna spada,& vn rospo nella sinistra; per terra vi saranno le tauole della legge rotte in pezzi, sarà cieca dall'occhio destro,& sotto alli piedi terrà le bilancie.",
@@ -16670,7 +16832,12 @@
       9
      ]
     }
-   ]
+   ],
+   "img": [
+    "0252_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r326",
@@ -16957,10 +17124,6 @@
    "img_scan": null,
    "title_printed": "IRRESOLVTIONE.",
    "text_scan": 256,
-   "img": [
-    "0256_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§IRRESOLVTIONE.",
     "DONNA vecchia à sedere vestita di cangiante,cò vn panno nero auolto alla testa,& con ciascuna mano tenga vn coruo,in atto di cantare",
@@ -16994,7 +17157,12 @@
       7
      ]
     }
-   ]
+   ],
+   "img": [
+    "0256_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r333",
@@ -17286,7 +17454,12 @@
       12
      ]
     }
-   ]
+   ],
+   "img": [
+    "0259_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r339",
@@ -17302,10 +17475,6 @@
    "img_scan": null,
    "title_printed": "INTELLIGENZA.",
    "text_scan": 261,
-   "img": [
-    "0261_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§INTELLIGENZA.",
     "DONNA vestita d'oro,che nella destra mano tenga vna sfera,e con la sinistra vna serpe, sarà inghirlandata di fiori.",
@@ -17336,7 +17505,12 @@
      ]
     }
    ],
-   "note_split": "Скан 0260: два заголовка «INTELLIGENZA»; в Tavola две статьи с этим названием (r339 и r341), между ними Intrepidità. Первый текст отдан r339, второй – r341."
+   "note_split": "Скан 0260: два заголовка «INTELLIGENZA»; в Tavola две статьи с этим названием (r339 и r341), между ними Intrepidità. Первый текст отдан r339, второй – r341.",
+   "img": [
+    "0261_1.webp"
+   ],
+   "bind_method": "две статьи Intelligenza; сфера и змея описаны у r339, у r341 жезл и дощечка",
+   "bind_conf": "по описанию"
   },
   {
    "id": "r340",
@@ -17352,10 +17526,6 @@
    "img_scan": null,
    "title_printed": "INTREPIDITA ET COSTANZA.",
    "text_scan": 262,
-   "img": [
-    "0262_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§INTREPIDITA ET COSTANZA.",
     "GIOVANE vigoroso,vestito di bianco,e rosso,che mostri le braccia ignude,e starà in atto d'attendere,e sostenere l'impeto d'vn toro.",
@@ -17383,7 +17553,12 @@
       4
      ]
     }
-   ]
+   ],
+   "img": [
+    "0262_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r341",
@@ -17402,10 +17577,6 @@
    "note_img": "на странице начинается 2 статей — привязка к статье неоднозначна",
    "title_printed": "INTELLIGENZA.",
    "text_scan": 261,
-   "img": [
-    "0261_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§Intelligenza.",
     "DOnna che nella destra tien vn lituo,e nella sinistra vna tauola scritta.",
@@ -17613,10 +17784,6 @@
    "img_scan": null,
    "title_printed": "Ira .",
    "text_scan": 266,
-   "img": [
-    "0265_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§IRA.",
     "DONNA giouane , di carnagione rossa, oscura , & perche appartiene a l'habitudine del corpo de gl'iracondi, come dice Aristotele al sesto,e nono capitolo della Fisonomia hauer le spalle grande , la faccia gonfia , gli occhi rossi, la fronte rotonda , il naso acuto, & le narici aperte si potrà osseruare ancora questo ; farà armata , e per cimiero portarà vna testa d'orso,dalla quale n'esca fiamma,e fumo ; terrà nella destra mano vna spada ignuda, & nella sinistra hauerà vna facella accesa, & sarà vestita di rosso .",
@@ -17664,7 +17831,12 @@
       14
      ]
     }
-   ]
+   ],
+   "img": [
+    "0265_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r346",
@@ -17732,10 +17904,6 @@
    "img_scan": null,
    "title_printed": "ITALIA CON LE SVE PROVINCIE, E PARTI DE L' ISOLE.",
    "text_scan": 268,
-   "img": [
-    "0268_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§ITALIA CON LE SVE PROVINCIE, ET PARTI DE L' ISOLE.",
     "Come rappresentata nelle Medaglie di Commodo, Tito, & Antonino .",
@@ -17787,7 +17955,12 @@
       16
      ]
     }
-   ]
+   ],
+   "img": [
+    "0268_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r348",
@@ -17803,10 +17976,6 @@
    "img_scan": 270,
    "title_printed": "LIGVRIA.",
    "text_scan": 270,
-   "img": [
-    "0270_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§LIGVRIA.",
     "DONNA magra, di aspetto virile, & feroce sopra di vn scoglio, ò sasso, hauerà vna veste succinta con ricamo d'oro, in dosso vn corsaletto, & in capo vn'elmo. Terrà la destra mano aperta in mezo della quale vi sarà depinto vn'occhio, & con la sinistra mano porgerà con bella gratia vn ramo di palma, & appresso al lato destro vi sarà vn timone, & dal sinistro vno scudo con due, ouero tre dardi.",
@@ -17852,7 +18021,12 @@
       13
      ]
     }
-   ]
+   ],
+   "img": [
+    "0270_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r349",
@@ -17868,10 +18042,6 @@
    "img_scan": 273,
    "title_printed": "TOSCANA.",
    "text_scan": 273,
-   "img": [
-    "0273_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§TOSCANA.",
     "VNA donna bella, di ricchi panni vestita, sopra de'quali hauerà il manto del Gran Ducato di velluto rosso foderato di armellini, in capo hauerà la corona del Gran Duca, l'habito di sotto al manto sarà simile ad vn camiscio bianco di lino sottilissimo, dalla parte sinistra vi saranno diuerse armi, & l'Arno fiume, cioè, vn vecchio con barba, e capelli lunghi, & che giacendo sia posato con vn gomito sopra vn'vrna dalla quale esca acqua, hauerà detta figura cinto il capo di vna ghirlanda di faggio, & à canto vi sarà à giacer vn leone, & dalla destra vi sarà vn ara all'antica, sopra la quale vi siano varij, e diuersi instromenti sacerdotali, secondo il falso, & antico vso de'gentili, e con la sinistra mano tenga con bella gratia vn giglio rosso, & vn libro.",
@@ -17919,7 +18089,12 @@
       14
      ]
     }
-   ]
+   ],
+   "img": [
+    "0273_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r350",
@@ -17935,10 +18110,6 @@
    "img_scan": 276,
    "title_printed": "VMBRIA.",
    "text_scan": 276,
-   "img": [
-    "0276_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§VMBRIA.",
     "VNA vecchia vestita à l'antica, cõ elmo in testa, starà in mezo à le radici de più monti altisimi, che adombrino parte del suo corpo, con la destra mano eleuata sosterrà vn Tempio fuor dell'ombra, con alquanti raggi quello riguardando, & con la sinistra starà appoggiata ad vna rupe dalla quale precipitosamente cada gran copia d'acque, & sopra di essa rupe vi sarà vn'arco celeste, da vna banda poi saranno i Gemini, che tengano vn cornucopia pieno di fiori, & frutti, & dall'altra vn grande, & bianco toro, con varij colli, & spatiose pianure intorno.",
@@ -17998,7 +18169,12 @@
       20
      ]
     }
-   ]
+   ],
+   "img": [
+    "0276_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r351",
@@ -18014,10 +18190,6 @@
    "img_scan": 280,
    "title_printed": "LATIO.",
    "text_scan": 280,
-   "img": [
-    "0280_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§LATIO.",
     "VEDRASSI per il Latio l'antico Saturno, cioè huomo con barba longa, folta, & canuta in vna grotta tenendo in mano la falce, & sopra la detta grotta si rapresenta vna donna à sedere sopra d'vn mucchio di diuerse arme, & armature. Terrà in capo vn celatone guarnito in cima di belle penne, & nella destra mano vna corona, ouero vn ramo di lauro, & nella sinistra il parazonio, il quale è spada corta, larga, & spuntata.",
@@ -18057,7 +18229,12 @@
       10
      ]
     }
-   ]
+   ],
+   "img": [
+    "0280_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r352",
@@ -18074,10 +18251,6 @@
    "img_scan": null,
    "title_printed": "CAMPAGNA FELICE, OVERO TERRA DI LAVORO.",
    "text_scan": 283,
-   "img": [
-    "0283_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§CAMPAGNA FELICE, ouero terra di Lauoro.",
     "DIPINGESI questa felice Prouincia in vn florido campo con la figura di Bacco, & di Cerere li quali stiano in atto di fare alla lotta, & che non si discerna auantaggio di forza più in vno, che nell'altra.",
@@ -18127,7 +18300,12 @@
       15
      ]
     }
-   ]
+   ],
+   "img": [
+    "0283_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r353",
@@ -18143,10 +18321,6 @@
    "img_scan": null,
    "title_printed": "CALABRIA.",
    "text_scan": 285,
-   "img": [
-    "0285_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§CALABRIA.",
     "DONNA di carnagione fosca vestita di color rosso, in capo hauerà vna bella ghirlanda di fronde d'ornello sparse di manna, con la destra mano terrà vn cornucopia pieno d'vue di diuerse spetie biãche, e nere con la sinistra mano tenga vn ramo di ginestra carco di buccioli di seta, & vn ramo di bombagio con le foglie, & frutto, & per terra vi sia anco vn fascio di canne mele.",
@@ -18182,7 +18356,12 @@
       8
      ]
     }
-   ]
+   ],
+   "img": [
+    "0285_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r354",
@@ -18233,7 +18412,12 @@
       8
      ]
     }
-   ]
+   ],
+   "img": [
+    "0287_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r355",
@@ -18249,10 +18433,6 @@
    "img_scan": 288,
    "title_printed": "ABRVZZO",
    "text_scan": 288,
-   "img": [
-    "0288_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§ABRVZZO",
     "DONNA di aspetto virile, & robusto vestita di color verde, che stando in luoco erto, & montuoso con la destra mano tenga vn'asta, & con la sinistra porgi con bella gratia vna cestella piena di zaffarano, & appresso lei da vn de i lati sia vn bellissimo cauallo.",
@@ -18294,7 +18474,12 @@
       11
      ]
     }
-   ]
+   ],
+   "img": [
+    "0288_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r356",
@@ -18310,10 +18495,6 @@
    "img_scan": 290,
    "title_printed": "MARCA.",
    "text_scan": 290,
-   "img": [
-    "0290_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§MARCA.",
     "SI dipinge in forma di vna donna bella, & di virile aspetto, che con la destra mano si appoggi ad vna targa attrauersata d'arme d'asta, con l'elmo in capo, & per cimiero vn pico, & con la sinistra mano tenghi vn mazzo di spighe di grano in atto di porgerle, & appresso à lei vi sarà vn cane.",
@@ -18345,7 +18526,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0290_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r357",
@@ -18361,10 +18547,6 @@
    "img_scan": null,
    "title_printed": "ROMAGNA.",
    "text_scan": 292,
-   "img": [
-    "0292_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§ROMAGNA.",
     "DONNA con bella ghirlanda in capo di lino con le sue foglie, e fiori, & di rubbia, con la destra mano terrà vn ramo di pino con il frutto, & con la sinistra panocchie di miglio, panico, bacelli di faue, e fagioli.",
@@ -18423,7 +18605,12 @@
      "line": 2,
      "text": "ROMAGNA."
     }
-   ]
+   ],
+   "img": [
+    "0292_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r358",
@@ -18439,10 +18626,6 @@
    "img_scan": null,
    "title_printed": "LOMBARDIA.",
    "text_scan": 295,
-   "img": [
-    "0295_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§LOMBARDIA.",
     "VNA donna bella, grassa, & allegra, il suo vestimento sia di color verde tutto fregiato d'oro, & argento con ricami, & altri ricchissimi, & vaghi adornamenti; nella destra mano tenga con bella gratia l'imperial Corona d'argento, & con la sinistra vn bacile, oue siano molte corone d'oro Ducali appoggiato al fianco, & appresso i piedi dal destro lato sia il Pò fiume cioè huomo ignudo, vecchio, con barba lunga, & longhi, & stesi capelli, coronato d'vna corona d'oro. Ouero per variar questa figura sia la testa di toro con vna ghirlanda di pioppa, appoggiato il fianco, ò braccio destro sopra d'vn'vrna, dalla quale eschi copia d'acqua, & che si diuida in sette rami, & con la sinistra mano tenga con bella attitudine vn cornucopia.",
@@ -18505,7 +18688,12 @@
      "line": 2,
      "text": "LOMBARDIA."
     }
-   ]
+   ],
+   "img": [
+    "0295_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r359",
@@ -18521,10 +18709,6 @@
    "img_scan": null,
    "title_printed": "MARCA TRIVISANA.",
    "text_scan": 298,
-   "img": [
-    "0298_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§MARCA TRIVISANA.",
     "VNA donna leggiadra, & bella che habbia tre faccie, hauerà il capo ornato à guisa di Berecintia madre de gli Dei antichi, di corona turrita con otto torri d'intorno, & nel mezo vna più eminente de l'altre, farà vestita sotto di color azurro, hauerà vna sopraueste ò manto di oro ricamato di spighe, & fregiato di verdeggianti, & fruttifere viti.",
@@ -18587,7 +18771,12 @@
      "line": 2,
      "text": "MARCA TRIVISANA."
     }
-   ]
+   ],
+   "img": [
+    "0298_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r360",
@@ -18660,7 +18849,12 @@
      "par": 0,
      "src": "колонтитул"
     }
-   ]
+   ],
+   "img": [
+    "0301_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r361",
@@ -18772,7 +18966,12 @@
       9
      ]
     }
-   ]
+   ],
+   "img": [
+    "0306_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r363",
@@ -18839,7 +19038,12 @@
       16
      ]
     }
-   ]
+   ],
+   "img": [
+    "0308_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r364",
@@ -19126,10 +19330,6 @@
    "img_scan": null,
    "title_printed": "LIBERALITA.",
    "text_scan": 312,
-   "img": [
-    "0312_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§LIBERALITA.",
     "DONNA con occhi vn poco concaui, con la fronte quadrata, è col naso aquilino, sarà vestita di bianco con vn'Aquila in capo, e nella destra mano vn Cornucopia, & vn compasso, e col cornucopia versi gioie, danari, collane, & altre cose di prezzo, nella sinistra hauerà vn'altro cornucopia pieno di frutti, e fiori.",
@@ -19175,7 +19375,12 @@
       13
      ]
     }
-   ]
+   ],
+   "img": [
+    "0312_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r371",
@@ -19193,10 +19398,6 @@
    "img_scan": null,
    "title_printed": "LIBERTA.",
    "text_scan": 314,
-   "img": [
-    "0314_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§LIBERTA.",
     "DONNA vestita di bianco, nella destra mano tiene vn scettro, nella sinistra vn cappello, & in terra vi si vede vn gatto.",
@@ -19238,7 +19439,12 @@
       11
      ]
     }
-   ]
+   ],
+   "img": [
+    "0314_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r372",
@@ -19408,7 +19614,12 @@
      "text": "LIBERO ARBITRIO.",
      "caption": true
     }
-   ]
+   ],
+   "img": [
+    "0317_1.webp"
+   ],
+   "bind_method": "надпись у гравюры + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r375",
@@ -20128,10 +20339,6 @@
    "img_scan": null,
    "title_printed": "MATRIMONIO.",
    "text_scan": 327,
-   "img": [
-    "0327_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§MATRIMONIO.",
     "VN giouane di prima barba il qual tiene nella mano sinistra vn'anello, ouero vna fede d'oro, & con la destra s'appoggi ad vn giogo .",
@@ -20171,7 +20378,12 @@
       10
      ]
     }
-   ]
+   ],
+   "img": [
+    "0327_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r391",
@@ -20187,10 +20399,6 @@
    "img_scan": null,
    "title_printed": "MATEMATICA.",
    "text_scan": 329,
-   "img": [
-    "0329_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§MATHEMATICA.",
     "DO N N A di mez'età,vestita di velo bianco è trasparenti,con l'ali alla testa, le treccie siano distese giù per le spalle, con vn compasso nella destra mano, mostri di misurare vna tauola segnata d'alcune figure, & numeri,& sostentata da vn fanciullo al quale ella mostri di parlare insegnandoli,con l'altra mano terrà vna palla grande figurata per la terra col disegno dell'hore,& circoli celesti, & nel lembo della veste sia vn fregio intessuto di figure Mathematiche, siano i piedi ignudi sopra vna base.",
@@ -20234,7 +20442,12 @@
       12
      ]
     }
-   ]
+   ],
+   "img": [
+    "0329_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r392",
@@ -20429,7 +20642,12 @@
       13
      ]
     }
-   ]
+   ],
+   "img": [
+    "0332_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r396",
@@ -20598,7 +20816,12 @@
      "text": "MERITO.",
      "caption": true
     }
-   ]
+   ],
+   "img": [
+    "0335_1.webp"
+   ],
+   "bind_method": "надпись у гравюры + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r399",
@@ -21230,10 +21453,6 @@
    "img_scan": null,
    "title_printed": "MISERICORDIA. / 329",
    "text_scan": 350,
-   "img": [
-    "0350_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§MISERICORDIA.",
     "Vedi alle Beatitudini.",
@@ -21271,7 +21490,12 @@
       9
      ]
     }
-   ]
+   ],
+   "img": [
+    "0350_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r407",
@@ -21351,7 +21575,12 @@
      "par": 12,
      "src": "колонтитул"
     }
-   ]
+   ],
+   "img": [
+    "0352_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r408",
@@ -21408,7 +21637,12 @@
       11
      ]
     }
-   ]
+   ],
+   "img": [
+    "0354_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r409",
@@ -21465,7 +21699,12 @@
       11
      ]
     }
-   ]
+   ],
+   "img": [
+    "0356_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r410",
@@ -21518,7 +21757,13 @@
       10
      ]
     }
-   ]
+   ],
+   "img": [
+    "0357_1.webp",
+    "0358_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r411",
@@ -21577,7 +21822,12 @@
      "par": 0,
      "src": "колонтитул"
     }
-   ]
+   ],
+   "img": [
+    "0359_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r412",
@@ -23194,10 +23444,6 @@
    "img_scan": 379,
    "title_printed": "Necessità.",
    "text_scan": 380,
-   "img": [
-    "0379_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§NECESSITA.",
     "DONNA, che nella mano destra tiene vn martello, & nella sinistra vn mazzo di chiodi.",
@@ -23227,7 +23473,12 @@
       5
      ]
     }
-   ]
+   ],
+   "img": [
+    "0379_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r443",
@@ -23289,10 +23540,6 @@
    "img_scan": null,
    "title_printed": "NOBILTA.",
    "text_scan": 381,
-   "img": [
-    "0381_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§NOBILTA.",
     "DONNA togata riccam.cō vna stella in capo,& cō vn scetro in mano.",
@@ -23338,7 +23585,12 @@
       13
      ]
     }
-   ]
+   ],
+   "img": [
+    "0381_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r445",
@@ -23585,10 +23837,6 @@
    "img_scan": null,
    "title_printed": "OBEDIENZA.",
    "text_scan": 385,
-   "img": [
-    "0385_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§OBEDIENZA.",
     "DONNA di faccia nobile,& modesta,vestita d'habito religioso, tenga con la sinistra mano vn Crocefisso, & con la destra vn giogo , col motto che dica SVAVE.",
@@ -23648,7 +23896,12 @@
       13
      ]
     }
-   ]
+   ],
+   "img": [
+    "0385_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r451",
@@ -23703,10 +23956,6 @@
    "img_scan": 386,
    "title_printed": "OBLICO.",
    "text_scan": 386,
-   "img": [
-    "0386_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§OBLICO.",
     "HVOMO armato,con due teste,quattro braccia, e quattro mani, per mostrare,che l'huomo obligato sostien doi persone,l'vna per attender à se medesimo, l'altra per sodisfare altrui .",
@@ -23732,7 +23981,12 @@
       3
      ]
     }
-   ]
+   ],
+   "img": [
+    "0386_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r453",
@@ -23890,10 +24144,6 @@
    "img_scan": null,
    "title_printed": "OPERATIONE MANIFESTA",
    "text_scan": 389,
-   "img": [
-    "0389_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§OPERATIONE MANIFESTA.",
     "DONNA che mostri ambe le mani aperte ciaschuna di esse habbia vn occhio nel mezo della palma .",
@@ -23921,7 +24171,12 @@
       4
      ]
     }
-   ]
+   ],
+   "img": [
+    "0389_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r457",
@@ -23937,10 +24192,6 @@
    "img_scan": null,
    "title_printed": "OPERATIONE PERFETTA.",
    "text_scan": 390,
-   "img": [
-    "0390_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§OPERATIONE PERFETTA.",
     "DONNA che tiene con la destra mano vn specchio , & con la sinistra vn squadro , & vn compasso.",
@@ -23968,7 +24219,12 @@
       4
      ]
     }
-   ]
+   ],
+   "img": [
+    "0390_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r458",
@@ -24073,10 +24329,6 @@
    "img_scan": null,
    "title_printed": "ORATIONE.",
    "text_scan": 393,
-   "img": [
-    "0393_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§ORATIONE.",
     "DONNA vestita di verde,stando in ginocchione con gl'occhi riuolti al Cielo, li vscirà dalla bocca vna fiamma di fuoco , tenendo il dito indice della sinistra mano sopra la mammella sinistra , & facendo segno di mostrare il core , con la destra batte ad vna porta serrata .",
@@ -24140,7 +24392,12 @@
       22
      ]
     }
-   ]
+   ],
+   "img": [
+    "0393_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r461",
@@ -24503,10 +24760,6 @@
    "img_scan": null,
    "title_printed": "PATIENZA.",
    "text_scan": 402,
-   "img": [
-    "0402_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§PATIENZA.",
     "DONNA vestita di berettino accompagnato col taneto,con vn giogo in spalla in sembiante modesto,& humile .",
@@ -24558,7 +24811,12 @@
       16
      ]
     }
-   ]
+   ],
+   "img": [
+    "0402_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r467",
@@ -24673,10 +24931,6 @@
    "img_scan": null,
    "title_printed": "PECCATO.",
    "text_scan": 404,
-   "img": [
-    "0404_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§PECCATO.",
     "GIOVANE, cieco, ignudo,& nero, il quale mostri di caminare per vie precipitate, rupide,& distorte ; cinto à trauerso da vn serpe,con vn verme,che penetrando il lato manco, gli roda il core .",
@@ -24708,7 +24962,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0404_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r470",
@@ -24810,10 +25069,6 @@
    "img_scan": 406,
    "title_printed": "PARSIMONIA.",
    "text_scan": 406,
-   "img": [
-    "0406_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§PARSIMONIA.",
     "DONNA di età virile , vestita d'habito semplice,& senza ornamento alcuno, con la destra mano tenghi vn compasso , & nella sinistra vna borsa piena di danari ligata,con vna cartella riuolta in bei giri con vn motto che dichi IN MELIVS SERVAT .",
@@ -24849,7 +25104,12 @@
       8
      ]
     }
-   ]
+   ],
+   "img": [
+    "0406_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r473",
@@ -24969,10 +25229,6 @@
    "img_scan": null,
    "title_printed": "Penitenza.",
    "text_scan": 410,
-   "img": [
-    "0409_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§Penitenza.",
     "DOnna vecchia,& canuta vestita d'vn panno di color bianco,ma tutto macchiato,& stia à sedere in luogo solitario sopra vna pietra,donde esca vn fonte,nel quale specchiandosi col capo chino versi molte lachrime stando in atto di spogliarsi .",
@@ -25012,7 +25268,12 @@
       10
      ]
     }
-   ]
+   ],
+   "img": [
+    "0409_1.webp"
+   ],
+   "bind_method": "колонтитул PENITENZA; описание (терновник и рыба) при нарезке попало в конец r474 Pena",
+   "bind_conf": "сомнение"
   },
   {
    "id": "r476",
@@ -25175,10 +25436,6 @@
    "img_scan": 412,
    "title_printed": "PERFETTIONE.",
    "text_scan": 412,
-   "img": [
-    "0412_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§PERFETTIONE.",
     "Di Pier Lione Casella.",
@@ -25210,7 +25467,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0412_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r480",
@@ -25304,10 +25566,6 @@
    "img_scan": null,
    "title_printed": "PERSECVTIONE.",
    "text_scan": 414,
-   "img": [
-    "0414_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§PERSECVTIONE.",
     "DONNA vestita del color del verderame, accompagnato col color della ruggine, alle spalle porti l'ali, & nella sinistra tenghi vn'arco, stando in atto di voler colpire, & hauerà à piedi vn Cocodrillo.",
@@ -25339,7 +25597,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0414_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r483",
@@ -25407,10 +25670,6 @@
    "img_scan": 415,
    "title_printed": "PERSVASIONE.",
    "text_scan": 415,
-   "img": [
-    "0415_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§PERSVASIONE.",
     "VNA Matrona in habito honesto,con bella acconciatura di capo, sopra alla quale vi sia vna lingua, & à piè d'essa vn'occhio, sarà stretta con molte corde,& ligaccie d'oro,terrà con ambi le mani vna corda, alla quale sia legato vn'animale con tre teste,vna di Cane,l'altra di Gatto, la terza di Scimia.",
@@ -25442,7 +25701,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0415_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r485",
@@ -25458,10 +25722,6 @@
    "img_scan": null,
    "title_printed": "PERTINACIA.",
    "text_scan": 417,
-   "img": [
-    "0417_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§PERTINACIA.",
     "DONNA vestita di nero,con molta edera,che gli nasca sopra il vestito,& in capo terrà vn dado di piombo.",
@@ -25491,7 +25751,12 @@
       5
      ]
     }
-   ]
+   ],
+   "img": [
+    "0417_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r486",
@@ -25643,10 +25908,6 @@
    "img_scan": null,
    "title_printed": "PIACERE.",
    "text_scan": 420,
-   "img": [
-    "0420_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§PIACERE.",
     "VN Giouane di sedici anni in circa,di bello aspetto,& ridente,con vna ghirlanda di rose in capo,vestito di verde, e molto ornato, con vn'Iride,che da vna spalla,all'altra, gli circondi il capo ; con la mano destra tenga vn filo verde con molti hami ad esso ligati, e nella sinistra vn mazzo di fiori.",
@@ -25708,7 +25969,12 @@
       21
      ]
     }
-   ]
+   ],
+   "img": [
+    "0420_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r490",
@@ -25896,10 +26162,6 @@
    "img_scan": 422,
    "title_printed": "PIETA'",
    "text_scan": 424,
-   "img": [
-    "0422_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§PIETA'.",
     "GIOVANE, di carnaggione bianca, di bello aspetto, con gl'occhi grassi, e con il naso aquilino, hauerà l'ali alle spalle, farà vestita di rosso, con vna fiamma in cima del capo, si tenga la man sinistra sopra il cuore, e con la destra versi vn Cornucopia, pieno di diuerse cose vtili alla vita humana.",
@@ -25977,7 +26239,12 @@
       29
      ]
     }
-   ]
+   ],
+   "img": [
+    "0422_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r495",
@@ -26106,10 +26373,6 @@
    "img_scan": 427,
    "title_printed": "Poesia.",
    "text_scan": 429,
-   "img": [
-    "0427_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§POESIA.",
     "GIOVANE bella, vestita d'azzurro celeste,sopra il qual vestimento vi saranno molte stelle, sarà coronata di alloro, mostri le mammelle ignude piene di latte, col viso infiammato, & pensoso, con tre fanciulli à lati, che volandoli intorno, vno le porga la Lira,& il Plettro, l'altro la Fistola,& il terzo la Tromba ; & non volendo rappresentare i tre fanciulli per non ingombrare troppo il luogo , i detti istromenti si posaranno appresso di essa .",
@@ -26171,7 +26434,12 @@
       21
      ]
     }
-   ]
+   ],
+   "img": [
+    "0427_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r498",
@@ -26346,10 +26614,6 @@
    "img_scan": null,
    "title_printed": "POVERTA'",
    "text_scan": 431,
-   "img": [
-    "0431_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§Pouertà.",
     "DOnna vestita come vna Zingara , co'l collo torto, in atto di domandare elemosina, in cima del capo terrà vn'vccello chiamato Codazinzola, ouero squassacoda .",
@@ -26440,7 +26704,12 @@
       4
      ]
     }
-   ]
+   ],
+   "img": [
+    "0431_1.webp"
+   ],
+   "bind_method": "колонтитул POVERTA' подходит трём статьям; рука, прикованная к камню, и крылья - у r503",
+   "bind_conf": "по описанию"
   },
   {
    "id": "r504",
@@ -26675,10 +26944,6 @@
    "img_scan": null,
    "title_printed": "PREMIO.",
    "text_scan": 433,
-   "img": [
-    "0433_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§PREMIO.",
     "HVOMO vestito di bianco, cinto d'vn velo d'oro, tenendo nella destra mano vna palma con vn ramo di quercia, & nella sinistra corone, & ghirlande.",
@@ -26706,7 +26971,12 @@
       4
      ]
     }
-   ]
+   ],
+   "img": [
+    "0433_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r510",
@@ -26770,10 +27040,6 @@
    "img_scan": 434,
    "title_printed": "PRODIGALITA'.",
    "text_scan": 434,
-   "img": [
-    "0434_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§PRODIGALITA'.",
     "DONNA con occhi velati, di faccia ridente, tiene con ambi le mani vn Cornucopia, co'l quale sparge oro, & altre cose di grā prezzo.",
@@ -26803,7 +27069,12 @@
       5
      ]
     }
-   ]
+   ],
+   "img": [
+    "0434_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r512",
@@ -27021,10 +27292,6 @@
    "img_scan": 437,
    "title_printed": "Prudenza.",
    "text_scan": 439,
-   "img": [
-    "0437_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§PRVDENZA.",
     "DONNA, con due faccie simile à Giano, & che si specchi, tenendo vn Serpe auolto ad vn braccio.",
@@ -27082,7 +27349,12 @@
       19
      ]
     }
-   ]
+   ],
+   "img": [
+    "0437_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r517",
@@ -27427,10 +27699,6 @@
    "img_scan": 443,
    "title_printed": "QVERELA A DIO.",
    "text_scan": 443,
-   "img": [
-    "0443_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§QVERELA A DIO.",
     "DONNA vestita d'vn candido velo,che hauendo il viso mesto,& lagrimeuole riuolto al cielo, & la destra mano al petto,mostri l'altra mano esser morsicata da fieri, & velenosi serpenti .",
@@ -27462,7 +27730,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0443_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r525",
@@ -27612,10 +27885,6 @@
    "img_scan": null,
    "title_printed": "Ragione.",
    "text_scan": 447,
-   "img": [
-    "0446_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§RAGIONE.",
     "DONNA vestita del color celeste , starà co' piedi sopra alcuni serpenti alati, & mostruosi, li quali terrà legati con vn freno .",
@@ -27686,7 +27955,12 @@
      "line": 2,
      "text": "RAGIONE."
     }
-   ]
+   ],
+   "img": [
+    "0446_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r529",
@@ -27702,10 +27976,6 @@
    "img_scan": null,
    "title_printed": "RAGIONE DI STATO.",
    "text_scan": 448,
-   "img": [
-    "0448_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§RAGIONE DI STATO.",
     "DONNA armata di Corazza, Elmo , & Scimitarra . Sotto l'armatura portarà vna trauersina di colore torchino riccamata tutta di occhi, e d'orecchie, con la destra mano terrà vna bacchetta , con la quale mostri di dare vn rouerscio dal lato destro , oue siano alcuni papaueri, i maggiori de quali si mostrarà con l'atto sopradetto della bacchetta , che siano da essa rotti , & gettati i capi per terra, vedendosi rimasto solo il gambo intiero . Terrà la sinistra mano appoggiata sopra la testa d'vn Leone, à piedi del quale sia vn libro posposto da parte, con l'inscrittione IVS.",
@@ -27748,7 +28018,12 @@
      "line": 3,
      "text": "RAGIONE DI STATO."
     }
-   ]
+   ],
+   "img": [
+    "0448_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r530",
@@ -27938,10 +28213,6 @@
    "img_scan": null,
    "title_printed": "Religione.",
    "text_scan": 453,
-   "img": [
-    "0451_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§RELIGIONE.",
     "DONNA vestita d'vn Camiscio, Stola, & Piuiale, starà sopra d'vna pietra quadrata come habbiamo detto in altre figure della Religione, terrà con la sinistra mano, con bella gratia, vn bellissimo Tempio, & per terra vi sarà vna Cicogna con vna serpe in bocca."
@@ -28021,10 +28292,6 @@
    "img_scan": 451,
    "title_printed": "Religione.",
    "text_scan": 453,
-   "img": [
-    "0451_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§RELIGIONE.",
     "DONNA alla quale, vn sottil velo cuopra il viso,tenga nella destra mano vn Libro, & vna Croce, con la sinistra vna fiamma di fuoco, & appresso detta figura sia vn'Elefante.",
@@ -28080,7 +28347,12 @@
       18
      ]
     }
-   ]
+   ],
+   "img": [
+    "0451_1.webp"
+   ],
+   "bind_method": "две статьи Religione; покрывало, крест с книгой, пламя и слон описаны у r536",
+   "bind_conf": "по описанию"
   },
   {
    "id": "r537",
@@ -28412,10 +28684,6 @@
    "img_scan": 456,
    "title_printed": "RIFORMA.",
    "text_scan": 457,
-   "img": [
-    "0456_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§RIFORMA.",
     "DONNA vecchia, vestita d'habito semplice,corto,& senz'ornamento alcuno ; con la destra mano terrà vn roncietto , ouero vn par di forbice, & con la sinistra vn libro aperto , nel quale vi siano scritte le seguenti parole . ¶Pereunt discrimine nullo . / Ammissæ leges .",
@@ -28459,7 +28727,12 @@
       12
      ]
     }
-   ]
+   ],
+   "img": [
+    "0456_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r545",
@@ -28531,10 +28804,6 @@
    "note_img": "на странице начинается 2 статей — привязка к статье неоднозначна",
    "title_printed": "RVMORE.",
    "text_scan": 459,
-   "img": [
-    "0459_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§RVMORE.",
     "HVOMO armato ,che mandi saette ; cosi lo dipingeuano gli Egittij in Oro Apolline ."
@@ -28558,7 +28827,12 @@
       2
      ]
     }
-   ]
+   ],
+   "img": [
+    "0459_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r547",
@@ -29623,7 +29897,12 @@
      "par": 0,
      "src": "колонтитул"
     }
-   ]
+   ],
+   "img": [
+    "0471_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r569",
@@ -30126,10 +30405,6 @@
    "img_scan": null,
    "title_printed": "SINCERITA'.",
    "text_scan": 477,
-   "img": [
-    "0477_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§SINCERITA'.",
     "DONNA vestita d'oro, che con la destra mano tenghi vna Colomba bianca, & cõ la sinistra porghi in atto gratioso,& bello vn cuore .",
@@ -30161,7 +30436,12 @@
       6
      ]
     }
-   ]
+   ],
+   "img": [
+    "0477_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r580",
@@ -30216,10 +30496,6 @@
    "img_scan": 478,
    "title_printed": "SOCCORSO.",
    "text_scan": 478,
-   "img": [
-    "0478_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§SOCCORSO.",
     "HVOMO armato, che nella destra mano porti vna spada ignuda,& nella sinistra vn ramo di Quercia col suo frutto .",
@@ -30251,7 +30527,12 @@
      "par": 0,
      "src": "колонтитул"
     }
-   ]
+   ],
+   "img": [
+    "0478_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r582",
@@ -30319,10 +30600,6 @@
    "img_scan": null,
    "title_printed": "SOLLECITVDINE.",
    "text_scan": 481,
-   "img": [
-    "0481_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§SOLLECITVDINE.",
     "DONNA vestita di rosso, & verde, nella destra mano tenga vn stimolo, ouero sperone, & nella sinistra vna facella.",
@@ -30380,7 +30657,12 @@
       19
      ]
     }
-   ]
+   ],
+   "img": [
+    "0481_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r584",
@@ -30396,10 +30678,6 @@
    "img_scan": 482,
    "title_printed": "SOLSTITIO ESTIVO.",
    "text_scan": 482,
-   "img": [
-    "0482_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§SOLSTITIO ESTIVO.",
     "VN Giouane d'età di 25. anni, tutto nudo,eccetto le parti vergognose,quali saranno coperte con vn velo di colore purpurino ; starà detta figura in atto di ritornare indietro, hauendo in capo vna ghirlanda di spicche di grano.",
@@ -30453,7 +30731,12 @@
      "par": 0,
      "src": "колонтитул"
     }
-   ]
+   ],
+   "img": [
+    "0482_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r585",
@@ -30469,10 +30752,6 @@
    "img_scan": 484,
    "title_printed": "SOLSTITIO HIEMALE.",
    "text_scan": 484,
-   "img": [
-    "0484_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§SOLSTITIO HIEMALE.",
     "HVOMO maturo quasi vecchio, vestito tutto di pelle, con vn circolo alli piedi à vso di corona di color turchino,in mezzo del quale vi sarà il segno del Capricorno , & à torno à detto circolo, vi saranno scolpite 12. stelle.",
@@ -30516,7 +30795,12 @@
       12
      ]
     }
-   ]
+   ],
+   "img": [
+    "0484_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r586",
@@ -30590,10 +30874,6 @@
    "img_scan": null,
    "title_printed": "SORTE.",
    "text_scan": 487,
-   "img": [
-    "0487_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§SORTE.",
     "DONNA vestita di color mischio, nella destra mano tiene vna corona d'oro, & vna borsa piena, & nella sinistra vna corda .",
@@ -30629,7 +30909,12 @@
       8
      ]
     }
-   ]
+   ],
+   "img": [
+    "0487_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r588",
@@ -30695,10 +30980,6 @@
    "note_img": "на странице начинается 2 статей — привязка к статье неоднозначна",
    "title_printed": "SOSTANZA.",
    "text_scan": 489,
-   "img": [
-    "0489_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§SOSTANZA.",
     "DONNA vestita d'oro, nella destra mano tiene vn mazzo di spiche di grano, & nella sinistra alcuni grappi d'vua, gettando latte dalle mammelle."
@@ -30722,7 +31003,12 @@
       2
      ]
     }
-   ]
+   ],
+   "img": [
+    "0489_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r590",
@@ -30816,10 +31102,6 @@
    "img_scan": 490,
    "title_printed": "SPERANZA.",
    "text_scan": 491,
-   "img": [
-    "0490_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§SPERANZA.",
     "NELLA Medaglia di Claudio, è dipinta donna vestita di verde,con vn giglio in mano, perche il fiore ci dimostra la speranza , la quale è vna aspettatione del bene,si come all'incontro il timore è vn commouimento dell'animo nell'aspettatione del male,onde noi vedendo i fiori, sogliamo sperare i frutti,li quali poi col corso qualche giorno ci dà la natura, per non ingannar le nostre speranze, & se bene i fiori tutti destano in noi la speranza , il giglio nondimeno come fiore molto più suaue de gl'altri , la porge maggiore,come dice il Pierio nel lib. 55.",
@@ -30896,7 +31178,12 @@
      ]
     }
    ],
-   "note_split": "Скан 0492: «SPERANZA. come dipinta da gli antichi» стоит после r593; отнесена к r592 вторым отрезком, но может быть продолжением r593."
+   "note_split": "Скан 0492: «SPERANZA. come dipinta da gli antichi» стоит после r593; отнесена к r592 вторым отрезком, но может быть продолжением r593.",
+   "img": [
+    "0490_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r593",
@@ -31769,10 +32056,6 @@
    "img_scan": null,
    "title_printed": "TEMPERANZA.",
    "text_scan": 502,
-   "img": [
-    "0502_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§TEMPERANZA.",
     "DONNA vestita di porpora, nella destra mano tenga vn ramo di palma,& nella sinistra vn freno .",
@@ -31839,7 +32122,12 @@
      "line": 2,
      "text": "TEMPERANZA."
     }
-   ]
+   ],
+   "img": [
+    "0502_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r610",
@@ -32089,10 +32377,6 @@
    "img_scan": null,
    "title_printed": "TERRORE",
    "text_scan": 506,
-   "img": [
-    "0506_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§TERRORE.",
     "HVOMO con la testa di Leone, vestito di cangiante,tenendo in mano vn flagello,perche par proprietà del Leone atterire chi lo riguarda, però gl'antichi vsorno al terrore far la faccia di questo animale .",
@@ -32131,7 +32415,12 @@
      "line": 4,
      "text": "TERRORE"
     }
-   ]
+   ],
+   "img": [
+    "0506_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r616",
@@ -32479,10 +32768,6 @@
    "img_scan": null,
    "title_printed": "TRAGEDIA.",
    "text_scan": 511,
-   "img": [
-    "0511_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§TRAGEDIA.",
     "DONNA vestita di nero, nella destra mano tiene vn pugnale ignudo insanguinato, con gli stiualetti ne' piedi, & in terra dietro alle spalle vi sarà vn vestimento d'oro, & diuerse gemme pretiose.",
@@ -32525,7 +32810,12 @@
      "line": 4,
      "text": "TRAGEDIA."
     }
-   ]
+   ],
+   "img": [
+    "0511_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r624",
@@ -32555,15 +32845,7 @@
     "Vedi à Sicurezza.",
     "§TRANQVILLITA'",
     "Nella Medaglia d'Antonino Pio.",
-    "DONNA, che tiene con la man destra vnTimone, & con la sinistra due spighe di grano, mostrando per esse spighe l'abondanza del grano, che si può hauere per mare, in tempo tranquillo, & quieto.",
-    "§TRIBVLATIONE",
-    "DONNA vestita di nero, sarà scapigliata, nella destra mano terrà tre martelli, & nella sinistra vn cuore.",
-    "E vestita di nero, perche porta neri, & oscuri i pensieri, i quali continuamente macerano l'anima, & il cuore, non altrimente, che se fussero martelli, i quali con percosse continue, lo tormentassero..",
-    "I capelli sparsi, significano i pensieri, che dissipano, & si intricano insieme nel multiplicare delle tribulationi, & de'trauagli.",
-    "§Tribulatione.",
-    "DOnna, mesta, & afflitta, con le mani, & i piedi legati, & che à canto vi sia vn'affamato Lupo, in atto di volerla diuorare.",
-    "§TRISTITIA, OVERO Rammarico del ben'altrui.",
-    "Vedi à Rammarico."
+    "DONNA, che tiene con la man destra vnTimone, & con la sinistra due spighe di grano, mostrando per esse spighe l'abondanza del grano, che si può hauere per mare, in tempo tranquillo, & quieto."
    ],
    "text_it_dipl": [
     "§TRANQVILLITA'",
@@ -32579,15 +32861,7 @@
     "Vedi à Sicurezza.",
     "§TRANQVILLITA'",
     "Nella Medaglia d'Antonino Pio.",
-    "DONNA, che tiene con la man destra vnTimone, & con la sinistra due spighe di grano, mostrando per esse spighe l'abondanza del grano, che si può hauere per mare, in tempo tranquillo, & quieto.",
-    "§TRIBVLATIONE",
-    "DONNA vestita di nero, sarà scapigliata, nella destra mano terrà tre martelli, & nella sinistra vn cuore.",
-    "E vestita di nero, perche porta neri, & oscuri i pensieri, i quali continuamente macerano l'anima, & il cuore, non altrimente, che se fussero martelli, i quali con percosse continue, lo tormentassero..",
-    "I capelli sparsi, significano i pensieri, che dissipano, & si intricano insieme nel multiplicare delle tribulationi, & de'trauagli.",
-    "§Tribulatione.",
-    "DOnna, mesta, & afflitta, con le mani, & i piedi legati, & che à canto vi sia vn'affamato Lupo, in atto di volerla diuorare.",
-    "§TRISTITIA, OVERO Rammarico del ben'altrui.",
-    "Vedi à Rammarico."
+    "DONNA, che tiene con la man destra vnTimone, & con la sinistra due spighe di grano, mostrando per esse spighe l'abondanza del grano, che si può hauere per mare, in tempo tranquillo, & quieto."
    ],
    "text_src": [
     {
@@ -32597,15 +32871,102 @@
      ],
      "line": [
       8,
+      9
+     ],
+     "par": [
+      0,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r624a",
+   "title": "Tribulatione",
+   "pages": [
+    "492"
+   ],
+   "printed_pages_raw": null,
+   "tavola_scan": null,
+   "page": 492,
+   "scan": 513,
+   "has_img": null,
+   "img_scan": null,
+   "title_printed": "TRIBVLATIONE",
+   "text_scan": 513,
+   "note_tavola": "в Tavola отсутствует",
+   "text_it": [
+    "§TRIBVLATIONE",
+    "DONNA vestita di nero, sarà scapigliata, nella destra mano terrà tre martelli, & nella sinistra vn cuore.",
+    "E vestita di nero, perche porta neri, & oscuri i pensieri, i quali continuamente macerano l'anima, & il cuore, non altrimente, che se fussero martelli, i quali con percosse continue, lo tormentassero..",
+    "I capelli sparsi, significano i pensieri, che dissipano, & si intricano insieme nel multiplicare delle tribulationi, & de'trauagli.",
+    "§Tribulatione.",
+    "DOnna, mesta, & afflitta, con le mani, & i piedi legati, & che à canto vi sia vn'affamato Lupo, in atto di volerla diuorare."
+   ],
+   "text_it_dipl": [
+    "§TRIBVLATIONE",
+    "DONNA vestita di nero, sarà scapigliata, nella destra mano terrà tre martelli, & nella sinistra vn cuore.",
+    "E vestita di nero, perche porta neri, & oscuri i pensieri, i quali continuamente macerano l'anima, & il cuore, non altrimente, che se fussero martelli, i quali con percosse continue, lo tormentassero..",
+    "I capelli sparsi, significano i pensieri, che dissipano, & si intricano insieme nel multiplicare delle tribulationi, & de'trauagli.",
+    "§Tribulatione.",
+    "DOnna, mesta, & afflitta, con le mani, & i piedi legati, & che à canto vi sia vn'affamato Lupo, in atto di volerla diuorare."
+   ],
+   "text_src": [
+    {
+     "scan": [
+      "0513",
+      "0513"
+     ],
+     "line": [
+      11,
+      21
+     ],
+     "par": [
+      0,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r624b",
+   "title": "Tristitia, ouero Rammarico del ben'altrui",
+   "pages": [
+    "492"
+   ],
+   "printed_pages_raw": null,
+   "tavola_scan": null,
+   "page": 492,
+   "scan": 513,
+   "has_img": null,
+   "img_scan": null,
+   "title_printed": "TRISTITIA, OVERO Rammarico del ben'altrui.",
+   "text_scan": 513,
+   "note_tavola": "в Tavola отсутствует",
+   "text_it": [
+    "§TRISTITIA, OVERO Rammarico del ben'altrui.",
+    "Vedi à Rammarico."
+   ],
+   "text_it_dipl": [
+    "§TRISTITIA, OVERO Rammarico del ben'altrui.",
+    "Vedi à Rammarico."
+   ],
+   "text_src": [
+    {
+     "scan": [
+      "0513",
+      "0513"
+     ],
+     "line": [
+      23,
       26
      ],
      "par": [
       0,
-      22
+      2
      ]
     }
-   ],
-   "note_split": "Скан 0513: «TRIBVLATIONE», «Tribulatione.» и «TRISTITIA, OVERO Rammarico del ben'altrui» в Tavola не названы. Стоят между r624 и r625, по смыслу – отдельные статьи; отнесены сюда, чтобы не потерять текст."
+   ]
   },
   {
    "id": "r625",
@@ -33248,10 +33609,6 @@
    "img_scan": null,
    "title_printed": "Verità .",
    "text_scan": 522,
-   "img": [
-    "0521_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§VERITA'.",
     "VNA bellissima donna ignuda , tiene nella destra mano alta il Sole, il quale rimira , & con l'altra vn libro aperto,con vn ramo di palma,& sotto al destro piede , il globo del mondo .",
@@ -33330,7 +33687,12 @@
      "line": 2,
      "text": "VERITA'."
     }
-   ]
+   ],
+   "img": [
+    "0521_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r639",
@@ -33347,10 +33709,6 @@
    "img_scan": 523,
    "title_printed": "Vigilanza .",
    "text_scan": 524,
-   "img": [
-    "0523_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§VIGILANZA.",
     "DONNA con vn libro nella destra mano , & nell'altra con vna verga,& vna lucerna accesa,in terra vi sarà vna Grue, che sostenga vn sasso col piede .",
@@ -33396,7 +33754,12 @@
       13
      ]
     }
-   ]
+   ],
+   "img": [
+    "0523_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r640",
@@ -33545,10 +33908,6 @@
    "img_scan": null,
    "title_printed": "VIRGINITA'.",
    "text_scan": 526,
-   "img": [
-    "0526_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§VIRGINITA'.",
     "GIOVANE, pallida,& alquāto magra,di bello,& gratioso aspetto cō vna ghirlāda de fiori in capo,vestita di biāco,&suoni vna citara, mostrādosi piena d'allegrezza, seguēdo vn'Agnello in mezzo d'vn prato .",
@@ -33594,7 +33953,12 @@
       13
      ]
     }
-   ]
+   ],
+   "img": [
+    "0526_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r644",
@@ -33744,10 +34108,6 @@
    "img_scan": null,
    "title_printed": "VIRTV'.",
    "text_scan": 532,
-   "img": [
-    "0532_1"
-   ],
-   "bind_method": "бегущий заголовок",
    "text_it": [
     "§VIRTV'",
     "Nella Medaglia di Alessandro.",
@@ -33847,7 +34207,13 @@
       33
      ]
     }
-   ]
+   ],
+   "img": [
+    "0530_1.webp",
+    "0532_1.webp"
+   ],
+   "bind_method": "колонтитул + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r647",
@@ -34145,10 +34511,6 @@
    "note_img": "на странице начинается 2 статей — привязка к статье неоднозначна",
    "title_printed": "VITIO.",
    "text_scan": 536,
-   "img": [
-    "0536_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§VITIO.",
     "VEDI à Sceleratezza ."
@@ -34172,7 +34534,12 @@
       2
      ]
     }
-   ]
+   ],
+   "img": [
+    "0536_1.webp"
+   ],
+   "bind_method": "напечатана под заголовком VITIO, где только отсылка; карлик с гидрой описан в r552",
+   "bind_conf": "сомнение"
   },
   {
    "id": "r654",
@@ -34368,10 +34735,6 @@
    "img_scan": null,
    "title_printed": "VOLONTA'",
    "text_scan": 540,
-   "img": [
-    "0540_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§VOLONTA'.",
     "VNA grouane mal vestita di rosso , e giallo, hauerà l'ali alle spalle, & à piedi ; farà cieca, sporgendo ambedue le mani auanti vna più dell'altra in atto di volersi appigliare ad vna cosa .",
@@ -34426,7 +34789,12 @@
      "line": 3,
      "text": "VOLONTA'"
     }
-   ]
+   ],
+   "img": [
+    "0540_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   },
   {
    "id": "r657",
@@ -34647,10 +35015,6 @@
    "img_scan": 543,
    "title_printed": "ZELO.",
    "text_scan": 543,
-   "img": [
-    "0543_1"
-   ],
-   "bind_method": "заголовок перед гравюрой",
    "text_it": [
     "§ZELO.",
     "HVOMO in habito di Sacerdote,che nella destra mano tenga vna sferza, & nella sinistra vna lucerna accesa .",
@@ -34678,7 +35042,12 @@
       4
      ]
     }
-   ]
+   ],
+   "img": [
+    "0543_1.webp"
+   ],
+   "bind_method": "заголовок над гравюрой + описание фигуры",
+   "bind_conf": "однозначно"
   }
  ]
 }
