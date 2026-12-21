@@ -174,11 +174,11 @@
 "scan": 66,
 "k": 1,
 "printed": "41",
-"label": "auto",
+"label": "manual",
 "articles_on_page": [],
 "size": [
-1600,
-1466
+1517,
+1600
 ]
 },
 {
@@ -1132,6 +1132,20 @@
 ]
 },
 {
+"file": "0304_1",
+"scan": 304,
+"k": 1,
+"printed": "283",
+"label": "manual",
+"articles_on_page": [
+"r361"
+],
+"size": [
+1513,
+1600
+]
+},
+{
 "file": "0306_1",
 "scan": 306,
 "k": 1,
@@ -1706,6 +1720,18 @@
 ],
 "size": [
 1568,
+1600
+]
+},
+{
+"file": "0462_1",
+"scan": 462,
+"k": 1,
+"printed": "441",
+"label": "manual",
+"articles_on_page": [],
+"size": [
+1535,
 1600
 ]
 },

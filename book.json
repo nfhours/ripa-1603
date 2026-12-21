@@ -24,7 +24,8 @@
  "libThumb": "lib-thumb.webp",
  "cover": "cover.webp",
  "dataBase": "https://nfhours.github.io/ripa-1603/",
- "stage": "Этап 1: сканы, карта страниц, список статей и рамки гравюр; транскрипции и перевода пока нет",
+ "frIsTranslation": true,
+ "stage": "Этап 2: транскрипция, статьи, привязка гравюр и названия готовы; перевода пока нет",
  "source": {
   "primary": {
    "name": "Universitätsbibliothek Heidelberg, Digitale Bibliothek, шифр C 5456 A RES",
