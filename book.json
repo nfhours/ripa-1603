@@ -39,5 +39,42 @@
    "url": "https://archive.org/details/iconologiaoverod032ripa",
    "license": "Public domain"
   }
+ },
+ "idPrefix": "r",
+ "viewer": "figure",
+ "flatGroups": true,
+ "origField": "text_it",
+ "origLang": "it",
+ "pagesDir": "scans/",
+ "coverTitle": {
+  "ru": "Иконология",
+  "en": "Iconologia",
+  "fr": "Iconologie"
+ },
+ "coverKicker": "Iconologia",
+ "subtitleDraft": {
+  "ru": "Черновик",
+  "en": "Draft",
+  "fr": "Brouillon"
+ },
+ "subtitle": {
+  "ru": "Чезаре Рипа, «Иконология», Рим, 1603, у Лепидо Фачи — первое иллюстрированное издание: пересмотренное автором, дополненное более чем 400 новыми образами и украшенное гравюрами. Свод аллегорий — добродетели, пороки, страсти и отвлечённые понятия в виде фигур с атрибутами — «для поэтов, живописцев, скульпторов и других».",
+  "en": "Cesare Ripa, Iconologia, Rome, 1603, printed by Lepido Facii — the first illustrated edition: revised by the author, enlarged by more than 400 new images and adorned with engravings. A compendium of allegories — virtues, vices, passions and abstract ideas given the form of figures with attributes — “for poets, painters, sculptors and others.”",
+  "fr": "Cesare Ripa, Iconologia, Rome, 1603, chez Lepido Facii — la première édition illustrée : revue par l'auteur, augmentée de plus de 400 nouvelles images et ornée de gravures. Un recueil d'allégories — vertus, vices, passions et notions abstraites figurés sous forme de personnages avec leurs attributs — « pour les poètes, peintres, sculpteurs et autres »."
+ },
+ "subtitleMore": {
+  "ru": "Сканы — экземпляр Библиотеки Гейдельбергского университета (Universitätsbibliothek Heidelberg, C 5456 A RES; Public Domain Mark 1.0). Текст каждой страницы сверен с экземпляром Университета Дьюка в Internet Archive.\nИтальянский текст расшифрован по сканам; русский перевод сделан для всех 664 статей, английский и французский готовятся.",
+  "en": "Scans: the copy of Heidelberg University Library (Universitätsbibliothek Heidelberg, C 5456 A RES; Public Domain Mark 1.0). The text of every page has been checked against the Duke University copy in the Internet Archive.\nThe Italian text is transcribed from the scans; the Russian translation covers all 664 articles, the English and French translations are in preparation.",
+  "fr": "Numérisations : l'exemplaire de la bibliothèque de l'université de Heidelberg (Universitätsbibliothek Heidelberg, C 5456 A RES ; Public Domain Mark 1.0). Le texte de chaque page a été collationné avec l'exemplaire de l'université Duke sur Internet Archive.\nLe texte italien est transcrit d'après les numérisations ; la traduction russe couvre les 664 articles, les traductions anglaise et française sont en préparation."
+ },
+ "trPending": {
+  "en": {
+   "head": "Italian original",
+   "note": "The English translation is in preparation; the original Italian text of 1603 is shown below."
+  },
+  "fr": {
+   "head": "Original italien",
+   "note": "La traduction française est en préparation ; le texte italien original de 1603 est donné ci-dessous."
+  }
  }
 }
