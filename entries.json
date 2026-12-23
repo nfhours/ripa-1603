@@ -4763,7 +4763,23 @@
    },
    "qm_fr": {
     "1": "« cresse » : imprimé ainsi (vérifié sur les images) ; le sens demande peut-être « eresse » (« éleva »), mais rien n'est sûr ; traduit comme imprimé : « fit croître »."
-   }
+   },
+   "attrs": [
+    {
+     "what": "Женщина с головой, скрытой среди облаков, остальное мало видно из-за окружающего её сияния; в одной руке, протянутой из сияния, лилия, в другой — шар и циркуль",
+     "meaning": "Голова среди облаков — нет ничего, о чём смертным языком труднее говорить и что меньше можно познать человеческим умом, чем красота; сияние — красота в созданных вещах есть сияние, исходящее от света лика Божия, как определяют платоники; рука с лилией — красота очертаний и красок женского тела; шар с циркулем — всякая красота состоит в мерах и пропорциях, которые сообразуются со временем и местом; лилия — как она остротой запаха возбуждает чувство и пробуждает дух, так красота волнует и пробуждает души любить и желать насладиться",
+     "what_en": "A woman with her head hidden among the clouds, the rest of her barely visible because of the splendour that surrounds her; in one hand, extended out of the splendour, a lily, in the other a ball and compasses",
+     "meaning_en": "Head among the clouds — there is nothing of which it is harder to speak with a mortal tongue, or which can be less known by the human intellect, than beauty; the splendour — beauty among created things is a splendour deriving from the light of the face of God, as the Platonists define it; the hand with the lily — the beauty of the features and colours of the female body; the ball with the compasses — all beauty consists in measures and proportions, which are adjusted by time and by place; the lily — as by the sharpness of its scent it moves the sense and awakens the spirits, so beauty moves and awakens souls to love and to desire to enjoy",
+     "what_frtrans": "Femme à la tête cachée parmi les nuées, le reste peu visible à cause de la splendeur qui l'entoure ; dans une main, tendue hors de la splendeur, un lis, dans l'autre une boule et un compas",
+     "meaning_frtrans": "Tête parmi les nuées — il n'est rien dont on puisse parler plus difficilement avec une langue mortelle, ni que l'on puisse moins connaître par l'entendement humain, que la beauté ; la splendeur — la beauté dans les choses créées est une splendeur qui dérive de la lumière de la face de Dieu, comme la définissent les platoniciens ; la main au lis — la beauté des linéaments et des couleurs du corps féminin ; la boule avec le compas — toute beauté consiste en mesures et proportions, lesquelles s'ajustent par le temps et par le lieu ; le lis — comme il meut le sens et éveille les esprits par la vivacité de son odeur, de même la beauté meut et éveille les âmes à aimer et à désirer jouir"
+    }
+   ],
+   "motifs": [
+    "cloud",
+    "lily",
+    "ball",
+    "compass"
+   ]
   },
   {
    "id": "r50",
@@ -5639,6 +5655,22 @@
    "scans": [
     "0073.webp",
     "0074.webp"
+   ],
+   "attrs": [
+    {
+     "what": "Отрок, одетый в разные цвета, с маленькой шляпой на голове, подобной одежде, а на шляпе разные перья; с мехами в правой руке и со шпорой в левой",
+     "meaning": "Детский возраст показывает непостоянство, разнообразие цветов — изменчивость; шляпа с разными перьями — разнообразие необычных поступков заключено прежде всего в фантазии; шпора и мехи — капризный готов льстить чужой добродетели или жалить пороки",
+     "what_en": "A youth dressed in various colours, wearing on his head a little hat like the garment, on which there are various feathers, holding a bellows in his right hand and a spur in his left",
+     "meaning_en": "The age of childhood shows inconstancy, the diversity of colours variety; the hat with the various feathers shows that these diversities of non-ordinary actions are placed chiefly in the fancy; the spur and the bellows show the capricious man ready to flatter the virtue of others, or to sting vices",
+     "what_frtrans": "Un adolescent vêtu de couleurs variées, portant sur la tête un petit chapeau pareil au vêtement, sur lequel se trouvent diverses plumes, un soufflet dans la main droite et un éperon dans la gauche",
+     "meaning_frtrans": "L'âge enfantin montre l'inconstance, la diversité des couleurs la variété ; le chapeau aux plumes variées montre que c'est principalement dans la fantaisie que sont placées ces diversités d'actions non ordinaires ; l'éperon et le soufflet montrent que le capricieux est prompt à flatter la vertu d'autrui ou à piquer les vices"
+    }
+   ],
+   "motifs": [
+    "hat",
+    "feather",
+    "bellows",
+    "spur"
    ]
   },
   {
@@ -12689,7 +12721,25 @@
    },
    "qm_fr": {
     "1": "« spento » : imprimé ainsi (« éteint par l'aube ») ; peut-être faute d'impression pour « spinto » (« poussé par l'aube ») ; traduit comme imprimé."
-   }
+   },
+   "attrs": [
+    {
+     "what": "Мальчик со смуглой кожей, с крыльями того же цвета на плечах, в позе летящего ввысь; на макушке большая и сияющая звезда; в левой руке урна, опрокинутая вниз, изливающая мельчайшие капли воды, в правой — зажжённый факел, обращённый назад; в воздухе ласточка",
+     "meaning": "Тёмный, смуглый цвет — сумерки лежат на границах ночи и дня, и есть сомнение, чему отдать этот промежуток времени; крылатый мальчик — часть времени и быстрота этого промежутка, который скоро проходит; полёт вверх — утренние сумерки поднимаются, погашенные зарёй, которая появляется на востоке; звезда над головой — называется Люцифер, «приносящий свет», ею египтяне обозначали утренние сумерки; мельчайшие капли из урны — летом выпадает роса, а зимой от мороза иней; факел, обращённый назад, — утренние сумерки как вестник дня; ласточка — обычно начинает петь перед рассветом, в сумерках",
+     "what_en": "A boy of dark complexion, with wings of the same colour at the shoulders, in the act of flying upward; on the top of his head a large and shining star; in his left hand an urn turned upside down, pouring very fine drops of water, in his right a lighted torch, turned towards the back; in the air a little swallow",
+     "meaning_en": "Dark colour — twilight lies on the boundaries between night and day, and one doubts to which that space of time should be granted; the winged boy — a part of time and the speed of this interval, which passes quickly; flying upward — the morning twilight rises, extinguished by the dawn that appears in the east; the star above his head — called Lucifer, bringer of light, by which the Egyptians signified the morning twilight; the very fine drops from the urn — in summer dew falls, and in winter, because of the frost, rime; the torch turned back — the morning twilight is the herald of the day; the swallow — usually begins singing before day, in the twilight",
+     "what_frtrans": "Jeune garçon à la carnation brune, avec aux épaules des ailes de la même couleur, en train de voler vers le haut ; au sommet de la tête une grande étoile rayonnante ; dans la main gauche une urne renversée vers le bas, versant de très fines gouttes d'eau, dans la droite un flambeau allumé, tourné vers l'arrière ; dans l'air une petite hirondelle",
+     "meaning_frtrans": "Couleur sombre — le crépuscule se trouve aux confins de la nuit et du jour, et l'on doute à qui accorder cet espace de temps ; le garçon ailé — une partie du temps et la rapidité de cet intervalle qui passe vite ; le vol vers le haut — le crépuscule du matin s'élève, éteint par l'aube qui apparaît à l'orient ; l'étoile au-dessus de la tête — elle s'appelle Lucifer, porteur de lumière, et les Égyptiens signifiaient par elle le crépuscule du matin ; les très fines gouttes de l'urne — en été tombe la rosée, et en hiver, à cause du gel, le givre ; le flambeau tourné vers l'arrière — le crépuscule du matin est le messager du jour ; l'hirondelle — a coutume de commencer à chanter avant le jour, dans le crépuscule"
+    }
+   ],
+   "motifs": [
+    "wing",
+    "star",
+    "urn",
+    "water",
+    "torch",
+    "swallow"
+   ]
   },
   {
    "id": "r137",
@@ -17639,7 +17689,78 @@
    "qm_fr": {
     "1": "« di sopra reale » : « di sopra » peut signifier « dont on a parlé plus haut » ou « d'en haut, céleste » ; traduit « réelle dont on a parlé plus haut ».",
     "2": "« se n'è rinouata … la memoria, & l'occasione dell'insegna di Papa Gregorio XIII. » : syntaxe obscure (la mémoire et l'occasion se seraient renouvelées grâce à l'emblème du pape et à la réforme du calendrier) ; « ritornato al suo sesto » : locution « in sesto », « en ordre » ; traduit « remise en ordre »."
-   }
+   },
+   "attrs": [
+    {
+     "what": "Женщина с тремя головами, с кругом в левой руке и с поднятым указательным пальцем правой",
+     "meaning": "Три головы — три части времени, настоящее, прошедшее и будущее, сведённые в вечности в одну; поднятый указательный палец — знак прочной неизменности вечности, далёкой от всякой перемены, как у тех, кто не меняет принятого намерения; круг — символ вечности, потому что у него нет ни начала, ни конца и он совершеннее всех прочих",
+     "what_en": "A woman with three heads, with a circle in her left hand and the index finger of her right hand raised",
+     "meaning_en": "The three heads are the three parts of time, present, past and to come, contracted into one in eternity; the raised index finger is a sign of the stable firmness of eternity, remote from every kind of change, as with those who do not change from a purpose already made; the circle is the symbol of eternity, because it has neither beginning nor end and is the most perfect among all the others",
+     "what_frtrans": "Une femme à trois têtes, un cercle dans la main gauche, l'index de la droite levé",
+     "meaning_frtrans": "Les trois têtes sont les trois parties du temps, le présent, le passé et l'avenir, resserrées en une seule dans l'éternité ; l'index levé est signe de la ferme stabilité de l'éternité, éloignée de toute sorte de changement, comme chez ceux qui ne changent pas de dessein une fois qu'ils l'ont pris ; le cercle est le symbole de l'éternité, parce qu'il n'a ni commencement ni fin et qu'il est le plus parfait de tous les autres"
+    },
+    {
+     "what": "На медали Фаустины: стоящая женщина, одетая как матрона, с миром в правой руке и с покрывалом на голове, которое закрывает ей плечи",
+     "meaning": "Стоит без всякого признака движения — в вечности нет ни движения, ни перемены времени или вещей природных или умопостигаемых; сидящей её не изображают, потому что покой вечности не входит в тот род покоя, который соотносится с движением; женщина — по соответствию с именем, матрона — из-за устойчивого возраста; мир в руке — мир порождает время своей подвижностью, а вечность вне мира; покрывало на обоих плечах — время, не являющееся настоящим в вечности, скрывается, поскольку содержится в ней высшим образом",
+     "what_en": "On the medal of Faustina: a standing woman in the dress of a matron, with the world in her right hand and on her head a veil that covers her shoulders",
+     "meaning_en": "She stands without any show of movement, for in eternity there is neither motion nor change of time or of natural or intelligible things; she is not depicted seated, because the rest of eternity is not of the kind of rest that is correlative to motion; a woman because of the conformity of the name, a matron because of her settled age; the world in her hand, because the world produces time through its mobility, and eternity is outside the world; the veil over both shoulders shows that the time that is not present in eternity is hidden, since it is there eminently",
+     "what_frtrans": "Sur la médaille de Faustine : une femme debout, en habit de matrone, le monde dans la main droite, sur la tête un voile qui lui couvre les épaules",
+     "meaning_frtrans": "Elle se tient debout sans aucune marque de mouvement, car dans l'éternité il n'y a ni mouvement ni changement du temps, ni des choses naturelles, ni des intelligibles ; on ne la représente pas assise, parce que le repos de l'éternité n'est pas de ce genre de repos qui est corrélatif du mouvement ; femme par conformité avec le nom, matrone pour l'âge stable ; le monde dans la main, parce que le monde produit le temps par sa mobilité et que l'éternité est hors du monde ; le voile qui lui couvre les deux épaules montre que ce temps qui n'est pas présent dans l'éternité s'y cache, puisqu'il s'y trouve éminemment"
+    },
+    {
+     "what": "На медали Тита: женщина вооружённая, с копьём в правой руке, с рогом изобилия в левой и с шаром под ногами",
+     "meaning": "Здесь вечность — не действительная, а очень долгая гражданская длительность, которая рождается от доброго правления; рог изобилия, полный плодов, — эта длительность и непрерывность, потому что граждане, признавая обилие благодеяний государя, отплачивают согласием и верностью; копьё и доспехи — война против варварских и вражеских народов, которая сохраняет народы воинственными и опытными и обеспечивает мир и согласие среди граждан",
+     "what_en": "On the medal of Titus: a woman in armour, with a spear in her right hand, a cornucopia in her left and a globe beneath her feet",
+     "meaning_en": "Here eternity is not the real eternity but a very long civil duration, which arises from good government; the cornucopia full of fruits is this duration and perpetuity, because the citizens, recognising the abundance of the prince's beneficence, repay it with concord and fidelity; the spear and the armour are war kept on foot against barbarian and enemy nations, which keeps the peoples warlike and expert and secures peace and concord among the citizens",
+     "what_frtrans": "Sur la médaille de Titus : une femme armée, une lance dans la main droite, une corne d'abondance dans la gauche, un globe sous les pieds",
+     "meaning_frtrans": "Ici l'éternité n'est pas l'éternité réelle mais une durée civile très longue, qui naît du bon gouvernement ; la corne d'abondance pleine de fruits est cette durée et perpétuité, parce que les citoyens, reconnaissant l'abondance de la bienfaisance du prince, la compensent par la concorde et par la fidélité ; la lance et l'armure sont la guerre maintenue sur pied contre les nations barbares et ennemies, qui maintient les peuples belliqueux et expérimentés et assure la paix et la concorde entre les citoyens"
+    },
+    {
+     "what": "Описана Франческо Барберини: женщина почтенного вида, с золотыми волосами, довольно длинными и ниспадающими на плечи; вместо бёдер с левой и с правой стороны два полукруга, которые обходят её и соединяются над головой; с двумя золотыми шарами, по одному в каждой руке, поднятых вверх; вся одетая в небесную лазурь со звёздами",
+     "meaning": "Круговая форма не имеет ни начала, ни конца, и каждая из этих вещей подобающе обозначает вечность; золото нетленно и среди всех металлов самое совершенное; звёздная лазурь представляет Небо, которое дальше всего от тления",
+     "what_en": "Described by Francesco Barberini: a woman of venerable form, with golden hair, rather long and falling over her shoulders; in place of thighs, on her left and right side, two half-circles that go round her and join together above her head; with two golden balls, one in each hand, raised upward; dressed entirely in starry sky-blue azure",
+     "meaning_en": "The circular form has neither beginning nor end, and each of these things is very suitable for denoting eternity; gold is incorruptible and the most perfect of all the metals; starry azure represents Heaven, than which nothing appears further from corruption",
+     "what_frtrans": "Décrite par Francesco Barberini : une femme de forme vénérable, aux cheveux d'or assez longs et retombant sur les épaules ; à la place des cuisses, du côté gauche et du côté droit, deux demi-cercles qui l'entourent et s'unissent au-dessus de la tête ; deux boules d'or, une dans chaque main, levées en haut ; vêtue tout entière d'azur céleste étoilé",
+     "meaning_frtrans": "La forme circulaire n'a ni commencement ni fin, et chacune de ces choses convient très bien pour dénoter l'éternité ; l'or est incorruptible et le plus parfait de tous les métaux ; l'azur étoilé représente le Ciel, dont aucune chose ne paraît plus éloignée de la corruption"
+    },
+    {
+     "what": "Женщина в одежде матроны, в правой руке у которой змея, свёрнутая в круг и держащая хвост во рту, а на голове покрывало, закрывающее ей оба плеча",
+     "meaning": "Покрывало на плечах — прошедшее время в вечности не видно; змея, свёрнутая в круг, — вечность питается сама собой и не подкрепляется ничем внешним; у древних змея означала мир и год, которые по мнению некоторых философов вечно вращаются сами в себе",
+     "what_en": "A woman in the dress of a matron, with a serpent coiled in a circle in her right hand, holding its tail in its mouth, and on her head a veil that covers both her shoulders",
+     "meaning_en": "The veil over the shoulders, because past time is not seen in eternity; the coiled serpent shows that eternity feeds on itself and is not nourished by anything external; among the ancients it signified the world and the year, which, according to some philosophers, revolve perpetually in themselves",
+     "what_frtrans": "Une femme en habit de matrone, avec dans la main droite un serpent en rond qui se tient la queue dans la bouche, et sur la tête un voile qui lui recouvre les deux épaules",
+     "meaning_frtrans": "Le voile sur les épaules, parce que le temps passé ne se voit pas dans l'éternité ; le serpent en rond montre que l'éternité se nourrit d'elle-même et ne s'entretient d'aucune chose extérieure ; chez les anciens il signifiait le monde et l'année, qui tournent perpétuellement en eux-mêmes, selon certains philosophes"
+    },
+    {
+     "what": "На античной медали с надписью «CLOD. SEPT. ALB. AVG.»: молодая женщина, одетая в зелёное, сидящая на стуле, с копьём в левой руке, поставленным на землю, протягивающая правой рукой гения, с золотым василиском на голове",
+     "meaning": "Зелёное — она не подчинена времени и не истощена его силами; василиск — признак вечности у египтян, потому что его не может убить никакое животное, а сам он одним дыханием убивает зверей и людей и иссушает травы и растения; он золотой, потому что золото менее других металлов подвержено тлению",
+     "what_en": "On an ancient medal with the inscription “CLOD. SEPT. ALB. AVG.”: a young woman, dressed in green, seated on a chair, with a spear in her left hand set on the ground, holding out a genius with her right, with a golden basilisk on her head",
+     "meaning_en": "Green, to show that she is not subject to time nor consumed by its forces; the basilisk was among the Egyptians a sign of eternity, because it cannot be killed by any animal, while it kills beasts and men with its breath alone and dries up herbs and plants; it is made of gold, because gold is less subject to corruption than the other metals",
+     "what_frtrans": "Sur une médaille antique avec l'inscription « CLOD. SEPT. ALB. AVG. » : une jeune femme vêtue de vert, assise sur un siège, une lance dans la main gauche posée à terre, tendant un génie de la droite, un basilic d'or sur la tête",
+     "meaning_frtrans": "Le vert, pour montrer qu'elle n'est pas soumise au temps ni consumée par ses forces ; le basilic était chez les Égyptiens signe de l'éternité, parce qu'aucun animal ne peut le tuer, alors que de son seul souffle il tue les bêtes sauvages et les hommes et dessèche les herbes et les plantes ; on le figure en or, parce que l'or est moins sujet à la corruption que les autres métaux"
+    },
+    {
+     "what": "На медали Адриана: женщина, поддерживающая две увенчанные головы, по одной в каждой руке, с надписью «AETERNITAS AVGVSTI» и «S.C.»",
+     "meaning": "Рипа этот образ не толкует",
+     "what_en": "On the medal of Hadrian: a woman holding up two crowned heads, one in each hand, with the inscription “AETERNITAS AVGVSTI” and “S.C.”",
+     "meaning_en": "Ripa does not explain this image",
+     "what_frtrans": "Sur la médaille d'Hadrien : une femme soutenant deux têtes couronnées, une dans chaque main, avec l'inscription « AETERNITAS AVGVSTI » et « S.C. »",
+     "meaning_frtrans": "Ripa n'explique pas cette image"
+    }
+   ],
+   "motifs": [
+    "circle",
+    "globe",
+    "veil",
+    "armor",
+    "spear",
+    "cornucopia",
+    "ball",
+    "ouroboros",
+    "basilisk",
+    "genius",
+    "crown"
+   ]
   },
   {
    "id": "r185",
@@ -17925,6 +18046,23 @@
    "scans": [
     "0163.webp",
     "0164.webp"
+   ],
+   "attrs": [
+    {
+     "what": "Женщина в тонком покрывале, подпоясанном наискось и подобранном до середины голени, так что кажется, будто она легко бежит, с двумя большими крыльями, вся покрытая перьями, с глазами повсюду, по числу перьев, и многими ртами и ушами среди них, с трубой в правой руке",
+     "meaning": "Рипа сам этот образ не толкует, а приводит описание Вергилия: Молва — зло, быстрее которого нет никакого другого, и, идя, она набирает силы; быстрая ногами и лёгкая крыльями; сколько в её теле перьев, столько бдящих глаз, языков, ртов и ушей; она упорная вестница и ложного, и истинного",
+     "what_en": "A woman dressed in a thin veil, girded crosswise and gathered at mid-leg, so that she appears to run lightly, with two great wings, covered all over with feathers, with eyes everywhere on her, as many as feathers, and many mouths and ears among them, with a trumpet in her right hand",
+     "meaning_en": "Ripa does not explain this image himself but gives Virgil's description: Fame is an evil than which no other is swifter, and she gains strength as she goes; swift of foot and light of wing; as many feathers as there are on her body, so many watchful eyes, tongues, mouths and ears; she is a tenacious messenger of the false as of the true",
+     "what_frtrans": "Une femme vêtue d'un voile fin, retroussé en biais, relevé à mi-jambe, qui semble courir légèrement, avec deux grandes ailes, toute couverte de plumes, avec partout des yeux, autant que de plumes, et parmi eux beaucoup de bouches et d'oreilles, une trompette dans la main droite",
+     "meaning_frtrans": "Ripa n'explique pas lui-même cette image, mais donne la description de Virgile : la Renommée est un mal dont aucun autre n'est plus rapide, et en marchant elle acquiert des forces ; rapide des pieds et légère des ailes ; autant de plumes sur son corps, autant d'yeux vigilants, de langues, de bouches et d'oreilles ; elle est messagère tenace du faux comme du vrai"
+    }
+   ],
+   "motifs": [
+    "wing",
+    "eye",
+    "mouth",
+    "ear",
+    "trumpet"
    ]
   },
   {
@@ -18203,7 +18341,33 @@
    },
    "qm_fr": {
     "1": "« in mano il caduceo » : la main n'est pas nommée (la phrase vient après le bras gauche portant l'étoffe et avant la main droite tenant le cheval) ; traduit « dans la main », sans précision."
-   }
+   },
+   "attrs": [
+    {
+     "what": "На медали Антиноя: прекраснейшая нагая фигура Меркурия, с таларами на ногах и на голове, с тканью, изящно перекинутой через левую руку, с кадуцеем в руке и с конём Пегасом, которого держит за узду в правой руке и который встаёт на дыбы, подняв ноги, чтобы взлететь",
+     "meaning": "Меркурий с таларами и кадуцеем — славная молва, потому что древние изображали его вестником Юпитера, и под ним понимается речь, то есть действенность голоса и крика, который повсюду распространяется; талары и крылья на голове — быстрые слова; конь Пегас — славная молва об Антиное, быстро несомая и рассеянная по вселенной; узда коня, ведомого Меркурием, — молва несётся словами и голосом, исходящим от доблестей славных деяний людей, и доходит до мира настолько, насколько её умножают и рассеивают языки и речь людей",
+     "what_en": "On the medal of Antinous: a most beautiful naked figure of Mercury, with the talaria on his feet and on his head, with a cloth held with fine grace over his left arm, with the caduceus in his hand, and with the horse Pegasus, which he holds by the bridle in his right hand and which rears up with its feet in the air in order to fly",
+     "meaning_en": "Mercury with the talaria and caduceus — glorious fame, because the ancients imagined him as the messenger of Jupiter, and by him is understood speech, that is, the efficacy of the voice and of the cry, which spreads everywhere; the talaria and the wings on his head — swift words; the horse Pegasus — the glorious fame of Antinous, swiftly carried and scattered throughout the universe; the bridle of the horse, guided by Mercury — fame is carried by words and by the voice that sounds from the virtues of the illustrious deeds of men, and reaches the world so much the more or the less as it is increased and spread by the tongues and the speech of men",
+     "what_frtrans": "Sur la médaille d'Antinoüs : une très belle figure nue de Mercure, avec des talonnières aux pieds et à la tête, avec une étoffe tenue avec grâce sur le bras gauche, avec le caducée dans la main, et avec le cheval Pégase, qu'il tient par la bride dans la main droite et qui se cabre, les pieds en l'air, pour s'envoler",
+     "meaning_frtrans": "Mercure avec les talonnières et le caducée — la glorieuse renommée, parce que les anciens l'ont imaginé messager de Jupiter, et par lui on entend la parole, c'est-à-dire l'efficacité de la voix et du cri, qui se répand partout ; les talonnières et les ailes à la tête — les paroles rapides ; le cheval Pégase — la glorieuse renommée d'Antinoüs, portée rapidement et répandue dans l'univers ; la bride du cheval, conduit par Mercure — la renommée est portée par les paroles et par la voix qui résonne des vertus des actions illustres des hommes, et parvient au monde d'autant plus ou d'autant moins qu'elle est accrue et répandue par les langues et par la parole des hommes"
+    },
+    {
+     "what": "На медали Домициана: конь Пегас",
+     "meaning": "Конь Пегас — молва о Домициане, которая распространилась по миру; римский народ велел выбить его на медали, чтобы почтить Домициана",
+     "what_en": "On the medal of Domitian: the horse Pegasus",
+     "meaning_en": "The horse Pegasus — the fame of Domitian that had spread through the world; the Roman people had it struck on a medal in order to honour Domitian",
+     "what_frtrans": "Sur la médaille de Domitien : le cheval Pégase",
+     "meaning_frtrans": "Le cheval Pégase — la renommée de Domitien qui s'était répandue par le monde ; le peuple romain le fit frapper sur une médaille pour honorer Domitien"
+    }
+   ],
+   "motifs": [
+    "mercury",
+    "nudity",
+    "caduceus",
+    "wing",
+    "pegasus",
+    "bridle"
+   ]
   },
   {
    "id": "r192",
@@ -19392,6 +19556,22 @@
    "scans": [
     "0175.webp",
     "0176.webp"
+   ],
+   "attrs": [
+    {
+     "what": "На медали Юлии Маммеи, с надписью FELICITAS PVBLICA: женщина, сидящая в прекрасном царском кресле, с кадуцеем в правой руке и рогом изобилия, полным плодов, в левой, увенчанная венком из цветов",
+     "meaning": "Сидящее положение — счастье есть покой души в благе, в высшей степени познанном, желанном и достойном желания; кадуцей — знак мира и мудрости, а ещё добродетель; рог изобилия — плод, добытый трудами, без которых невозможно достичь счастья, а ещё богатство; цветы — признак радости, от которой счастливое состояние никогда не отделяется",
+     "what_en": "On the medal of Julia Mamaea, with the inscription FELICITAS PVBLICA: a woman seated on a fine royal seat, with the caduceus in her right hand and the cornucopia full of fruits in her left, wreathed with flowers",
+     "meaning_en": "The seated posture — felicity is a repose of the spirit in a good supremely known, desired and desirable; the caduceus — a sign of peace and of wisdom, and also virtue; the cornucopia — the fruit obtained from labours, without which it is impossible to arrive at felicity, and also wealth; the flowers — a sign of joy, from which the happy state is never separated",
+     "what_frtrans": "Sur la médaille de Julia Mammaea, avec l'inscription FELICITAS PVBLICA : une femme assise dans un beau siège royal, avec le caducée dans la main droite et la corne d'abondance pleine de fruits dans la gauche, la tête ceinte d'une guirlande de fleurs",
+     "meaning_frtrans": "La position assise — la félicité est un repos de l'âme dans un bien souverainement connu, désiré et désirable ; le caducée — signe de paix et de sagesse, et aussi la vertu ; la corne d'abondance — le fruit obtenu des fatigues, sans lesquelles il est impossible d'arriver à la félicité, et aussi la richesse ; les fleurs — signe d'allégresse, dont l'état heureux ne se sépare jamais"
+    }
+   ],
+   "motifs": [
+    "caduceus",
+    "cornucopia",
+    "flower-wreath",
+    "throne"
    ]
   },
   {
@@ -19780,7 +19960,21 @@
     "0177.webp",
     "0178.webp"
    ],
-   "caption": "MENS·EST·FIRMISSIMA."
+   "caption": "MENS·EST·FIRMISSIMA.",
+   "attrs": [
+    {
+     "what": "Женщина, одетая в богато украшенное одеяние, с головным убором из двух якорей, которые посередине красивой перевязью удерживают человеческое сердце, а вокруг него девиз «Mens est firmissima»",
+     "meaning": "Рипа этот образ не толкует",
+     "what_en": "A woman dressed in a most ornate garment, with two anchors as a headdress, which in the middle, with a fine binding, hold a human heart, with a motto encircling it saying “Mens est firmissima”",
+     "meaning_en": "Ripa does not explain this image",
+     "what_frtrans": "Une femme vêtue d'un habit très orné, avec pour coiffure deux ancres qui, au milieu, maintiennent par un beau lien un cœur humain, avec une devise qui l'entoure et dit « Mens est firmissima »",
+     "meaning_frtrans": "Ripa n'explique pas cette image"
+    }
+   ],
+   "motifs": [
+    "anchor",
+    "heart"
+   ]
   },
   {
    "id": "r210",
@@ -22573,7 +22767,23 @@
     "0192.webp",
     "0193.webp"
    ],
-   "caption": "FORZA D' AMORE SI NELL' ACQVA come in Terra."
+   "caption": "FORZA D' AMORE SI NELL' ACQVA come in Terra.",
+   "attrs": [
+    {
+     "what": "Нагой мальчик с крыльями на плечах, с рыбой в правой руке и с пучком цветов в левой",
+     "meaning": "Цветы и рыба — чтобы давать законы земле и морю (так Альциато перевёл с греческого)",
+     "what_en": "A naked boy, with wings on his shoulders, a fish in his right hand and a bunch of flowers in his left",
+     "meaning_en": "The flowers and the fish are there to give laws to the land and to the sea (so Alciato translated it from the Greek)",
+     "what_frtrans": "Un jeune garçon nu, avec des ailes aux épaules, un poisson dans la main droite et un bouquet de fleurs dans la gauche",
+     "meaning_frtrans": "Les fleurs et le poisson sont là pour donner des lois à la terre et à la mer (ainsi Alciat l'a traduit du grec)"
+    }
+   ],
+   "motifs": [
+    "wing",
+    "fish",
+    "bouquet",
+    "cupid"
+   ]
   },
   {
    "id": "r243",
@@ -23256,6 +23466,39 @@
    "scans": [
     "0197.webp",
     "0198.webp"
+   ],
+   "attrs": [
+    {
+     "what": "Мужчина с яростью на лице и с повязкой, завязанной на глазах, в сильном движении, в позе человека, который хочет метнуть вдаль большой пук древкового оружия разного рода, сжимаемого в охапке, в короткой одежде",
+     "meaning": "Повязка на глазах — ум утрачен, когда Неистовство овладевает душой, ибо Неистовство есть слепота ума, лишённого света разума, и заставляет человека делать всё вопреки рассудку; оружие в охапке — Неистовство само носит с собой орудия, чтобы мстить и разжигать самого себя; короткая одежда — он не заботится ни о приличии, ни о достоинстве",
+     "what_en": "A man who shows rage in his face, with a band tied over his eyes, in vigorous movement and in the act of wishing to hurl far away a great bundle of various kinds of polearms, held pressed between his arms, in a short garment",
+     "meaning_en": "The band over the eyes — the intellect is left deprived when Fury takes dominion in the soul, Fury being blindness of the mind, wholly deprived of intellectual light, which leads a man to do everything contrary to reason; the weapons between his arms — Fury carries of itself the instruments for taking vengeance and for feeding itself; the short garment — he heeds neither decency nor decorum",
+     "what_frtrans": "Un homme qui montre de la rage sur le visage, avec un bandeau noué sur les yeux, dans un mouvement vigoureux et dans l'attitude de vouloir lancer au loin un gros faisceau de diverses sortes d'armes d'hast, tenues serrées dans ses bras, vêtu d'un habit court",
+     "meaning_frtrans": "Le bandeau sur les yeux — l'entendement reste privé de lumière quand la Fureur prend l'empire sur l'âme, la Fureur étant une cécité de l'esprit entièrement privée de la lumière intellectuelle, qui porte l'homme à tout faire hors de raison ; les armes dans ses bras — la Fureur porte d'elle-même les instruments pour se venger et pour s'attiser elle-même ; l'habit court — il ne regarde ni la bienséance ni le décorum"
+    },
+    {
+     "what": "Мужчина ужасного вида, сидящий на разном военном снаряжении, всем видом показывающий, что клокочет от ярости, с руками, связанными за спиной многими цепями, которые он силится разорвать, порываясь бежать",
+     "meaning": "Военное снаряжение — Неистовство есть служитель войны, как указывает Вергилий: во время войны оно подаёт оружие тем, чья душа воспламенена жаждой мести; связанные руки — Неистовство есть род безумия, которое должно быть связано и побеждено разумом; ужасный вид — человек, вышедший из себя от внезапного порыва гнева, принимает природу и облик дикого зверя или чего-либо ещё более страшного",
+     "what_en": "A man of horrible aspect, seated upon various war gear, showing himself to rage, with his hands bound behind his shoulders with many chains, which he makes an effort to break with the impetus of flight",
+     "meaning_en": "The war gear — Fury is the minister of war, as Virgil indicates: in time of war he supplies arms to those whose spirit is inflamed with vengeance; the bound hands — Fury is a kind of madness, which must be bound and conquered by reason; the horrible aspect — a man who has gone out of himself through the sudden impetus of anger takes on the nature and likeness of a wild beast, or of some other still more frightening thing",
+     "what_frtrans": "Un homme d'aspect horrible, assis sur divers attirails de guerre, montrant qu'il frémit, les mains liées derrière les épaules par de nombreuses chaînes, qu'il s'efforce de rompre par l'élan de sa fuite",
+     "meaning_frtrans": "L'attirail de guerre — la Fureur est ministre de la guerre, comme Virgile l'indique : en temps de guerre elle fournit les armes à ceux qui ont l'âme enflammée par la vengeance ; les mains liées — la Fureur est une espèce de folie, qui doit être liée et vaincue par la raison ; l'aspect horrible — un homme sorti de lui-même, par un soudain emportement de colère, prend la nature et l'apparence d'une bête sauvage, ou de quelque autre chose plus épouvantable"
+    },
+    {
+     "what": "Мужчина ужасного вида, со всклокоченными волосами, с большим зажжённым факелом в правой руке и головой Медузы в левой",
+     "meaning": "Рипа этот образ не толкует",
+     "what_en": "A horrible man with dishevelled hair, with a great lighted torch in his right hand and the head of Medusa in his left",
+     "meaning_en": "Ripa does not explain this image",
+     "what_frtrans": "Un homme horrible, aux cheveux hérissés, avec une grande torche allumée dans la main droite et la tête de Méduse dans la gauche",
+     "meaning_frtrans": "Ripa n'explique pas cette image"
+    }
+   ],
+   "motifs": [
+    "blindfold",
+    "weapon",
+    "chain",
+    "torch",
+    "medusa-head"
    ]
   },
   {
@@ -32671,7 +32914,33 @@
    },
    "qm_fr": {
     "1": "« il fumo è fuoco » : imprimé « è » (« est »), le sens demande « e » (« et ») ; traduit « la fumée et le feu »."
-   }
+   },
+   "attrs": [
+    {
+     "what": "Молодая женщина с кожей красного, тёмного цвета; можно придать ей и черты гневливых: большие плечи, одутловатое лицо, красные глаза, круглый лоб, острый нос и открытые ноздри; вооружённая, с медвежьей головой на навершии шлема, из которой выходят пламя и дым; в правой руке обнажённый меч, в левой зажжённый факел; одета в красное",
+     "meaning": "Молодость — юноши гневливы, скоры на гнев и большей частью побеждены им, потому что честолюбивы и не терпят презрения; большие плечи, одутловатое лицо, красные глаза, круглый лоб, острый нос и открытые ноздри — телесный склад гневливых, по Аристотелю; медвежья голова — медведь весьма склонен к гневу (пословица «Не трогай дымящийся нос медведя»), а дым и огонь означают Гнев и смятение души; обнажённый меч — Гнев тотчас протягивает руку к железу и прокладывает себе путь к мести; зажжённый факел — сердце разгневанного человека, которое непрерывно воспламеняется и сгорает; одутловатое лицо — гнев меняет тело от кипения крови, отчего и глаза воспалены",
+     "what_en": "A young woman of a red, dark complexion; she may also be given the features of the irascible: large shoulders, a swollen face, red eyes, a round forehead, a sharp nose and open nostrils; armed, with a bear's head for a crest, from which flame and smoke issue; a bare sword in her right hand, a lighted torch in her left; dressed in red",
+     "meaning_en": "Youth — young men are irascible, quick to anger and for the most part overcome by it, because they are ambitious and cannot bear to be despised; large shoulders, a swollen face, red eyes, a round forehead, a sharp nose and open nostrils — the bodily constitution of the irascible, according to Aristotle; the bear's head — the bear is most inclined to wrath (the proverb “Do not touch the smoking nose of a bear”), and the smoke and fire signify Wrath and disturbance of the spirit; the bare sword — Wrath at once stretches out its hand to the iron and makes its way to vengeance; the lighted torch — the heart of the angry man, which continually kindles and consumes itself; the swollen face — wrath alters the body through the boiling of the blood, which also makes the eyes inflamed",
+     "what_frtrans": "Une jeune femme, de carnation rouge, sombre ; on peut lui donner aussi les traits des irascibles : les épaules larges, le visage gonflé, les yeux rouges, le front rond, le nez aigu et les narines ouvertes ; armée, avec pour cimier une tête d'ours, de laquelle sortent flamme et fumée ; une épée nue dans la main droite, un flambeau allumé dans la gauche ; vêtue de rouge",
+     "meaning_frtrans": "Jeunesse — les jeunes gens sont irascibles, prompts à s'irriter et la plupart du temps vaincus par la colère, parce qu'ils sont ambitieux et ne peuvent souffrir d'être méprisés ; épaules larges, visage gonflé, yeux rouges, front rond, nez aigu et narines ouvertes — constitution du corps des irascibles, selon Aristote ; la tête d'ours — l'ours est très enclin à l'ire (proverbe « Ne touche pas le museau fumant de l'ours »), et la fumée et le feu signifient l'Ire et le trouble de l'âme ; l'épée nue — l'Ire tend aussitôt la main au fer et se fraie la voie vers la vengeance ; le flambeau allumé — le cœur de l'homme irrité, qui continuellement s'enflamme et se consume ; le visage gonflé — l'ire transforme le corps par le bouillonnement du sang, qui rend aussi les yeux enflammés"
+    },
+    {
+     "what": "Женщина, одетая в красное, расшитое чёрным, слепая, с пеной у рта; на голове в качестве головного убора голова носорога, а рядом с ней кинокефал",
+     "meaning": "Красное — Стаций называет Гнев красным; чёрное шитьё — Гнев рождается от движения крови и всегда добивается мести вредом и смертью другого; носорог — животное, которое гневается медленно, но разгневанное становится весьма свирепым; кинокефал — его рисовали египтяне, когда хотели изобразить гнев, как самое гневливое из всех животных; слепая, с пеной у рта — человек, побеждённый гневом, теряет свет разума и стремится делами и словами причинить зло другому",
+     "what_en": "A woman dressed in red embroidered with black, blind, with foam at her mouth; on her head, as a headdress, the head of a rhinoceros, and beside her a cynocephalus",
+     "meaning_en": "Red — Statius calls Wrath red; the black embroidery — Wrath arises from the motion of the blood and always pursues vengeance through harm and the death of others; the rhinoceros — an animal slow to anger, but most ferocious when angered; the cynocephalus — the Egyptians depicted it when they wished to represent anger, as being more irascible than any other animal; blind, with foam at her mouth — a man overcome by anger loses the light of reason and seeks to offend others with deeds and with words",
+     "what_frtrans": "Une femme vêtue de rouge brodé de noir, aveugle, avec l'écume à la bouche ; sur la tête, pour coiffure, une tête de rhinocéros, et près d'elle un cynocéphale",
+     "meaning_frtrans": "Le rouge — Stace appelle l'Ire rouge ; la broderie noire — l'Ire naît du mouvement du sang et recherche toujours la vengeance par le dommage et la mort d'autrui ; le rhinocéros — animal qui s'irrite tard, mais très féroce quand il est irrité ; le cynocéphale — les Égyptiens le dessinaient quand ils voulaient représenter la colère, parce qu'il est plus irascible que tout autre animal ; aveugle, avec l'écume à la bouche — l'homme vaincu par la colère perd la lumière de la raison et cherche, par des actes et par des paroles, à offenser autrui"
+    }
+   ],
+   "motifs": [
+    "helmet",
+    "flame",
+    "smoke",
+    "sword",
+    "torch",
+    "blind"
+   ]
   },
   {
    "id": "r346",
@@ -54041,6 +54310,19 @@
    "group_page": "",
    "scans": [
     "0459.webp"
+   ],
+   "attrs": [
+    {
+     "what": "Вооружённый мужчина, пускающий стрелы",
+     "meaning": "Так его изображали египтяне, у Гораполлона",
+     "what_en": "A man in arms, who shoots arrows",
+     "meaning_en": "So the Egyptians depicted him, in Horapollo",
+     "what_frtrans": "Un homme armé, qui lance des flèches",
+     "meaning_frtrans": "C'est ainsi que le représentaient les Égyptiens chez Horapollon"
+    }
+   ],
+   "motifs": [
+    "arrow"
    ]
   },
   {
@@ -58135,6 +58417,21 @@
    "group_page": "",
    "scans": [
     "0489.webp"
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в золото, с пучком колосьев пшеницы в правой руке и несколькими гроздьями винограда в левой; из её грудей брызжет молоко",
+     "meaning": "Рипа этот образ не толкует",
+     "what_en": "A woman dressed in gold, with a bunch of ears of wheat in her right hand and some bunches of grapes in her left; milk spurting from her breasts",
+     "meaning_en": "Ripa does not explain this image",
+     "what_frtrans": "Femme vêtue d'or, avec un bouquet d'épis de blé dans la main droite et quelques grappes de raisin dans la gauche ; du lait jaillissant de ses mamelles",
+     "meaning_frtrans": "Ripa n'explique pas cette image"
+    }
+   ],
+   "motifs": [
+    "ears-of-grain",
+    "grapes",
+    "breast"
    ]
   },
   {
