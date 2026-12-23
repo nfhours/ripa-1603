@@ -5288,15 +5288,15 @@
    "en": "Darkness",
    "text_ru": [
     "§Мрак",
-    "Отрок-мавр, одетый в лазурное, усыпанное золотыми звёздами; на голове у него филин, в правой руке чёрное покрывало, а в левой он держит щит золотого цвета, в середине которого нарисована табличка с девизом, который гласит: «AVDENDI» («Дерзания»)."
+    "Отрок-мавр, одетый в лазурное, усыпанное золотыми звёздами; на голове у него филин, в правой руке чёрное покрывало, а в левой он держит щит золотого цвета, в середине которого нарисована табличка[?1] с девизом, который гласит: «AVDENDI» («Дерзания»)."
    ],
    "text_en": [
     "§Darkness",
-    "A Moorish youth, dressed in azure spangled with gold stars. On his head he has an owl, in his right hand a black veil, and with his left he holds a shield of the colour of gold, in the middle of which a targe is painted with a motto that says: “AVDENDI” (“Of daring”)."
+    "A Moorish youth, dressed in azure spangled with gold stars. On his head he has an owl, in his right hand a black veil, and with his left he holds a shield of the colour of gold, in the middle of which a tablet[?1] is painted with a motto that says: “AVDENDI” (“Of daring”)."
    ],
    "text_fr": [
     "§Ténèbres",
-    "Un adolescent maure, vêtu d'azur étoilé d'or ; il a sur la tête un hibou, dans la main droite un voile noir, et tient de la gauche un bouclier de couleur d'or, au milieu duquel est peinte une targe portant une devise qui dit : « AVDENDI » (« D'oser »)."
+    "Un adolescent maure, vêtu d'azur étoilé d'or ; il a sur la tête un hibou, dans la main droite un voile noir, et tient de la gauche un bouclier de couleur d'or, au milieu duquel est peinte une tablette[?1] portant une devise qui dit : « AVDENDI » (« D'oser »)."
    ],
    "text_it": [
     "§BVIO.",
@@ -5330,7 +5330,16 @@
    "group_page": "",
    "scans": [
     "0071.webp"
-   ]
+   ],
+   "qm_ru": {
+    "1": "«targa»: по-итальянски и малый щит, и табличка для надписи. Здесь targa нарисована посреди щита и несёт девиз, поэтому переведено «табличка». Гравюры к статье нет."
+   },
+   "qm_en": {
+    "1": "“targa”: in Italian both a small shield and a tablet for an inscription. Here the targa is painted in the middle of the shield and carries a motto, so it is translated “tablet”. The article has no engraving."
+   },
+   "qm_fr": {
+    "1": "« targa » : en italien, à la fois un petit bouclier et une tablette portant une inscription. Ici la targa est peinte au milieu du bouclier et porte une devise ; traduit « tablette ». L'article n'a pas de gravure."
+   }
   },
   {
    "id": "r56",
@@ -7410,7 +7419,7 @@
    ],
    "text_en": [
     "§Chariot of the Natural Day",
-    "By the Most Reverend Danti of Perugia, Bishop of Alatri.",
+    "By the Most Reverend Danti of Perugia, bishop of Alatri.",
     "A man in a circle, upon a chariot, with a lighted torch in his hand, drawn by four horses signifying its four parts: the rising and the setting, and the two twilights; or midday and midnight, which also runs ahead of the Sun."
    ],
    "text_fr": [
@@ -8806,21 +8815,21 @@
    "en": "Clarity",
    "text_ru": [
     "§Ясность",
-    "Нагая девушка, окружённая великим сиянием со всех сторон; она держит в руке Солнце.",
+    "Нагая девушка, окружённая великим сиянием со всех сторон; она держит в руке солнце.",
     "Ясным называется то, что можно хорошо видеть при помощи света, который его освещает и создаёт ясность. Ясностью же мы назовём ту славу, которую человек приобретает или знатностью, или добродетелью, как показывает Пьерио Валериано в 44-й книге; и святой Амвросий называет яснейшими тех, кто был в мире знаменит святостью и учёностью; ясностью называется ещё один из четырёх даров блаженных на небесах; и во всех этих значениях.",
-    "Её изображают молодой, потому что в расцвете своих заслуг каждый называется ясным по подобию Солнца, которое делает видимым всё."
+    "Её изображают молодой, потому что в расцвете своих заслуг каждый называется ясным по подобию солнца, которое делает видимым всё."
    ],
    "text_en": [
     "§Clarity",
-    "A naked girl, surrounded on all sides by great splendour, holds the Sun in her hand.",
+    "A naked girl, surrounded on all sides by great splendour, holds the sun in her hand.",
     "That is called clear which can be seen well by means of the light that illuminates it and makes clarity; we shall call clarity that fame which a man acquires either through nobility or through virtue, as Pierio Valeriano shows in book 44. And Saint Ambrose calls most clear those who have been illustrious in the world for holiness and for learning; clarity is also said to be one of the four endowments of the blessed in heaven, and in each of these meanings.",
-    "She is depicted young, because in the flowering of one's merits each person is said to be clear, by similarity with the Sun, which makes everything visible."
+    "She is depicted young, because in the flowering of one's merits each person is said to be clear, by similarity with the sun, which makes everything visible."
    ],
    "text_fr": [
     "§Clarté",
-    "Une jeune fille nue, entourée de beaucoup de splendeur de tous côtés, et qui tient le Soleil dans la main.",
+    "Une jeune fille nue, entourée de beaucoup de splendeur de tous côtés, et qui tient le soleil dans la main.",
     "On appelle clair ce qui peut être bien vu au moyen de la lumière qui l'éclaire et produit la clarté ; nous appellerons clarté cette renommée que l'homme acquiert soit par la noblesse, soit par la vertu, comme le montre Pierio Valeriano au livre 44. Et saint Ambroise appelle très clairs ceux qui ont été illustres dans le monde par leur sainteté et leur doctrine ; on appelle aussi clarté l'un des quatre dons des bienheureux dans le ciel, et en chacune de ces significations.",
-    "On la représente jeune, parce que, dans la floraison de ses mérites, chacun est dit clair par la ressemblance avec le Soleil, qui rend tout visible."
+    "On la représente jeune, parce que, dans la floraison de ses mérites, chacun est dit clair par la ressemblance avec le soleil, qui rend tout visible."
    ],
    "text_it": [
     "§CHIAREZZA.",
@@ -16396,7 +16405,7 @@
     "§Equity on many medals",
     "A maiden ungirdled, who, standing, holds in one hand a pair of level scales and in the other a measuring rod.",
     "§Equity of the Most Reverend Father Friar Ignazio",
-    "A woman with a Lesbian rule of lead in her hand, because the Lesbians built with bossed stones, and smoothed them only on top and underneath. Since this rule is of lead, it bends according to the unevenness of the stones, but still never departs from the straight line. So equity bends and inclines to human imperfection, but still never departs from the straight line of justice. This figure was made by the Most Reverend Father Ignazio, Bishop of Alatri and formerly mathematician to Gregory XIII, having been found thus among his writings."
+    "A woman with a Lesbian rule of lead in her hand, because the Lesbians built with bossed stones, and smoothed them only on top and underneath. Since this rule is of lead, it bends according to the unevenness of the stones, but still never departs from the straight line. So equity bends and inclines to human imperfection, but still never departs from the straight line of justice. This figure was made by the Most Reverend Father Ignazio, bishop of Alatri and formerly mathematician to Gregory XIII, having been found thus among his writings."
    ],
    "text_fr": [
     "§Équité",
@@ -16847,7 +16856,7 @@
    ],
    "text_en": [
     "§Exile",
-    "As depicted by the Reverend Friar Ignazio of Perugia, Bishop of Alatri.",
+    "As depicted by the Reverend Friar Ignazio of Perugia, bishop of Alatri.",
     "A man in the dress of a pilgrim, who holds a pilgrim's staff in his right hand and a falcon on his fist in his left.",
     "There are two kinds of exile, one public and the other private. The public is when a man, whether for a fault or on suspicion, is banished by the prince or by the republic, and condemned to live outside his country for ever or for a time.",
     "The private is when a man voluntarily, or by some accident, chooses to live and die outside his country, without being driven out of it. This is what the pilgrim's dress and the staff signify.",
@@ -17036,7 +17045,7 @@
     "The simple dress of gold and the hair without artifice signify that in the golden age truth was open and manifest to all, and to this purpose Ovid in the first book of the Metamorphoses, translated by Anguillara, says: ¶This age was cleansed and free / of every wickedness and perfidious thought; / a royal manner of acting, free and frank, / everyone keeping faith and speaking the truth. / There was no one who feared the fierce look / of the implacable and severe judge; / but being then simple and pure, / they lived in security without any other judge. / (Ovid, translated by Anguillara)",
     "Her standing in the shade of the beech shows that in those happy times they cared for no other dwelling, but were content only to stay beneath the trees.",
     "As for the cornucopia full of the things mentioned above, and the honeycomb, to explain these things we shall make use of the authority of the aforementioned author in the said book, who speaks thus: ¶Without being all broken and torn / by the ploughshare, the coulter or the mattock, / every sweet and delicate fruit / the grateful earth gave freely, / and such as it came forth from her, / so the fortunate people enjoyed it, / who, scorning to season their food, / ate cornel cherries and blackberries and strawberries and acorns. / Phoebus, ever more joyful, / made his journey, turning the highest sphere, / and with a fertile and temperate ray / brought to the world an eternal spring. / Zephyrus nourished the flowers of April and the flowers of May / with a warm and gentle breeze; / honey dripped from the holm oaks and the olive trees, / nectar and milk ran in the rivers and streams. / (Ovid, translated by Anguillara)",
-    "§The Golden, Silver, Bronze and Iron Ages, as represented in Paris in a comedy before Henry II, King of France",
+    "§The Golden, Silver, Bronze and Iron Ages, as represented in Paris in a comedy before Henry II, king of France",
     "§The Golden Age",
     "A most beautiful young girl, dressed in gold and with boots of the same, carries in one hand a honeycomb and in the other an oak branch with acorns."
    ],
@@ -18469,7 +18478,7 @@
     "§Fate",
     "A man dressed in linen cloth, for the reason given above, has on his head a star, in his right hand the caduceus of Mercury, in his left a distaff with a spindle, but the thread is broken in the middle.",
     "The reasons given for the said things are these. First, fate is held, by the commonly spread opinion of the sages of paganism, to consist in the disposition of the stars, and all our human affairs and important businesses are said to pass in accordance with its motion. So above the head the said star is depicted, as its mistress.",
-    "The caduceus denotes the power of fate, or a certain divine spirit or motion, by which they said that not only our mind but all created things are moved and governed. The pagans believed besides that it was a certain bond by which we are obliged and bound to God himself, and that with us the necessity of this same bond gathered all things together.",
+    "The caduceus denotes the power of fate, or a certain divine spirit or motion, by which they said that not only our mind but all created things are moved and governed. The pagans believed besides that it was a certain bond by which we are obliged and bound to the god himself, and that with us the necessity of this same bond gathered all things together.",
     "They used to depict him with the distaff and the spindle, because in this way is shown the very feeble thread of our days, attached to the powers of heaven."
    ],
    "text_fr": [
@@ -18479,7 +18488,7 @@
     "§Fatalité",
     "Un homme vêtu de toile de lin, pour la raison susdite, a sur la tête une étoile, dans la main droite le caducée de Mercure, dans la gauche une quenouille avec le fuseau, mais le fil est rompu au milieu.",
     "Les raisons que l'on assigne aux dites choses sont celles-ci. D'abord, selon l'opinion répandue des sages du paganisme, la fatalité consiste dans la disposition des étoiles, et toutes nos affaires humaines et nos négoces importants passent en suivant son mouvement ; c'est pourquoi on représente au-dessus de la tête, comme dominatrice, l'étoile dite.",
-    "Le caducée dénote la puissance de la fatalité, ou bien un certain esprit ou mouvement divin, par lequel, disaient-ils, non seulement notre esprit, mais toutes les choses créées sont mues et gouvernées. Les païens croyaient en outre que c'était un certain lien par lequel nous serions obligés et étroitement unis à Dieu lui-même, et qu'avec nous la nécessité de ce même lien rassemblait toutes les choses.",
+    "Le caducée dénote la puissance de la fatalité, ou bien un certain esprit ou mouvement divin, par lequel, disaient-ils, non seulement notre esprit, mais toutes les choses créées sont mues et gouvernées. Les païens croyaient en outre que c'était un certain lien par lequel nous serions obligés et étroitement unis au dieu lui-même, et qu'avec nous la nécessité de ce même lien rassemblait toutes les choses.",
     "Ils le dépeignaient avec la quenouille et le fuseau parce que c'est ainsi que se montre le très faible fil de nos jours, attaché aux puissances du ciel."
    ],
    "text_it": [
@@ -21488,7 +21497,7 @@
     "The spear denotes superiority and lordship, which is easily acquired by means of Strength. The signs of physiognomy are drawn from Aristotle, so as not to lack diligence in what can be done on the subject.",
     "The lion fighting with the boar, says Pierio Valeriano, book 2, signifies the strength of the spirit and that of the body together, because the lion proceeds with method and measure in its actions, while the boar, without thinking otherwise, rushes headlong into every enterprise.",
     "§Strength",
-    "A woman who with a mace like that of Hercules strangles a great lion, and at her feet there are the quiver with the arrows, and the bow. This figure is taken from a most beautiful medal; see Pierio, book 1."
+    "A woman who with a club like that of Hercules strangles a great lion, and at her feet there are the quiver with the arrows, and the bow. This figure is taken from a most beautiful medal; see Pierio, book 1."
    ],
    "text_fr": [
     "§Force",
@@ -21599,7 +21608,7 @@
    ],
    "text_en": [
     "§Strength of Mind and Body",
-    "A woman armed with cuirass, helmet, sword and lance, holding on her left arm a shield with a lion's head painted on it, above which stands a mace. By this is meant strength of body, and by the lion's head, generosity of spirit; and it is seen so on a very ancient medal."
+    "A woman armed with cuirass, helmet, sword and lance, holding on her left arm a shield with a lion's head painted on it, above which stands a club. By this is meant strength of body, and by the lion's head, generosity of spirit; and it is seen so on a very ancient medal."
    ],
    "text_fr": [
     "§Force d'esprit & de corps",
@@ -22111,7 +22120,7 @@
    "text_en": [
     "§Peaceful, or Clement Fortune",
     "On the medal of Antoninus Pius.",
-    "A beautiful woman standing, who leans with her right hand on a rudder and with her left holds a cornucopia, with the inscription “COS. IIII” (“Consul for the fourth time”) and others: “FORTVNA OPSEQVEN. ET S. C.” (“Compliant Fortune, and S. C.”). This Fortune was represented in Rome in the fourth consulship of Antoninus Pius, for no other purpose than his glory and honour, his prosperous and benign Fortune being shown by this figure, as the letters around her express, signifying by them that Fortune is obedient and compliant to this prince. And although her movements in the world are various, Fortune being, according to the Gentiles, a goddess who changes kingdoms and suddenly turns worldly things, nevertheless, to show the felicity of this prince's empire, they marked on the reverse of the aforesaid medal a good and serene, peaceful Fortune.",
+    "A beautiful woman standing, who leans with her right hand on a rudder and with her left holds a cornucopia, with the inscription “COS. IIII” (“consul for the fourth time”) and others: “FORTVNA OPSEQVEN. ET S. C.” (“Compliant Fortune, and S. C.”). This Fortune was represented in Rome in the fourth consulship of Antoninus Pius, for no other purpose than his glory and honour, his prosperous and benign Fortune being shown by this figure, as the letters around her express, signifying by them that Fortune is obedient and compliant to this prince. And although her movements in the world are various, Fortune being, according to the Gentiles, a goddess who changes kingdoms and suddenly turns worldly things, nevertheless, to show the felicity of this prince's empire, they marked on the reverse of the aforesaid medal a good and serene, peaceful Fortune.",
     "The goddess Fortune, besides many other surnames, was also called by the Romans Obsequens, that is, indulgent or clement, as is read in ancient inscriptions, and in particular at Como there is a stone on which these letters are seen written: “To Compliant Fortune, the council[?1]",
     "of Como, a vow having been undertaken for the safety of the citizens.” See Sebastiano Erizzo."
    ],
@@ -32946,8 +32955,8 @@
     "The open right hand with the eye in the middle of it signifies the industry of these peoples, with which they make up for the natural deficiency of the country by procuring with various arts all the things that make for good living, as the said Cataneo indicates with the following verses: ¶She bore these men with lofty intelligence, spirited hearts, unconquered strength and hardy arms. / (Cataneo)",
     "The said figure is depicted with a fierce aspect, armed with a corselet and helmet, with shield and darts, and with a girt-up dress, because Strabo in the fourth book and Biondo relate that the Ligurians have always been excellent and valiant soldiers, that they were accustomed to use shields, and were good throwers of spears. And Giordano the Monk, writer on Roman matters, says that these peoples were very unwilling to come under the yoke of the Romans, and that they put up a great resistance, bravely and stubbornly. Livy too, speaking of their ferocity, says that these men seemed to have been born precisely to keep the Romans in training for war, since it was often necessary to come to hand-to-hand fighting with them by ingenuity. He says that there was no province more fit than this to make the Roman soldiers become strong and spirited, because of the difficulty of the places among those harsh mountains where it was necessary to attack them, and also because of the dexterity and courage of the said Ligurians, who gave the Romans no time to rest. Although they showed this valour in those times, according to Livy and other most weighty authors, nevertheless every day they have exposed themselves to greater undertakings, from which they have brought back glory and honour. Among these undertakings I shall not pass over in silence that victory which Biagio Asareto won against Alfonso, king of Aragon, who surrendered himself prisoner into the hands of Iacomo Giustiniano, one of the lords of the island of Chios and one of the commanders of the fleet, the fame of his great valour being most illustrious. Likewise in this glorious victory John, king of Navarre, and the Infante Henry his brother were taken, as is seen in the Histories of Naples, and in Collenuccio's Compendium of them, book 6, folio 128.",
     "I shall pass over many other marvellous exploits, with the participation of so many famous knights and captains, who at various times have made glorious conquests for their lords.",
-    "The rudder, which is depicted beside her, signifies both the excellent government of the most noble Republic of this province and also the handling of navigation. Because this country is maritime, navigation is practised with singular mastery for various uses, in peace as in war, since the country has had, and still has today, most famous men who have commanded at sea and command still. Such was Christopher Columbus, whose bright fame will live for ever, since by way of navigation, to the amazement of Nature, with unconquered spirit and singular prudence, he penetrated inaccessible places and found new worlds, unknown to so many past centuries. Francesco Maria, Duke of Urbino, a man of singular virtue and prudence, who led the armies of the pope and of Venice. Nicolò Spinola, General of the fleet of the Emperor Frederick II. Ansaldo di Mare, General of the same. Princivalle[?2] Fisco, General and Vicar of the Greek Emperor, who received as a gift the island of Mytilene.",
-    "What shall I say of Giovanni Giustiniano, one of the lords of the island of Chios, who for his rare virtue and excellent valour was General by sea and by land of Constantine, Emperor of Constantinople? Andrea Doria, General by sea for the pope, for the King of France, for Charles V the Emperor and for Philip King of Spain, and lastly Giovanni Andrea Doria for the said King of Spain. But where have I left Helvius Pertinax, who (thanks to his virtues and excellent qualities) rose to the Roman Empire? But what brings greater glory to this province is that she has also had, in the ecclesiastical rank, an infinite number of prelates of Holy Church, bishops, cardinals and popes, such as Innocent IV, Adrian V, Nicholas V, Sixtus IV, Innocent VIII[?3] and Julius II.",
+    "The rudder, which is depicted beside her, signifies both the excellent government of the most noble Republic of this province and also the handling of navigation. Because this country is maritime, navigation is practised with singular mastery for various uses, in peace as in war, since the country has had, and still has today, most famous men who have commanded at sea and command still. Such was Christopher Columbus, whose bright fame will live for ever, since by way of navigation, to the amazement of Nature, with unconquered spirit and singular prudence, he penetrated inaccessible places and found new worlds, unknown to so many past centuries. Francesco Maria, duke of Urbino, a man of singular virtue and prudence, who led the armies of the pope and of Venice. Nicolò Spinola, general of the fleet of the Emperor Frederick II. Ansaldo di Mare, general of the same. Princivalle[?2] Fisco, general and vicar of the Greek emperor, who received as a gift the island of Mytilene.",
+    "What shall I say of Giovanni Giustiniano, one of the lords of the island of Chios, who for his rare virtue and excellent valour was general by sea and by land of Constantine, emperor of Constantinople? Andrea Doria, general by sea for the pope, for the king of France, for the Emperor Charles V and for Philip, king of Spain, and lastly Giovanni Andrea Doria for the said king of Spain. But where have I left Helvius Pertinax, who (thanks to his virtues and excellent qualities) rose to the Roman Empire? But what brings greater glory to this province is that she has also had, in the ecclesiastical rank, an infinite number of prelates of Holy Church, bishops, cardinals and popes, such as Innocent IV, Adrian V, Nicholas V, Sixtus IV, Innocent VIII[?3] and Julius II.",
     "Much more could be said, which I leave out so as not to be too prolix, this most singular province being worthy of much greater praise than mine."
    ],
    "text_fr": [
@@ -35768,7 +35777,7 @@
     "The cap is given to her, as we said, because when the Romans wished to give liberty to a slave, after shaving his hair they had him wear the cap. This ceremony was performed in the temple of a goddess believed to be the protectress of those who acquired liberty; they called her Feronia, so she is rightly depicted with the cap.",
     "The cat loves Liberty greatly, and so the ancient Alans, Burgundians and Suebi, according to what Methodicus[?1] writes, bore it on their ensigns, showing that, as this animal cannot bear to be shut up in another's power, so they were most impatient of servitude.",
     "§Liberty",
-    "A woman who holds in her left hand a mace, like that of Hercules, and in her right hand a cap with an inscription.",
+    "A woman who holds in her left hand a club, like that of Hercules, and in her right hand a cap with an inscription.",
     "“LIBERTAS AVGVSTI ex S. C.” (“The liberty of Augustus, by decree of the Senate”)",
     "This signifies liberty acquired through one's own valour and virtue, in accordance with what has been said above, and it is seen sculpted thus on the medal of Antoninus Elagabalus.",
     "§Liberty",
@@ -35781,7 +35790,7 @@
     "On lui attribue le bonnet, comme nous l'avons dit, parce que, quand les Romains voulaient donner la liberté à un esclave, après lui avoir rasé les cheveux, ils lui faisaient porter le bonnet. Cette cérémonie se faisait dans le temple d'une déesse crue protectrice de ceux qui acquéraient la liberté, et qu'on appelait Féronia ; c'est pourquoi on la représente avec raison avec le bonnet.",
     "Le chat aime beaucoup la Liberté, et c'est pourquoi les anciens Alains, les Burgondes et les Suèves, selon ce qu'écrit Méthodique[?1], le portaient dans leurs enseignes, montrant que, comme cet animal ne peut supporter d'être enfermé dans la force d'autrui, eux aussi étaient très impatients de servitude.",
     "§Liberté",
-    "Une femme qui dans la main gauche tient une masse, comme celle d'Hercule, et dans la main droite tient un bonnet avec une inscription.",
+    "Une femme qui dans la main gauche tient une massue, comme celle d'Hercule, et dans la main droite tient un bonnet avec une inscription.",
     "Inscription : « LIBERTAS AVGVSTI ex S. C. » (« Liberté d'Auguste, par décret du Sénat »).",
     "Ce qui signifie la liberté acquise par sa propre valeur et vertu, conformément à ce qui a été dit plus haut, et on la voit ainsi sculptée sur la médaille d'Antonin Élagabal.",
     "§Liberté",
@@ -37375,19 +37384,19 @@
    "text_ru": [
     "§Царское величие",
     "На медали Антонина Пия.",
-    "Женщина в венце, сидящая, её облик выражает важность; в правой руке держит скипетр, а на коленях, с левой стороны, — орла.",
+    "Женщина в венце, сидящая, её облик выражает важность; в правой руке держит скипетр, а на коленях, с левой стороны[?1], — орла.",
     "Скипетр, венец и то, что она сидит, означают царское величие. Орлом египетские жрецы обозначали царскую власть, потому что Юпитер дал только ему царство с властью над всеми птицами, ведь он среди всех превосходнейший силой и мощью. Природа в самом деле наделила его царскими нравами, и во всём он вполне подражает царскому величию."
    ],
    "text_en": [
     "§Royal Majesty",
     "On the medal of Antoninus Pius.",
-    "A crowned woman, seated, shows gravity in her aspect. In her right hand she holds a sceptre, and on her lap, on the left hand, an eagle[?1].",
+    "A crowned woman, seated, shows gravity in her aspect. In her right hand she holds a sceptre, and on her lap, on the left side, an eagle[?1].",
     "The sceptre, the crown and the sitting posture signify royal majesty. By the eagle the Egyptian priests denoted royal power, because Jupiter gave the kingdom to this bird alone, with lordship over all the birds, it being the most excellent of all in strength and vigour. Having truly been endowed by nature with royal manners, it imitates royal majesty completely in all things."
    ],
    "text_fr": [
     "§Majesté royale",
     "Sur la médaille d'Antonin le Pieux.",
-    "Une femme couronnée et assise, qui montre de la gravité dans son aspect ; elle tient le sceptre dans la main droite et, sur ses genoux, de la main gauche, un aigle.",
+    "Une femme couronnée et assise, qui montre de la gravité dans son aspect ; elle tient le sceptre dans la main droite et, sur ses genoux, du côté gauche[?1], un aigle.",
     "Le sceptre, la couronne et le fait d'être assise signifient la majesté royale, et par l'aigle les prêtres égyptiens dénotaient la puissance royale, parce que Jupiter donna à celui-ci seul le règne, avec la seigneurie sur tous les oiseaux, étant parmi tous le plus excellent par la force et la vigueur. Ayant été véritablement doté par la nature de mœurs royales, il imite tout à fait en toutes choses la majesté royale."
    ],
    "text_it": [
@@ -37427,8 +37436,14 @@
    "scans": [
     "0326.webp"
    ],
+   "qm_ru": {
+    "1": "«in grembo dalla sinistra mano vn'aquila»: можно понять и «слева», и «левой рукой». Принято «с левой стороны»: «dalla sinistra mano» обычно значит «по левую руку, слева», а орёл назван лежащим на коленях. Гравюры к статье нет."
+   },
    "qm_en": {
-    "1": "“in grembo dalla sinistra mano vn'aquila”: the wording is ambiguous (the eagle is in her lap, held by or on the left hand, or the left hand is in her lap with the eagle); rendered literally."
+    "1": "“in grembo dalla sinistra mano vn'aquila”: can be read as “on the left” or “with the left hand”. Taken as “on the left side”: “dalla sinistra mano” usually means “on the left-hand side”, and the eagle is said to lie in her lap. The article has no engraving."
+   },
+   "qm_fr": {
+    "1": "« in grembo dalla sinistra mano vn'aquila » : peut se lire « à gauche » ou « de la main gauche ». Retenu « du côté gauche » : « dalla sinistra mano » signifie d'ordinaire « à main gauche, à gauche », et l'aigle est dit posé sur ses genoux. L'article n'a pas de gravure."
    }
   },
   {
@@ -38613,12 +38628,12 @@
     "The sign of the Crab denotes that when the Sun arrives at this sign it begins to turn back, withdrawing from us like this animal, which walks backwards.",
     "§July",
     "A young man, winged and dressed in orange and crowned with ears of wheat, holds in one of his hands the sign of the Lion, which is likewise adorned with various kinds of ripe grain and clothed with pulses. With the other hand he carries a fine small basket with melons, early figs, pears of several kinds, hazelnuts and other fruits that this month usually brings.",
-    "It is called July in honour of Julius Caesar the Dictator, because in this month on the twelfth he was born, although it was first called Quintilis from the number, being the fifth in order counting from March.",
+    "It is called July in honour of Julius Caesar the dictator, because in this month on the twelfth he was born, although it was first called Quintilis from the number, being the fifth in order counting from March.",
     "He is depicted with an orange garment because, in this month, as the grain ripens it turns yellow.",
     "The lion is an animal of hot nature and most fierce, and it represents this time, in which the Sun, risen to the degree of this sign, produces excessive heat and great drought.",
     "§August",
     "A winged young man of fierce aspect, dressed in a flame colour, is crowned with a wreath of damask roses, Catalan jasmines, Indian carnations and other flowers that the season brings. With his right hand he holds the sign of the Virgin and with his left a small basket full of pears of several kinds, plums, muscatel grapes, figs, walnuts and ripe almonds.",
-    "This month likewise was consecrated by the Senate in honour of Augustus, because in this month he was made Consul for the first time, triumphed three times in Rome, subjected Egypt to the power of the Roman people and put an end to the civil wars. Before, this month was called Sextilis, being the sixth in order, counting, as has been said under the month of July, from March.",
+    "This month likewise was consecrated by the Senate in honour of Augustus, because in this month he was made consul for the first time, triumphed three times in Rome, subjected Egypt to the power of the Roman people and put an end to the civil wars. Before, this month was called Sextilis, being the sixth in order, counting, as has been said under the month of July, from March.",
     "The fierce aspect gives us to understand how troublesome this month is and how it may be the cause of many ills, because of the Dog Star where the Sun is found, which, like a rabid dog, harms whoever does not take good care of himself.",
     "The heavenly sign that reigns in this month is called the Virgin, to show that, just as the Virgin is barren and does not generate of herself, so the Sun at this time produces nothing, but only ripens and perfects what has been produced.",
     "By the basket full of the aforesaid fruits and by the wreath of flowers is shown what this month produces.",
@@ -40173,7 +40188,7 @@
     "The crown that she wears on her head is to show that Europe has always been superior to, and the queen of, the whole world.",
     "She is depicted seated in the middle between two horns of plenty full of every kind of fruit, because, as Strabo shows in the place cited above, this part is more fertile than all the others and abounds in all those goods that nature has known how to produce, as can be seen from some of its parts described by us.",
     "She is represented holding the temple in her right hand, to signify that in her at present there is the perfect and truest Religion, superior to all the others.",
-    "With the forefinger of her left hand she points to kingdoms, crowns, sceptres, wreaths and other similar things, since in Europe are the greatest and most powerful princes of the world, such as His Imperial Majesty and the Supreme Roman Pontiff. His authority extends everywhere that the Most Holy and Catholic Christian Faith has its seat, which by the grace of the Lord God has today reached as far as the New World.",
+    "With the forefinger of her left hand she points to kingdoms, crowns, sceptres, wreaths and other similar things, since in Europe are the greatest and most powerful princes of the world, such as His Imperial Majesty and the supreme Roman pontiff. His authority extends everywhere that the Most Holy and Catholic Christian Faith has its seat, which by the grace of the Lord God has today reached as far as the New World.",
     "The horse, the many kinds of arms, the owl on the book, and the various musical instruments show that she has always been superior to the other parts of the world in arms, in letters and in all the liberal arts.",
     "The squares, brushes and chisels signify that she has had, and has, illustrious men of the most outstanding talent, both Greeks and Latins and others most excellent in painting, sculpture and architecture."
    ],
@@ -40508,25 +40523,25 @@
     "§America",
     "A naked woman, of dusky complexion mixed with a yellow colour, with a terrible face. A striped veil of several colours, falling from one shoulder across her body, covers her private parts.",
     "Her hair is loose, and around her head there is a lovely and skilfully made ornament of feathers of various colours.",
-    "She holds a bow in her left hand and an arrow in her right hand, and at her side a quiver likewise full of arrows. Under one foot she has a human head pierced by an arrow, and on the ground on one side there is a lizard or a liguro[?1] of immense size.",
+    "She holds a bow in her left hand and an arrow in her right hand, and at her side a quiver likewise full of arrows. Under one foot she has a human head pierced by an arrow, and on the ground on one side there is a lizard or a saurian[?1] of immense size.",
     "Since this part of the world has been newly discovered, the ancient writers cannot have written anything about it, so I have had to see what the best modern historians have reported of it, namely Father Girolamo Gigli, Ferrante Gonzales, Botero, and the Jesuit Fathers. Of great profit to me, too, was the living voice of Signor Fausto Rughese of Montepulciano, who out of kindness and courtesy was pleased to give me a full account of this country. He is a most expert gentleman, who has recently published, in history and cosmography, the Tables of all four parts of the world, with most learned eulogies of each of them.",
     "She is depicted without a garment, since it is the custom of those peoples to go naked, though it is true that they cover their private parts with various veils of cotton or of something else.",
     "The wreath of various feathers is an ornament that they are accustomed to use; indeed, at a certain time they are accustomed to cover their bodies in feathers, according to what is reported by the aforementioned authors.",
     "The bow and arrows are their own arms, which both men and women use continually in many provinces.",
     "The human head under the foot plainly shows that the greater part of this barbarous people are accustomed to feed on human flesh, because they eat the men conquered by them in war, as well as slaves bought by them, and others on various other occasions.",
-    "The lizard, or liguro, are animals among the most notable in those countries, because they are so large and fierce that they devour not only other animals but men as well."
+    "The lizard, or saurian, are animals among the most notable in those countries, because they are so large and fierce that they devour not only other animals but men as well."
    ],
    "text_fr": [
     "§L'Amérique",
     "Une femme nue, de carnation sombre mêlée de jaune, au visage terrible. Un voile rayé de plusieurs couleurs, tombant d'une épaule en travers du corps, lui couvre les parties honteuses.",
     "Ses cheveux sont épars, et autour de la tête il y a une gracieuse et artistique parure de plumes de diverses couleurs.",
-    "Elle tient un arc de la main gauche et une flèche de la main droite, et à la hanche le carquois également plein de flèches. Sous un pied elle a une tête humaine transpercée d'une flèche, et à terre, d'un côté, il y a un lézard ou un liguro[?1] de grandeur démesurée.",
+    "Elle tient un arc de la main gauche et une flèche de la main droite, et à la hanche le carquois également plein de flèches. Sous un pied elle a une tête humaine transpercée d'une flèche, et à terre, d'un côté, il y a un lézard ou un saurien[?1] de grandeur démesurée.",
     "Cette partie du monde ayant été découverte récemment, les anciens écrivains n'ont pu rien en écrire. C'est pourquoi il m'a fallu voir ce que les meilleurs historiens modernes en ont rapporté, à savoir le Père Girolamo Gigli, Ferrante Gonzales, Botero, les Pères Jésuites. Et m'a aussi été d'un grand profit la parole vivante du signor Fausto Rughese de Montepulciano, à qui, par bienveillance et courtoisie, il a plu de me donner pleine information sur ce pays. C'est un gentilhomme très expert, qui a fait paraître depuis peu en histoire et en cosmographie les Tables des quatre parties du monde, avec des éloges très savants pour chacune d'elles.",
     "On la représente sans vêtement, parce que ces peuples ont coutume d'aller nus. Il est bien vrai qu'ils couvrent les parties honteuses de divers voiles de coton ou d'autre chose.",
     "La guirlande de plumes variées est une parure qu'ils ont coutume d'employer. Bien plus, ils ont coutume à certaine époque de se couvrir le corps de plumes, selon ce que rapportent les auteurs susdits.",
     "L'arc et les flèches sont des armes qui leur sont propres, que les hommes comme les femmes emploient continuellement dans bien des provinces.",
     "La tête humaine sous le pied montre clairement que la plupart de ce peuple barbare a coutume de se nourrir de chair humaine. En effet, les hommes vaincus par eux à la guerre, ils les mangent, de même que les esclaves achetés par eux, et d'autres en diverses autres occasions.",
-    "Le lézard, ou liguro, est parmi les autres animaux très remarquable dans ces pays, parce qu'ils sont si grands et si féroces qu'ils dévorent non seulement les autres animaux, mais aussi les hommes."
+    "Le lézard, ou saurien, est parmi les autres animaux très remarquable dans ces pays, parce qu'ils sont si grands et si féroces qu'ils dévorent non seulement les autres animaux, mais aussi les hommes."
    ],
    "text_it": [
     "§AMERICA.",
@@ -40590,13 +40605,13 @@
     "0360.webp"
    ],
    "qm_ru": {
-    "1": "«liguro»: так напечатано (сканы 0359 и 0360); в словарях слова нет. По смыслу – огромный хищный ящер, пожирающий людей; вероятно, передача исп. lagarto (так испанцы называли кайманов). С камнем ligurio / lincurio не связано. Переведено «ящер»."
+    "1": "«liguro»: так напечатано (сканы 0359 и 0360); в словарях слова нет. Вероятно, это исп. lagarto: так испанцы называли кайманов и аллигаторов (отсюда англ. alligator); Рипа говорит о звере, который пожирает людей. На гравюре у ног фигуры крупная ящерица, похожая на крокодила. Переведено «ящер»."
    },
    "qm_en": {
-    "1": "“liguro”: an obscure word, treated as a variant of “lucertola” (lizard) and given here as printed; the exact animal is unclear."
+    "1": "“liguro”: so printed; the word is not in the dictionaries. It is probably the Spanish lagarto, the name the Spaniards gave to caymans and alligators (hence English “alligator”); Ripa speaks of a beast that devours men. The engraving shows a large lizard like a crocodile at the figure's feet. Translated “saurian”."
    },
    "qm_fr": {
-    "1": "« liguro » : ainsi imprimé, mot absent des dictionnaires ; d'après le sens, un grand saurien qui dévore les hommes, peut-être d'après l'espagnol lagarto (nom donné aux caïmans). Lu comme variante de « lucertola » et laissé tel qu'imprimé."
+    "1": "« liguro » : ainsi imprimé ; le mot est absent des dictionnaires. C'est probablement l'espagnol lagarto, nom que les Espagnols donnaient aux caïmans et aux alligators (d'où l'anglais « alligator ») ; Ripa parle d'une bête qui dévore les hommes. La gravure montre aux pieds de la figure un grand lézard semblable à un crocodile. Traduit « saurien »."
    }
   },
   {
@@ -41955,7 +41970,7 @@
     "§Calliope",
     "With a book.",
     "§The Nine Muses",
-    "As painted by the Most Illustrious Cardinal of Ferrara at Monte Cavallo in his garden.",
+    "As painted by the most illustrious cardinal of Ferrara at Monte Cavallo in his garden.",
     "§Clio",
     "In her right hand she holds a trumpet, and in her left a volume, and on the same side there is a little child who holds a lit torch in each hand, with a wreath on his head.",
     "§Euterpe",
@@ -47546,7 +47561,7 @@
     "Repentance is that sorrow and that sting which torments and afflicts man because of the ugliness, dishonour and harm of the error committed, as judged by conscience. Hence the Prophet says thus in Psalm 28: “There is no peace in my bones from the face of my sin.”",
     "The colour of the garment and the striking of the chest signify sorrow and the acknowledgement of guilt for the errors committed, for the reasons given above.",
     "Kneeling and gazing at heaven is asking pardon for the offences done to God through one's own fault.",
-    "The pelican, Saint Jerome says, after killing its young with its beak, stays three days in the nest weeping continually. This is the true effect of repentance, as Ruscelli said in the impresa of the Cardinal of Augsburg to a similar purpose. Ovid speaks of tears in book 9 of the Metamorphoses, in the allegory of Byblis transformed into a spring, as an example that, when we see ourselves brought to penitence for some error of ours, we ought to dissolve in tears, as a sign that we are truly repentant."
+    "The pelican, Saint Jerome says, after killing its young with its beak, stays three days in the nest weeping continually. This is the true effect of repentance, as Ruscelli said in the impresa of the cardinal of Augsburg to a similar purpose. Ovid speaks of tears in book 9 of the Metamorphoses, in the allegory of Byblis transformed into a spring, as an example that, when we see ourselves brought to penitence for some error of ours, we ought to dissolve in tears, as a sign that we are truly repentant."
    ],
    "text_fr": [
     "§Repentance des péchés",
@@ -49351,7 +49366,7 @@
    ],
    "text_fr": [
     "§Peinture",
-    "Une femme belle, aux cheveux noirs et épais, épars et tordus de diverses manières, aux sourcils arqués qui montrent des pensées fantasques. Elle a la bouche couverte d'un bandeau noué derrière les oreilles, une chaîne d'or au cou, d'où pend un masque, et porte écrit sur le front « imitatio » (« imitation »). Elle tient dans une main le pinceau et dans l'autre la palette ; sa robe est d'étoffe changeante et lui couvre les pieds, et à ses pieds on pourra représenter quelques instruments de la peinture, pour montrer que la peinture est un exercice noble, ne pouvant se faire sans beaucoup d'application de l'entendement. De cette application sont causées et mesurées chez nous toutes les professions, de quelque sorte que ce soit, les œuvres faites par hasard, si parfaites soient-elles, ne méritant pas pour l'auteur la louange autrement que si elles n'étaient pas siennes.",
+    "Une femme belle, aux cheveux noirs et épais, épars et tordus de diverses manières, aux sourcils arqués qui montrent des pensées fantasques. Elle a la bouche couverte d'un bandeau noué derrière les oreilles, une chaîne d'or au cou, d'où pend un masque, et porte écrit sur le front « imitatio » (« imitation »). Elle tient dans une main le pinceau et dans l'autre le panneau ; sa robe est d'étoffe changeante et lui couvre les pieds, et à ses pieds on pourra représenter quelques instruments de la peinture, pour montrer que la peinture est un exercice noble, ne pouvant se faire sans beaucoup d'application de l'entendement. De cette application sont causées et mesurées chez nous toutes les professions, de quelque sorte que ce soit, les œuvres faites par hasard, si parfaites soient-elles, ne méritant pas pour l'auteur la louange autrement que si elles n'étaient pas siennes.",
     "On représente cette image très belle ; et que la beauté indique la noblesse, on le voit, parce que l'une et l'autre sont perfection et que l'une et l'autre sont dignes de commandement. Selon le dit d'Homère, toutes deux plaisent et charment, émeuvent et font aimer, mais l'une, qui est corporelle, d'abord les sens, l'autre, qui est intelligible, l'entendement. Bien plus, elles ne sont pas seulement semblables, mais tenues pour identiques par beaucoup de philosophes, et l'on croit communément que là où il y a de belles qualités du corps, il y a le plus souvent celles de l'âme, et que là où est la beauté, il y a la noblesse.",
     "On représente les cheveux de la tête noirs et épais, parce que le bon peintre, étant dans des pensées continuelles sur l'imitation de la nature et de l'art, en tant que celui-ci donne la perspective et est objet de l'œil[?1], doit avoir presque continuellement dans la fantaisie tous les effets visibles de la nature. Pour cette raison il en vient à prendre beaucoup de soin et à avoir de la mélancolie, qui engendre ensuite l'adustion, comme disent les médecins, dont naturellement chez les hommes, avec beaucoup d'autres, cet accident particulier est produit.",
     "Les cheveux sont hérissés et épars vers le haut, et en diverses parties avec des boucles qui paraissent produites par négligence, parce que ceux-ci naissent à l'extérieur de la tête, comme à l'intérieur en naissent les pensées et les fantasmes, qui sont des moyens aussi bien pour la spéculation que pour les œuvres matérielles.",
@@ -56503,7 +56518,7 @@
     "§Security",
     "On the medal of Otho there is a woman who holds the crown in her right hand and a spear in her left, with the inscription “Securitas P. R.” (“Security of the Roman people”).",
     "§Security",
-    "On the medal of Opilius Macrinus a woman is depicted who with her left hand leans on a mace, and with the other on a column, with the inscription “Securitas temporum” (“Security of the times”)."
+    "On the medal of Opilius Macrinus a woman is depicted who with her left hand leans on a club, and with the other on a column, with the inscription “Securitas temporum” (“Security of the times”)."
    ],
    "text_fr": [
     "§Sûreté",
@@ -56514,7 +56529,7 @@
     "§Sûreté",
     "Sur la médaille d'Othon se trouve une femme qui tient dans la main droite la couronne et dans la gauche une lance, avec l'inscription « Securitas P. R. » (« Sécurité du peuple romain »).",
     "§Sûreté",
-    "Sur la médaille d'Opilius Macrin on représente une femme qui de la main gauche s'appuie sur une masse, et de l'autre sur une colonne, avec l'inscription « Securitas temporum » (« Sécurité des temps »)."
+    "Sur la médaille d'Opilius Macrin on représente une femme qui de la main gauche s'appuie sur une massue, et de l'autre sur une colonne, avec l'inscription « Securitas temporum » (« Sécurité des temps »)."
    ],
    "text_it": [
     "§SICVRTA', O SICVREZZA.",
@@ -58896,7 +58911,7 @@
     "The second holds a sickle in his right hand.",
     "The third carries in his left hand a basket full of various fruits, and in his right a dead animal; and these three boys are naked.",
     "The fourth is dressed and has his head veiled, and carries on his shoulders a staff from which a dead bird hangs, and in his left hand likewise he carries another dead bird, one different from the other.",
-    "§Seasons. As represented in Florence by Francesco, Grand Duke of Tuscany, in a most beautiful pageant display"
+    "§Seasons. As represented in Florence by Francesco, grand duke of Tuscany, in a most beautiful pageant display"
    ],
    "text_fr": [
     "§Les quatre Saisons de l'année",
@@ -64641,8 +64656,8 @@
    "en": "Human Life",
    "text_ru": [
     "§Человеческая жизнь",
-    "Женщина, которая стоит ногами посередине колеса о шести спицах; колесо находится на круглой плоскости, на пьедестале, устроенном так, что он не наклоняется ни на правую, ни на левую сторону; в одной руке она держит Солнце, в другой — Луну.",
-    "Случаев человеческой жизни так много и они так разнообразны, что из-за их множества они вносят путаницу и в перья пишущих, и в умы самих рассуждающих: кажется невозможным дойти до столь многих отдельных случаев, которые многими однородными действиями могут породить знание о самих себе. Всё же из всего этого собирается как бы краткое заключение: жизнь неверна и переменчива. Потому в Луне и Солнце показаны причины высшие, необходимые, а в колесе — низшие, случайные. И хотя жребий, или судьба, не имеет ничего помимо самих событий, которые случаются редко и вне намерения действующего, всё же наш дух, большей частью слишком доверчивый в том, в чём он заинтересован, легко дал в самом себе место особой власти этому воображаемому божеству тех вещей, причину которых не умеет указать. И он относит к судьбе либо вину, либо похвалу. И мы говорим, что колесо означает события, которые имеют причину низшую и случайную, то есть судьбу, которую древние изображали с колесом как ту, что по своему желанию вращает положения и величия."
+    "Женщина, которая стоит ногами посередине колеса о шести спицах; колесо находится на круглой плоскости, на пьедестале, устроенном так, что он не наклоняется ни на правую, ни на левую сторону; в одной руке она держит солнце, в другой — луну.",
+    "Случаев человеческой жизни так много и они так разнообразны, что из-за их множества они вносят путаницу и в перья пишущих, и в умы самих рассуждающих: кажется невозможным дойти до столь многих отдельных случаев, которые многими однородными действиями могут породить знание о самих себе. Всё же из всего этого собирается как бы краткое заключение: жизнь неверна и переменчива. Потому в луне и солнце показаны причины высшие, необходимые, а в колесе — низшие, случайные. И хотя жребий, или судьба, не имеет ничего помимо самих событий, которые случаются редко и вне намерения действующего, всё же наш дух, большей частью слишком доверчивый в том, в чём он заинтересован, легко дал в самом себе место особой власти этому воображаемому божеству тех вещей, причину которых не умеет указать. И он относит к судьбе либо вину, либо похвалу. И мы говорим, что колесо означает события, которые имеют причину низшую и случайную, то есть судьбу, которую древние изображали с колесом как ту, что по своему желанию вращает положения и величия."
    ],
    "text_it": [
     "§VITA HVMANA.",
@@ -64672,13 +64687,13 @@
    ],
    "text_en": [
     "§Human Life",
-    "A woman who rests with her feet in the middle of a wheel of six spokes, which lies on a round plane, upon a pedestal so formed that it leans neither to the right nor to the left, holds the Sun in one hand and the Moon in the other.",
-    "The cases of human life are so many and so varied that, by their multitude, both in the pens that write and in the intellects themselves that discuss, they cause confusion, since it seems impossible to reach so many individuals who, with many uniform actions, can generate knowledge of themselves. Yet from all these is gathered something like an epitome: that life is uncertain and changeable. So the higher, necessary causes are shown in the Moon and the Sun, and the lower, accidental ones in the wheel. And although chance, or fortune, has nothing apart from the very events that come rarely and outside the intention of the one who acts, nevertheless our mind, for the most part too credulous in that in which it finds itself concerned, has easily given a place of particular lordship in itself to this imagined deity of those things whose cause it does not know how to assign. And it gives to fortune either the blame or the praise. And we say that the wheel signifies the events that have a lower and accidental cause, that is, of fortune, who was depicted with the wheel by the ancients as one who turns states and greatnesses at her pleasure."
+    "A woman who rests with her feet in the middle of a wheel of six spokes, which lies on a round plane, upon a pedestal so formed that it leans neither to the right nor to the left, holds the sun in one hand and the moon in the other.",
+    "The cases of human life are so many and so varied that, by their multitude, both in the pens that write and in the intellects themselves that discuss, they cause confusion, since it seems impossible to reach so many individuals who, with many uniform actions, can generate knowledge of themselves. Yet from all these is gathered something like an epitome: that life is uncertain and changeable. So the higher, necessary causes are shown in the moon and the sun, and the lower, accidental ones in the wheel. And although chance, or fortune, has nothing apart from the very events that come rarely and outside the intention of the one who acts, nevertheless our mind, for the most part too credulous in that in which it finds itself concerned, has easily given a place of particular lordship in itself to this imagined deity of those things whose cause it does not know how to assign. And it gives to fortune either the blame or the praise. And we say that the wheel signifies the events that have a lower and accidental cause, that is, of fortune, who was depicted with the wheel by the ancients as one who turns states and greatnesses at her pleasure."
    ],
    "text_fr": [
     "§Vie humaine",
-    "Une femme qui se tient, les pieds au milieu d'une roue à six rayons, laquelle repose sur un plan rond, sur un piédestal formé de telle manière qu'il ne penche ni du côté droit ni du côté gauche ; elle tient dans une main le Soleil, dans l'autre la Lune.",
-    "Les cas de la vie humaine sont si nombreux et si variés que, par leur multitude, ils font confusion et dans les plumes qui écrivent et dans les entendements mêmes qui discourent, car il semble impossible d'atteindre tant d'individus qui, par de nombreuses actions uniformes, puissent engendrer la science d'eux-mêmes. Pourtant, de tout cela on recueille comme un épilogue : que la vie est incertaine et changeante. C'est pourquoi l'on montre dans la Lune et dans le Soleil les causes supérieures nécessaires, et dans la roue les causes inférieures accidentelles. Et bien que le sort, ou la fortune, n'ait rien en dehors des événements mêmes qui arrivent rarement et hors de l'intention de celui qui agit, néanmoins notre esprit, le plus souvent trop crédule en ce où il se trouve intéressé, a facilement donné en lui-même une place de seigneurie particulière à cette divinité imaginée de ces choses dont il ne sait assigner la cause. Et il en donne à la fortune soit la faute, soit la louange. Et nous disons que la roue signifie les événements qui ont une cause inférieure et accidentelle, c'est-à-dire de fortune, laquelle les anciens représentaient avec la roue, comme celle qui retournerait à son gré les états et les grandeurs."
+    "Une femme qui se tient, les pieds au milieu d'une roue à six rayons, laquelle repose sur un plan rond, sur un piédestal formé de telle manière qu'il ne penche ni du côté droit ni du côté gauche ; elle tient dans une main le soleil, dans l'autre la lune.",
+    "Les cas de la vie humaine sont si nombreux et si variés que, par leur multitude, ils font confusion et dans les plumes qui écrivent et dans les entendements mêmes qui discourent, car il semble impossible d'atteindre tant d'individus qui, par de nombreuses actions uniformes, puissent engendrer la science d'eux-mêmes. Pourtant, de tout cela on recueille comme un épilogue : que la vie est incertaine et changeante. C'est pourquoi l'on montre dans la lune et dans le soleil les causes supérieures nécessaires, et dans la roue les causes inférieures accidentelles. Et bien que le sort, ou la fortune, n'ait rien en dehors des événements mêmes qui arrivent rarement et hors de l'intention de celui qui agit, néanmoins notre esprit, le plus souvent trop crédule en ce où il se trouve intéressé, a facilement donné en lui-même une place de seigneurie particulière à cette divinité imaginée de ces choses dont il ne sait assigner la cause. Et il en donne à la fortune soit la faute, soit la louange. Et nous disons que la roue signifie les événements qui ont une cause inférieure et accidentelle, c'est-à-dire de fortune, laquelle les anciens représentaient avec la roue, comme celle qui retournerait à son gré les états et les grandeurs."
    ],
    "part": 1,
    "num": "",
