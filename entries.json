@@ -17747,11 +17747,11 @@
     },
     {
      "what": "На медали Адриана: женщина, поддерживающая две увенчанные головы, по одной в каждой руке, с надписью «AETERNITAS AVGVSTI» и «S.C.»",
-     "meaning": "Рипа этот образ не толкует",
+     "meaning": "В тексте не толкуется",
      "what_en": "On the medal of Hadrian: a woman holding up two crowned heads, one in each hand, with the inscription “AETERNITAS AVGVSTI” and “S.C.”",
-     "meaning_en": "Ripa does not explain this image",
+     "meaning_en": "Not explained in the text",
      "what_frtrans": "Sur la médaille d'Hadrien : une femme soutenant deux têtes couronnées, une dans chaque main, avec l'inscription « AETERNITAS AVGVSTI » et « S.C. »",
-     "meaning_frtrans": "Ripa n'explique pas cette image"
+     "meaning_frtrans": "Non expliqué dans le texte"
     }
    ],
    "motifs": [
@@ -17765,7 +17765,10 @@
     "ouroboros",
     "basilisk",
     "genius",
-    "crown"
+    "crown",
+    "three-heads",
+    "head-in-hand",
+    "chair"
    ],
    "part": 1,
    "num": "",
@@ -18073,11 +18076,11 @@
    "attrs": [
     {
      "what": "Женщина в тонком покрывале, подпоясанном наискось и подобранном до середины голени, так что кажется, будто она легко бежит, с двумя большими крыльями, вся покрытая перьями, с глазами повсюду, по числу перьев, и многими ртами и ушами среди них, с трубой в правой руке",
-     "meaning": "Рипа сам этот образ не толкует, а приводит описание Вергилия: Молва — зло, быстрее которого нет никакого другого, и, идя, она набирает силы; быстрая ногами и лёгкая крыльями; сколько в её теле перьев, столько бдящих глаз, языков, ртов и ушей; она упорная вестница и ложного, и истинного",
+     "meaning": "В тексте не толкуется; приведено описание Вергилия: Молва — зло, быстрее которого нет никакого другого, и, идя, она набирает силы; быстрая ногами и лёгкая крыльями; сколько в её теле перьев, столько бдящих глаз, языков, ртов и ушей; она упорная вестница и ложного, и истинного",
      "what_en": "A woman dressed in a thin veil, girded crosswise and gathered at mid-leg, so that she appears to run lightly, with two great wings, covered all over with feathers, with eyes everywhere on her, as many as feathers, and many mouths and ears among them, with a trumpet in her right hand",
-     "meaning_en": "Ripa does not explain this image himself but gives Virgil's description: Fame is an evil than which no other is swifter, and she gains strength as she goes; swift of foot and light of wing; as many feathers as there are on her body, so many watchful eyes, tongues, mouths and ears; she is a tenacious messenger of the false as of the true",
+     "meaning_en": "Not explained in the text; Virgil's description is given: Fame is an evil than which no other is swifter, and she gains strength as she goes; swift of foot and light of wing; as many feathers as there are on her body, so many watchful eyes, tongues, mouths and ears; she is a tenacious messenger of the false as of the true",
      "what_frtrans": "Une femme vêtue d'un voile fin, retroussé en biais, relevé à mi-jambe, qui semble courir légèrement, avec deux grandes ailes, toute couverte de plumes, avec partout des yeux, autant que de plumes, et parmi eux beaucoup de bouches et d'oreilles, une trompette dans la main droite",
-     "meaning_frtrans": "Ripa n'explique pas lui-même cette image, mais donne la description de Virgile : la Renommée est un mal dont aucun autre n'est plus rapide, et en marchant elle acquiert des forces ; rapide des pieds et légère des ailes ; autant de plumes sur son corps, autant d'yeux vigilants, de langues, de bouches et d'oreilles ; elle est messagère tenace du faux comme du vrai"
+     "meaning_frtrans": "Non expliqué dans le texte ; la description de Virgile est donnée : la Renommée est un mal dont aucun autre n'est plus rapide, et en marchant elle acquiert des forces ; rapide des pieds et légère des ailes ; autant de plumes sur son corps, autant d'yeux vigilants, de langues, de bouches et d'oreilles ; elle est messagère tenace du faux comme du vrai"
     }
    ],
    "motifs": [
@@ -18085,7 +18088,8 @@
     "eye",
     "mouth",
     "ear",
-    "trumpet"
+    "trumpet",
+    "feathered-body"
    ],
    "part": 1,
    "num": "",
@@ -18379,7 +18383,8 @@
     "caduceus",
     "wing",
     "pegasus",
-    "bridle"
+    "bridle",
+    "talaria"
    ],
    "part": 1,
    "num": "",
@@ -19993,11 +19998,11 @@
    "attrs": [
     {
      "what": "Женщина, одетая в богато украшенное одеяние, с головным убором из двух якорей, которые посередине красивой перевязью удерживают человеческое сердце, а вокруг него девиз «Mens est firmissima»",
-     "meaning": "Рипа этот образ не толкует",
+     "meaning": "В тексте не толкуется",
      "what_en": "A woman dressed in a most ornate garment, with two anchors as a headdress, which in the middle, with a fine binding, hold a human heart, with a motto encircling it saying “Mens est firmissima”",
-     "meaning_en": "Ripa does not explain this image",
+     "meaning_en": "Not explained in the text",
      "what_frtrans": "Une femme vêtue d'un habit très orné, avec pour coiffure deux ancres qui, au milieu, maintiennent par un beau lien un cœur humain, avec une devise qui l'entoure et dit « Mens est firmissima »",
-     "meaning_frtrans": "Ripa n'explique pas cette image"
+     "meaning_frtrans": "Non expliqué dans le texte"
     }
    ],
    "motifs": [
@@ -23550,11 +23555,11 @@
     },
     {
      "what": "Мужчина ужасного вида, со всклокоченными волосами, с большим зажжённым факелом в правой руке и головой Медузы в левой",
-     "meaning": "Рипа этот образ не толкует",
+     "meaning": "В тексте не толкуется",
      "what_en": "A horrible man with dishevelled hair, with a great lighted torch in his right hand and the head of Medusa in his left",
-     "meaning_en": "Ripa does not explain this image",
+     "meaning_en": "Not explained in the text",
      "what_frtrans": "Un homme horrible, aux cheveux hérissés, avec une grande torche allumée dans la main droite et la tête de Méduse dans la gauche",
-     "meaning_frtrans": "Ripa n'explique pas cette image"
+     "meaning_frtrans": "Non expliqué dans le texte"
     }
    ],
    "motifs": [
@@ -33010,7 +33015,11 @@
     "smoke",
     "sword",
     "torch",
-    "blind"
+    "blind",
+    "bear-crest",
+    "rhinoceros-head",
+    "cynocephalus",
+    "armor"
    ],
    "part": 1,
    "num": "",
@@ -54504,7 +54513,8 @@
     }
    ],
    "motifs": [
-    "arrow"
+    "arrow",
+    "armor"
    ],
    "part": 1,
    "num": "",
@@ -58606,17 +58616,18 @@
    "attrs": [
     {
      "what": "Женщина, одетая в золото, с пучком колосьев пшеницы в правой руке и несколькими гроздьями винограда в левой; из её грудей брызжет молоко",
-     "meaning": "Рипа этот образ не толкует",
+     "meaning": "В тексте не толкуется",
      "what_en": "A woman dressed in gold, with a bunch of ears of wheat in her right hand and some bunches of grapes in her left; milk spurting from her breasts",
-     "meaning_en": "Ripa does not explain this image",
+     "meaning_en": "Not explained in the text",
      "what_frtrans": "Femme vêtue d'or, avec un bouquet d'épis de blé dans la main droite et quelques grappes de raisin dans la gauche ; du lait jaillissant de ses mamelles",
-     "meaning_frtrans": "Ripa n'explique pas cette image"
+     "meaning_frtrans": "Non expliqué dans le texte"
     }
    ],
    "motifs": [
     "ears-of-grain",
     "grapes",
-    "breast"
+    "breast",
+    "milk"
    ],
    "part": 1,
    "num": "",
