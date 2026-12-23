@@ -12888,6 +12888,26 @@
      ]
     }
    ],
+   "text_en": [
+    "§Cruelty",
+    "A woman with a red face and a red dress, with a frightening gaze, has a nightingale on top of her head and with both hands chokes a boy in swaddling clothes: because the greatest effect of cruelty is to kill someone who harms no one, but is innocent of even the smallest kind of crime. So it is said that cruelty is an insatiable appetite for evil in punishing the innocent, seizing the goods of others, offending the good and not defending them or justice.",
+    "The red dress shows that all her thoughts are bloody.",
+    "The nightingale alludes to the fable of Procne and Philomela, a true sign of cruelty, and so Alciato said: ¶Is the Colchian woman not ashamed, or you, wicked Procne, / when a bird goes to her death out of love for her own offspring? / (Alciato)",
+    "§Cruelty",
+    "A laughing woman dressed in rust colour, with a large diamond in the middle of her breast, who stands laughing, with her hands resting on her hips, and gazes at a burning of houses and at the slaughter of boys rolling in their own blood.",
+    "Cruelty is a hardness of spirit that makes one rejoice in the calamities of others, and so she is given the diamond, which is a very hard stone and, because of its hardness, is much celebrated by the poets on the subject of the cruelty of women.",
+    "The fire and the slaughter, which she watches with a cheerful face, are greater signs of cruelty than any other. And yet in past times the world wished to be able to boast of men of this kind, in the person of more than one Nero and of many Herods, so that there should be no kind of wickedness that is not preserved in perpetual memory in public affairs, which are the histories composed as an example for posterity."
+   ],
+   "text_fr": [
+    "§Cruauté",
+    "Une femme de couleur rouge au visage comme au vêtement, au regard effrayant, qui a sur le sommet de la tête un rossignol et qui, des deux mains, étouffe un jeune garçon dans ses langes : car le plus grand effet de la cruauté est de tuer celui qui ne nuit à personne et qui est innocent du moindre délit. C'est pourquoi on dit que la cruauté est un appétit insatiable de mal : punir les innocents, ravir les biens d'autrui, offenser et ne pas défendre les bons ni la justice.",
+    "Le vêtement rouge montre que toutes ses pensées sont sanguinaires.",
+    "Par le rossignol on fait allusion à la fable de Procné et de Philomèle, véritable indice de cruauté ; c'est pourquoi Alciat a dit : ¶N'as-tu pas honte, Colchidienne, ou toi, impie Procné, quand / un oiseau affronte la mort par amour de sa propre progéniture ? / (Alciat)",
+    "§Cruauté",
+    "Une femme riante, vêtue de couleur de rouille, avec un gros diamant au milieu de la poitrine, qui se tient debout en riant, les mains appuyées sur les hanches, et qui regarde un incendie de maisons et le massacre de jeunes garçons qui se roulent dans leur propre sang.",
+    "La cruauté est une dureté de l'âme qui fait se réjouir des calamités d'autrui, et c'est pourquoi on la représente avec le diamant, qui est une pierre très dure et que sa dureté fait très célébrer par les poètes à propos de la cruauté des femmes.",
+    "L'incendie et le massacre qu'elle regarde d'un visage joyeux sont les plus grands signes de cruauté, plus que tout autre. Et pourtant, aux temps passés, le monde a voulu pouvoir se glorifier de ce genre d'hommes en la personne de plus d'un Néron et de beaucoup d'Hérodes, afin qu'il n'y ait aucune sorte de scélératesse qui ne se conserve en mémoire perpétuelle dans les choses publiques, que sont les histoires composées pour l'exemple de la postérité."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -12953,6 +12973,20 @@
      ]
     }
    ],
+   "text_en": [
+    "§Cupidity",
+    "A naked woman, who has her eyes bandaged, with wings on her shoulders.",
+    "Cupidity is an appetite beyond the due measure that reason teaches, so the bandaged eyes are a sign that she does not make use of the light of the intellect. Lucretius, book 4, On the Nature of Things: ¶For men, for the most part blinded by desire, do this, / and attribute to them[?1] qualities that are not truly theirs / (Lucretius)",
+    "The wings show the swiftness with which she pursues whatever is presented to her under the appearance of what is good and pleasant.",
+    "She is depicted naked, because she reveals her nature with the greatest ease."
+   ],
+   "text_fr": [
+    "§Cupidité",
+    "Une femme nue, qui a les yeux bandés, avec des ailes aux épaules.",
+    "La cupidité est un appétit qui dépasse la juste mesure qu'enseigne la raison ; c'est pourquoi les yeux bandés sont le signe qu'elle ne se sert pas de la lumière de l'entendement. Lucrèce, livre 4, De la nature des choses : ¶Car c'est ce que font le plus souvent les hommes aveuglés par le désir, / et ils leur attribuent[?1] des avantages qui, en vérité, n'en sont pas. / (Lucrèce)",
+    "Les ailes montrent la vitesse avec laquelle elle suit ce qui, sous couleur de bien et d'agrément, se présente à elle.",
+    "On la représente nue, parce qu'avec une très grande facilité elle découvre son être."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -12961,7 +12995,13 @@
    "group_page": "",
    "scans": [
     "0124.webp"
-   ]
+   ],
+   "qm_en": {
+    "1": "“tibi”: printed “tibi” (“to you”); the sense and the text of Lucretius require “his” (“to them”); translated by the sense."
+   },
+   "qm_fr": {
+    "1": "« tibi » : imprimé « tibi » (« à toi »), le sens et le texte de Lucrèce demandent « his » (« leur ») ; traduit selon le sens."
+   }
   },
   {
    "id": "r141",
@@ -13020,6 +13060,22 @@
       6
      ]
     }
+   ],
+   "text_en": [
+    "§Curiosity",
+    "A woman in a red and azure dress, over which are scattered many ears and frogs; she has her hair standing on end, her hands raised and her head thrust forward, and she is winged.",
+    "Curiosity is the unbridled desire of those who seek to know more than they should.",
+    "The ears show that the curious man desires only to hear and to know things reported by others. And Saint Bernard, in On the Steps of Pride, wishing to portray a curious monk, describes him with these signs, saying: “If you see a monk wandering about with his head raised and his ears held on the alert, you may know him to be curious.”",
+    "The frogs, because they have large eyes, are an indication of curiosity, and for this meaning they are taken up by the ancients, since the Egyptians, when they wished to signify a curious man, depicted a frog; and Pierio Valeriano says that frogs' eyes, bound in deerskin together with the flesh of a nightingale, make a man wakeful and alert, from which being curious arises.",
+    "She holds her hands raised, with her head thrust forward, because the curious man is always awake and lively in order to know and hear news from every side. The wings and the upright hair, which are lively thoughts, also show this, and the colours of the dress signify the desire to know."
+   ],
+   "text_fr": [
+    "§Curiosité",
+    "Une femme vêtue d'un vêtement rouge et azur, sur lequel sont éparpillées beaucoup d'oreilles et de grenouilles ; elle a les cheveux dressés, les mains levées, la tête avancée en avant, et elle est ailée.",
+    "La curiosité est le désir effréné de ceux qui cherchent à savoir plus qu'ils ne doivent.",
+    "Les oreilles montrent que le curieux a seulement le désir d'entendre et de savoir des choses rapportées par d'autres. Et saint Bernard, dans son livre sur les degrés de l'orgueil, voulant montrer un moine curieux, le décrit par ces signes en disant : « Si tu vois un moine vagabonder, la tête dressée, portant les oreilles tendues, reconnais en lui un curieux. »",
+    "Les grenouilles, parce qu'elles ont de gros yeux, sont un indice de curiosité, et c'est dans ce sens que les anciens les ont prises, car les Égyptiens, lorsqu'ils voulaient signifier un homme curieux, représentaient une grenouille ; et Pierio Valeriano dit que des yeux de grenouille, liés dans une peau de cerf avec de la chair de rossignol, rendent l'homme éveillé et vigilant, d'où naît le fait d'être curieux.",
+    "Elle tient les mains levées, avec la tête avancée, parce que le curieux est toujours éveillé et vif pour savoir et entendre les nouveautés de toutes parts. C'est ce que montrent aussi les ailes et les cheveux dressés, qui sont les pensées vives, et les couleurs du vêtement signifient le désir de savoir."
    ],
    "part": 1,
    "num": "",
@@ -13083,6 +13139,18 @@
       4
      ]
     }
+   ],
+   "text_en": [
+    "§Safekeeping",
+    "A woman in armour, who holds a bare sword in her right hand, and beside her has a dragon.",
+    "For good safekeeping two things are most necessary: one is to foresee dangers and to stay awake, so that they do not come unexpectedly; the other is the power to resist external forces, when, because of their nearness, they cannot be avoided by counsel and reasoning. So she is depicted simply with the dragon, as Alciato shows well in his Emblems, saying: ¶This is the true image of unwed Pallas; hers / is this dragon, which stands before its mistress's feet. / Why is this animal the goddess's companion? The guardianship of things / has been given to it; so it tends groves and sacred temples. / Unwed girls must be kept with care / that never sleeps: love spreads snares on every side. / (Alciato)",
+    "And with armour, which defends and gives courage in imminent dangers."
+   ],
+   "text_fr": [
+    "§Sauvegarde",
+    "Une femme armée, qui tient dans la main droite une épée nue, et à côté d'elle il y a un dragon.",
+    "Pour la bonne garde, deux choses absolument nécessaires sont requises : l'une est de prévoir les dangers et de rester éveillé, afin qu'ils ne viennent pas à l'improviste ; l'autre est la puissance de résister aux forces extérieures, lorsque, à cause de la proximité, on ne peut les éviter par le conseil et par des discours. C'est pourquoi on la représente simplement avec le dragon, comme Alciat le montre bien dans ses Emblèmes en disant : ¶Voici la véritable effigie de Pallas, qui n'a pas connu d'époux ; son / dragon, que voici, se tient devant les pieds de sa maîtresse. / Pourquoi cet animal est-il le compagnon de la déesse ? La garde des choses / lui a été confiée : ainsi il veille sur les bois et sur les temples sacrés. / Les jeunes filles non mariées, il faut les garder / d'un soin vigilant : l'amour tend partout des filets. / (Alciat)",
+    "Et avec des armures qui défendent et donnent de l'audace dans les dangers proches."
    ],
    "part": 1,
    "num": "",
@@ -13151,6 +13219,22 @@
       6
      ]
     }
+   ],
+   "text_en": [
+    "§Shiftlessness",
+    "A woman with dishevelled hair, dressed in grey that tends more towards white than black, whose dress is torn; she sits with her hands on her knees and her head bowed, and beside her there is a sheep.",
+    "Shiftlessness is depicted with dishevelled hair, to show slowness and sluggishness in working, which is a defect caused by shiftlessness itself, since the shiftless man is of little worth, slow and sluggish in his actions, and so, as one unfit for all pursuits of industry, she sits with her hands resting on her knees.",
+    "The torn dress represents to us the poverty and hardship that befall those who through shiftlessness do not know how to manage themselves.",
+    "She sits with her head bowed, because the shiftless man does not dare to raise his head in comparison with other men, nor to walk on the path of praise, which consists in doing difficult things.",
+    "The sheep is very stupid, and does not know how to take a decision in any event. So Dante said in his Inferno: ¶Be men, and not mad sheep. / (Dante)"
+   ],
+   "text_fr": [
+    "§Fainéantise",
+    "Une femme aux cheveux épars, vêtue de gris tirant plus sur le blanc que sur le noir, vêtement qui est déchiré ; elle est assise, les mains sur les genoux, la tête basse, et à côté d'elle il y a une brebis.",
+    "On représente la Fainéantise avec des cheveux épars, pour montrer la lenteur et la paresse dans l'action, défaut qu'elle cause elle-même, l'homme de peu étant lent et paresseux dans ses actions ; et, comme incapable de toutes les activités industrieuses, elle se tient les mains posées sur les genoux.",
+    "Le vêtement déchiré nous représente la pauvreté et la gêne qui surviennent à ceux qui, par fainéantise, ne savent pas se conduire.",
+    "Elle se tient assise, la tête penchée, parce que l'homme de peu n'ose pas lever la tête, en comparaison des autres hommes, ni marcher sur le chemin de la louange, qui consiste dans l'accomplissement de choses difficiles.",
+    "La brebis est très stupide et ne sait prendre de parti dans aucune circonstance. C'est pourquoi Dante a dit dans son Enfer : ¶Soyez des hommes, et non des brebis folles. / (Dante)"
    ],
    "part": 1,
    "num": "",
@@ -13223,6 +13307,24 @@
      ]
     }
    ],
+   "text_en": [
+    "§Derision",
+    "A woman with her tongue out of her mouth, dressed in porcupine skin, with bare arms and feet, with the index finger of her right hand extended, holding in her left a bunch of peacock feathers, resting the said hand on a donkey, which stands with its head raised in the act of grinning, showing its teeth.",
+    "Derision, according to Saint Thomas, 2. 2., question 75, is when a man takes the evil and defect of another as a jest, satisfying himself for his own pleasure that the offender should feel shame for it.",
+    "Sticking the tongue out of the mouth (because it is an unseemly act), when done in someone's presence, is a sign that little account is taken of him, and so nature teaches children to do it for this purpose.",
+    "The skin of a porcupine, which is spiny, shows that without weapons the derider is like the porcupine, which pricks whoever comes near it; and because the derider's chief thought is to note the imperfections of others, she is made with the finger in the manner described.",
+    "The peacock's feathers are depicted in memory of the pride of this animal, which considers itself the most beautiful of all others, because there is no one who laughs at the bad habits of others who does not see those same habits as far removed from himself.",
+    "The donkey was used by the ancients in the manner described for this purpose, as Pierio Valeriano and others bear witness."
+   ],
+   "text_fr": [
+    "§Dérision",
+    "Une femme avec la langue hors de la bouche, vêtue d'une peau de porc-épic, les bras et les pieds nus, l'index de la main droite tendu ; elle tient dans la gauche un bouquet de plumes de paon et appuie cette main sur un âne, qui se tient la tête haute, en posture de ricaner, montrant les dents.",
+    "La dérision, selon saint Thomas, 2. 2., question 75, est lorsque l'homme prend en plaisanterie le mal et le défaut d'autrui, se satisfaisant pour son propre plaisir que le coupable en ressente de la honte.",
+    "Tirer la langue hors de la bouche (parce que c'est un geste laid) est, lorsqu'on le fait en présence de quelqu'un, le signe qu'on le tient en peu de cas, et c'est pourquoi la nature l'enseigne à faire aux jeunes garçons à ce propos.",
+    "La peau de porc-épic, qui est épineuse, montre que, sans armes, le moqueur est comme le porc-épic, qui pique celui qui s'en approche ; et, comme la principale pensée du moqueur est de relever les imperfections d'autrui, c'est pourquoi on la représente avec le doigt de la manière dite.",
+    "Les plumes du paon sont représentées en souvenir de l'orgueil de cet animal, qui s'estime lui-même le plus beau de tous les autres ; car il n'y a personne qui rie des mauvaises mœurs d'autrui sans reconnaître ces mêmes mœurs comme éloignées de lui-même.",
+    "L'âne, de la manière dite, fut employé par les anciens à ce propos, comme en témoignent Pierio Valeriano et d'autres."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -13290,6 +13392,18 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Desire toward God",
+    "A youth dressed in red and yellow, which colours signify desire. He is winged, to signify the swiftness with which the fervent spirit suddenly flies to heavenly thoughts; from his breast there issues a flame, because it is that flame which Christ our Lord came to bring upon the earth.",
+    "He holds his left hand to his breast and his right arm extended, his face turned towards heaven, and beside him there is a stag drinking the water of a stream, according to the saying of David in Psalm 41, where he compared the desire of his soul towards God to the desire that a thirsty stag has to approach some clear fountain.",
+    "The left hand at the breast, the right arm extended and the face turned towards heaven are to show that works, eyes, heart and everything in us must be turned towards God."
+   ],
+   "text_fr": [
+    "§Desir envers Dieu",
+    "Un adolescent vêtu de rouge et de jaune, couleurs qui signifient le désir. Il est ailé, pour signifier la promptitude avec laquelle l'âme enflammée vole soudain vers les pensées célestes ; de sa poitrine sort une flamme, car c'est la flamme que le Christ Notre Seigneur est venu apporter sur la terre.",
+    "Il tient la main gauche contre la poitrine et le bras droit étendu, le visage tourné vers le ciel, et il a à côté de lui un cerf qui boit l'eau d'un ruisseau, selon la parole de David au psaume 41, où il a comparé le désir de son âme envers Dieu au désir qu'a un cerf assoiffé de s'approcher de quelque fontaine limpide.",
+    "La main gauche contre la poitrine, le bras droit étendu et le visage tourné vers le ciel sont là pour montrer que les œuvres, les yeux, le cœur et toute chose doivent être en nous tournés vers Dieu."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -13362,6 +13476,24 @@
      ]
     }
    ],
+   "text_en": [
+    "§Desire",
+    "A naked woman, who has slung from her shoulder a veil of various colours; she is winged, and sends out of her heart a burning flame.",
+    "Desire is an intense wanting of something that is presented to the intellect as good, and so this operation has much that is imperfect, and is likened to the intellect of prime matter[?1]. Aristotle says that prime matter desires form in the way that the female desires the male, and rightly so: since appetite is for future things that are not possessed, desire is therefore represented in the form of a woman.",
+    "It may also be said that desire is a spiritual movement of the spirit that never rests until the thing towards which inclination moves it is attained; it is always active about the things that are lacking, and is extinguished with the possession of them.",
+    "The veil of various colours signifies that the object of desire is the good, and as there are found diverse kinds of goods, so there are diverse kinds of desires.",
+    "The wings denote its swiftness, in that it comes suddenly and vanishes.",
+    "The flame shows us that desire is a fire of the heart and mind, which, as if it had dry matter, catches as soon as something presents itself that has the appearance of good."
+   ],
+   "text_fr": [
+    "§Désir",
+    "Une femme nue, qui porte en bandoulière un voile de diverses couleurs ; elle est ailée et fait jaillir de son cœur une flamme ardente.",
+    "Le désir est un vouloir intense de quelque chose qui se présente à l'entendement comme bon ; c'est pourquoi une telle opération est fort imparfaite et ressemble à l'entendement[?1] de la matière première. Aristote dit qu'elle désire la forme de la manière dont la femelle désire le mâle, et à juste raison : l'appétit portant sur des choses futures, que l'on ne possède pas, c'est pourquoi le désir est représenté sous la forme d'une femme.",
+    "On peut dire aussi que le désir est un mouvement spirituel de l'âme, qui ne se repose jamais tant que n'est pas atteinte la chose vers laquelle l'incline l'inclination ; il s'agite toujours autour des choses qui manquent, et s'éteint par la possession de celles-ci.",
+    "Le voile de diverses couleurs signifie que l'objet du désir est le bien, et que, de même qu'on trouve diverses sortes de biens, il y a de même diverses sortes de désirs.",
+    "Les ailes notent sa vitesse : il vient et disparaît en un instant.",
+    "La flamme nous montre que le désir est un feu du cœur et de l'esprit qui, comme s'il avait une matière sèche, s'attache aussitôt que se présente à lui une chose qui ait apparence de bien."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -13374,6 +13506,12 @@
    ],
    "qm_ru": {
     "1": "«all'intelletto della materia prima»: неясно, о каком «разуме» идёт речь и как связана с ним первая материя; переведено буквально."
+   },
+   "qm_en": {
+    "1": "“all'intelletto della materia prima”: it is unclear what “intellect” is meant and how prime matter is connected with it; translated literally."
+   },
+   "qm_fr": {
+    "1": "« all'intelletto della materia prima » : on ne voit pas de quel « entendement » il s'agit ni comment la matière première y est reliée ; traduit littéralement."
    }
   },
   {
@@ -13443,6 +13581,28 @@
      ]
     }
    ],
+   "text_en": [
+    "§Detraction",
+    "A seated woman with her mouth somewhat open, showing a double tongue like that of a serpent; she keeps a black cloth on her head, pulling part of it forward with her left hand so that it shades her face, and the rest of her dress is rust-coloured, torn in several places. She has a trumpet under her feet and in her right hand a bare dagger in the act of wounding.",
+    "Detraction, according to Saint Thomas, 2. 2., question 73, article 4, is nothing other than hidden evil speaking against the good name and reputation of another.",
+    "She is depicted seated, since idleness is a most powerful cause of backbiting, and it is commonly said that he who sits well thinks ill.",
+    "The open mouth and the serpent-like tongue show the readiness of the detractor to speak ill of everyone, alluding to the saying of the Prophet in Psalm 139, which says: “They have sharpened their tongues like serpents; the venom of asps is under their lips.”",
+    "The act of the black cloth over the head, which shades the face, signifies the properties of the backbiter, which is to speak ill in secret. And since his effect is to darken, oppress and conceal the reputation of others, either by speaking or by keeping silent, she is depicted trampling a trumpet, which signifies the good fame of others. And so Terence said well in the Phormio: ¶There is nothing, Antipho, / that cannot be distorted by ill telling. / You leave out what is good in it, and say what is bad. / (Terence)",
+    "The torn, rust-coloured dress shows that backbiting reigns among low, base and fainthearted men, and as rust gnaws iron and other metals, so detraction consumes the good esteem of others. Plautus in the Captives, likening detractors to mice, which always seek to gnaw the food of others, said: “Like mice we are always eating other people's food; when business is adjourned and people go to the country, our teeth too are put off at the same time.”",
+    "Holding the bare dagger in the right hand in the act of wounding signifies that the detractor is a murderer, since, as far as lies in him, he strips the soul of that virtue by which it lives, and so the Prophet in Psalm 56 spoke thus on the matter.",
+    "“The sons of men: their teeth are weapons and arrows, and their tongue a sharp sword.”"
+   ],
+   "text_fr": [
+    "§Detraction",
+    "Une femme assise, la bouche un peu ouverte montrant une langue double semblable à celle du serpent, qui tient sur la tête un drap noir, dont elle tire une partie en avant de la main gauche de manière qu'il fasse de l'ombre au visage ; le reste du vêtement est de la couleur de la rouille, déchiré en plusieurs endroits. Elle a sous les pieds une trompette et, de la main droite, un poignard nu en posture d'offenser.",
+    "La détraction, selon saint Thomas, 2. 2., question 73, article 4, n'est autre que la médisance cachée contre la renommée et la réputation d'autrui.",
+    "On la représente assise, parce que l'oisiveté est une cause très puissante du murmure, et l'on a coutume de dire que celui qui est bien assis pense mal.",
+    "La bouche ouverte et la langue de serpent montrent la promptitude du détracteur à dire du mal de chacun, en faisant allusion à la parole du Prophète au psaume 139, qui dit : « Ils ont aiguisé leur langue comme des serpents, le venin des aspics est sous leurs lèvres. »",
+    "Le geste du drap noir sur la tête, qui fait de l'ombre au visage, signifie les propriétés du médisant, qui est de dire du mal en cachette. Et, son effet étant d'obscurcir, d'opprimer et de cacher la réputation d'autrui, soit en parlant, soit en se taisant, c'est pourquoi on la représente foulant aux pieds une trompette, qui signifie la bonne renommée d'autrui. Et c'est pourquoi Térence a bien dit dans le Phormion : ¶Il n'est rien, Antiphon, / qui ne puisse être faussé par un mauvais récit : / tu en retranches ce qu'il y a de bon, tu dis ce qu'il y a de mal. / (Térence)",
+    "Le vêtement déchiré et de la couleur de la rouille montre que le murmure règne chez les hommes bas, vils et pusillanimes ; et, comme la rouille ronge le fer et d'autres métaux, ainsi la détraction consume la bonne estime d'autrui. Plaute, dans les Captifs, comparant les détracteurs aux souris, qui cherchent toujours à ronger la nourriture d'autrui, a dit ainsi : « Comme des souris, nous mangeons toujours la nourriture d'autrui ; quand les affaires sont remises, quand les gens vont à la campagne, alors les affaires sont aussi remises pour nos dents. »",
+    "Le fait de tenir le poignard nu de la main droite en posture d'offenser signifie que le détracteur est homicide, car, autant qu'il est en lui, il dépouille l'âme de cette vertu dont elle vit ; c'est pourquoi le Prophète, au psaume 56, a dit à ce sujet :",
+    "« Les fils des hommes : leurs dents sont des armes et des flèches, leur langue est une épée aiguë. »"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -13501,6 +13661,16 @@
       3
      ]
     }
+   ],
+   "text_en": [
+    "§Devotion",
+    "A kneeling woman with her eyes turned towards heaven, who holds a lighted lamp in her right hand.",
+    "Devotion is a particular act of the will that renders a man ready to give himself wholly to familiarity with God through affections and works, and so it is well shown by the lamp, by the knees on the ground, and by the eyes turned towards heaven."
+   ],
+   "text_fr": [
+    "§Devotion",
+    "Une femme agenouillée, les yeux tournés vers le ciel, et qui tient de la main droite une lumière allumée.",
+    "La dévotion est un acte particulier de la volonté, qui rend l'homme prêt à se donner tout entier à la familiarité de Dieu par des affections et des œuvres ; c'est pourquoi elle est bien montrée par la lumière, par les genoux à terre et par les yeux tournés vers le ciel."
    ],
    "part": 1,
    "num": "",
@@ -13567,6 +13737,20 @@
      ]
     }
    ],
+   "text_en": [
+    "§Dialectic",
+    "A young woman, who wears on her head a helmet with two feathers, one white and the other black, and as a crest a moon, and with an estoc in her right hand, which pierces and cuts on both sides, and she grips it in the middle between the one point and the other. She holds the first two fingers of her left hand raised and extended, standing on her feet with readiness and boldness.",
+    "The helmet signifies vigour of intellect, which is particularly required in Dialectic.",
+    "The two feathers show that this faculty defends both the true and the false with probable arguments, and easily raises either, as the wind easily raises feathers; and the arguments, effects of a vigorous intellect, are like feathers held up on the hardness of the helmet, which appear upright and beautiful alike on occasion. The moon that she bears as a crest signifies the same; for (as Pierio Valeriano reports in book 44 of his Hieroglyphica) Clitomachus likened Dialectic to the Moon, for the variety of forms that it takes.",
+    "The estoc with two points shows the same, and so does the raised left hand with the fingers arranged, so as to help discourse with gestures, to show that the proper end of this art is to dispute and to discourse on whatever is proposed. And so it is called Dialectic, which means dispute."
+   ],
+   "text_fr": [
+    "§Dialectique",
+    "Une jeune femme qui porte sur la tête un heaume avec deux plumes, l'une blanche et l'autre noire, et, pour cimier, une lune, et qui tient dans la main droite un estoc qui pique et tranche des deux côtés ; elle le saisit de la main au milieu, entre l'une et l'autre pointe, et tient les deux premiers doigts de la main gauche levés et étendus, debout, avec promptitude et hardiesse.",
+    "Le heaume signifie la vigueur de l'entendement, qui est requise tout particulièrement dans la dialectique.",
+    "Les deux plumes montrent que cette faculté défend aussi bien le vrai que le faux par des raisons probables, et qu'elle soulève facilement l'un et l'autre, comme le vent soulève facilement les plumes ; et les raisons, effets d'un entendement vigoureux, sont comme les plumes maintenues sur la dureté du heaume, qui se montrent droites et belles également en l'occasion. La lune qu'elle porte pour cimier signifie la même chose ; car (comme le rapporte Pierio Valeriano au livre 44 de ses Hiéroglyphiques) Clitomaque comparait la dialectique à la lune, à cause de la variété des formes qu'elle prend.",
+    "La même chose est montrée par l'estoc à deux pointes et par la main gauche levée, les doigts disposés de manière à aider le discours par les gestes, pour montrer que la fin propre de cet art est de disputer et de discourir de tout ce qui se propose. Et c'est pourquoi on l'appelle dialectique, ce qui signifie dispute."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -13629,6 +13813,14 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Dignity",
+    "A richly adorned woman, who has a very large stone on her shoulders, which stone is adorned with many ornaments of gold and gems; she stands with her head and shoulders somewhat bent. From this it is clearly understood what he sees much more clearly who experiences it: that honours are nothing but weights and burdens. And so in our language the word “burdens” is often taken in place of “honours”, and happy is he who knows how to carry them without spoiling his back and smashing his bones."
+   ],
+   "text_fr": [
+    "§Dignité",
+    "Une femme bien parée, mais qui a une très grosse pierre sur les épaules, laquelle pierre est ornée de nombreux ornements d'or et de gemmes ; elle se tient la tête et les épaules quelque peu courbées. De là on comprend clairement ce que voit bien plus clairement encore celui qui l'éprouve : que les honneurs ne sont rien d'autre que des poids et des charges. C'est pourquoi, dans notre langue, on prend souvent ce mot « charges » à la place d'« honneurs », et heureux est celui qui sait les porter sans se briser l'échine ni se fracasser les os."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -13691,6 +13883,18 @@
       4
      ]
     }
+   ],
+   "text_en": [
+    "§Diligence",
+    "A woman dressed in red, who holds a spur in her right hand and a clock in her left.",
+    "Diligence is an effective desire to do something in order to see its end.",
+    "The clock and the spur show the two effects of diligence, one of which is time gained, the other the goad by which others are incited to do the same; and because time is what measures diligence, and the spur what makes it arise, the said figure is depicted with these two things."
+   ],
+   "text_fr": [
+    "§Diligence",
+    "Une femme vêtue de rouge, qui tient dans la main droite un éperon et dans la gauche une horloge.",
+    "La diligence est un désir efficace de faire quelque chose pour en voir la fin.",
+    "L'horloge et l'éperon montrent les deux effets de la diligence, dont l'un est le temps gagné, l'autre est l'aiguillon par lequel les autres sont incités à faire de même ; et, parce que le temps est ce qui mesure la diligence, et l'éperon ce qui la fait naître, on représente cette figure avec ces deux choses."
    ],
    "part": 1,
    "num": "",
@@ -13788,6 +13992,40 @@
      ]
     }
    ],
+   "text_en": [
+    "§Discord",
+    "A woman in the form of an infernal fury, dressed in various colours, dishevelled; her hair is of several colours and many serpents are mingled in it; she has her brow bound with some bloodied bands. In her right hand she holds a steel for striking fire and a flint, and in her left a bundle of papers on which are written summonses, examinations, powers of attorney and the like.",
+    "Discord is an altering movement of the spirit and the senses, which arises from the various actions of men and leads them to enmity: the causes are ambition, thirst for possessions, dissimilarity of natures, ranks, professions, temperaments and nations. The various colours of the dress are the various opinions of men, from which discord arises, and as no two persons are found of the same opinion in everything, so there is no place so solitary, though inhabited by very few people, in which discord does not let itself be seen. So some philosophers said that it was a principle of all natural things. It is clear that if among men there were complete concord, and the elements followed the same course, we should be deprived of all that is good and beautiful in the world and in nature. But that discord which tends to destruction, and not to the preservation of the public good, must be reputed a thing most abominable. So serpents are depicted on this figure, since they are the wicked thoughts which, born of discord, are always girt and surrounded by the death of men and the destruction of families, by way of blood and wounds. And for this same reason her brow is bound; so Virgil said: ¶A bloody band knots and binds, on mad Discord, / her viperous hair. / (Virgil)",
+    "And Ariosto on the steel, speaking of discord.",
+    "“Tell her to take the tinder and the steel with her, and to kindle the fire in the camp of the Moors.” And what follows.",
+    "It is also said that Discord is a fire that burns every good custom, because as, when the steel and the flint are rubbed together, they make fire, so obstinate spirits, contending, kindle anger.",
+    "The papers, in the manner we have said, signify the discordant spirits of those who go to law, who very often for this reason consume their property and their life.",
+    "§Discord",
+    "A woman dressed as above, with hair of various colours, holds a bellows in her right hand and a lighted torch in her left.",
+    "The variety of colours signifies the diversity of spirits, as has been said, so Ariosto wrote: ¶She was recognised by her dress of a hundred colours / made of unequal and countless strips, / which now covered her, now not, for the steps and the light wind / opened them, since they were torn; / her hair was in part of gold and in part of silver, / and black and grey seemed to quarrel; / some gathered in a braid, others in a ribbon, / many on the shoulders, some loose on the breast. / (Ariosto)",
+    "The bellows that she holds, with the vessel of fire[?1], show that she derives from the breath of evil tongues and from anger fanned in human hearts.",
+    "§Discord",
+    "A woman with her head high, her lips livid and pallid, her eyes squinting, ruined and full of tears, her hands in the act of moving continually, with a knife thrust into her breast, with thin legs and feet, and wrapped in a very thick fog, which surrounds her like a net; and so Aristides painted her.",
+    "§Discord",
+    "As she is described by Petronius Arbiter, the satirist, in the following verses: ¶The trumpets trembled, and Discord, her hair torn loose, / raised her Stygian head to the gods above; in her face / clotted blood, and her bruised eyes wept; / her angry teeth stood in rough rust; / her tongue dripped with gore, her mouth beset with snakes; / and amid her dress torn across her whole breast, / her trembling right hand shook a bloody torch[?2] / (Petronius)"
+   ],
+   "text_fr": [
+    "§Discorde",
+    "Une femme en forme de furie infernale, vêtue de diverses couleurs, échevelée ; ses cheveux sont de plusieurs couleurs et mêlés de nombreux serpents ; elle a le front ceint de quelques bandeaux ensanglantés. Elle tient de la main droite un briquet à allumer le feu et une pierre à feu, et de la gauche une liasse d'écrits sur lesquels sont écrits des citations à comparaître, des interrogatoires, des procurations et autres choses de ce genre.",
+    "La discorde est un mouvement qui altère l'âme et les sens, qui naît des diverses actions des hommes et les induit à l'inimitié ; ses causes sont l'ambition, la soif d'avoir, la dissemblance des natures, des conditions, des professions, des complexions et des nations. Les diverses couleurs du vêtement sont les divers avis des hommes, d'où naît la discorde. Et, comme on ne trouve pas deux personnes du même avis en toutes choses, de même il n'est aucun lieu si solitaire, même habité par très peu de gens, où la discorde ne se laisse voir. C'est pourquoi certains philosophes ont dit qu'elle était un principe de toutes les choses naturelles. Il est clair que, si entre les hommes il y avait une entière concorde, et si les éléments suivaient la même teneur, nous serions privés de tout ce que le monde et la nature ont de bon et de beau. Mais cette discorde qui tend à la destruction, et non à la conservation du bien public, doit être tenue pour une chose très abominable. C'est pourquoi l'on représente des serpents à cette figure : ce sont les mauvaises pensées qui, enfantées par la discorde, sont toujours ceintes et entourées de la mort des hommes et de la destruction des familles, par le sang et par les blessures. Et pour cette même raison on lui bande le front ; c'est pourquoi Virgile a dit : ¶Un bandeau sanglant noue et serre à la Discorde folle / sa chevelure de vipères. / (Virgile)",
+    "Et l'Arioste, à propos du briquet, en parlant de la discorde.",
+    "« Dis-lui qu'elle prenne avec elle l'amadou et le briquet, et qu'elle allume le feu dans le camp des Maures. » Et ce qui suit.",
+    "On dit aussi que la Discorde est un feu qui brûle tout bon usage, car, comme le briquet et la pierre, en se frottant l'un contre l'autre, font du feu, de même les âmes obstinées, en s'opposant, allument la colère.",
+    "Les écrits, de la manière que nous avons dite, signifient les âmes discordantes de ceux qui plaident, qui très souvent, pour cet effet, consument leurs biens et leur vie.",
+    "§Discorde",
+    "Une femme vêtue comme ci-dessus, avec des cheveux de diverses couleurs, qui tient de la main droite un soufflet et de la gauche un flambeau allumé.",
+    "La variété des couleurs signifie la diversité des âmes, comme on l'a dit ; c'est pourquoi l'Arioste a écrit : ¶Il la reconnut à son vêtement de cent couleurs, / fait de bandes inégales et sans nombre, / qui tantôt la couvraient, tantôt non, car les pas et le vent léger / les ouvraient, tant elles étaient déchirées ; / elle avait les cheveux, les uns d'or, les autres d'argent, / et noirs et gris semblaient se quereller ; / les uns étaient rassemblés en tresse, les autres en ruban, / beaucoup sur les épaules, quelques-uns flottant sur la poitrine. / (l'Arioste)",
+    "Le soufflet qu'elle tient, avec le vase[?1] de feu, montrent qu'elle dérive du souffle des mauvaises langues et de la colère attisée dans les poitrines humaines.",
+    "§Discorde",
+    "Une femme la tête haute, les lèvres livides, blêmes, les yeux louches, abîmés et pleins de larmes, les mains dans l'attitude de se mouvoir continuellement, avec un couteau enfoncé dans la poitrine, les jambes et les pieds minces, et enveloppée d'un brouillard très épais qui l'entoure à la manière d'un filet ; et c'est ainsi qu'Aristide la peignit.",
+    "§Discorde",
+    "Comme elle est décrite par Pétrone Arbiter, le satirique, dans les vers suivants : ¶Les trompettes frémirent, et la Discorde, les cheveux épars, / leva vers les dieux d'en haut sa tête stygienne ; sur son visage / le sang coagulé, et ses yeux meurtris pleuraient ; / ses dents irritées se dressaient, couvertes de rouille rugueuse ; / sa langue ruisselait de pus, sa bouche était assiégée de serpents ; / et, parmi son vêtement déchiré sur toute la poitrine, / elle agitait de sa droite tremblante une torche sanglante[?2]. / (Pétrone)"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -13802,6 +14040,14 @@
    "qm_ru": {
     "1": "«con il vaso di fuoco»: «сосуд огня» в описании фигуры (абзац 9) не упомянут, там зажжённый факел; переведено буквально «сосудом огня».",
     "2": "«Sāguineā … lāpade»: напечатано «lampade» (творительный), и «sanguineam» ни с чем не согласуется; у Петрония «sanguineam … lampada» («кровавый факел»), «tremula dextra» – «дрожащей правой рукой»; переведено по этому чтению."
+   },
+   "qm_en": {
+    "1": "“con il vaso di fuoco”: the “vessel of fire” is not mentioned in the description of the figure (paragraph 9), where there is a lighted torch; translated literally as “the vessel of fire”.",
+    "2": "“Sāguineā … lāpade”: printed “lampade” (ablative), and “sanguineam” agrees with nothing; Petronius has “sanguineam … lampada” (“a bloody torch”) and “tremula dextra” (“with trembling right hand”); translated according to this reading."
+   },
+   "qm_fr": {
+    "1": "« con il vaso di fuoco » : le « vase de feu » n'est pas mentionné dans la description de la figure (paragraphe 9), où il y a un flambeau allumé ; traduit littéralement.",
+    "2": "« Sāguineā … lāpade » : imprimé « lampade » (ablatif), avec « sanguineā » qui ne s'accorde avec rien ; chez Pétrone « sanguineam … lampada » (« torche sanglante »), « tremula dextra » (« de sa droite tremblante ») ; traduit selon cette leçon."
    }
   },
   {
@@ -13858,6 +14104,20 @@
       5
      ]
     }
+   ],
+   "text_en": [
+    "§Despair",
+    "A woman dressed in grey that tends towards white, who holds in her left hand a branch of cypress, with a dagger in her breast, or a knife; she is in the act of almost falling, and on the ground there is a broken compass.",
+    "The grey colour signifies despair.",
+    "The branch of cypress shows that, just as this tree, once cut, does not rise again from its shoots, so the man who has given himself over to despair extinguishes in himself every seed of virtue and of worthy and illustrious deeds.",
+    "The broken compass, which lies on the ground, shows that reason has failed in the desperate man, and that he no longer has its right and just use, and therefore she is represented with the knife in her breast."
+   ],
+   "text_fr": [
+    "§Desespoir",
+    "Une femme vêtue de gris tirant sur le blanc, qui tient de la main gauche un rameau de cyprès, avec un poignard dans la poitrine, ou bien un couteau ; elle est comme sur le point de tomber, et à terre il y a un compas brisé.",
+    "La couleur grise signifie le désespoir.",
+    "Le rameau de cyprès montre que, comme cet arbre, une fois coupé, ne renaît pas, pas même de rejets, de même l'homme livré en proie au désespoir éteint en soi toute semence de vertu et d'actions dignes et illustres.",
+    "Le compas brisé, qui est à terre, montre que la raison a fait défaut chez le désespéré et qu'il n'en a plus l'usage droit et juste ; et c'est pourquoi on la représente avec le couteau dans la poitrine."
    ],
    "part": 1,
    "num": "",
@@ -13934,6 +14194,20 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Contempt of the World",
+    "A man of mature age, armed, with a palm branch in his left hand and in his right a spear, holding his head turned towards heaven. He is crowned with laurel and tramples underfoot a golden crown with a sceptre.",
+    "Contempt of the world is nothing other than to loathe and hold cheap the riches and honours of this mortal life, in order to attain the goods of eternal life. This is shown by the sceptre and the trampled crown.",
+    "He holds his head turned towards heaven, because such contempt arises from holy thoughts and impulses directed to God alone.",
+    "He is depicted armed, because one does not arrive at such perfection without the war that the sense, helped by the infernal powers and by wicked men, their ministers, wages against reason. In the end he remains victorious over them and is deservedly crowned with laurel, having left far behind those who by crooked ways hasten to arrive at happiness falsely, believing that it lies in a brief and vain representation of things pleasing to their tastes. And so the Apostle said well: “He shall not be crowned unless he has contended lawfully.”"
+   ],
+   "text_fr": [
+    "§Mépris du monde",
+    "Un homme d'âge viril, armé, avec une branche de palmier dans la main gauche et, dans la droite, une lance, la tête tournée vers le ciel. Il est couronné de laurier et foule aux pieds une couronne d'or avec un sceptre.",
+    "Le mépris du monde n'est autre que de prendre en dégoût et de tenir pour vils les richesses et les honneurs de cette vie mortelle, afin d'obtenir les biens de la vie éternelle. C'est ce que montrent le sceptre et la couronne foulée aux pieds.",
+    "Il tient la tête tournée vers le ciel, parce que ce mépris naît de pensées et d'aiguillons saints, dirigés vers Dieu seul.",
+    "On le représente armé, parce qu'on n'arrive pas à une telle perfection sans la guerre que le sens, aidé par les puissances infernales et par les hommes scélérats, leurs ministres, fait à la raison. Il en reste à la fin vainqueur et se couronne à juste titre de laurier, ayant laissé loin derrière lui ceux qui, par des voies tortueuses, se hâtent de parvenir faussement à la félicité, croyant qu'elle consiste en une brève et vaine représentation de choses agréables à leurs goûts. C'est pourquoi l'Apôtre a bien dit : « Il ne sera pas couronné, celui qui n'aura pas combattu selon les règles. »"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -13994,6 +14268,16 @@
      ]
     }
    ],
+   "text_en": [
+    "§Contempt of Virtue",
+    "A man dressed in the colour of verdigris, who holds a heron[?1] in his left hand and caresses it with his right; beside him there is a pig, which tramples roses and flowers.",
+    "The colour of the dress signifies malignity of mind, which is the root of contempt for virtue and of loving vice, as is clearly shown by the caresses he gives the heron, which is a bird full of deceit and of infinite vices, as Alciato bears witness in the Emblems. We often cite him for the diligence of the author and for the exquisiteness of the things to our purpose. It was the custom among the Egyptians, when they wished to represent an ill-mannered man, to depict a pig trampling roses. Holy Scripture agrees with this in many places, setting roses and other fragrances for sincerity of life and manners. So the bride in the Song of Songs said that the scent of the bridegroom, that is, of the virtuous man who lives according to God, was like the scent of a field full of flowers."
+   ],
+   "text_fr": [
+    "§Mépris de la vertu",
+    "Un homme vêtu de couleur de vert-de-gris, qui tient dans la main gauche un héron[?1] et le caresse de la droite ; à côté de lui il y a un porc, qui foule aux pieds des roses et des fleurs.",
+    "La couleur du vêtement signifie la malignité de l'esprit, qui est la racine du mépris de la vertu et de l'amour du vice, ce qui se montre clairement par les caresses qu'il fait au héron, oiseau plein de tromperie et d'une infinité de vices, comme en témoigne Alciat dans les Emblèmes. Nous l'avons souvent cité pour le soin de l'auteur et pour l'excellence des choses qui conviennent à notre propos. C'était l'usage chez les Égyptiens, lorsqu'ils voulaient représenter un homme de mauvaises mœurs, de peindre un porc qui foule aux pieds des roses. L'Écriture sainte s'accorde avec cela en maints endroits, plaçant les roses et d'autres parfums pour la sincérité de la vie et des mœurs. C'est pourquoi l'épouse, dans le Cantique des cantiques, disait que le parfum de l'époux, c'est-à-dire de l'homme vertueux qui vit selon Dieu, était semblable au parfum d'un champ plein de fleurs."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -14005,6 +14289,12 @@
    ],
    "qm_ru": {
     "1": "«ardiolo»: птица; слово – итальянская форма лат. ardeola (уменьшительное от ardea, «цапля»); в «Infamia» Рипа называет её «incostantissimo» и связывает с ardelio Марциала. Переведено «цапля»."
+   },
+   "qm_en": {
+    "1": "“ardiolo”: a bird; the word is the Italian form of Latin ardeola (diminutive of ardea, “heron”); in “Infamy” Ripa calls it “incostantissimo” and links it with Martial's ardelio. Translated “heron”."
+   },
+   "qm_fr": {
+    "1": "« ardiolo » : oiseau ; le mot italien correspond au latin ardeola (diminutif de ardea, « héron ») ; traduit « héron »."
    }
   },
   {
@@ -14052,6 +14342,14 @@
       2
      ]
     }
+   ],
+   "text_en": [
+    "§Design",
+    "Design may be depicted (as it is the father of sculpture, painting and architecture) with three equal and similar heads, and holding in its hands various instruments suited to the aforesaid arts. And since this picture is clear in itself, it seems to me that no other explanation of it is needed."
+   ],
+   "text_fr": [
+    "§Dessin",
+    "On pourra représenter le Dessin (comme étant le père de la sculpture, de la peinture et de l'architecture) avec trois têtes égales et semblables, et qui tienne dans ses mains divers instruments convenant aux arts susdits ; et, comme cette peinture est claire par elle-même, il me semble ne devoir faire sur elle aucune autre explication."
    ],
    "part": 1,
    "num": "",
@@ -14129,6 +14427,24 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Divinity",
+    "A woman dressed in white, with a flame of fire on the top of her head. In both hands she holds two azure globes, and from each of them issues a flame. Or else she has above her head a flame that divides into three equal flames.",
+    "The whiteness of the garment shows the purity of the essence that is in the three divine persons, the object of the knowledge of the sacred theologians. This is shown by the three equal flames, to denote the equality of the three persons, or by one flame divided into three, to signify also the unity of nature together with the distinction of the persons.",
+    "The colour white is proper to divinity, because it is produced without any composition of colours, just as in divine things there is no composition of any kind.",
+    "So Christ our Lord, when he was transfigured on Mount Tabor, appeared with a garment as of snow.",
+    "The two globes, being of spherical form, show the eternity that is inseparable from divinity. Both the right hand and the left are occupied with them, because man too, through meritorious works made such by the merits of Christ, shares in heavenly eternity.",
+    "Let it suffice to have said this, leaving room for a longer discourse to more learned persons."
+   ],
+   "text_fr": [
+    "§Divinité",
+    "Une femme vêtue de blanc, avec une flamme de feu au sommet de la tête ; de ses deux mains elle tient deux globes azurés, et de chacun sort une flamme. Ou bien elle a au-dessus de la tête une flamme qui se divise en trois flammes égales.",
+    "La blancheur du vêtement montre la pureté de l'essence qui est dans les trois personnes divines, objet de la science des saints théologiens. Elle est montrée dans les trois flammes égales, pour désigner l'égalité des trois personnes, ou dans une flamme partagée en trois, pour signifier aussi l'unité de la nature avec la distinction des personnes.",
+    "La couleur blanche est propre à la divinité, parce qu'elle se fait sans composition de couleurs, comme dans les choses divines il n'y a aucune sorte de composition.",
+    "C'est pourquoi le Christ Notre Seigneur, se transfigurant sur le mont Thabor, apparut avec un vêtement comme de neige.",
+    "Les deux globes de forme sphérique montrent l'éternité, qui est inséparable de la divinité ; et la main droite et la gauche en sont occupées, parce que l'homme aussi, par les œuvres méritoires rendues telles par les mérites du Christ, participe de l'éternité céleste.",
+    "Et qu'il suffise d'avoir dit cela, laissant place à un discours plus long aux personnes plus savantes."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -14191,6 +14507,18 @@
       4
      ]
     }
+   ],
+   "text_en": [
+    "§Divination",
+    "According to the Gentiles.",
+    "A woman with a lituus in her hand, an instrument proper to augurs. Above her head are seen various birds and a star.",
+    "Giovan Battista Giraldi depicted her in this way, because Cicero mentions two kinds of divination, one of nature, the other of art. To the first belong dreams and the agitation of the mind, which the various birds around the head signify. To the other are referred the interpretations of oracles, of augurs, of thunderbolts, of stars, of the entrails of animals, and of prodigies, things which the star and the lituus indicate. Divination was attributed to Apolline, because the Sun illuminates the spirits and makes them fit to foresee future things through the contemplation of incorruptible things, as the pagans believed. So we Christians must guard ourselves with all diligence against these superstitions."
+   ],
+   "text_fr": [
+    "§Divination",
+    "Selon les Gentils.",
+    "Une femme avec un lituus à la main, instrument propre aux augures ; on voit au-dessus de sa tête divers oiseaux et une étoile.",
+    "Ainsi la peignit Giovan Battista Giraldi, parce que Cicéron fait mention de deux sortes de divination, l'une de la nature, l'autre de l'art. À la première appartiennent les songes et l'émotion de l'esprit, ce que signifient les divers oiseaux autour de la tête ; à l'autre se rapportent les interprétations des oracles, des augures, des foudres, des étoiles, des entrailles des animaux et des prodiges, choses que désignent l'étoile et le lituus. La divination fut attribuée à Apollon, parce que le Soleil éclaire les esprits et les rend aptes à prévoir les choses futures par la contemplation des choses incorruptibles, comme l'ont estimé les païens. C'est pourquoi nous, chrétiens, devons nous garder avec toute diligence de ces superstitions."
    ],
    "part": 1,
    "num": "",
@@ -14263,6 +14591,20 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Sorrow, Pain",
+    "A half-naked man with his hands and feet in chains, encircled by a serpent that fiercely bites his left side. He looks very melancholy.",
+    "The chained hands and feet are the intellect, with which one walks, reasoning through the works that give effect and discourse. They are bound by the bitterness of sorrow, since one can only with difficulty attend to one's usual occupations.",
+    "The serpent that encircles the person in many ways ordinarily signifies evil at all times. And evil, which is the cause of destruction, is the beginning of sorrow in things that have being.",
+    "In Holy Scripture the serpent is also sometimes taken for the devil of hell, on the authority of St Jerome and St Cyprian. Explaining those words of the Lord's Prayer, “deliver us from evil”, they say that he is our greatest evil, as the cause of all the imperfections of the inner and outer man."
+   ],
+   "text_fr": [
+    "§Douleur",
+    "Un homme à demi nu, les mains et les pieds enchaînés, entouré d'un serpent qui lui mord férocement le flanc gauche ; il a l'air très mélancolique.",
+    "Les mains et les pieds enchaînés sont l'intellect, avec lequel on marche en discourant sur les œuvres qui donnent effet et discours, et ils sont liés par l'âpreté de la douleur, car on ne peut qu'avec peine s'attacher aux occupations habituelles.",
+    "Le serpent, qui entoure la personne de bien des manières, signifie ordinairement toujours le mal ; et le mal, qui est cause de destruction, est principe de douleur dans les choses qui ont l'être.",
+    "Dans l'Écriture sainte, on prend aussi parfois le serpent pour le diable infernal, sur l'autorité de saint Jérôme et de saint Cyprien. Expliquant ces paroles du Notre Père, « Délivre-nous du mal », ils disent que celui-ci est notre plus grand mal, comme cause de toutes les imperfections de l'homme intérieur et extérieur."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -14325,6 +14667,18 @@
       4
      ]
     }
+   ],
+   "text_en": [
+    "§Sorrow, after Zeuxis",
+    "A sad, pale man dressed in black, with an extinguished torch in his hand that still gives off a little smoke. The signs of sorrow are necessarily certain marks that show on the brow, as in a marketplace of the soul, where it displays all its wares, as a poet said. They are wrinkles, tears, sadness, pallor and other similar things, which are to be made on the face of the present figure to that effect.",
+    "The black garment has always been a sign of sadness and sorrow, as it resembles darkness, which is the privation of light. Light is the principle and cause of our joy, as blind Tobit said when he told his misfortunes to his son.",
+    "The extinguished torch shows that the soul (according to some philosophers) is nothing but fire. In continual sorrows and troubles it is either put out or gives so little light that it cannot discern what is useful and good in actions. The sorrowful man is like a torch freshly put out, which has no flame but only enough heat to give off what smoke it can. The sorrowful man makes use of his life to nourish sorrow itself. The invention of this figure is attributed to Zeuxis, a most ancient painter."
+   ],
+   "text_fr": [
+    "§Douleur, d'après Zeuxis",
+    "Un homme triste, pâle, vêtu de noir, avec une torche éteinte à la main, qui rend encore un peu de fumée. Les indices de la douleur sont nécessairement certains signes qui se découvrent sur le front, comme sur une place de l'âme, où elle étale, comme dit un poète, toutes ses marchandises. Ce sont les rides, les larmes, la tristesse, la pâleur et d'autres choses semblables, qui, à cet effet, se font sur le visage de la présente figure.",
+    "Le vêtement noir fut toujours signe de tristesse et de douleur, comme celui qui ressemble aux ténèbres, lesquelles sont privation de la lumière, celle-ci étant principe et cause de notre joie, comme le dit Tobit aveugle en racontant ses malheurs à son fils.",
+    "La torche éteinte montre que l'âme (selon certains philosophes) n'est rien d'autre que du feu, et que, dans les douleurs et les tourments continuels, ou bien elle s'éteint, ou bien elle ne donne pas assez de lumière pour discerner l'utile et le bien dans les actions. Elle montre aussi que l'homme affligé est semblable à une torche fraîchement éteinte, qui n'a pas de flamme, mais seulement assez de chaleur pour donner la fumée qu'elle peut, l'affligé se servant de la vie pour nourrir la douleur même. On attribue l'invention de cette figure à Zeuxis, très ancien peintre."
    ],
    "part": 1,
    "num": "",
@@ -14390,6 +14744,16 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Command over Oneself",
+    "A man seated on a lion that has a bridle in its mouth. He holds the bridle with one hand and with the other pricks the lion with a goad.",
+    "Among the ancient Egyptians the lion was represented as the spirit and its strength. So Pierio Valeriano says that in some ancient places a man is seen depicted in the manner described, to show that reason must hold the bridle on the spirit when it is too bold, and prick it on when it shows itself slow and drowsy."
+   ],
+   "text_fr": [
+    "§Commandement sur soy-mesme",
+    "Un homme assis sur un lion qui a le frein dans la bouche ; d'une main il tient ce frein, et de l'autre il pique le lion avec un aiguillon.",
+    "Chez les anciens Égyptiens, le lion fut figuré pour l'âme et pour sa force. C'est pourquoi Pierio Valeriano dit que l'on voit en certains lieux antiques un homme figuré de la manière dite, pour montrer que la raison doit tenir le frein à l'âme là où elle est trop hardie, et la piquer là où elle se montre lente et somnolente."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -14476,6 +14840,30 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Learning",
+    "A woman dressed in gold, who in her left hand holds a burning flame, somewhat low, so that a naked boy may light a candle from it. The woman shows the boy a straight road in the midst of a great darkness.",
+    "The garment of gold represents the purity of learning, in which naked truth is sought, its worth being shown at the same time.",
+    "The flame in the hand, somewhat low, from which a boy lights a candle, is the light of knowledge communicated to the weaker and less capable intellect, still wrapped up in sensible and material things. Learning adapts itself to this lowliness and shows the boy the good way of truth, keeping him from the precipice of error that lies in the dark shadows of the common ignorance of the crowd. Amid this ignorance he alone is blessed who can see enough not to stumble as he walks. And reasonably Learning is likened to a flame, because it shows the road to the soul, gives it life, and loses none of its light in kindling another fire.",
+    "A mature woman, dressed in violet, who sits with her arms open, as if she wished to embrace others. In her right hand she holds a sceptre, at the top of which is a Sun. In her lap she has an open book, and a great quantity of dew is seen falling from the clear sky.",
+    "The mature age shows that learning is not acquired without much time.",
+    "The colour violet signifies gravity, which is an ornament of Learning.",
+    "The open book and the open arms likewise denote that learning is most liberal of itself.",
+    "The sceptre with the Sun is a sign of the dominion that learning has over the horrors of the night of ignorance.",
+    "The falling of a great quantity of dew from Heaven denotes learning, according to the authority of the Egyptians, as Horapollo relates. For just as dew softens young plants and hardens old ones, so learning enriches with itself, by their own consent, pliant minds, and leaves aside others that are ignorant by nature."
+   ],
+   "text_fr": [
+    "§Doctrine",
+    "Une femme vêtue d'or, qui tient dans la main gauche une flamme ardente, un peu abaissée, de sorte qu'un jeune garçon nu y allume une chandelle ; et cette femme montre au garçon un chemin droit au milieu d'une grande obscurité.",
+    "Le vêtement d'or ressemble à la pureté de la doctrine, dans laquelle on cherche la vérité nue, en montrant en même temps son prix.",
+    "La flamme dans la main, un peu abaissée, afin qu'un garçon y allume une chandelle, est la lumière du savoir, communiquée à l'intellect plus faible et moins capable, encore enveloppé dans les choses sensibles et matérielles. S'accommodant à sa bassesse, elle montre au garçon le bon chemin de la vérité, en l'écartant du précipice de l'erreur, qui se tient dans les sombres ténèbres de l'ignorance commune du vulgaire, au milieu de laquelle seul est heureux celui qui peut voir assez pour ne pas trébucher en marchant. Et c'est avec raison que la Doctrine est assimilée à la flamme, parce qu'elle enseigne le chemin à l'âme, la vivifie, et ne perd pas sa lumière en allumant un autre feu.",
+    "Une femme d'âge mûr, vêtue de violet, qui est assise, les bras ouverts, comme si elle voulait embrasser autrui. Elle tient dans la main droite un sceptre, au sommet duquel il y a un Soleil, elle a sur les genoux un livre ouvert, et l'on voit tomber du ciel serein une grande quantité de rosée.",
+    "L'âge mûr montre que ce n'est pas sans beaucoup de temps que l'on apprend les doctrines.",
+    "La couleur violette signifie la gravité, qui est l'ornement de la Doctrine.",
+    "Le livre ouvert et les bras ouverts dénotent pareillement que la doctrine est très libérale d'elle-même.",
+    "Le sceptre avec le Soleil est l'indice de l'empire qu'a la doctrine sur les horreurs de la nuit de l'ignorance.",
+    "La chute du ciel d'une grande quantité de rosée note la doctrine, selon l'autorité des Égyptiens, comme le raconte Horapollon. En effet, comme la rosée attendrit les jeunes plantes et durcit les vieilles, ainsi la doctrine enrichit d'elle-même, de leur propre consentement, les esprits souples, et laisse de côté d'autres, ignorants par nature."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -14559,6 +14947,30 @@
      ]
     }
    ],
+   "text_en": [
+    "§Doubt",
+    "A beardless youth, in the midst of darkness, dressed in shot colours. In one hand he holds a staff, in the other a lantern, and he stands with his left foot forward, as a sign of walking.",
+    "Doubt is an ambiguity of the spirit concerning knowing, and consequently also of the body concerning acting.",
+    "He is depicted young, because man at this age, not yet being well habituated to pure and simple truth, easily calls everything into doubt and easily gives equal credence to different things.",
+    "By the staff and the lantern are denoted experience and reason, with the help of which two things doubt either walks or stops with ease.",
+    "The darkness is the fields of human reasoning, so he, who cannot stay idle, always walks in new ways. For this reason he is depicted with his left foot forward.",
+    "§Doubt",
+    "A man holding a wolf by the ears. The ancients had a proverb, “to hold the wolf by the ears”, for when they did not know how to resolve some doubtful matter, as one reads in the person of Demipho in act 3 of Terence's comedy called Phormio. The reason is so clear that it needs no other commentary.",
+    "§Doubt",
+    "A naked man, all pensive, who has come upon two or three roads, appears confused, not knowing which of these ways he ought to take. And this is doubt with hope of good, as the other is with fear of an evil outcome. He is depicted naked because he is irresolute."
+   ],
+   "text_fr": [
+    "§Doute",
+    "Un adolescent sans barbe, au milieu des ténèbres, vêtu de changeant, tient dans une main un bâton, dans l'autre une lanterne, et se tient le pied gauche en avant, en signe de marche.",
+    "Le doute est une ambiguïté de l'âme à l'égard du savoir, et par conséquent aussi du corps à l'égard de l'action.",
+    "On le peint jeune, parce que l'homme à cet âge, n'étant pas encore bien habitué à la vérité pure et simple, met facilement toute chose en doute, et accorde aussi facilement sa foi, également, à des choses diverses.",
+    "Par le bâton et la lanterne sont notées l'expérience et la raison, avec l'aide desquelles le doute, facilement, ou bien marche, ou bien s'arrête.",
+    "Les ténèbres sont les champs des discours humains ; c'est pourquoi lui, qui ne sait pas rester oisif, marche toujours par des voies nouvelles, et c'est pourquoi on le peint avec le pied gauche en avant.",
+    "§Doute",
+    "Un homme qui tient un loup par les oreilles, parce que les anciens avaient pour proverbe de dire « tenir le loup par les oreilles » quand ils ne savaient comment se résoudre dans quelque chose de douteux, comme on le lit à propos de Démiphon au 3e acte de la comédie de Térence intitulée Phormion. La raison est si claire qu'elle n'a pas besoin d'un autre commentaire.",
+    "§Doute",
+    "Un homme nu, tout pensif, se trouvant devant deux ou trois chemins, montre qu'il est confus, ne sachant décider lequel de ces chemins il doit prendre. Et ceci est le doute avec espoir de bien, comme l'autre est le doute avec crainte d'une issue mauvaise ; et on le représente nu, parce qu'il est irrésolu."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -14591,7 +15003,7 @@
    "text_ru": [
     "§Домоводство",
     "Матрона почтенного вида, увенчанная оливой, в левой руке держит циркуль, а в правой жезл, и рядом с ней руль.",
-    "Для счастья общей гражданской жизни требуется объединение многих семей, которые живут под одними и теми же законами и по ним управляются. Чтобы каждая семья сохранялась в подобающем порядке, ей нужны особые законы, более тесные, чем общие. Потому этот частный порядок управления семьёй наши зовут словом, пришедшим от греков, — Домоводство. Всякий дом, или семья, обычно заключает в себе три отношения, поскольку принадлежит к жизни как её часть: господина и слуг, отцов и детей, мужа и жены. Потому эту фигуру следует изображать с жезлом, который означает власть господина над его слугами, а руль показывает заботу и управление, которые должен иметь отец о детях, чтобы в море юношеских услад они не уклонились от пути добродетелей, в которых их следует воспитывать со всяким бдением и усердием.",
+    "Для счастья общей гражданской жизни требуется объединение многих семей, которые живут под одними и теми же законами и по ним управляются. Чтобы каждая семья сохранялась в подобающем порядке, ей нужны особые законы, более тесные, чем общие. Потому этот частный порядок управления семьёй наши зовут словом, пришедшим от греков, — домоводство (Economia). Всякий дом, или семья, обычно заключает в себе три отношения, поскольку принадлежит к жизни как её часть: господина и слуг, отцов и детей, мужа и жены. Потому эту фигуру следует изображать с жезлом, который означает власть господина над его слугами, а руль показывает заботу и управление, которые должен иметь отец о детях, чтобы в море юношеских услад они не уклонились от пути добродетелей, в которых их следует воспитывать со всяким бдением и усердием.",
     "Венок из оливы показывает, что хороший хозяин дома непременно должен сохранять мир в своём доме.",
     "Циркуль учит, насколько каждый должен соразмерять свои силы и сообразно им вести себя как в расходах, так и в прочем, для содержания своей семьи и её продолжения, посредством меры; и потому её изображают матроной, как будто этому возрасту подобает управление домом благодаря опыту, который он имеет в делах мира. Это можно видеть в следующей эпиграмме, сделанной одним прекраснейшим умом: ¶Счастлив тот дом, который твёрдыми поводьями сдерживает / мать, не расточительная на деньги, и сама бдительная, / которая остерегается, чтобы юность сына не разбилась о жестокие скалы / и не была побеждена водами, / чтобы все в согласии исполняли её приказы / и дом был един, собранный из разного народа; / если оторвёшь голову, жизнь покидает тело: / так без доброй матери какое падение дома"
    ],
@@ -14630,6 +15042,20 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Household Management",
+    "A matron of venerable aspect, crowned with olive, who holds in her left hand a pair of compasses and in her right a rod, and beside her is a rudder.",
+    "The happiness of common civil life requires the union of many families, who live under the same laws and are governed by them. For each family to be maintained in suitable order, it needs particular laws, narrower than the universal ones. So this private order of governing the family is called by our people with a word that came from the Greeks, Economy. Every house, or family, commonly contains in itself three relations, as it belongs to life as one of its members: of master and servants, of fathers and children, of husband and wife. For this reason this figure is depicted with the rod, which signifies the command that the master has over his servants. The rudder shows the care and guidance that the father must give to his children, so that in the sea of youthful delights they may not turn aside from the course of the virtues, in which they must be brought up with all vigilance and care.",
+    "The wreath of olive shows that the good householder must necessarily keep peace in his house.",
+    "The compasses teach how much each person must measure his strength and govern himself accordingly, both in spending and in other things, for the maintenance of his family and its perpetuity, by means of measure. For this reason she is depicted as a matron, as if that age were suited to the government of the house, because of the experience she has of the things of the world. This can be seen in the following epigram made by a most gifted mind: ¶Happy is that house which a mother governs with sure reins, / a mother not wasteful of money, and herself watchful, / who takes care lest her son's youth by chance / dash against cruel rocks, nor be overcome by the waters, / so that all, in good harmony, may take up her orders, / and one house be formed of a varied company of people. / If you tear away the head, life has departed from the body; / so without a good mother, what a ruin is the house!"
+   ],
+   "text_fr": [
+    "§Economie",
+    "Une matrone d'aspect vénérable, couronnée d'olivier, qui tient de la main gauche un compas et de la droite une baguette, et à côté de laquelle il y a un gouvernail.",
+    "Le bonheur de la vie commune politique requiert l'union de nombreuses familles qui vivent sous les mêmes lois et se gouvernent par elles ; et pour se maintenir dans un ordre convenable, chaque famille a besoin de lois particulières, plus restreintes que les universelles. C'est pourquoi cet ordre privé de gouverner la famille est appelé par les nôtres, d'un mot venu des Grecs, Économie. Et comme toute maison, ou famille, comprend communément en elle trois rapports, en tant qu'elle appartient à la vie comme son membre — de maître et de serviteurs, de pères et de fils, de mari et de femme —, cette figure est représentée avec la baguette, qui signifie l'empire qu'a le maître sur ses serviteurs. Le gouvernail montre le soin et la direction que le père doit avoir de ses fils, afin que, dans la mer des délices de la jeunesse, ils ne détournent pas leur cours des vertus dans lesquelles ils doivent être élevés avec toute vigilance et tout zèle.",
+    "La guirlande d'olivier montre que le bon maître de maison doit nécessairement maintenir la paix dans sa demeure.",
+    "Le compas enseigne combien chacun doit mesurer ses forces et se gouverner selon elles, tant dans la dépense que dans les autres choses, pour le maintien de sa famille et sa perpétuité, au moyen de la mesure. C'est pour cela qu'on la peint matrone, comme si le gouvernement de la maison convenait à cet âge, par l'expérience qu'il a des choses du monde. On peut le voir dans l'épigramme suivante, faite par un très bel esprit : ¶Heureuse cette maison que retient par des rênes sûres / une mère non prodigue de monnaie, et elle-même vigilante, / qui prend garde que la jeunesse de son fils n'aille se briser contre de cruels écueils / et ne soit submergée par les eaux, / afin que tous, bien d'accord, exécutent ses ordres / et que la maison, rassemblée de gens divers, ne soit qu'une seule ; / si tu arraches la tête, la vie quitte le corps : / ainsi, sans une mère vertueuse, quelle ruine pour la maison"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -14706,6 +15132,24 @@
      ]
     }
    ],
+   "text_en": [
+    "§Almsgiving",
+    "A woman of fair aspect, in a long and grave garment, with her face covered by a veil. For the one who gives alms must see to whom he gives them, and the one who receives them must not pry into who or where they come from.",
+    "She has both hands hidden under her robe, and thus gives money to two boys who stand waiting at her sides. On her head she has a lit lamp surrounded by a wreath of olive with its leaves and fruit.",
+    "Almsgiving is a work of charity, by which a man helps the poor by lodging, feeding, clothing, visiting, ransoming and burying them.",
+    "The hands hidden among the garments signify what Saint Matthew says in chapter 6, “let not your left hand know what your right hand does”, and that other precept, which says: “that your alms may be in secret, and your Father, who sees in secret, will repay you”.",
+    "The lit lamp shows that, as one light is kindled from another without any diminution of light, so in the practice of almsgiving God does not allow anyone to be left with his means diminished. Rather he promises, and truly gives, a hundredfold gain.",
+    "The olive as a crown for the head shows that mercy which moves a man to give alms when he sees that a poor person has need of it. So David said in Psalm 51, “the olive is fruitful in the house of the Lord”. And Hesychius of Jerusalem, interpreting in Leviticus “oil poured over”, says that it signifies Almsgiving."
+   ],
+   "text_fr": [
+    "§Aumosne",
+    "Une femme de belle apparence, avec un vêtement long et grave, le visage couvert d'un voile, parce que celui qui fait l'aumône doit voir à qui il la fait, et que celui qui la reçoit ne doit pas chercher de qui elle vient, ni d'où.",
+    "Elle a les deux mains cachées sous le vêtement, et donne ainsi de l'argent à deux jeunes garçons qui attendent de part et d'autre. Elle a sur la tête une lampe allumée, entourée d'une guirlande d'olivier avec ses feuilles et ses fruits.",
+    "L'aumône est une œuvre de charité, par laquelle l'homme secourt le pauvre en le logeant, le nourrissant, le vêtant, le visitant, le rachetant et l'ensevelissant.",
+    "Les mains cachées dans les vêtements signifient ce que dit saint Matthieu, chap. 6 : « Que ta gauche ne sache pas ce que fait ta droite », et cet autre précepte, qui dit : « Que ton aumône soit dans le secret, et ton Père, qui voit dans le secret, te le rendra ».",
+    "La lampe allumée montre que, comme d'une lumière on en allume une autre sans diminution de lumière, ainsi dans l'exercice de l'aumône Dieu ne souffre pas que quiconque reste avec ses biens diminués ; au contraire, il lui promet, et lui donne réellement, un gain centuplé.",
+    "L'olivier en couronne sur la tête montre cette miséricorde qui pousse l'homme à faire l'aumône, quand il voit qu'un pauvre en a besoin. C'est pourquoi David a dit dans le Psaume 51 : « L'olivier fructueux est dans la maison du Seigneur ». Et Hésychius de Jérusalem, interprétant dans le Lévitique : « L'huile répandue », dit qu'elle signifie l'aumône."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -14748,9 +15192,9 @@
     "Четыре стихии, из соединения которых происходят природные рождения, в высшей степени причастны четырём первым качествам. В этом отношении в человеке находятся четыре сложения, четыре добродетели, четыре главные науки, четыре самых благородных искусства в мире, четыре времени года, четыре положения, четыре ветра, четыре местных различия и четыре причины, или основания, человеческих наук. И эти четыре стихии будут хорошо и приятно представлены своими видимыми действиями, без метафорического иероглифа, как много раз делали это и древние, чтобы представить взору сами видимые вещи. Потому с помощью одного лишь вещественного определения первой будет изображена земля.",
     "§Четыре стихии",
     "§Стихии по Эмпедоклу",
-    "Философ Эмпедокл сказал, что начала — это четыре стихии, то есть огонь, воздух, вода и земля, но при двух главных силах — дружбе и раздоре, из которых одна соединяет, а другая разделяет; другие называют их сочетаниями возможными и невозможными. Его греческие слова, затем переведённые на латынь, у Диогена Лаэртского таковы: ¶Зевс сияющий и Гера животворная, и Аидоней, / и Нестида, что слезами орошает смертный источник. / Юпитер белый и благая сестра Юнона, и могущественный Дит, / и Нести, что слезами наполняет глаза людей. / (Эмпедокл)",
+    "Философ Эмпедокл сказал, что начала — это четыре стихии, то есть огонь, воздух, вода и земля, но при двух главных силах — дружбе и раздоре, из которых одна соединяет, а другая разделяет; другие называют их сочетаниями возможными и невозможными. Его греческие слова, затем переведённые на латынь, у Диогена Лаэртского таковы: ¶Зевс сияющий и Гера животворная, и Аидоней, / и Нести, что слезами орошает смертный источник. / Юпитер белый и благая сестра Юнона, и могущественный Дит, / и Нести, что слезами наполняет глаза людей. / (Эмпедокл)",
     "Они были переложены на народный язык Сельваджо, членом Академии Сокровенных, таким образом, хотя во втором и последнем стихе он несколько отходит от греческого и латинского текста: ¶Слушай о четырёх корнях вещей[?1]: / Юпитер высокий, благая Юнона и богатый Плутон, / и Нести, что слезами наполняет реки. / (Сельваджо)",
-    "Потому он понимает Юпитера также как огонь, который над воздухом, и называет его Юпитером в физическом смысле, поскольку ниоткуда не получают большей пользы, чем от огня. Благую Юнону он понимает как воздух, и в этом с ним очень согласны поэты, которые представляют Юнону женой и сестрой самого Юпитера, ввиду почти одного и того же качества и очень малого различия между тем и другим. Потому Гомер на своём языке сказал: ¶Пою Юнону златотронную, которую родила Рея, / бессмертную царицу, высокого облика, / сестру и супругу громогласного Юпитера, / славную, которую все блаженные по долгому Олимпу / радостно чтут вместе с Юпитером, наслаждающимся молниями. / (Гомер)",
+    "Потому он понимает Юпитера также как огонь, который над воздухом, и называет его Юпитером (Gioue) в физическом смысле, поскольку ниоткуда не получают большей пользы (giouamento), чем от огня. Благую Юнону он понимает как воздух, и в этом с ним очень согласны поэты, которые представляют Юнону женой и сестрой самого Юпитера, ввиду почти одного и того же качества и очень малого различия между тем и другим. Потому Гомер на своём языке сказал: ¶Пою Юнону златотронную, которую родила Рея, / бессмертную царицу, высокого облика, / сестру и супругу громогласного Юпитера, / славную, которую все блаженные по долгому Олимпу / радостно чтут вместе с Юпитером, наслаждающимся молниями. / (Гомер)",
     "Затем отец Дит понимается как земля, и называется Плутоном, то есть царём и богатым владыкой земли, потому что в ней сокрыты самые драгоценные сокровища, и из неё добывают золото, серебро и всякий другой металл.",
     "Нести, наконец, принимается за реки, то есть за порождение вод. Я не хочу пропустить здесь эпиграмму Джованни Заратино Кастеллини, уже упомянутого прежде, в которой со смыслами таинственными, из Эмпедокла, в виде загадки он излагает, как при смерти соловья участвовали все стихии, пока он пел на верху лавра, у подножия которого бежал ручей воды. ¶Пока на вершине Дафны нежная Филомела, / печальная, жалобным горлом оплакивала древний обман, / Плутон неосторожную поразил жестокой раной, / её же Юнона не смогла долго удержать. / В слёзы близкой Нести упала умирающая, / в слёзы Нести, и в слезах совсем погибла. / Умершую Юпитер сжёг медленным жаром: / так она была погребена в живой могиле. / (Джованни Заратино Кастеллини)"
    ],
@@ -14836,6 +15280,30 @@
      ]
     }
    ],
+   "text_en": [
+    "§The Four Elements",
+    "§The Four Elements",
+    "The Four Elements, from whose composition natural generations come about, share in the highest degree in the four first qualities. In this respect there are found in man four complexions, four virtues, four principal sciences, four of the noblest arts in the world, four seasons of the year, four positions, four winds, four local differences, and four causes, or grounds, of the human sciences. And these four Elements will be well and pleasingly represented by their visible effects, without a metaphorical hieroglyph, as the ancients also often did, in order to represent visible things themselves to the sight. So with the help of the material definition alone, earth will be made first.",
+    "§The Four Elements",
+    "§The Four Elements, according to Empedocles",
+    "The philosopher Empedocles said that the principles are the four elements, namely fire, air, water and earth, but with two principal powers, friendship and discord, of which one unites and the other separates, called by others possible and impossible combinations. His Greek words, translated afterwards into Latin, are these in Diogenes Laertius: ¶Bright Zeus and life-giving Hera, and Aidoneus, / and Nestis, who with tears moistens the mortal spring. / White Jupiter, and kindly sister Juno, and mighty Dis, / and Nestis, who fills the eyes of men with tears. / (Empedocles)",
+    "These were rendered into the vernacular by Selvaggio, member of the Accademia degli Occulti, in this way, although in the second and last line he is somewhat far from the Greek and Latin text: ¶Hear[?1] of the four roots of things: / high Jupiter, kindly Juno, and rich Pluto, / and Nestis, who fills the rivers with tears. / (Selvaggio)",
+    "So he understands Jupiter likewise as the fire that is above the air, and calls him in the natural sense Jupiter (Gioue), because no greater benefit (giouamento) is received from anywhere else than from fire. Kindly Juno he understands as the air, and in this the poets agree much with him, feigning Juno to be wife and sister of that same Jupiter, given the almost identical quality and very slight difference of the one and the other. So Homer said in his own language: ¶I sing of Juno golden-throned, whom Rhea bore, / the immortal queen, with a lofty form, / sister and wife of loud-sounding Jupiter, / renowned, whom all the blessed along long Olympus / joyfully honour together with Jupiter, who delights in thunderbolts. / (Homer)",
+    "Father Dis is then taken for the earth, and is called Pluto, that is, King and rich Lord of the earth, because in it are laid up the most precious treasures, and from it are dug gold, silver and every other metal.",
+    "Nestis lastly is put for the rivers, that is, for the generation of waters. I do not wish to omit in this place an epigram by Giovanni Zaratino Castellini, mentioned elsewhere. In it, with mystical meanings, from Empedocles, in the form of a riddle, he sets out how at the death of a nightingale all the elements played their part, while it was singing on the top of a laurel, at the foot of which ran a stream of water: ¶While tender Philomela on the top of Daphne, / sad, with plaintive throat, bewailed an ancient deceit, / Pluto struck her, heedless, with a cruel wound, / whom Juno could not long have sustained. / Dying, she fell into the tears of neighbouring[?2] Nestis, / Nestis, and in tears she utterly perished. / Jupiter burned her, dead, with a slow heat: / thus she was entombed in a living tomb. / (Giovanni Zaratino Castellini)"
+   ],
+   "text_fr": [
+    "§Des quatre Elemens",
+    "§Des quatre Elemens",
+    "Les quatre éléments, de la composition desquels se font les générations naturelles, participent au plus haut degré des quatre premières qualités. À ce titre, on trouve dans l'homme quatre complexions, quatre vertus, quatre sciences principales, quatre arts parmi les plus nobles du monde, quatre saisons de l'année, quatre situations, quatre vents, quatre différences de lieux, et quatre causes, ou raisons, des sciences humaines. Et ces quatre éléments seront bien et agréablement représentés par leurs effets visibles, sans hiéroglyphe métaphorique, les anciens ayant souvent fait ainsi aussi, pour représenter à la vue les choses visibles elles-mêmes. C'est pourquoi, avec la seule aide de la définition matérielle, on fera d'abord la terre.",
+    "§Des quatre Elemens",
+    "§Des quatre Elemens selon Empédocle",
+    "Le philosophe Empédocle dit que les principes sont les quatre éléments, c'est-à-dire le feu, l'air, l'eau et la terre, mais avec deux puissances principales, l'amitié et la discorde, dont l'une unit, l'autre sépare, appelées par d'autres combinaisons possibles et impossibles. Ses paroles grecques, traduites ensuite en latin, sont celles-ci chez Diogène Laërce : ¶Zeus brillant et Héra qui donne la vie, et Aïdoneus, / et Nestis, qui de ses larmes mouille la source des mortels. / Jupiter blanc et Junon nourricière, sa sœur, et le puissant Dis, / et Nestis, qui de larmes emplit les yeux des hommes. / (Empédocle)",
+    "Elles furent mises en langue vulgaire par Selvaggio, académicien des Occulti, de cette façon, bien que dans le deuxième et dernier vers il s'éloigne quelque peu du texte grec et latin : ¶Écoute[?1] parler des quatre racines des choses : / Jupiter haut, Junon nourricière, et Pluton riche, / et Nestis, qui de pleurs emplit les fleuves. / (Selvaggio)",
+    "C'est pourquoi il entend aussi Jupiter comme le feu, qui est au-dessus de l'air, et il l'appelle Jupiter au sens physique, parce qu'on ne reçoit d'ailleurs aucun plus grand profit que du feu. Il entend la nourricière Junon comme l'air, et en cela les poètes s'accordent beaucoup avec lui, eux qui feignent Junon épouse et sœur de ce même Jupiter, en raison de la qualité presque identique et de la très petite différence de l'un et de l'autre. C'est pourquoi Homère dit dans sa langue : ¶Je chante Junon au trône d'or, que Rhéa enfanta, / reine immortelle, à la haute stature, / sœur et épouse de Jupiter au grand tonnerre, / illustre, que tous les bienheureux, le long du grand Olympe, / honorent avec joie en même temps que Jupiter qui se plaît aux foudres. / (Homère)",
+    "On prend ensuite le père Dis pour la terre, et il est appelé Pluton, c'est-à-dire roi et seigneur riche de la terre, parce que les plus précieux trésors y sont déposés, et que l'on en tire l'or, l'argent et tout autre métal.",
+    "Nestis, enfin, se met pour les fleuves, c'est-à-dire pour la génération des eaux. Je ne veux pas omettre en ce lieu une épigramme de Giovanni Zaratino Castellini, déjà nommé ailleurs. Dans cette épigramme, avec des sens mystiques, tirés d'Empédocle, il expose sous forme d'énigme comment à la mort d'un rossignol intervinrent tous les éléments, tandis qu'il chantait au sommet d'un laurier, au pied duquel courait un ruisseau d'eau : ¶Tandis que, sur la cime de Daphné, la tendre Philomèle, / triste, pleurait d'une gorge plaintive la ruse ancienne, / Pluton frappa l'imprudente d'une cruelle blessure, / celle que Junon ne put soutenir longtemps. / Mourante, elle tomba dans les larmes du proche Nestis, / de Nestis, et dans les larmes elle périt tout entière. / Éteinte, Jupiter la consuma d'une lente chaleur : / ainsi fut-elle ensevelie dans un tombeau vivant. / (Giovanni Zaratino Castellini)"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -14851,6 +15319,13 @@
    ],
    "qm_ru": {
     "1": "«O di quattro radici»: напечатано «O di»; по стиху Эмпедокла («слушай о четырёх корнях всего») ожидается «Odi» («слушай»); переведено по этому чтению."
+   },
+   "qm_en": {
+    "1": "“O di quattro radici delle cose”: printed “O di”, the sense requires “Odi” (“Hear”); translated accordingly.",
+    "2": "“propinqui”: in the Latin verse the genitive masculine stands beside the nominative “Nestis”; translated as “neighbouring Nestis”, the sense is not quite clear."
+   },
+   "qm_fr": {
+    "1": "« O di quattro radici » : imprimé « O di » ; le vers d'Empédocle (« Écoute les quatre racines de toutes choses ») fait attendre « Odi » (« Écoute ») ; traduit selon cette lecture."
    }
   },
   {
@@ -14955,6 +15430,28 @@
       9
      ]
     }
+   ],
+   "text_en": [
+    "§Fire",
+    "A woman who with both hands holds a handsome vase full of fire. On one side is a salamander in the midst of a fire, and on the other a phoenix, likewise in a flame, above which is a resplendent Sun. Or in place of the phoenix, the pyrallis, which is an animal with feathers, which (as Pliny writes and Tomai reports in his Idea of the Garden of the World, chapter 51) lives as long as it stays in the fire. When the fire is put out, it flies a short distance away and dies at once.",
+    "Of the salamander Pliny, in book 10, chapter 67, says that it is an animal like the lizard, full of stars, which never comes except in time of long rains, and in fair weather is gone.",
+    "This animal is so cold that it puts out the fire it touches, no differently than ice would. It is also said that this animal stays and lives in the fire, and rather extinguishes it than receives any harm from it, as Aristotle and other writers on natural things say.",
+    "§Fire",
+    "A naked youth of lively colour, with a red veil across his body, which veil is folded in various ways in the form of flame. He has a bald head, with a single tuft of hair standing upward. Above the head is seen a circle with the image of the Moon, to show that this one among the elements has the highest place. He holds one foot suspended in the air, to show his lightness, and beneath the soles of his feet are shown the winds, which blow beneath the region of fire.",
+    "Vulcan and the goddess Vesta were believed by the ancients to be the gods of fire, and the wise understood that the one signified the coals and the other the flames. But I do not dwell on this, since there are others who speak of it at length.",
+    "§Fire",
+    "A woman with the phoenix on her head, which burns, and in her right hand she holds the thunderbolt of Jupiter, with all its sparks sparkling, and she is dressed in red."
+   ],
+   "text_fr": [
+    "§Le Feu",
+    "Une femme qui tient des deux mains un beau vase plein de feu ; d'un côté il y a une salamandre au milieu d'un feu, et de l'autre un phénix également dans une flamme, au-dessus de laquelle brille un Soleil resplendissant. Ou bien, à la place du phénix, la pyrallis, qui est un animal à plumes, lequel (comme l'écrit Pline et le rapporte Tomai dans son Idée du jardin du monde, chap. 51) vit autant qu'il reste dans le feu, et, quand celui-ci s'éteint, vole peu loin et meurt aussitôt.",
+    "De la salamandre, Pline au livre 10, chap. 67, dit que c'est un animal semblable au lézard, plein d'étoiles, qui ne vient jamais qu'au temps des longues pluies, et manque par temps serein.",
+    "Cet animal est si froid qu'il éteint le feu qu'il touche, non autrement que ne le ferait la glace ; et l'on dit aussi que cet animal se tient et vit dans le feu, et plutôt l'éteint qu'il n'en reçoit aucun dommage, comme le disent Aristote et d'autres écrivains des choses naturelles.",
+    "§Le Feu",
+    "Un adolescent nu, d'une couleur vive, avec un voile rouge en travers, voile qui se plie diversement en forme de flamme. Il a la tête chauve, avec une seule touffe de cheveux dressée vers le haut ; on voit au-dessus de la tête un cercle avec l'image de la Lune, pour montrer que cet élément, parmi les éléments, a la place supérieure. Il tient un pied suspendu en l'air, pour montrer sa légèreté, et sous la plante de ses pieds on montre les vents qui soufflent, sous la région du feu.",
+    "Vulcain et la déesse Vesta furent crus par les anciens des dieux du feu, et les sages ont compris que l'un nous signifie les charbons, et l'autre les flammes ; mais là-dessus je ne m'étends pas, car il y en a d'autres qui en parlent longuement.",
+    "§Le Feu",
+    "Une femme avec le phénix sur la tête, qui brûle, et qui tient dans la main droite la foudre de Jupiter, avec les étincelles toutes scintillantes, et qui est vêtue de rouge."
    ],
    "part": 1,
    "num": "",
@@ -15067,6 +15564,30 @@
      ]
     }
    ],
+   "text_en": [
+    "§Air",
+    "A woman with her hair raised and scattered to the wind, who, sitting on clouds, holds in her hand a handsome peacock, as an animal consecrated to Juno, goddess of the air. Various birds are seen flying through the air, and at the feet of this figure is a chameleon, as an animal that eats nothing and drinks nothing, but feeds and lives on air alone. Pliny reports this in book 8, chapter 33.",
+    "§Air",
+    "A young girl of lovely aspect, dressed in white and transparent, more so than the other colour, that of water[?1]. With both hands she appears to support a circle of clouds that surrounds her about the garment, and above these clouds the form of the celestial arc is seen.",
+    "She has the Sun above her head, which appears to make use of her tresses for its rays. She has wings on her shoulders and beneath her bare feet a sail. One may also depict the chameleon, an animal that feeds on air, as is written and believed.",
+    "It is easily explained: the Sun shows this element to be diaphanous by its nature, to feel more than the others, and also to communicate the benefits of the Sun.",
+    "The sail shows that its natural place is above the waters.",
+    "The ancients feigned Jupiter and Juno as air, Jupiter for the purer part, Juno for the more mixed part. With all the fables belonging to them, which are almost infinite, the nature of air and its various transmutations by means of it are symbolised.",
+    "§Air",
+    "A woman who with both hands holds the iris, or celestial arc, and has on her head a calandra lark with its wings spread and its beak open. The said figure is dressed in a very bright blue."
+   ],
+   "text_fr": [
+    "§L'Air",
+    "Une femme aux cheveux soulevés et épars au vent, qui, assise sur les nuées, tient à la main un beau paon, comme animal consacré à Junon, déesse de l'air. On voit voler dans l'air divers oiseaux, et aux pieds de cette figure il y a un caméléon, comme animal qui ne mange rien ni ne boit, mais se nourrit et vit seulement d'air. Pline le rapporte au livre 8, chap. 33.",
+    "§L'Air",
+    "Une jeune fille d'aspect gracieux, vêtue de blanc, et d'un blanc transparent plus que l'autre, celui de l'eau[?1] ; des deux mains elle semble soutenir un cercle de nuées qui l'entoure autour du vêtement, et au-dessus de ces nuées on voit la forme de l'arc céleste.",
+    "Elle a le Soleil au-dessus de la tête, et il se montre se servant de sa chevelure en guise de rayons ; elle a des ailes aux épaules, et sous les pieds nus une voile. On pourra peindre aussi le caméléon, animal qui se nourrit d'air, selon ce que l'on écrit et croit.",
+    "L'explication en est facile : le Soleil montre que cet élément est diaphane de sa nature, qu'il ressent plus que les autres, et qu'il communique aussi les bienfaits du Soleil.",
+    "La voile montre que sa situation naturelle est au-dessus des eaux.",
+    "Les anciens ont feint, pour l'air, Jupiter et Junon : Jupiter pour la partie la plus pure, Junon pour la partie la plus mêlée. Et toutes les fables qui les concernent, qui sont presque infinies, symbolisent la nature de l'air et les diverses transmutations qui se font par son moyen.",
+    "§L'Air",
+    "Une femme qui tient des deux mains l'iris, ou arc céleste, et qui a sur la tête une calandre aux ailes déployées et au bec ouvert ; cette figure est vêtue de bleu très éclairé."
+   ],
    "page_site": true,
    "part": 1,
    "num": "",
@@ -15081,6 +15602,12 @@
    ],
    "qm_ru": {
     "1": "«più dell'altro dell'acqua»: altro мужского рода, по-видимому elemento – одеяние прозрачнее другой стихии, воды; переведено так."
+   },
+   "qm_en": {
+    "1": "“più dell'altro dell'acqua”: “altro” is masculine and apparently refers to the other element or colour, that of water; translated accordingly, the sense is not certain."
+   },
+   "qm_fr": {
+    "1": "« più dell'altro dell'acqua » : « altro » est au masculin, et désigne apparemment « l'autre » élément ou l'autre couleur, celui de l'eau ; traduit ainsi, le sens n'étant pas assuré."
    }
   },
   {
@@ -15179,6 +15706,28 @@
      ]
     }
    ],
+   "text_en": [
+    "§Water",
+    "A naked woman, but with her private parts covered with graceful elegance by a cerulean cloth. She sits at the foot of a rock surrounded by the sea, in the midst of which are one or two sea monsters; she holds a sceptre in her right hand and leans with her left elbow on an urn, from which water flows in abundance together with various fishes. On her head she wears a wreath of marsh reeds, but it would be better if she wore a beautiful crown of gold.",
+    "The sceptre and the crown are given to this element of water because no element is more necessary to human life and to the perfection of the world than water. Hesiod the poet and Thales of Miletus, writing of it, said that it was not only the beginning of all things but the mistress of all the elements, because it consumes the earth, puts out the fire, rises above the air, and, falling from heaven down here, is the cause of everything necessary to man being born on earth. For this reason it was held among the pagans of old in such esteem and reverence that they feared to swear by it, and when they did swear by it, it was a sign (as Virgil says in the sixth book of the Aeneid) of an unfailing oath. Tommaso Tomai also reports and approves this in the Idea of the Garden of the World, in chapter forty-four.",
+    "§Water",
+    "A young woman dressed in a thin garment of cerulean colour, in such a way that her bare flesh shows through it, with the garment imitating the waves of the sea throughout in its folds. The figure appears to bear a ship above her head with effort, and stands with her feet upon an anchor in the posture of one walking downwards. She wears pendants of coral and other things from the sea; on her breast two large shells can be seen, resembling the shape of breasts. She leans on a reed, or an oar, or a rock, with various kinds of fishes around her, arranged at the discretion of the judicious painter.",
+    "The ancients represented water by Neptune as an old man, drawn over the waves by two horses, with a trident in his hand; interpretations of this have been written by others.",
+    "For the same thing they also took Doris, Galatea, the Naiads and other names, according to whether they wished to signify a river or the sea, and this either calm or stormy.",
+    "§Water",
+    "A woman with a very large fish on her head, who holds in her hands a ship without a sail, but with its mast, yard and rigging; and the waves of the sea are carved on her garment."
+   ],
+   "text_fr": [
+    "§L'Eau",
+    "Une femme nue, mais dont les parties honteuses sont couvertes avec une belle grâce par un tissu céruléen. Assise au pied d'un écueil entouré par la mer, au milieu de laquelle se trouvent un ou deux monstres marins, elle tient dans la main droite un sceptre et s'appuie du coude gauche sur une urne ; de cette urne sortent en abondance de l'eau et divers poissons. Elle a sur la tête une guirlande de roseaux de marais, mais il vaut mieux qu'elle porte une belle couronne d'or.",
+    "On donne à cet élément, l'eau, le sceptre et la couronne, parce qu'on ne trouve pas d'élément plus nécessaire que l'eau à la vie humaine et à l'achèvement du monde. Le poète Hésiode et Thalès de Milet, qui ont écrit à son sujet, ont dit qu'elle n'était pas seulement le principe de toutes choses, mais la maîtresse de tous les éléments, parce qu'elle consume la terre, éteint le feu, s'élève au-dessus de l'air et, en tombant du ciel jusqu'ici-bas, est la cause que naissent sur la terre toutes les choses nécessaires à l'homme. Aussi fut-elle autrefois en si grande estime et vénération chez les païens qu'ils craignaient de jurer par elle, et, quand ils juraient par elle, c'était le signe (comme le dit Virgile au sixième livre de l'Énéide) d'un serment infaillible. C'est ce que rapporte et approuve aussi Tommaso Tomai dans l'Idée du jardin du monde, au chapitre quarante-quatre.",
+    "§L'Eau",
+    "Une jeune femme vêtue d'une robe fine, de couleur céruléenne, de sorte que ses chairs nues transparaissent ; les plis de la robe imitent partout l'onde de la mer. Cette figure montre qu'elle soutient avec peine un navire au-dessus de la tête ; elle se tient les pieds sur une ancre, en posture de marcher vers le bas. Elle a des pendentifs de coraux et d'autres choses marines. Sur la poitrine se voient deux grandes coquilles, qui ressemblent à la forme des mamelles. Elle s'appuie sur un roseau, ou une rame, ou un écueil, avec diverses sortes de poissons tout autour, disposés selon le jugement du peintre avisé.",
+    "Les Anciens faisaient de Neptune, pour représenter l'eau, un vieillard tiré à travers les ondes par deux chevaux, un trident à la main ; d'autres en ont écrit les interprétations.",
+    "Pour la même chose, ils prenaient aussi Doris, Galatée, les Naïades et d'autres noms, selon qu'ils voulaient signifier un fleuve ou la mer, et celle-ci calme ou en tempête.",
+    "§L'Eau",
+    "Une femme qui a sur la tête un très grand poisson ; elle tient dans les mains un navire sans voile, mais avec le mât, la vergue et les agrès ; et des ondes de la mer sont sculptées sur le vêtement."
+   ],
    "page_site": true,
    "part": 1,
    "num": "",
@@ -15214,7 +15763,7 @@
    "text_ru": [
     "§Земля",
     "Матрона сидит, одетая в одежду, полную разных трав и цветов; в правой руке держит шар, на голове у неё венок из листвы, цветов и плодов, и ими же полон рог изобилия, который она держит в правой руке [?1]; рядом с ней лев и другие земные животные.",
-    "Её изображают матроной, потому что поэты называют землю великой матерью всех животных, как среди прочих хорошо сказал Овидий в 1-й книге «Метаморфоз»: «И кости, брошенные за спину великой родительницы». И в другом месте той же 1-й книги он говорит также: ¶Великая родительница — земля, а камни — в теле земли, / кости, как полагаю, называются ими; нам велено бросать их за спину / (Овидий)",
+    "Её изображают матроной, потому что поэты называют землю великой матерью всех животных, как среди прочих хорошо сказал Овидий в 1-й книге «Метаморфоз»: «И кости, брошенные за спину великой родительницы». И в другом месте той же 1-й книги он говорит также: ¶Великая родительница — земля, а камни в теле земли, / как полагаю, названы костями; нам велено бросать их за спину / (Овидий)",
     "И то же он повторил во 2-й книге «Фастов», как ещё лучше говорит Лукреций в книге 2 «О природе вещей».",
     "Её изображают с шаром и сидящей, потому что земля шарообразна и неподвижна, как показывает Манилий в 1-й книге «Астрономики», где говорит так.",
     "«Последней осела земля сгустившейся тяжестью». И немного позже: «Итак, земля получила в удел середину воздушной полости». И то, что следует дальше.",
@@ -15345,6 +15894,66 @@
      ]
     }
    ],
+   "text_en": [
+    "§Earth",
+    "A matron seated, dressed in a garment full of various herbs and flowers; she holds a globe in her right hand and wears on her head a wreath of foliage, flowers and fruits, and a cornucopia is filled with the same, which she holds in her right hand [?1]; beside her is a lion and other land animals.",
+    "She is depicted as a matron because the poets call the earth the great mother of all animals, as Ovid, among others, says well in the first book of the Metamorphoses: “And the bones cast behind the back of the great parent.” And in another place in the same first book he also says: ¶The earth is the great parent, and the stones in the body of the Earth, / are, I believe, called bones; we are bidden to throw these behind our backs / (Ovid)",
+    "And he repeated the same in the second book of the Fasti, as Lucretius also says even better in book 2 of On the Nature of Things.",
+    "She is depicted with the globe and seated, because the earth is spherical and motionless, as Manilius shows in the first book of the Astronomica, where he says.",
+    "“The earth settled last, a mass gathered into one.” And a little later: “The earth, therefore, received by lot the middle of the hollow of the air.” And what follows after that.",
+    "She is dressed in a garment full of various flowers and herbs, with the cornucopia full of many kinds of fruits, and with the wreath mentioned above on her head, because the earth yields every kind of fruit, as Ovid well shows in book 1 of the Art of Love, where he says: ¶This same earth bears everything: for vines / that one is suited, for olives this one, here the spelt grows green / (Ovid)",
+    "And Statius in the Thebaid, as Boccaccio reports in book 1 of the Genealogy of the Gods, speaks thus of the earth: ¶O eternal mother of men and of gods, / who bring forth the woods, the rivers, and all / the seeds of the world, the animals and wild beasts, / the hands of Prometheus and together with them the stones / of Pyrrha, and you were the one who gave / before all others the first elements. / And you transformed men, and you who walk / and guide the sea, where around you sit [?2] / the quiet people of the herds, and the wrath / of the wild beasts, and the repose of the birds, / and besides these the strength of the world, / stable and firm, and of the western sky / the swift machine, and both / chariots encircle you, who hang / in the empty air; o middle of things / and undivided from your great brothers, / therefore alone together for so many peoples / and one sufficient for so many lofty cities, / and peoples above and also below, / who without bearing any toil / guide Atlas, who nonetheless wearies / himself holding up the sky, the stars and the gods. / (Statius)",
+    "§Earth",
+    "An old woman, dressed in a long, dark mantle, is supported in the air upon a staff; the staff hangs equally on one side and the other of the figure and has a star at each end. The staff crosses the figure as far down as the outstretched arms can reach, the figure standing upright and resting her hands on the staff, her head raised aloft. In the manner of tresses she has a forest of trees, and on her shoulders, like necklaces, two pyramids are seen, representing cities. With her breasts held out from her chest she sends out water, which gathers on the hem of her garment. Over the said staff bunches of grapes and ears of wheat are seen hanging, and the figure wears about her neck a necklace of olive leaves.",
+    "Thus are represented the three principal fruits of the earth, the flowing of the sea from the springs, the stability of the earth, poised by its own weight and sustained, so to speak, by the celestial motions, shown in the two stars, which also signify the two Poles. The staff shows the axis of the heavens; the inhabited places and the wild ones are expressed in the forest and in the pyramids.",
+    "The colour of the garment is the colour of the earth, and the face is that of an old woman because it is said of her to all men: “Return to the great ancient mother.”",
+    "Rhea, or Cybele, was also formerly represented as the earth, as is seen in the writers on the deities.",
+    "§Earth",
+    "A woman with a castle on her head, who holds in her hands a tower [?3] and various plants; her garment is tawny, with an overgarment of green colour.",
+    "§Earth",
+    "The Earth is the lowest element, the heaviest and the smallest of all, situated in the middle of the world between one Pole and the other, heavy by nature and motionless, sustained by its own weight, drawing in towards the centre, which lies in the middle of it, because all heavy things go to the centre; and for this reason, being heavy and having the centre within itself, it stands by itself around its centre.",
+    "Since a figure is to be made that represents the earth, it will be impossible to give it all its qualities, because they are infinite; therefore the most proper ones and those most suited to our purpose will be taken, by making it",
+    "a woman of mature age, not very tall, in a grey garment of the colour of the earth, upon which there are some toads, and over this garment she wears a green mantle with various little herbs, flowers and ears of wheat, and white and black grapes. With one hand she holds a boy who suckles, and with the other she embraces a dead man; from the other breast a spring gushes, which runs beneath her feet, and in it are various serpents. Upon her head she holds a city, and she wears gold and jewels about her neck, and on her hands and on her feet too.",
+    "She is depicted as a woman advanced in years, because she is as the mother of all generation; of mature age, because she was created at the beginning of the world and is to last until the end; not very tall, because she is the smallest among the other elements. The grey garment signifies the earth itself, with the toads upon it, because the toad lives on earth. The green mantle with herbs, flowers, ears of wheat, and white and black grapes is the earth's own clothing, because according to the seasons she dresses herself, giving abundantly all those goods that are necessary to all the living.",
+    "The boy whom she holds suckling in her right hand shows us that she is our nurse, supplying us with sustenance.",
+    "The dead man whom she holds embraced on the other side signifies to us that she sustains the living and embraces the dead, keeping us in deposit until the Resurrection.",
+    "The breast that gushes water represents the springs and the rivers that she pours forth.",
+    "The water that she holds beneath her feet with the serpents is the subterranean waters in the passages of the earth, with the serpents that are shut up in its caverns.",
+    "The city that she holds on her head denotes that the earth is the sustenance of us and of all our dwellings.",
+    "The jewels that are at her neck, her hands and her feet are the variety of gold, silver and other metals, and of the jewels that lie within the bowels of the earth, which she brings to us for our profit and delight; and as Pliny relates in the first book, she is a kindly mother, and always benefits and never harms.",
+    "§Earth, as depicted on the medal of Commodus",
+    "A woman lying on the ground, half naked, as a thing stable; with one arm leaning upon a vase, from which a vine grows, and with the other resting upon a globe, around which are four small figures, who present to her, one grapes, another ears of wheat with a wreath of flowers, the third a vase full of liquid, and the fourth is Victory with a palm branch, with an inscription: “TELLVS STABILIS” (“Stable Earth”)."
+   ],
+   "text_fr": [
+    "§La Terre",
+    "Une matrone assise, vêtue d'un vêtement plein d'herbes et de fleurs variées ; elle tient un globe dans la main droite[?1] et porte sur la tête une guirlande de feuillages, de fleurs et de fruits. Une corne d'abondance est pleine des mêmes, et elle la tient dans la main droite ; à côté d'elle se trouvent un lion et d'autres animaux terrestres.",
+    "On la représente en matrone parce que les poètes l'appellent la grande mère de tous les animaux, comme l'a bien dit entre autres Ovide au livre 1 des Métamorphoses, ainsi : « les os de la grande mère jetés derrière le dos ». Et ailleurs, dans le même livre 1, il a dit encore : ¶La grande mère est la terre, et les pierres, dans le corps de la Terre, / sont, je pense, les os ; on nous ordonne de les jeter derrière nous / (Ovide)",
+    "Il l'a répété lui aussi au livre 2 des Fastes, et Lucrèce le dit encore mieux au livre 2 de la Nature des choses.",
+    "On la peint avec le globe, et assise, parce que la terre est sphérique et immobile, comme le montre Manilius au livre 1 des Astronomiques, où il dit :",
+    "« La terre, la dernière, s'est établie en une masse ramassée. » Et peu après : « La terre a donc reçu en partage le milieu de la cavité de l'air. » Et ce qui suit.",
+    "On la vêt d'un vêtement plein de fleurs et d'herbes variées, avec la corne d'abondance pleine de plusieurs sortes de fruits, et avec la guirlande mentionnée plus haut sur la tête, parce que la terre produit toutes sortes de fruits, comme le montre bien Ovide au livre 1 de l'Art d'aimer, où il dit : ¶Cette même terre produit tout : pour les vignes, / celle-là convient ; pour les oliviers, celle-ci ; ici l'épeautre verdoie bien. / (Ovide)",
+    "Et Stace, dans la Thébaïde, comme le rapporte Boccace au livre 1 de la Généalogie des dieux, dit ainsi de la terre : ¶Ô éternelle mère des hommes et des dieux, / toi qui engendres les forêts, les fleuves et toutes / les semences du monde, les animaux et les bêtes sauvages, / les mains de Prométhée et avec elles les pierres / de Pyrrha, et toi qui fus celle qui donna / avant tout autre les premiers éléments / et qui changeas les hommes, et qui marches / et conduis la mer ; d'où siègent autour de toi[?2] / le peuple tranquille des troupeaux, et la colère / des bêtes sauvages, et le repos des oiseaux, / et avec cela la force du monde, / stable et ferme, et du ciel d'Occident / la machine rapide, et l'un et l'autre / char t'entourent, toi qui, dans l'air vide, / restes suspendue ; ô milieu des choses / et indivise d'avec tes grands frères, / seule donc ensemble pour tant de peuples / et une seule pour suffire à tant de hautes cités / et de peuples au-dessus, et aussi au-dessous, / toi qui, sans supporter aucune fatigue, / conduis Atlas, lequel pourtant se fatigue / à soutenir le ciel, les étoiles et les dieux. / (Stace)",
+    "§La Terre",
+    "Une vieille femme, vêtue d'un long manteau sombre, se soutient en l'air sur un bâton ; ce bâton, qui pend également de part et d'autre de la figure, porte à l'une et à l'autre extrémité une étoile. Ce bâton traverse la figure jusqu'à l'endroit où peuvent arriver les bras étendus vers le bas, la figure se tenant droite et s'appuyant des mains sur ce bâton. Elle a la tête levée en haut et, en guise de tresses, une forêt d'arbres ; sur les épaules se voient, comme des colliers, deux pyramides qui représentent des villes. Elle a les mamelles hors de la poitrine et jette de l'eau, qui se rassemble sur l'ourlet de sa robe. Sur ce bâton se voient pendre des grappes de raisin et des épis de blé, et la figure porte au cou un collier de feuilles d'olivier.",
+    "Ainsi se représentent les trois principaux fruits de la terre, l'origine de la mer à partir des sources, la stabilité de la terre, équilibrée par son propre poids et soutenue, pour ainsi dire, par les mouvements célestes, montrés dans les deux étoiles, qui signifient aussi les deux pôles. Le bâton montre l'axe du ciel ; les lieux habités et les lieux sauvages sont exprimés par la forêt et par les pyramides.",
+    "La couleur du vêtement est la couleur de la terre, et le visage de vieille femme tient à ce qu'on dit d'elle à tous les hommes : « Retournez à la grande mère antique. »",
+    "Rhéa, ou Cybèle, était elle aussi autrefois représentée comme la terre, ainsi qu'on le voit chez les écrivains qui traitent de la divinité.",
+    "§La Terre",
+    "Une femme avec un château sur la tête, qui tient dans les mains une tour[?3] et diverses plantes ; le vêtement est tanné, avec un surcot de couleur verte.",
+    "§La Terre",
+    "La Terre est l'élément le plus bas, le plus lourd et le plus petit de tous, situé au milieu du monde entre l'un et l'autre pôle, lourd et immobile par nature, soutenu par son propre poids, se resserrant vers le centre, qui se trouve au milieu d'elle, parce que toutes les choses lourdes vont vers le centre ; et c'est pourquoi, étant lourde et ayant le centre en elle-même, elle se tient par elle-même autour de son centre.",
+    "S'il faut faire une figure qui la représente, il sera impossible de lui donner toutes ses qualités, parce qu'elles sont infinies. On prendra donc les plus propres et les plus adaptées à notre propos, en la faisant",
+    "femme d'âge mûr, pas très grande, avec une robe grise de la couleur de la terre, sur laquelle il y a quelques crapauds ; et par-dessus cette robe elle a un manteau vert avec diverses petites herbes, des fleurs et des épis de blé, et des raisins blancs et noirs. D'une main elle tient un garçon qui tète, et de l'autre elle embrasse un homme mort ; de l'autre mamelle jaillit une source, qui va sous ses pieds, et dans laquelle il y a divers serpents. Sur la tête elle tient une cité, elle a au cou de l'or et des joyaux, et aux mains et aux pieds aussi.",
+    "On la fait femme avancée en âge parce qu'elle est comme la mère de toute génération ; d'âge mûr parce qu'elle a été créée au commencement du monde et doit durer jusqu'à la fin ; pas très grande parce qu'elle est la plus petite parmi les autres éléments. La robe grise signifie la terre elle-même, avec les crapauds dessus, parce que le crapaud vit de terre. Le manteau vert avec des herbes, des fleurs, des épis de blé et des raisins blancs et noirs est le vêtement propre de la terre, parce que, selon les saisons, elle se vêt, en donnant abondamment tous les biens qui sont nécessaires à tous les vivants.",
+    "Le garçon qu'elle tient dans la main droite en train de téter nous montre qu'elle est notre nourrice, en nous fournissant la nourriture.",
+    "L'homme mort qu'elle tient embrassé de l'autre côté nous signifie qu'elle soutient les vivants et embrasse les morts, nous gardant en dépôt jusqu'à la Résurrection.",
+    "La mamelle qui fait jaillir de l'eau nous représente les sources et les fleuves qu'elle fait jaillir.",
+    "L'eau qu'elle tient sous les pieds avec les serpents, ce sont les eaux souterraines dans les passages de la terre, avec les serpents qui sont enfermés dans ses cavernes.",
+    "La cité qu'elle tient sur la tête nous indique que la terre est le soutien de nous-mêmes et de toutes nos demeures.",
+    "Les joyaux qui sont au cou, aux mains et aux pieds sont la variété de l'or, de l'argent et d'autres métaux, et des pierres précieuses qui se trouvent dans les entrailles de la terre, et qu'elle nous apporte pour notre utilité et notre plaisir ; et comme le raconte Pline au premier livre, elle est une mère bienveillante, qui toujours aide et jamais ne nuit.",
+    "§La Terre, comme peinte sur la médaille de Commode",
+    "Une femme couchée à terre, à demi nue, comme chose stable, un bras appuyé sur un vase d'où sort une vigne, et l'autre reposant sur un globe, autour duquel se tiennent quatre petites figures qui lui présentent, l'une des raisins, l'autre des épis de blé avec une couronne de fleurs, la troisième un vase plein de liquide ; la quatrième est la Victoire, avec une branche de palmier, et une inscription : « TELLVS STABILIS » (« Terre stable »)."
+   ],
    "page_site": true,
    "part": 1,
    "num": "",
@@ -15363,6 +15972,16 @@
     "1": "«tiene con la destra mano»: и шар, и рог изобилия у Рипы в правой руке; вероятно, во втором случае ошибка вместо sinistra. Переведено как напечатано.",
     "2": "«onde à te intorno siede .»: onde – «отчего» или «волны»; подлежащее у siede, по-видимому, следующие строки (народ стад, ярость зверей, покой птиц, как у Стация), точка после siede лишняя; переведено по этому пониманию.",
     "3": "«con vn Castello in capo, & con vna torre nelle mani tenga diuerse piante»: неясно, держит ли она башню в руках вместе с растениями или башня относится к крепости на голове; переведено как башня в руках."
+   },
+   "qm_en": {
+    "1": "“tiene con la destra mano”: the original gives the right hand both for the globe and, later, for the cornucopia; the second is probably an error for the left. Translated as printed.",
+    "2": "“onde à te intorno siede”: onde can mean “hence” or “waves”; the subject of siede seems to be the following lines (the quiet people of the herds, the wrath of the wild beasts, the rest of the birds, as in Statius), so the full stop after siede is superfluous; translated on that understanding.",
+    "3": "“con vn Castello in capo, & con vna torre nelle mani”: it is unclear whether she holds the tower in her hands together with the plants or whether the tower belongs to the castle on her head; translated as a tower in her hands."
+   },
+   "qm_fr": {
+    "1": "« destra mano » : la main droite est nommée deux fois (le globe, puis la corne d'abondance) ; la main de l'un des deux attributs n'est pas indiquée autrement dans le texte imprimé.",
+    "2": "« onde à te intorno siede » : onde peut signifier « d'où » ou « ondes » ; le sujet de siede semble être les vers suivants (le peuple des troupeaux, la colère des bêtes sauvages, le repos des oiseaux, comme chez Stace) ; le point après siede est superflu ; traduit selon cette lecture.",
+    "3": "« con vn Castello in capo, & con vna torre nelle mani » : on ne sait pas si elle tient la tour dans les mains avec les plantes, ou si la tour se rapporte au château sur la tête ; traduit comme une tour dans les mains."
    }
   },
   {
