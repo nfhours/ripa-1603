@@ -49699,6 +49699,51 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина бледная, с закрытыми глазами, одетая в чёрное",
+     "meaning": "По речи поэтов, которые под лишением света понимают умирание; или потому, что, как сон — краткая смерть, так смерть — долгий сон",
+     "what_en": "A pale woman, with closed eyes, dressed in black",
+     "meaning_en": "According to the way the poets speak, who by the deprivation of light understand dying; or because, as sleep is a brief death, so death is a long sleep",
+     "what_frtrans": "Une femme pâle, aux yeux fermés, vêtue de noir",
+     "meaning_frtrans": "Selon le langage des poètes, qui, par la privation de la lumière, entendent le mourir ; ou bien parce que, comme le sommeil est une brève mort, ainsi la mort est un long sommeil"
+    },
+    {
+     "what": "Как её изобразил Камилло из Феррары: Смерть со скелетом, мышцами и жилами, все они чётко проработаны, в мантии из золотой ворсистой парчи, с нежной маской прекраснейшего облика и цвета на голове; кость головы увенчана венком из зелёного лавра; в левой руке нож, обвитый оливковой ветвью; на плече паломнический посох, увешанный венцами, митрами, шляпами, книгами, музыкальными инструментами, рыцарскими цепями, обручальными кольцами и драгоценными камнями",
+     "meaning": "Мантия из золота — потому что она лишает богатств могущественных и прочих, как несчастных и бедных — лишений и скорби; это может также намекать на то, что прекрасная смерть делает честь всей жизни; маска — потому что она не всем показывается одинаковой, а, непрестанно меняясь тысячью лиц, одним неприятна, другим дорога; она — конец тёмной тюрьмы для благородных душ, для прочих же — докука, и мнения людей — это маски Смерти; венок из лавра — её власть над всеми смертными и вечный закон; нож с оливковой ветвью — мир и мирское благополучие не могут приблизиться без того, чтобы не приблизилась и смерть, смерть сама по себе приносит мир и покой, и её рана — рана мира, а не войны; посох с предметами — орудия мирских радостей, которые создают Природа и искусство, а она, соперничая с обоими, странствует, чтобы красть и возвращать всё, что они даровали трудолюбию и человеческому знанию",
+     "what_en": "As painted by Camillo of Ferrara: Death with the skeleton, muscles and sinews all sculpted, in a mantle of gold made of raised brocade, with a delicate mask of most beautiful physiognomy and colour on her head; the bone of her head crowned with a wreath of green laurel; in her left hand a knife wrapped about with an olive branch; on her shoulder a pilgrim's staff laden with crowns, mitres, hats, books, musical instruments, knights' collars, wedding rings and jewels",
+     "meaning_en": "The mantle of gold, because she strips the powerful and others of their riches, as she strips the wretched and the poor of their hardship and pain, and it may also allude to the fact that a beautiful death honours a whole life; the mask, because she does not show herself the same to everyone, but, continually changing with a thousand faces, is displeasing to some and dear to others; she is the end of a dark prison to gentle souls, but to the rest a nuisance, and the opinions of men are the masks of Death; the wreath of laurel, her empire over all mortals and her perpetual law; the knife with the olive branch, because worldly peace and comfort cannot draw near without death drawing near too, death by herself brings peace and quiet, and her wound is one of peace and not of war; the staff with its objects, instruments of worldly joys which Nature and art create, and she, rivalling both, goes wandering to steal and take back everything that they gave to human industry and knowledge",
+     "what_frtrans": "Telle que l'a peinte Camillo de Ferrare : la Mort avec l'ossature, les muscles et les nerfs tous sculptés, dans un manteau d'or en brocart bouclé, avec sur la tête un délicat masque d'une très belle physionomie et d'une très belle couleur ; l'os de la tête couronné d'une guirlande de laurier vert ; dans la main gauche un couteau entouré d'un rameau d'olivier ; sur l'épaule un bourdon de pèlerin chargé de couronnes, de mitres, de chapeaux, de livres, d'instruments de musique, de colliers de chevaliers, d'anneaux de mariage et de pierreries",
+     "meaning_frtrans": "Le manteau d'or, parce qu'elle dépouille de leurs richesses les puissants et les autres, comme elle dépouille les misérables et les pauvres de leur peine et de leur douleur, et cela peut aussi faire allusion au fait qu'une belle mort honore toute la vie ; le masque, parce qu'elle ne se montre pas à tous la même, mais, se transformant continuellement en mille visages, déplaît aux uns et est chère aux autres ; elle est la fin d'une prison obscure pour les âmes nobles, et pour les autres un ennui, et les opinions des hommes sont les masques de la Mort ; la guirlande de laurier, son empire sur tous les mortels et la loi perpétuelle ; le couteau avec le rameau d'olivier, parce que la paix et le confort mondain ne peuvent approcher sans que la mort aussi approche, la mort par elle-même apporte paix et repos, et sa blessure est une blessure de paix, et non de guerre ; le bourdon avec ses objets, instruments des joies mondaines que fabriquent la Nature et l'art, et elle, qui rivalise avec les deux, va en pérégrinant pour dérober et reprendre tout ce dont ils firent don à l'industrie et au savoir humain"
+    },
+    {
+     "what": "Смерть с мечом в руке, в грозной позе, и с пламенем огня в другой руке",
+     "meaning": "Смерть рассекает и отделяет смертное от бессмертного; пламенем она сжигает все чувствующие способности, отнимая у чувств силу, и вместе с телом обращает их в пепел и дым",
+     "what_en": "Death with a sword in her hand in a threatening attitude, and in the other hand a flame of fire",
+     "meaning_en": "Death cuts and divides the mortal from the immortal; with the flame she burns all the sensitive faculties, taking the vigour from the senses and reducing them, together with the body, to ashes and smoke",
+     "what_frtrans": "La Mort avec une épée à la main, dans une attitude menaçante, et dans l'autre main une flamme de feu",
+     "meaning_frtrans": "La Mort tranche et sépare le mortel de l'immortel ; par la flamme elle brûle toutes les puissances sensitives, ôtant aux sens leur vigueur, et les réduit avec le corps en cendre et en fumée"
+    }
+   ],
+   "motifs": [
+    "skeleton",
+    "mask",
+    "mantle",
+    "laurel-crown",
+    "knife",
+    "olive-branch",
+    "staff",
+    "crown",
+    "mitre",
+    "hat",
+    "book",
+    "musical-instrument",
+    "chain",
+    "ring",
+    "jewel",
+    "sword",
+    "flame"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -49975,6 +50020,53 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Ужасное чудовище в морской пещере, с двенадцатью ногами и шестью шеями с таким же числом голов, у каждой из которых большая пасть с тремя рядами зубов, откуда падает смертоносный яд; высовывающее из пещеры страшные головы, словно высматривая добычу среди мореплавателей, и лающее, как собака",
+     "meaning": "Сцилла и Харибда — две скалы в Сицилийском море, всегда крайне опасные для мореплавателей; потому древние поэты придали им облик морских чудовищ, губителей всех, кто проходит вблизи них",
+     "what_en": "A horrendous monster inside a sea cave, with twelve feet and six necks with as many heads, each of which has a great mouth with three rows of teeth, from which deadly venom drips; thrusting the frightful heads out of the cave, as if to see whether it might make prey of seafarers, and barking like a dog",
+     "meaning_en": "Scylla and Charybdis are two rocks in the sea of Sicily, always most dangerous to seafarers; so the ancient poets gave them the shape of sea monsters, oppressors of all who pass near them",
+     "what_frtrans": "Un monstre horrible à l'intérieur d'une caverne marine, avec douze pieds et six cous, avec autant de têtes, dont chacune a une grande gueule à trois rangées de dents, d'où tombe un venin mortel ; faisant saillir hors de l'antre ses têtes épouvantables, comme pour guetter si elle pourrait faire proie des navigateurs, et aboyant comme un chien",
+     "meaning_frtrans": "Scylla et Charybde sont deux écueils de la mer de Sicile, toujours très dangereux pour les navigateurs ; c'est pourquoi les poètes antiques leur donnèrent la figure de monstres marins, oppresseurs de tous ceux qui passent près d'eux"
+    },
+    {
+     "what": "У Овидия: Сцилла в озере, отравленном Цирцеей, ниже пояса вся — собака, с шерстистой и жёсткой кожей, рвущая на себе волосы и лицо и бьющая себя в грудь",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In Ovid: Scylla in a pool poisoned by Circe, below the waist all dog, with shaggy, hard skin, tearing her hair and her face and beating her breast",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Chez Ovide : Scylla dans un lac empoisonné par Circé, tout entière chien sous la ceinture, à la peau hirsute et dure, s'arrachant les cheveux et le visage et se frappant la poitrine",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "У Вергилия: Сцилла, прячущаяся в тёмных засадах пещеры и высовывающая наружу пасть, увлекающая корабли к скрытым скалам, с человеческим лицом, в прелестном облике дева, а нижние части — страшного и огромного морского чудовища, соединённые со свирепым волчьим чревом, и на конце хвосты дельфина",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In Virgil: Scylla lurking in the dark ambushes of a cave and thrusting her mouth outside, dragging ships in among the hidden rocks, with a human face, in her graceful aspect a virgin, and the hindmost parts those of a fearful and huge sea monster, joined to the fierce belly of a wolf, and at the end the tails of a dolphin",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Chez Virgile : Scylla se tenant resserrée dans les embuscades obscures d'une caverne et avançant la gueule au-dehors, attirant les navires vers les écueils cachés, avec un visage humain, dans son gracieux aspect une vierge, et les dernières parties d'un monstre marin épouvantable et grand, jointes à un fier ventre de loup, et au bout les queues d'un dauphin",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "На медали Секста Помпея: женщина, обнажённая до пупка, с рулём корабля в обеих руках, словно намеренная нанести им удар; от пупка вниз она рыба, делящаяся на два свитых хвоста, а под пупком выходят как бы три собаки, наполовину высунувшиеся наружу и словно лающие",
+     "meaning": "Руль в грозной и вредоносной позе означает, что Сцилла — весьма опасный для мореплавателей проход и обычно разбивает корабли и убивает моряков; собаки показывают сильный шум бурного моря, когда оно бьёт о скалы, подобный лаю собак, и ущерб, который терпят от свирепости Сциллы те, кого сносит на скалы",
+     "what_en": "On a medal of Sextus Pompey: a woman naked to the navel, with a ship's rudder in both hands, as if wanting to deal a blow with it; from the navel down she is a fish, dividing into two twisted tails, and below the navel come out what look like three dogs, holding half their bodies outside and seeming to bark",
+     "meaning_en": "The rudder in a threatening and harmful attitude signifies that Scylla, being a very dangerous passage for seafarers, usually shatters ships and kills sailors; the dogs show the great din that the stormy sea makes when it beats on the rocks, which is like the barking of dogs, and the harm that those who are driven onto the rocks suffer from the ferocity of Scylla",
+     "what_frtrans": "Sur une médaille de Sextus Pompée : une femme nue jusqu'au nombril, avec un gouvernail de navire dans les deux mains, comme voulant en porter un coup ; du nombril vers le bas elle est poisson, se divisant en deux queues entortillées, et sous le nombril sortent comme trois chiens, qui tiennent la moitié du corps dehors et semblent aboyer",
+     "meaning_frtrans": "Le gouvernail dans une attitude menaçante et nuisible signifie que, Scylla étant un passage très dangereux pour les navigateurs, elle a coutume de briser les navires et de tuer les marins ; les chiens figurent le grand fracas que fait la mer tempétueuse lorsqu'elle bat les écueils, fracas qui ressemble à l'aboiement des chiens, et le dommage que reçoivent de la férocité de Scylla ceux qui font naufrage"
+    }
+   ],
+   "motifs": [
+    "scylla",
+    "cave",
+    "dog",
+    "wolf",
+    "dolphin",
+    "fish",
+    "rudder",
+    "nudity",
+    "monster",
+    "ship",
+    "rock"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -50065,6 +50157,20 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Фигура отвратительнейшего вида, с руками и ногами хищной птицы и с открытой пастью",
+     "meaning": "Харибда — скала, где вода, крутясь вокруг, много раз поглощает корабли и порой вздымается над горами так, что внушает мореплавателям величайший ужас",
+     "what_en": "A figure of most hideous aspect, with the hands and feet of a bird of prey and with an open mouth",
+     "meaning_en": "Charybdis is a rock where the water, twisting round about, many times swallows ships and sometimes rises above the mountains in such a way that it causes seafarers very great terror",
+     "what_frtrans": "Une figure d'un aspect très laid, avec les mains et les pieds d'un oiseau rapace et la bouche ouverte",
+     "meaning_frtrans": "Charybde est un écueil où l'eau, tourbillonnant alentour, engloutit souvent les navires et parfois s'élève au-dessus des monts de telle sorte qu'elle donne aux navigateurs une très grande épouvante"
+    }
+   ],
+   "motifs": [
+    "monster",
+    "charybdis"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -50133,6 +50239,23 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Химера с головой льва, брюхом козы и хвостом дракона, изрыгающая пламя изо рта; у Вергилия — у самого входа в ад вместе с другими чудовищами",
+     "meaning": "Басни поэтов о Химере основаны на истории горы в Ликии: с её вершины непрерывно выходит пламя, вокруг неё множество львов, а ниже, ближе к середине высоты, много деревьев и пастбищ",
+     "what_en": "The Chimera with the head of a lion, the belly of a goat and the tail of a dragon, throwing flames from her mouth; in Virgil, at the first entrance of hell together with other monsters",
+     "meaning_en": "What the poets said in their fables about the Chimera was founded on the story of a mountain of Lycia, from whose summit flames issue continually, with a great quantity of lions around it, and farther down, towards the middle of its height, great abundance of trees and pastures",
+     "what_frtrans": "La Chimère avec la tête d'un lion, le ventre d'une chèvre et la queue d'un dragon, jetant des flammes par la bouche ; chez Virgile, à la première entrée de l'enfer avec d'autres monstres",
+     "meaning_frtrans": "Ce que les poètes ont dit en fabulant de la Chimère se fonde sur l'histoire d'une montagne de Lycie, du sommet de laquelle sortent continuellement des flammes, avec tout autour une grande quantité de lions, et plus bas, vers le milieu de sa hauteur, en abondance des arbres et des pâturages"
+    }
+   ],
+   "motifs": [
+    "chimera",
+    "lion",
+    "goat",
+    "dragon",
+    "flame"
    ],
    "part": 1,
    "num": "",
@@ -50203,6 +50326,21 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Животное с головой, крыльями и когтями, подобными орлиным, и с остальным телом, задними ногами и хвостом, подобными львиным",
+     "meaning": "Грифон — эмблема Перуджи, родины автора, данная ей некогда армянами; многие говорят, что эти животные водятся в горах Армении",
+     "what_en": "An animal with the head, wings and claws resembling an eagle's, and with the rest of the body, the hind feet and the tail those of a lion",
+     "meaning_en": "The griffin is the device of Perugia, the author's homeland, given to it long ago by the Armenians; many say that these animals are found in the mountains of Armenia",
+     "what_frtrans": "Un animal avec la tête, les ailes et les serres semblables à celles de l'aigle, et avec le reste du corps, les pieds postérieurs et la queue semblables à ceux du lion",
+     "meaning_frtrans": "Le griffon est l'emblème de Pérouse, patrie de l'auteur, qui lui fut donné jadis par les Arméniens ; beaucoup disent que ces animaux se trouvent dans les montagnes de l'Arménie"
+    }
+   ],
+   "motifs": [
+    "griffin",
+    "wing",
+    "talon"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -50271,6 +50409,21 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "По Элиану: Сфинкс с лицом девушки до груди и остальным телом льва; по Авсонию — ещё и с двумя большими крыльями",
+     "meaning": "В тексте не толкуется",
+     "what_en": "According to Aelian: the Sphinx with the face of a girl down to the breasts and the rest of the body of a lion; according to Ausonius, also with two great wings",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Selon Élien : la Sphinx avec le visage d'une jeune fille jusqu'aux mamelles et le reste du corps d'un lion ; selon Ausone, avec en outre deux grandes ailes",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "sphinx",
+    "wing",
+    "lion"
    ],
    "part": 1,
    "num": "",
@@ -50345,6 +50498,31 @@
       4
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Грязные и зловонные птицы",
+     "meaning": "Посланы в мир в наказание Финею, царю Аркадии, ослепившему двух своих сыновей; их называли псами Юпитера, потому что это те же, что Фурии, изображаемые в аду с собачьим лицом; говорят, что эти птицы терпят вечный голод, подобно скупцам",
+     "what_en": "Filthy and stinking birds",
+     "meaning_en": "Sent into the world as a punishment for Phineus, king of Arcadia, who had blinded two of his sons; they were called hounds of Jupiter, because they are the same as the Furies depicted in hell with a dog's face; it is said that these birds have perpetual hunger, in the likeness of the avaricious",
+     "what_frtrans": "Des oiseaux sales et fétides",
+     "meaning_frtrans": "Envoyées au monde pour châtier Phinée, roi d'Arcadie, qui avait aveuglé deux de ses fils ; elles furent appelées chiens de Jupiter, parce qu'elles sont les mêmes que les Furies représentées dans l'enfer avec un visage de chien ; on dit que ces oiseaux ont une faim perpétuelle, à la ressemblance des avares"
+    },
+    {
+     "what": "У Ариосто: семь в одном строю, у всех женские лица, бледные и увядшие, исхудавшие и иссохшие от долгого голода; с большими, уродливыми и гадкими крыльями, хищными руками, загнутыми и скрюченными когтями, огромным зловонным чревом и длинным хвостом, как у змеи, что извивается и развивает кольца",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In Ariosto: seven in one band, all with a woman's face, pale and deathly, thin and dried up from long hunger; with great, misshapen and ugly wings, rapacious hands, curved and twisted nails, a big and foul belly, and a long tail like a serpent's that coils and uncoils",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Chez l'Arioste : sept en une troupe, toutes avec un visage de femme, pâles et blêmes, amaigries et desséchées par une longue faim ; avec de grandes ailes difformes et laides, des mains rapaces, des ongles recourbés et tordus, un ventre grand et fétide, et une longue queue comme celle d'un serpent qui s'enroule et se dénoue",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "bird",
+    "wing",
+    "talon",
+    "harpy",
+    "big-belly"
    ],
    "part": 1,
    "num": "",
@@ -50427,6 +50605,28 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Страшная змея с несколькими головами",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A frightful serpent with several heads",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Un serpent épouvantable avec plusieurs têtes",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "Гидра с семью головами",
+     "meaning": "Семь голов представляют семь смертных грехов",
+     "what_en": "The hydra with seven heads",
+     "meaning_en": "The seven heads represent the seven mortal sins",
+     "what_frtrans": "L'hydre avec sept têtes",
+     "meaning_frtrans": "Les sept têtes figurent les sept péchés mortels"
+    }
+   ],
+   "motifs": [
+    "hydra",
+    "snake"
    ],
    "part": 1,
    "num": "",
@@ -50515,6 +50715,40 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "У Сенеки: страшный пёс, стоящий на страже погибельного царства, с тремя пастями, с головой и шеей, обвитыми змеями, и хвостом — свирепым драконом, который шипит, извивается и весь бьётся",
+     "meaning": "Некоторые говорят, что под Цербером понимается земля, которая пожирает мёртвые тела",
+     "what_en": "In Seneca: a terrible dog that stands guard over the lost kingdom, with three mouths, with his head and neck girt with serpents, and his tail a fierce dragon, which hisses, coils and thrashes all over",
+     "meaning_en": "Some say that Cerberus is to be understood as the earth, which devours dead bodies",
+     "what_frtrans": "Chez Sénèque : un terrible chien qui se tient à la garde du royaume perdu, avec trois gueules, avec la tête et le cou ceints de serpents, et la queue un fier dragon qui siffle, se tord et tout se débat",
+     "meaning_frtrans": "Certains disent que par Cerbère on entend la terre, qui dévore les corps morts"
+    },
+    {
+     "what": "У Аполлодора: так же, как у Сенеки, но с волосами на спине, которые все — змейки",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In Apollodorus: likewise as in Seneca, but with the hairs of his back all little serpents",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Chez Apollodore : de même que chez Sénèque, mais avec les poils du dos qui sont tous de petits serpents",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "У Данте: зверь жестокий и необычайный, лающий по-собачьи тремя глотками, с багровыми глазами, сальной и чёрной бородой, широким чревом и когтистыми руками, терзающий, глотающий и разрывающий духов",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In Dante: a cruel and strange beast, barking doglike with three throats, with vermilion eyes, a greasy and black beard, a wide belly and clawed hands, scratching, swallowing and quartering the spirits",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Chez Dante : une bête cruelle et étrange, aboyant à la façon des chiens avec trois gorges, avec les yeux vermeils, la barbe onctueuse et noire, le ventre large et les mains griffues, égratignant, engloutissant et écartelant les esprits",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "cerberus",
+    "snake",
+    "dragon",
+    "beard",
+    "talon",
+    "big-belly"
    ],
    "part": 1,
    "num": "",
@@ -50680,6 +50914,81 @@
       22
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Молодая женщина, сидящая на шаре небесного цвета, с пером в руке, с глазами, устремлёнными на нотный лист, расстеленный на наковальне, с весами у ног, в которых лежат несколько железных молотков",
+     "meaning": "Сидение показывает, что музыка — особый покой для утомлённого духа; шар — что вся гармония чувственной Музыки покоится и основана на гармонии небес, познанной пифагорейцами; фигура, которая сидит и держится на небе, указывает и на мнение язычников, что боги составлены из чисел и гармоний и потому охотно слушают музыку; нотная книга — истинное правило, как делать других причастными гармониям посредством глаз; весы — что точность требуется в голосах по суждению ушей не меньше, чем в весе по суждению прочих чувств; наковальня — что, как пишут и верят, отсюда это искусство получило начало",
+     "what_en": "A young woman sitting on a ball of sky-blue colour, with a pen in her hand, with her eyes fixed on a sheet of music spread on an anvil, with scales at her feet, inside which are some iron hammers",
+     "meaning_en": "Her sitting shows that music is a singular repose for the troubled spirit; the ball, that all the harmony of sensible Music rests and is founded on the harmony of the heavens, known to the Pythagoreans; the figure, which sits and is supported upon heaven, also hints at the opinion of the pagans that the gods were composed of numbers and harmonies and so gladly heard music; the book of music, the true rule for making others share in the harmonies by means of the eyes; the scales, that exactness is required in voices, by the judgement of the ears, no less than in weight, by the judgement of the other senses; the anvil, that, as it is written and believed, this art had its origin from it",
+     "what_frtrans": "Une jeune femme assise sur une boule de couleur bleu céleste, avec une plume à la main, les yeux fixés sur une feuille de musique étendue sur une enclume, avec des balances à ses pieds, dans lesquelles se trouvent quelques marteaux de fer",
+     "meaning_frtrans": "Le fait d'être assise montre que la musique est un singulier repos de l'âme tourmentée ; la boule, que toute l'harmonie de la Musique sensible repose et se fonde sur l'harmonie des cieux, connue des Pythagoriciens ; la figure, qui est assise et se soutient sur le ciel, donne aussi indice de l'opinion des païens que les dieux sont composés de nombres et d'harmonies et entendent donc volontiers la musique ; le livre de musique, la règle vraie pour faire participer autrui aux harmonies par le moyen des yeux ; les balances, que la justesse est requise dans les voix, selon le jugement des oreilles, non moins que dans le poids, selon le jugement des autres sens ; l'enclume, que, comme on l'écrit et le croit, cet art en a tiré son origine"
+    },
+    {
+     "what": "Женщина, держащая обеими руками лиру Аполлона, с различными музыкальными инструментами у ног",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman who holds Apollo's lyre with both hands, with various musical instruments at her feet",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme tenant des deux mains la lyre d'Apollon, avec divers instruments musicaux à ses pieds",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "У египтян: язык с четырьмя зубами",
+     "meaning": "В тексте не толкуется",
+     "what_en": "Among the Egyptians: a tongue with four teeth",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Chez les Égyptiens : une langue avec quatre dents",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "Женщина в одежде, полной различных инструментов и различных свитков, на которых обозначены ноты и все их длительности, с гвидоновой рукой на голове, уложенной среди волос, и с виолой да гамба или другим музыкальным инструментом в руке",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman in a dress full of various instruments and various scrolls, on which are marked the notes and all their time values, with a Guidonian hand on her head, set among her hair, and with a viola da gamba, or another musical instrument, in her hand",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme dans un vêtement plein de divers instruments et de divers cartouches, sur lesquels sont marquées les notes et tous leurs temps, avec une main guidonienne sur la tête, arrangée parmi ses cheveux, et une viole de gambe, ou un autre instrument musical, à la main",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "Множество лебедей на берегу светлого источника, как бы кругом, а посредине отрок с крыльями за плечами, с лицом мягким и нежным, с венком из цветов на голове, изображающий Зефира, который надувает щёки и пускает лёгкий ветер в сторону лебедей",
+     "meaning": "От удара ветра кажется, что перья лебедей мягко колышутся; лебеди никогда не поют, если не дует Зефир, как музыканты, которые не любят петь, пока не повеет какой-нибудь ветер их похвал и пока рядом не окажутся люди, ценящие их гармонию",
+     "what_en": "Many swans on the bank of a clear fountain, almost in a circle, and in the middle a youth with wings on his shoulders, with a soft and delicate face, with a wreath of flowers on his head, representing Zephyrus, who puffs out his cheeks and blows a light wind towards the swans",
+     "meaning_en": "From the beating of the wind the swans' feathers seem to move gently; the swans never sing except when Zephyrus blows, like musicians, who are not accustomed to sing willingly unless some wind of praise for them blows, and in the presence of persons who appreciate their harmony",
+     "what_frtrans": "De nombreux cygnes au bord d'une claire fontaine, presque en cercle, et au milieu un adolescent avec des ailes aux épaules, au visage mou et délicat, avec une guirlande de fleurs sur la tête, représentant Zéphyr, qui gonfle les joues et souffle un vent léger vers les cygnes",
+     "meaning_frtrans": "Par la répercussion du vent il semble que les plumes des cygnes se meuvent doucement ; les cygnes ne chantent jamais, sinon quand souffle Zéphyr, comme les musiciens, qui n'ont pas coutume de chanter volontiers si ne souffle quelque vent de leurs louanges, et auprès de personnes qui goûtent leur harmonie"
+    },
+    {
+     "what": "Женщина, играющая на кифаре, у которой порвана одна струна и вместо струны цикада, с соловьём на голове, с большим сосудом с вином и лирой со своим смычком у ног",
+     "meaning": "Цикада на кифаре означает Музыку из-за случая с неким Эвномом: когда он состязался с Аристоксеном и у него в самом сладком звучании порвалась струна, на кифару прилетела цикада и своим пением восполнила недостаток струны, и он победил, а греки в память об этом поставили ему статую с кифарой и цикадой как иероглиф Музыки; соловей — символ Музыки по разнообразной, сладостной и приятной мелодии голоса; вино — потому что Музыка была изобретена, чтобы поддерживать радость душ, как делает вино, и хорошее вино помогает мелодии голоса, а древние писатели говорили, что они ходят в обществе Вакха",
+     "what_en": "A woman who plays the cithara, which has a broken string and in place of the string a cicada, with a nightingale on her head, with a large vase of wine and a lyre with its bow at her feet",
+     "meaning_en": "The cicada on the cithara signifies Music because of an incident that befell a certain Eunomus: when he was competing with Aristoxenus and a string broke at the sweetest moment of his playing, a cicada flew onto the cithara and with its song made up for the lack of the string, and he won, and in memory of this the Greeks set up a statue to him with a cithara with the cicada upon it, as the hieroglyph of Music; the nightingale is a symbol of Music for the varied, sweet and delightful melody of its voice; the wine, because Music was invented to keep spirits cheerful, as wine does, and good wine helps the melody of the voice, and the ancient writers said that they go in the company of Bacchus",
+     "what_frtrans": "Une femme jouant de la cithare, laquelle a une corde rompue et à la place de la corde une cigale, avec un rossignol sur la tête, avec un grand vase de vin et une lyre avec son archet à ses pieds",
+     "meaning_frtrans": "La cigale sur la cithare signifie la Musique, à cause d'un cas advenu à un certain Eunomos : comme il jouait en concurrence avec Aristoxène et que dans le plus doux du jeu une corde se rompit, une cigale vint voler sur la cithare et par son chant suppléa au manque de la corde, et il fut vainqueur, et les Grecs, en mémoire de ce fait, lui dressèrent une statue avec une cithare ayant la cigale dessus, comme hiéroglyphe de la Musique ; le rossignol est symbole de la Musique à cause de la mélodie variée, suave et agréable de sa voix ; le vin, parce que la Musique fut inventée pour tenir les âmes joyeuses comme le fait le vin, et que le bon vin aide la mélodie de la voix, et les anciens écrivains dirent qu'ils vont en compagnie de Bacchus"
+    }
+   ],
+   "motifs": [
+    "pen",
+    "ball",
+    "papers",
+    "anvil",
+    "scales",
+    "hammer",
+    "lyre",
+    "tongue",
+    "scroll",
+    "note",
+    "viol",
+    "guidonian-hand",
+    "swan",
+    "fountain",
+    "wing",
+    "flower-wreath",
+    "puffed-cheeks",
+    "zephyrus",
+    "wind",
+    "cithara",
+    "cicada",
+    "nightingale",
+    "vessel"
    ],
    "part": 1,
    "num": "",
@@ -51354,6 +51663,348 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Клио, девица с лавровым венком, с трубой в правой руке и с книгой в левой, на которой снаружи написано «TVCIDIDES»",
+     "meaning": "Книга «Tucidides» — потому что этой Музе приписывается история, и её следует показать трудами знаменитого историка; лавровый венец показывает, что подобно тому как лавр всегда зелён и сохраняется очень долгое время, так благодаря трудам истории вечно живут дела прошедшие, а равно и нынешние",
+     "what_en": "Clio, a maiden with a laurel wreath, with a trumpet in her right hand and in her left a book, on the outside of which is written “TVCIDIDES”",
+     "meaning_en": "The book “Tucidides” — because history is attributed to this Muse, and it is fitting that this be shown by means of the works of a famous historian; the laurel crown shows that, just as the laurel is always green and lasts a very long time, so through the works of history things past live for ever, as do those of the present",
+     "what_frtrans": "Clio, demoiselle avec une guirlande de laurier, qui tient de la main droite une trompette et de la gauche un livre sur lequel est écrit à l'extérieur « TVCIDIDES »",
+     "meaning_frtrans": "Le livre « Tucidides » — parce que l'histoire est attribuée à cette Muse, et il convient de le montrer par les œuvres d'un historien célèbre ; la couronne de laurier montre que, de même que le laurier est toujours vert et se conserve très longtemps, de même, grâce aux œuvres de l'histoire, les choses passées vivent à jamais, comme aussi les présentes"
+    },
+    {
+     "what": "Эвтерпа, красивая девушка с головой, обвитой венком из разных цветов, с различными духовыми инструментами в обеих руках",
+     "meaning": "Венок из цветов — потому что древние давали Музам венки из цветов, чтобы выразить радостность значения её имени и действия звука, которым она занимается; духовые инструменты — потому что, по словам большинства, она услаждается тибиями и другими духовыми инструментами",
+     "what_en": "Euterpe, a beautiful young girl with her head girded with a wreath of various flowers, with various wind instruments in both hands",
+     "meaning_en": "The wreath of flowers — because the ancients gave the Muses wreaths of flowers, to express the joyfulness of the meaning proper to her name and the effect of the sound with which she deals; the wind instruments — because most say that she delights in the tibiae and other wind instruments",
+     "what_frtrans": "Euterpe, belle jeune fille à la tête ceinte d'une guirlande de fleurs variées, avec divers instruments à vent dans les deux mains",
+     "meaning_frtrans": "La guirlande de fleurs — parce que les anciens donnaient aux Muses des guirlandes de fleurs, pour exprimer la gaieté propre à la signification de son nom et à l'effet du son dont elle traite ; les instruments à vent — parce que la plupart disent qu'elle se plaît aux tibias et aux autres instruments à vent"
+    },
+    {
+     "what": "Талия, девушка с игривым и весёлым лицом, с венком из плюща на голове, со смешной маской в левой руке и с сокками на ногах",
+     "meaning": "Весёлое, игривое лицо и венок из плюща — в знак её особой власти над комической поэзией; смешная маска означает представление смешного предмета, что свойственно комедии; сокки — обувь, которую в древности носили исполнители комедии",
+     "what_en": "Thalia, a girl with a wanton and cheerful face, with a wreath of ivy on her head, a ridiculous mask in her left hand and the socks on her feet",
+     "meaning_en": "The cheerful and wanton face and the wreath of ivy — as a sign of her pre-eminence over comic poetry; the ridiculous mask signifies the representation of a laughable subject, which is proper to comedy; the socks — footwear that the performers of comedy used to wear in antiquity",
+     "what_frtrans": "Thalie, jeune fille au visage enjoué et gai, avec une guirlande de lierre sur la tête, un masque comique dans la main gauche et les socques aux pieds",
+     "meaning_frtrans": "Le visage gai et enjoué et la guirlande de lierre — en signe de sa prérogative sur la poésie comique ; le masque comique signifie la représentation du sujet plaisant, propre à la comédie ; les socques — chaussures que les acteurs de comédie portaient anciennement"
+    },
+    {
+     "what": "Мельпомена, девица строгого вида и в строгой одежде, с богатым и красивым головным убором, со скипетрами и венцами, поднятыми вверх, в левой руке и с другими скипетрами и венцами, брошенными на землю перед ней, с обнажённым кинжалом в правой руке и с котурнами на ногах",
+     "meaning": "Строгий вид и одежда — потому что таков предмет трагедии, действие, известное по молве или по историям; венцы и скипетры, частью в руке, частью на земле, и обнажённый кинжал означают спад мирского счастья и несчастья людей, потому что трагедия содержит переход от счастья к бедствиям или, наоборот, от бедствий к счастью; котурны — орудия самой трагедии",
+     "what_en": "Melpomene, a maiden of grave aspect and dress, with a rich and lovely headdress, with sceptres and crowns raised on high in her left hand and other sceptres and crowns thrown on the ground before her, with a drawn dagger in her right hand and buskins on her feet",
+     "meaning_en": "The grave aspect and dress — because the subject of tragedy is of such a kind, being an action known by report or by histories; the crowns and sceptres, partly in her hand and partly on the ground, and the drawn dagger signify the decline of the worldly happiness and unhappiness of men, because tragedy contains the passage from happiness to miseries, or the opposite, from miseries to happiness; the buskins — instruments of tragedy itself",
+     "what_frtrans": "Melpomène, demoiselle d'aspect et de vêtement graves, avec une coiffure riche et belle, avec des sceptres et des couronnes levés en l'air dans la main gauche et d'autres sceptres et couronnes jetés à terre devant elle, avec un poignard nu dans la main droite et les cothurnes aux pieds",
+     "meaning_frtrans": "L'aspect et le vêtement graves — parce que le sujet de la tragédie est tel, étant une action connue par la renommée ou par les histoires ; les couronnes et les sceptres, en partie dans la main et en partie à terre, et le poignard nu signifient la chute de la félicité et de l'infélicité mondaines des hommes, parce que la tragédie contient le passage de la félicité aux misères, ou au contraire des misères à la félicité ; les cothurnes — instruments de cette tragédie"
+    },
+    {
+     "what": "Полигимния, стоящая в позе ораторствующей, с поднятым указательным пальцем правой руки, с головным убором из жемчуга и драгоценных камней разных и красивых цветов, в совершенно белой одежде, с томом в левой руке, на котором написано «SVADERE»",
+     "meaning": "Поза ораторствующей и поднятый указательный палец правой руки показывают, что эта Муза (по мнению некоторых) покровительствует риторам; жемчуг и драгоценные камни вокруг волос означают её дарования и достоинства; белая одежда — чистоту и искренность, которые больше всего другого дают оратору верное доверие к его словам; том с надписью «SVADERE» служит для полного разъяснения сути риторики, так как её последняя цель — убеждать",
+     "what_en": "Polyhymnia, standing in the attitude of an orator, with the index finger of her right hand held up, with a headdress adorned with pearls and jewels of various and lovely colours, in a dress that is all white, with a volume in her left hand on which is written “SVADERE”",
+     "meaning_en": "Standing in the attitude of an orator and holding up the index finger of her right hand shows that this Muse presides (in the opinion of some) over rhetoricians; the pearls and jewels around her hair denote her gifts and virtues; the white dress denotes purity and sincerity, things that give the orator sure credit concerning what he says more than any other thing; the volume with the motto “suadere” serves to declare fully the sum of rhetoric, its final aim being to persuade",
+     "what_frtrans": "Polymnie, se tenant dans l'attitude de discourir, l'index de la main droite levé, avec une coiffure ornée de perles et de joyaux de couleurs variées et belles, dans un vêtement tout blanc, avec un volume dans la main gauche sur lequel est écrit « SVADERE »",
+     "meaning_frtrans": "Se tenir dans l'attitude de discourir et tenir en haut l'index de la main droite montre que cette Muse préside (selon l'opinion de certains) aux rhéteurs ; les perles et les joyaux autour des cheveux désignent ses dons et ses vertus ; le vêtement blanc désigne la pureté et la sincérité, choses qui, plus que toute autre, donnent à l'orateur une confiance sûre dans ce qu'il dit ; le volume portant le mot « suadere » sert à indiquer pleinement la somme de la rhétorique, qui a pour fin dernière de persuader"
+    },
+    {
+     "what": "Эрато, изящная и весёлая девица с висками, обвитыми венцом из мирта и роз, с лирой в левой руке и плектром в другой; рядом с ней крылатый амурчик с факелом в руке, с луком и колчаном",
+     "meaning": "Венец из мирта и роз — потому что эта Муза занимается любовными вещами, и ей подобают рядом Купидон, мирт и роза, находящиеся под охраной Венеры, матери амуров; лира и плектр даются ей по свидетельству поэта",
+     "what_en": "Erato, a graceful and festive maiden with her temples girded with a crown of myrtle and roses, with a lyre in her left hand and the plectrum in the other; beside her a winged little cupid with a torch in his hand, with a bow and a quiver",
+     "meaning_en": "The crown of myrtle and roses — because this Muse deals with amorous things, and Cupid, the myrtle and the rose are fitting beside her, being under the protection of Venus, mother of the loves; the lyre and the plectrum are given to her on the authority of the poet",
+     "what_frtrans": "Érato, demoiselle gracieuse et enjouée, avec les tempes ceintes d'une couronne de myrte et de roses, avec une lyre dans la main gauche et le plectre dans l'autre ; près d'elle un petit amour ailé avec un flambeau à la main, l'arc et le carquois",
+     "meaning_frtrans": "La couronne de myrte et de roses — parce que cette Muse traite de choses amoureuses, et que Cupidon, le myrte et la rose lui conviennent à ses côtés, étant sous la tutelle de Vénus, mère des amours ; la lyre et le plectre lui sont donnés sur l'autorité du poète"
+    },
+    {
+     "what": "Терпсихора, девица изящного и привлекательного вида, с кифарой, показывая, что играет на ней, в изящной позе танца; на голове венок из перьев разных цветов, среди которых перья сороки",
+     "meaning": "Кифара дана ей по свидетельству поэта; венок из перьев — потому что древние иногда увенчивали Муз перьями разных цветов, показывая ими трофей победы, которую Музы одержали, победив Сирен в пении, а также девять дочерей Пиера и Эврипы, превратив их в сорок; эти перья означают также проворство и движение Музы, так как Терпсихора ведает танцами",
+     "what_en": "Terpsichore, a maiden of graceful and lovely aspect, with a cithara, showing that she is playing it, in a graceful attitude of dancing; on her head a wreath of feathers of various colours, among which are those of magpies",
+     "meaning_en": "The cithara is given to her on the authority of the poet; the wreath of feathers — because the ancients sometimes used to crown the Muses with feathers of various colours, showing by them the trophy of the victory that the Muses had for having defeated the Sirens at singing, and also the nine daughters of Pierus and Euripe, whom they changed into magpies; these feathers also signify the agility and motion of the Muse, Terpsichore presiding over dances",
+     "what_frtrans": "Terpsichore, demoiselle d'aspect gracieux et beau, avec une cithare, comme si elle en jouait, dans l'attitude de danser avec grâce ; sur la tête une guirlande de plumes de couleurs variées, parmi lesquelles se trouvent celles des pies",
+     "meaning_frtrans": "La cithare lui est donnée sur l'autorité du poète ; la guirlande de plumes — parce que les anciens avaient coutume de couronner parfois les Muses de plumes de diverses couleurs, montrant par elles le trophée de la victoire que les Muses eurent pour avoir vaincu les Sirènes au chant, ainsi que les neuf filles de Piéros et d'Euripe, qu'elles changèrent en pies ; ces plumes signifient aussi l'agilité et le mouvement de cette Muse, Terpsichore présidant aux danses"
+    },
+    {
+     "what": "Урания, с венком из сияющих звёзд, одетая в лазурное, с шаром в руке, изображающим небесные сферы",
+     "meaning": "Венец из звёзд, лазурная одежда и сферический шар даны ей в соответствии с её значением: её называют небесной, так как οὐρανός означает небо",
+     "what_en": "Urania, with a wreath of shining stars, dressed in azure, with a globe in her hand representing the celestial spheres",
+     "meaning_en": "The crown of stars, the azure dress and the spherical globe are given to her in conformity with her meaning: she is called celestial, since οὐρανός means heaven",
+     "what_frtrans": "Uranie, avec une guirlande d'étoiles brillantes, vêtue d'azur, avec un globe à la main représentant les sphères célestes",
+     "meaning_frtrans": "La couronne d'étoiles, le vêtement azur et le globe sphérique lui sont donnés en conformité avec sa signification : elle est appelée céleste, car οὐρανός signifie le ciel"
+    },
+    {
+     "what": "Каллиопа, тоже девушка, с лбом, охваченным золотым кругом, с многими лавровыми венками на левой руке и с тремя книгами в правой руке, на каждой из которых видно своё название: «Odissea», «Ilias», «Eneide»",
+     "meaning": "Золотой круг на лбу — потому что по Гесиоду она самая достойная и первая среди подруг; лавровые венцы показывают, что она создаёт поэтов, так как венцы — их награда и символ поэзии; книги — сочинения самых прославленных поэтов героическим стихом, который приписывается этой Музе",
+     "what_en": "Calliope, a girl too, with her brow girded with a circlet of gold, with many laurel wreaths on her left arm and three books in her right hand, on each of which its own title appears: “Odissea”, “Ilias”, “Eneide”",
+     "meaning_en": "The circlet of gold on her brow — because, according to Hesiod, she is the most worthy and the first among her companions; the laurel wreaths show that she makes poets, these wreaths being their reward and the symbol of poetry; the books are the works of the most illustrious poets in heroic verse, which verse is attributed to this Muse",
+     "what_frtrans": "Calliope, jeune fille elle aussi, avec le front ceint d'un cercle d'or, avec de nombreuses guirlandes de laurier sur le bras gauche et trois livres dans la main droite, sur chacun desquels apparaît son propre titre : « Odissea », « Ilias », « Eneide »",
+     "meaning_frtrans": "Le cercle d'or au front — parce que, selon Hésiode, elle est la plus digne et la première parmi ses compagnes ; les couronnes de laurier montrent qu'elle fait les poètes, celles-ci étant leur récompense et le symbole de la poésie ; les livres sont les œuvres des plus illustres poètes en vers héroïque, vers qui est attribué à cette Muse"
+    },
+    {
+     "what": "На древней медали: Клио с трубой",
+     "meaning": "Труба — чтобы показать хвалы, которые она возглашает за деяния знаменитых людей",
+     "what_en": "On an ancient medal: Clio with a trumpet",
+     "meaning_en": "The trumpet — to show the praises that she makes resound for the deeds of illustrious men",
+     "what_frtrans": "Sur une médaille antique : Clio avec une trompette",
+     "meaning_frtrans": "La trompette — pour montrer les louanges qu'elle fait résonner pour les actions des hommes illustres"
+    },
+    {
+     "what": "На древней медали: Эвтерпа с двумя тибиями",
+     "meaning": "В тексте не толкуется",
+     "what_en": "On an ancient medal: Euterpe with two tibiae",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Sur une médaille antique : Euterpe avec deux tibias",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "На древней медали: Талия с маской, с сокками на ногах",
+     "meaning": "Маска — потому что, как полагают, этой Музе посвящена комедия",
+     "what_en": "On an ancient medal: Thalia with a mask, with the socks on her feet",
+     "meaning_en": "The mask — because they hold that comedy was dedicated to this Muse",
+     "what_frtrans": "Sur une médaille antique : Thalie avec un masque, les socques aux pieds",
+     "meaning_frtrans": "Le masque — parce qu'on soutient que la comédie a été dédiée à cette Muse"
+    },
+    {
+     "what": "На древней медали: Мельпомена с большой маской, с котурнами на ногах",
+     "meaning": "Большая маска — в знак трагедии",
+     "what_en": "On an ancient medal: Melpomene with a large mask, with buskins on her feet",
+     "meaning_en": "The large mask — as a sign of tragedy",
+     "what_frtrans": "Sur une médaille antique : Melpomène avec un grand masque, les cothurnes aux pieds",
+     "meaning_frtrans": "Le grand masque — en signe de la tragédie"
+    },
+    {
+     "what": "На древней медали: Терпсихора с кифарой",
+     "meaning": "В тексте не толкуется",
+     "what_en": "On an ancient medal: Terpsichore with a cithara",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Sur une médaille antique : Terpsichore avec une cithare",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "На древней медали: Эрато с лирой и длинными волосами",
+     "meaning": "Лира и длинные волосы — потому что она подательница элегии",
+     "what_en": "On an ancient medal: Erato with the lyre and long hair",
+     "meaning_en": "The lyre and long hair — because she is the giver of elegy",
+     "what_frtrans": "Sur une médaille antique : Érato avec la lyre et de longs cheveux",
+     "meaning_frtrans": "La lyre et les longs cheveux — parce qu'elle est la dispensatrice de l'élégie"
+    },
+    {
+     "what": "На древней медали: Полигимния с барбитоном в одной руке и пером в другой",
+     "meaning": "В тексте не толкуется",
+     "what_en": "On an ancient medal: Polyhymnia with a barbiton in one hand and a pen in the other",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Sur une médaille antique : Polymnie avec le barbiton dans une main et la plume dans l'autre",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "На древней медали: Урания с циркулем, чертящим круг; или, что гораздо лучше, со сферой",
+     "meaning": "Сфера — поскольку ей приписывается астрология",
+     "what_en": "On an ancient medal: Urania with compasses, drawing a circle; or, much better, holding a sphere",
+     "meaning_en": "The sphere — since astrology is attributed to her",
+     "what_frtrans": "Sur une médaille antique : Uranie avec un compas traçant un cercle ; ou, bien mieux, tenant une sphère",
+     "meaning_frtrans": "La sphère — puisqu'on lui attribue l'astrologie"
+    },
+    {
+     "what": "На древней медали: Каллиопа с томом",
+     "meaning": "Том — чтобы записывать деяния знаменитых людей",
+     "what_en": "On an ancient medal: Calliope with a volume",
+     "meaning_en": "The volume — to write the deeds of illustrious men",
+     "what_frtrans": "Sur une médaille antique : Calliope avec un volume",
+     "meaning_frtrans": "Le volume — pour écrire les actions des hommes illustres"
+    },
+    {
+     "what": "В картинах синьора Франческо Бонавентуры: Клио с трубой в руке",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the paintings of Signor Francesco Bonaventura: Clio with a trumpet in her hand",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Clio avec une trompette à la main",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В картинах синьора Франческо Бонавентуры: Эвтерпа с флейтой в руке и со многими другими духовыми инструментами у ног",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the paintings of Signor Francesco Bonaventura: Euterpe with a flute in her hand and many other wind instruments at her feet",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Euterpe avec une flûte à la main et beaucoup d'autres instruments à vent aux pieds",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В картинах синьора Франческо Бонавентуры: Талия с томом",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the paintings of Signor Francesco Bonaventura: Thalia with a volume",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Thalie avec un volume",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В картинах синьора Франческо Бонавентуры: Мельпомена с маской",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the paintings of Signor Francesco Bonaventura: Melpomene with a mask",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Melpomène avec un masque",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В картинах синьора Франческо Бонавентуры: Терпсихора с арфой",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the paintings of Signor Francesco Bonaventura: Terpsichore with a harp",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Terpsichore avec une harpe",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В картинах синьора Франческо Бонавентуры: Эрато с угольником",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the paintings of Signor Francesco Bonaventura: Erato with a set square",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Érato avec une équerre",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В картинах синьора Франческо Бонавентуры: Полигимния с воздухом у рта и с поднятой рукой",
+     "meaning": "Воздух у рта — в знак голоса; поднятая рука — для жестов, которыми пользуется оратор",
+     "what_en": "In the paintings of Signor Francesco Bonaventura: Polyhymnia with an air near her mouth and one hand raised",
+     "meaning_en": "The air near the mouth — as a sign of the voice; the raised hand — for the gestures that the orator uses",
+     "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Polymnie avec un air près de la bouche et une main levée",
+     "meaning_frtrans": "L'air près de la bouche — en signe de la voix ; la main levée — pour les gestes dont se sert l'orateur"
+    },
+    {
+     "what": "В картинах синьора Франческо Бонавентуры: Урания с небесным глобусом",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the paintings of Signor Francesco Bonaventura: Urania with a celestial globe",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Uranie avec un globe céleste",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В картинах синьора Франческо Бонавентуры: Каллиопа с книгой",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the paintings of Signor Francesco Bonaventura: Calliope with a book",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Calliope avec un livre",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В саду кардинала Феррарского на Монте-Кавалло: Клио с трубой в правой руке и томом в левой; с той же стороны младенец с зажжённым факелом в каждой руке и с венком на голове",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Clio with a trumpet in her right hand and a volume in her left; on the same side a little child with a lit torch in each hand and a wreath on his head",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Clio avec une trompette dans la main droite et un volume dans la gauche ; du même côté un petit enfant avec un flambeau allumé dans chaque main et une guirlande sur la tête",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В саду кардинала Феррарского на Монте-Кавалло: Эвтерпа с маской в обеих руках",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Euterpe with a mask in both hands",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Euterpe avec un masque dans les deux mains",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В саду кардинала Феррарского на Монте-Кавалло: Талия с маской с рогами в правой руке и с рогом изобилия в левой, полным листьев и колосьев пшеницы, но зелёных; на земле плуг",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Thalia with a horned mask in her right hand and a cornucopia in her left, full of leaves and ears of wheat, but green; on the ground a plough",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Thalie avec un masque à cornes dans la main droite et une corne d'abondance dans la gauche, pleine de feuilles et d'épis de blé, mais verts ; à terre une charrue",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В саду кардинала Феррарского на Монте-Кавалло: Мельпомена с маской в правой руке и с трубой в левой; на земле лежит раскрытая нотная книга",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Melpomene with a mask in her right hand and a trumpet in her left; on the ground lies an open book of music",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Melpomène avec un masque dans la main droite et une trompette dans la gauche ; à terre se trouve un livre de musique ouvert",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В саду кардинала Феррарского на Монте-Кавалло: Терпсихора с лирой в левой руке и плектром в правой",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Terpsichore with a lyre in her left hand and the plectrum in her right",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Terpsichore avec une lyre dans la main gauche et le plectre dans la droite",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В саду кардинала Феррарского на Монте-Кавалло: Эрато с рогом изобилия в правой руке, полным ветвей, цветов и разных плодов, и с флейтой в левой; с той же стороны Купидон с маской в левой руке и с луком с распущенной тетивой в правой",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Erato with a cornucopia in her right hand, full of fronds, flowers and various fruits, and a flute in her left; on the same side a Cupid with a mask in his left hand and a bow with the string slackened in his right",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Érato avec une corne d'abondance dans la main droite, pleine de feuillages, de fleurs et de fruits divers, et une flûte dans la gauche ; du même côté un Cupidon avec un masque dans la main gauche et un arc à la corde détendue dans la droite",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В саду кардинала Феррарского на Монте-Кавалло: Полигимния с куском дерева, похожим на мерку, в правой руке и с маской в левой; на земле плуг",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Polyhymnia with a piece of wood like a measure in her right hand and a mask in her left; on the ground a plough",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Polymnie avec un bois semblable à une mesure dans la main droite et un masque dans la gauche ; à terre une charrue",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В саду кардинала Феррарского на Монте-Кавалло: Каллиопа с книгой в правой руке и с дудкой в левой; на земле маска",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Calliope with a book in her right hand and a fife in her left; on the ground a mask",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Calliope avec un livre dans la main droite et un fifre dans la gauche ; à terre un masque",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "В саду кардинала Феррарского на Монте-Кавалло: Урания с белой табличкой, опирающейся на бедро, в правой руке и с зеркалом в левой",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Urania with a white tablet resting against her thigh in her right hand and a mirror in her left",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Uranie avec une tablette blanche appuyée sur la cuisse dans la main droite et un miroir dans la gauche",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "laurel-crown",
+    "trumpet",
+    "book",
+    "flower-wreath",
+    "ivy-garland",
+    "mask",
+    "sock",
+    "sceptre",
+    "dagger",
+    "buskin",
+    "pointing-hand",
+    "pearl",
+    "jewel",
+    "myrtle-wreath",
+    "rose-wreath",
+    "lyre",
+    "plectrum",
+    "cupid",
+    "wing",
+    "torch",
+    "bow",
+    "quiver",
+    "cithara",
+    "feather-garland",
+    "star-crown",
+    "celestial-sphere",
+    "diadem",
+    "tibia",
+    "barbiton",
+    "pen",
+    "compass",
+    "harp",
+    "square",
+    "raised-hand",
+    "flute",
+    "cornucopia",
+    "leaf",
+    "ears-of-grain",
+    "plough",
+    "child",
+    "fife",
+    "tablet",
+    "mirror",
+    "flower",
+    "fruit",
+    "ruler",
+    "muses",
+    "branch",
+    "circle",
+    "sphere"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -51474,6 +52125,22 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "На медали императора Адриана: нагая женщина с грудями, полными молока, и с грифом в руке",
+     "meaning": "Природа — начало движения и изменения в вещи, где она обнаруживается (по Аристотелю); это начало делится на деятельное (форму) и страдательное (материю); груди, полные молока, обозначают деятельное начало, потому что форма питает и поддерживает все созданные вещи, как женщина грудями питает и поддерживает детей; гриф, птица, весьма жадная до добычи, показывает другое начало — материю, которая, двигаясь и изменяясь из-за влечения к форме, мало-помалу разрушает все тленные вещи",
+     "what_en": "On a medal of the Emperor Hadrian: a naked woman with breasts full of milk and a vulture in her hand",
+     "meaning_en": "Nature is the principle, in the thing in which it is found, of motion and change (according to Aristotle); this principle is divided into active (form) and passive (matter); the breasts full of milk indicate the active, because form nourishes and sustains all created things, as with her breasts a woman nourishes and sustains children; the vulture, a bird most greedy for prey, shows the other principle, matter, which, moving and altering itself through its appetite for form, destroys little by little all corruptible things",
+     "what_frtrans": "Sur une médaille de l'empereur Hadrien : une femme nue aux mamelles pleines de lait, avec un vautour à la main",
+     "meaning_frtrans": "La nature est le principe, dans la chose où elle se trouve, du mouvement et du changement (selon Aristote) ; ce principe se divise en actif (la forme) et passif (la matière) ; les mamelles pleines de lait indiquent l'actif, parce que la forme nourrit et soutient toutes les choses créées, comme la femme, avec ses mamelles, nourrit et soutient les enfants ; le vautour, oiseau très avide de proie, montre l'autre principe, la matière, laquelle, mue et altérée par l'appétit de la forme, détruit peu à peu toutes les choses corruptibles"
+    }
+   ],
+   "motifs": [
+    "nudity",
+    "breast",
+    "vulture",
+    "milk"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -51558,6 +52225,36 @@
       6
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина с изящной осанкой, с парусом, с которого свисают снасти, над рулём корабля, внимательно смотрящая на коршуна, летящего по воздуху; вдали по морю виден корабль, идущий на полных парусах",
+     "meaning": "Парус, снасти, руль и корабль известны сами по себе и позволяют узнать фигуру без большого труда; коршун помещён по Плинию: древние научились устраивать руль на корабле по полёту коршуна, и потому захотели, чтобы эта птица была иероглифом Мореплавания (по Пьерио Валериано)",
+     "what_en": "A woman with a graceful attitude, with a sail from which the rigging hangs, over a ship's rudder, looking attentively at a kite flying through the air; in the distance on the sea a ship is seen running under full sail",
+     "meaning_en": "The sail, the rigging, the rudder and the ship are known in themselves and give knowledge of the figure without much difficulty; the kite is placed here on the authority of Pliny: the ancients learned to fit the rudder to the ship from the flight of the kite, and so they wished this bird to be the hieroglyph of Navigation (according to Pierio Valeriano)",
+     "what_frtrans": "Une femme d'une attitude gracieuse, avec une voile d'où pendent les agrès, au-dessus d'un gouvernail de navire, regardant avec attention un milan volant dans l'air ; au loin, sur la mer, on voit un navire qui court à pleines voiles",
+     "meaning_frtrans": "La voile, les agrès, le gouvernail et le navire sont connus par eux-mêmes et font connaître la figure sans grande difficulté ; le milan y est placé sur l'autorité de Pline : les anciens apprirent à ajuster le gouvernail au navire d'après le vol du milan, et c'est pourquoi ils voulurent que cet oiseau fût l'hiéroglyphe de la Navigation (selon Pierio Valeriano)"
+    },
+    {
+     "what": "Нагая женщина, распростёртая на земле, с очень длинными волосами, которые, рассыпаясь по земле, образуют волны, подобные морским, с веслом в одной руке и с картой и компасом для плавания в другой",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A naked woman, prostrate on the ground, with very long hair which, spreading over the ground, makes waves like those of the sea, with an oar in one hand and the chart and compass for navigating in the other",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme nue, prosternée à terre, aux cheveux très longs qui, en s'étalant à terre, forment des ondes semblables à celles de la mer, avec une rame dans une main et la carte et la boussole de navigation dans l'autre",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "sail",
+    "rudder",
+    "kite",
+    "ship",
+    "nudity",
+    "oar",
+    "chart",
+    "magnetic-compass",
+    "sea",
+    "loose-hair"
    ],
    "part": 1,
    "num": "",
@@ -51712,6 +52409,21 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Изящные девицы в подобранной одежде зелёного цвета, как принято говорить, на манер нимф, с головным убором, украшенным разными цветами, смешанными между собой, разных красок, с большим количеством трав и цветов, собранных в подоле, который они придерживают обеими руками с обеих сторон, красиво растянув его",
+     "meaning": "Зелёный цвет одежды, нежные травки и цветы показывают то, что для них естественно",
+     "what_en": "Graceful maidens in a girt-up dress of green colour, as is usually said, nymph-like, with a headdress adorned with various sorts of flowers mingled together and of various colours, with a great quantity of little herbs and flowers gathered in the lap, which they hold with both hands spread out on this side and on that in a fair gesture",
+     "meaning_en": "The green colour of the dress, the tender little herbs and the flowers show what is natural to them",
+     "what_frtrans": "Des demoiselles gracieuses dans un vêtement retroussé, comme on dit, de nymphe, de couleur verte, avec une coiffure ornée de diverses sortes de fleurs mêlées entre elles, de couleurs variées, avec une grande quantité de petites herbes et de fleurs recueillies dans leur giron, qu'elles tiennent des deux mains de part et d'autre, étendu d'un beau geste",
+     "meaning_frtrans": "La couleur verte du vêtement, les tendres herbes et les fleurs montrent ce qui leur est naturel"
+    }
+   ],
+   "motifs": [
+    "flower",
+    "plant",
+    "nymphs"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -51790,6 +52502,23 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Грубые женщины без какого-либо убора на голове, с шевелюрой из древесного мха или пуха, какой видно свисающим вокруг ветвей деревьев, вместо волос, в тёмно-зелёной одежде, в сапожках из древесной коры, с ветвью лесного дерева с её плодом в каждой руке: у одной — можжевельника, у другой — дуба, у третьей — цера, и других подобных",
+     "meaning": "Дриады и гамадриады — нимфы лесов и дубов: дриады названы так, потому что проводят жизнь в дубах, гамадриады — потому что рождаются вместе с дубами или погибают вместе с ними; философская тайна этих вымыслов объяснена выше, где говорилось о нимфах вообще",
+     "what_en": "Rough women without any ornament on the head, with a mane of tree moss or down, such as is seen hanging around the branches of trees, instead of hair, in a dark green dress, with buskins of tree bark, with a branch of a wild tree with its fruit in each hand: one of juniper, another of oak, another of Turkey oak, and other similar ones",
+     "meaning_en": "The dryads and hamadryads are nymphs of the woods and of the oaks: the dryads are so named because they spend their life in the oaks, the hamadryads because they are produced together with the oaks or perish with them; the philosophical mystery of these fictions has been explained above, when the nymphs in general were discussed",
+     "what_frtrans": "Des femmes rustiques sans aucun ornement de tête, avec une chevelure de mousse d'arbre ou de duvet, tel qu'on le voit pendre autour des branches des arbres, au lieu de cheveux, dans un vêtement vert sombre, avec des brodequins d'écorce d'arbres, avec une branche d'arbre sauvage avec son fruit dans chaque main : l'une de genévrier, l'autre de chêne, l'autre de chêne chevelu, et d'autres semblables",
+     "meaning_frtrans": "Les dryades et hamadryades sont des nymphes des forêts et des chênes : les dryades sont ainsi nommées parce qu'elles passent leur vie dans les chênes, les hamadryades parce qu'elles sont produites avec les chênes ou périssent avec eux ; le mystère philosophique de ces fictions a été exposé plus haut, quand on a parlé des nymphes en général"
+    }
+   ],
+   "motifs": [
+    "boots",
+    "fruit",
+    "oak-branch",
+    "juniper-branch",
+    "nymphs"
    ],
    "part": 1,
    "num": "",
@@ -51874,6 +52603,29 @@
       6
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Нимфы Дианы в подобранной одежде белого цвета, с почти обнажёнными руками и плечами, с луком в руке и колчаном у бока",
+     "meaning": "Белый цвет одежды — в знак их девственности",
+     "what_en": "Nymphs of Diana in a girt-up dress of white colour, with their arms and shoulders almost bare, with a bow in the hand and a quiver at the side",
+     "meaning_en": "The white colour of the dress — as a sign of their virginity",
+     "what_frtrans": "Des nymphes de Diane dans un habit retroussé de couleur blanche, avec les bras et les épaules presque nus, avec l'arc à la main et le carquois au flanc",
+     "meaning_frtrans": "La couleur blanche du vêtement — en signe de leur virginité"
+    },
+    {
+     "what": "Можно изобразить и так: нимфы Дианы, украшенные сверх подобранной одежды шкурами разных животных",
+     "meaning": "Шкуры — в знак того, что они охотницы",
+     "what_en": "Another way: nymphs of Diana adorned, besides the girt-up dress, with the skins of various animals",
+     "meaning_en": "The skins — as a sign that they are huntresses",
+     "what_frtrans": "On peut aussi les représenter ainsi : des nymphes de Diane ornées, outre le vêtement retroussé, de peaux de divers animaux",
+     "meaning_frtrans": "Les peaux — en signe qu'elles sont chasseresses"
+    }
+   ],
+   "motifs": [
+    "bow",
+    "quiver",
+    "nymphs"
    ],
    "part": 1,
    "num": "",
@@ -51972,6 +52724,24 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Изящные девицы с обнажёнными руками, ногами и ступнями, со светлыми блестящими волосами, словно из серебра и хрусталя, рассыпанными по плечам; у каждой на голове венок из листьев тростника, а под левой рукой урна, из которой выходит вода",
+     "meaning": "Обнажённые руки, ноги и ступни означают простоту вод, так как это стихия без смешения; светлые, блестящие и рассыпанные волосы — текущие воды; сосуд и венок из тростника — знак их власти над водами, по той же причине, по какой рекам дают урны и венки",
+     "what_en": "Graceful maidens with arms, legs and feet bare, with hair shining and clear as if of silver and crystal, scattered over their shoulders; each has on her head a wreath of reed leaves, and under her left arm an urn from which water pours",
+     "meaning_en": "The bare arms, legs and feet signify the simplicity of waters, being an element without mixture; the clear, shining and scattered hair signifies running waters; the vessel and the wreath of reeds are a sign of their power over waters, for the same reason for which urns and wreaths are given to rivers",
+     "what_frtrans": "Des demoiselles élégantes aux bras, aux jambes et aux pieds nus, aux cheveux brillants et clairs comme d'argent et de cristal, répandus sur les épaules ; chacune a sur la tête une guirlande de feuilles de roseau et, sous le bras gauche, une urne d'où sort de l'eau",
+     "meaning_frtrans": "Les bras, les jambes et les pieds nus signifient la simplicité des eaux, étant un élément sans mélange ; les cheveux clairs, brillants et répandus signifient les eaux courantes ; le vase et la guirlande de roseaux sont en signe de leur pouvoir sur les eaux, pour la raison pour laquelle on donne les urnes et les guirlandes aux fleuves"
+    }
+   ],
+   "motifs": [
+    "barefoot",
+    "reed-wreath",
+    "urn",
+    "water",
+    "loose-hair",
+    "nymphs"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -52056,6 +52826,23 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Старик с длинными космами, густой беспорядочной бородой, нагой и страшный, но вокруг него видна развевающаяся завеса, прикрывающая ему переднюю часть; под одной ногой дельфин, под другой морская раковина, а в руке руль корабля или других судов для плавания по морю",
+     "meaning": "Старик — потому что море древнейшее и ровесник нашей матери-земли; страшный и пугающий — из-за его волнений; полотнище вокруг него служит ему парусом, а руль, который он держит рукой, — орудие, означающее действия мореплавания; они поясняют свойство самого моря; дельфин и раковина производят то же действие, поскольку это животные, которые рождаются и живут в этом широком поле",
+     "what_en": "An old man with long hair and a thick, unkempt beard, naked and dreadful, but around him is seen a fluttering hanging that covers the front parts for him; under one foot a dolphin, under the other a sea shell, and in his hand a rudder of a ship or of other vessels for ploughing the sea",
+     "meaning_en": "The old man — because the sea is most ancient and coeval with our mother earth; dreadful and terrifying — because of its commotions; the sheet around him serves as a sail, and the rudder that he holds in his hand, being instruments signifying the operations of navigating, declare the condition of the sea itself; the dolphin and the shell have the same effect, being animals that are generated and live in this wide field",
+     "what_frtrans": "Un vieillard aux longs crins, à la barbe épaisse, en désordre, nu et horrible, mais autour de lui on voit un rideau flottant qui lui couvre les parties de devant ; sous un pied un dauphin, sous l'autre un coquillage marin, et à la main un gouvernail de navire ou d'autres vaisseaux propres à sillonner la mer",
+     "meaning_frtrans": "Le vieillard — parce que la Mer est très ancienne et contemporaine de notre mère la terre ; horrible et épouvantable — à cause de ses agitations ; le drap autour de lui lui fait voile, et le gouvernail qu'il tient à la main, étant des instruments qui signifient les opérations de la navigation, déclarent la condition de cette mer ; le dauphin et le coquillage font le même effet, étant des animaux qui s'engendrent et vivent dans ce vaste champ"
+    }
+   ],
+   "motifs": [
+    "beard",
+    "nudity",
+    "dolphin",
+    "shell",
+    "rudder"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -52139,6 +52926,24 @@
       6
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина тёмного цвета кожи, с волосами, рассыпанными вокруг головы, с венком из двустворчатых ракушек и морских улиток, в покрывале синего цвета вместо одежды, с красивым ветвистым растением из кораллов в руке",
+     "meaning": "Цвет кожи и покрывала показывает цвет морских вод; двустворчатые ракушки, улитки и растение из кораллов — вещи моря, способные сделать фигуру яснее",
+     "what_en": "A woman of dark complexion, with her hair scattered about her head, with a wreath of clams and sea snails, with a veil of blue colour for dress, with a fine branching plant of corals in her hand",
+     "meaning_en": "The colour of the flesh and of the veil shows that of sea waters; the clams, the snails and the plant of corals are things of the sea, apt to make the figure more manifest",
+     "what_frtrans": "Une femme de carnation sombre, aux cheveux répandus autour de la tête, avec une guirlande de palourdes et d'escargots de mer, avec pour vêtement un voile de couleur bleue, avec une belle plante rameuse de coraux à la main",
+     "meaning_frtrans": "La couleur des chairs et du voile montre celle des eaux marines ; les palourdes, les escargots de mer et la plante de coraux sont des choses de mer propres à rendre la figure plus manifeste"
+    }
+   ],
+   "motifs": [
+    "loose-hair",
+    "shell",
+    "snail",
+    "veil",
+    "coral",
+    "nymphs"
    ],
    "part": 1,
    "num": "",
@@ -52228,6 +53033,25 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Молодая женщина, белейшая, с распущенными блестящими волосами, словно серебряные нити, с серьгами из ясных и тончайших жемчужин в ушах и с ожерельем из них же, в покрывале, белом как молоко, частью обёрнутом вокруг тела, а частью развевающемся на ветру, с покрывалом в одной руке и губкой в другой, ногами стоящая на белейшей раковине",
+     "meaning": "Белизна тела и покрывала отвечает значению имени (gada — «молоко») и её существу; жемчужины и раковины — знак того, что она божество моря; губка — по Боккаччо, Галатеей, богиней белизны, обозначается пена, которая рождается от взбитых морских волн, когда между ними собирается воздух; она белейшая, и из неё потом рождаются губки",
+     "what_en": "A young woman, very white, with loose and shining hair, almost like threads of silver, with pendants of very clear and very fine pearls hanging from her ears and a necklace of them, in a veil white as milk, partly wrapped round the body and partly spread out to the air, with the veil in one hand and a sponge in the other, her feet resting on a very white shell",
+     "meaning_en": "The whiteness of her flesh and of her veil corresponds to the meaning of the name (gada, “milk”) and to her being; the pearls and the shells are a sign that she is a deity of the sea; the sponge — according to Boccaccio, Galatea, goddess of whiteness, denotes the foam that is generated by the sea waves as they are beaten, gathering air among themselves; it is very white, and from it the sponges are then generated",
+     "what_frtrans": "Une jeune femme très blanche, aux cheveux épars et resplendissants, comme des fils d'argent, avec aux oreilles des perles pendantes très claires et très fines, dont elle a aussi un collier, vêtue d'un voile blanc comme le lait, en partie enroulé autour du corps et en partie déployé dans l'air, avec le voile dans une main et une éponge dans l'autre, les pieds posés sur une coquille très blanche",
+     "meaning_frtrans": "La blancheur de la chair et du voile répond à la signification du nom (gada, “lait”) et à son être ; les perles et les coquilles sont le signe qu'elle est une divinité de la mer ; l'éponge — selon Boccace, par Galatée, déesse de la blancheur, on désigne l'écume, qui naît des ondes marines battues, lorsque l'air s'y rassemble ; elle est très blanche, et c'est d'elle que sont ensuite engendrées les éponges"
+    }
+   ],
+   "motifs": [
+    "galatea",
+    "pearl",
+    "necklace",
+    "veil",
+    "shell",
+    "sponge",
+    "loose-hair"
    ],
    "part": 1,
    "num": "",
@@ -52387,6 +53211,24 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Девочка с распростёртыми крыльями в форме полукруга, с каёмками разных цветов — пурпурными, фиолетовыми, лазурными, зелёными, с волосами, рассыпанными перед лицом, с грудью в виде тумана и мелких капель воды, которые падают по всему её телу, и среди них видны разные смешанные цвета одежды, от колена вниз покрытая облаками и мглистым воздухом, с лазурной лилией в правой руке",
+     "meaning": "Крылатой её изображают потому, что поэты называют её быстрой и вестницей богов, особенно Юноны, нимфой которой её называют; она вестница, так как предвозвещает будущий дождь или ясную погоду; полосы цветов на крыльях представляют те, что видны на радуге; волосы, изображённые туманом и мелкими каплями, показывают тот мелкий дождь, без которого не получилась бы радуга; от колен вниз её не видно, потому что радуга никогда не бывает совершенным кругом; лилия подобает ей из-за разных цветов радуги",
+     "what_en": "A girl with wings spread out in the shape of a semicircle, bordered in different bands, namely of purple, violet, azure and green, with her hair spread loose in front of her face, with her breast in the form of mist and of fine drops of water that fall over her person, among which the various mingled colours of her dress can be seen, covered from the knee downwards by clouds and misty air, with a cerulean lily in her right hand",
+     "meaning_en": "She is depicted winged because the poets call her swift and messenger of the gods, and above all of Juno, of whom she is said to be a nymph; she is a messenger because she announces the rain to come, or fair weather; the bands of colour on the wings represent those that are seen in the rainbow; the hair shown as mist and fine drops represents the fine rain without which no rainbow would be made; she is not seen from the knees downwards, because the rainbow is never a perfect circle; the lily is fitting for her because of the various colours that the rainbow has",
+     "what_frtrans": "Une fillette aux ailes déployées en forme de demi-cercle, bordées de bandes de diverses couleurs, à savoir de pourpre, de violet, d'azur, de vert, aux cheveux épars devant le visage, à la poitrine en forme de brume et de fines gouttelettes d'eau qui tombent sur la personne, parmi lesquelles se voient diverses couleurs mêlées du vêtement, couverte du genou vers le bas de nuées et d'air brumeux, avec un lis céruléen dans la main droite",
+     "meaning_frtrans": "On la représente ailée parce que les poètes l'appellent rapide et messagère des dieux, et surtout de Junon, dont on dit qu'elle est nymphe ; elle est messagère parce qu'elle annonce la pluie à venir, ou le beau temps ; les bandes de couleurs sur les ailes représentent celles que l'on voit dans l'arc-en-ciel ; les cheveux figurés avec de la brume et de fines gouttelettes montrent cette pluie fine sans laquelle il ne se ferait pas d'arc ; on ne la voit pas des genoux vers le bas, parce que l'arc-en-ciel n'est jamais un cercle parfait ; le lis lui convient pour les diverses couleurs que possède l'arc-en-ciel"
+    }
+   ],
+   "motifs": [
+    "iris",
+    "wing",
+    "loose-hair",
+    "fog",
+    "cloud",
+    "lily"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -52470,6 +53312,23 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Девушка в одежде нимфы, жёлтого цвета, с белокурыми длинными косами, украшенными жемчугом и покрывалами разных цветов, с ясным и прекраснейшим солнцем над волосами, под которым свисает золотое покрывало, с красивой грацией падающее на плечи этой фигуры; цвет одежды синий, на ногах золотые сапожки",
+     "meaning": "Красота и украшения этой фигуры означают, сколь прекрасен и хорош день, ясный и безоблачный; это показывает также цвет одежды и сияющее солнце",
+     "what_en": "A young girl dressed as a nymph, of yellow colour, with long blonde braids adorned with pearls and with veils of several colours, with a clear and very beautiful sun above her hair, at the foot of which hangs a veil of gold, falling gracefully over the shoulders of the said figure; the colour of the dress is blue, and on her feet she has buskins of gold",
+     "meaning_en": "The beauty and the adornments of this figure signify how lovely and beautiful the clear and calm day is, which the colour of the dress and the shining sun also show",
+     "what_frtrans": "Une jeune fille en habit de nymphe, de couleur jaune, avec de longues tresses blondes ornées de perles et de voiles de plusieurs couleurs, avec un soleil clair et très beau sur la chevelure, au pied duquel pend un voile d'or, qui retombe avec une belle grâce sur les épaules de cette figure ; la couleur du vêtement est bleue, et aux pieds elle a des brodequins d'or",
+     "meaning_frtrans": "La beauté et les ornements de cette figure signifient combien le jour clair et serein est charmant et beau, ce que montrent aussi la couleur du vêtement et le soleil resplendissant"
+    }
+   ],
+   "motifs": [
+    "sun",
+    "pearl",
+    "veil",
+    "boots",
+    "nymphs"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -52542,6 +53401,22 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Фигура в одежде на манер нимф, лазурного цвета, сплошь затканной ясными золотыми звёздами, смуглая, с несколько темноватыми волосами, с косами, украшенными жемчугом и фиолетовыми покрывалами, над которыми помещается серебряная луна, с покрывалом из серебра и лазурного шёлка, которое с красивой грацией спускается ей на плечи",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A figure in a nymph-like dress of azure colour, all woven with very bright stars of gold, of dark complexion, with somewhat dusky hair, with braids adorned with pearls and with violet veils, on which rests a moon of silver, with a veil of silver and of azure silk that falls gracefully over her shoulders",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une figure en habit de nymphe de couleur azur, tout tissé d'étoiles d'or très brillantes, de carnation sombre, aux cheveux quelque peu sombres, aux tresses ornées de perles et de voiles violets, sur lesquels repose une lune d'argent, avec un voile d'argent et de soie azurée qui lui descend sur les épaules avec une belle grâce",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "star",
+    "pearl",
+    "veil",
+    "moon"
    ],
    "part": 1,
    "num": "",
@@ -52631,6 +53506,22 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Девочка, одетая в серое, с венком из семи звёзд на голове, из которых одна тёмная, и с ещё 17 звёздами на груди, из которых семь тёмных и десять светлых, с пауком в руке, который плетёт паутину",
+     "meaning": "Семь звёзд на голове — Плеяды, которые нередко приносят дождь; семнадцать звёзд на груди — Орион, созвездие, которое, появляясь, приносит много дождей и бурь; паук — потому что, когда время идёт к дождю, он плетёт свою паутину с большей поспешностью и усердием, чем в ясную погоду; серый цвет одежды — собственный цвет и знак неба, расположенного к дождю",
+     "what_en": "A girl dressed in grey, with a wreath of seven stars on her head, one of which is dark, and another 17 on her breast, of which seven are dark and ten bright, with a spider in her hand that is making its web",
+     "meaning_en": "The seven stars on her head are the Pleiades, which often bring rain; the seventeen stars of the breast are Orion, a figure that, when it appears, brings much rain and storm; the spider, because when it is time for rain it makes its web with more haste and assiduity than when the weather is fair; the grey colour of the dress is the proper colour, and the sign, of a sky disposed to rain",
+     "what_frtrans": "Une fillette vêtue de gris, avec sur la tête une guirlande de sept étoiles, dont une est sombre, et sur la poitrine 17 autres, dont sept sont obscures et dix claires, avec à la main une araignée qui fait sa toile",
+     "meaning_frtrans": "Les sept étoiles de la tête sont les Pléiades, qui amènent souvent la pluie ; les dix-sept étoiles de la poitrine sont Orion, qui est une figure qui, en apparaissant, fait beaucoup de pluies et de tempêtes ; l'araignée, parce que, quand vient le temps de pleuvoir, elle fait sa toile avec plus de hâte et d'assiduité que par temps serein ; la couleur grise du vêtement est la couleur propre et le signe du ciel disposé à pleuvoir"
+    }
+   ],
+   "motifs": [
+    "star",
+    "star-crown",
+    "spider",
+    "nymphs"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -52708,6 +53599,23 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в зелёное, с головным убором из кустов и стволов деревьев, сплошь покрытых росой, как и вся остальная её фигура, с полной луной над всеми кустами",
+     "meaning": "Зелёная одежда означает травянистые луга и зеленеющие поля, где роса отдыхает и сохраняется долгое время; полная луна обозначает время, благоприятное для её рождения: по Аристотелю, чем больше свет и тепло Луны, тем больше у неё силы поднимать большее количество паров и держать их взвешенными в третьей области воздуха, откуда они, не притянутые достаточной силой выше, падают вниз и дают много росы",
+     "what_en": "A woman dressed in green, with a headdress of bushes and tree trunks all full of dew, as is also all the rest of her figure, with a full moon above all the bushes",
+     "meaning_en": "The green dress signifies the grassy meadows and green countryside where the dew rests and remains for a long time; the full moon denotes the time suited to its generation: according to Aristotle, the greater the light and heat of the Moon, the more strength it has to raise a greater quantity of vapours and to keep them suspended in the third region of the air, whence, not being drawn higher up by a sufficient force, they fall back down and make much dew",
+     "what_frtrans": "Une femme vêtue de vert, avec sur la tête une coiffure de buissons et de troncs d'arbres tout couverts de rosée, comme aussi tout le reste de sa figure, avec une lune pleine au-dessus de tous les buissons",
+     "meaning_frtrans": "Le vêtement vert signifie les prés herbeux et les campagnes verdoyantes où la rosée se repose et se maintient longtemps ; la lune pleine dénote le temps opportun à sa génération : selon Aristote, plus la lumière et la chaleur de la Lune sont grandes, plus elle a de force pour élever une plus grande quantité de vapeurs et pour les tenir suspendues dans la troisième région de l'air, d'où, n'étant plus tirées plus haut par une force suffisante, elles retombent vers le bas et font beaucoup de rosée"
+    }
+   ],
+   "motifs": [
+    "dew",
+    "bush",
+    "tree",
+    "moon",
+    "nymphs"
    ],
    "part": 1,
    "num": "",
@@ -52788,6 +53696,24 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Девушка свирепого вида, красная цветом кожи и одеждой, с распущенными и тоже огненными волосами, со звездой на лбу, с ветвью лавра и ветвью вербены в одной руке и куском серы в другой",
+     "meaning": "Страшный вид, пламенеющие волосы, красная одежда и звезда на лбу — потому что комета сама по себе устрашает, всегда грозя миру каким-нибудь дурным и тяжёлым событием; кусок серы — потому что комета, по Аристотелю, по природе серная, и древние почитали её чудесным знамением; ветви лавра и вербены — потому что ими древние совершали очищения от дурных знамений, которые им являлись",
+     "what_en": "A young girl of fierce aspect, red in complexion and dress, with loose hair that is likewise ablaze, with a star on her forehead, with a branch of laurel and one of vervain in one hand and a piece of sulphur in the other",
+     "meaning_en": "The terrible aspect, the flaming hair, the red dress and the star on her forehead, because the comet is in itself frightening, always threatening some ill-omened and grave event in the world; the piece of sulphur, because the comet, according to Aristotle, is of a sulphurous nature, and was held by the ancients to be a portentous thing; the branches of laurel and of vervain, because with them the ancients performed the purifications of the evil portents that appeared to them",
+     "what_frtrans": "Une jeune fille d'aspect farouche, rouge de carnation et de vêtement, aux cheveux épars et pareillement enflammés, avec une étoile sur le front, avec un rameau de laurier et un de verveine dans une main et un morceau de soufre dans l'autre",
+     "meaning_frtrans": "L'aspect terrible, les cheveux flamboyants, le vêtement rouge et l'étoile au front, parce que la comète est effrayante par elle-même, menaçant toujours quelque accident funeste et grave dans le monde ; le morceau de soufre, parce que la comète, selon Aristote, est de nature sulfureuse, et a été tenue par les anciens pour une chose prodigieuse ; les rameaux de laurier et de verveine, parce que les anciens faisaient avec eux les purifications des mauvais prodiges qui leur apparaissaient"
+    }
+   ],
+   "motifs": [
+    "star",
+    "loose-hair",
+    "laurel-branch",
+    "vervain-branch",
+    "sulphur",
+    "nymphs"
    ],
    "part": 1,
    "num": "",
@@ -52875,6 +53801,31 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина с молотком в правой руке и со связкой гвоздей в левой",
+     "meaning": "Необходимость — бытие вещи таким образом, что она не может быть иначе, и она налагает повсюду, где находится, нерасторжимые узы; потому её уподобляют тому, кто несёт молоток в одной руке, а в другой гвозди: в народе, когда уже не время решать дело советом, говорят, что гвоздь вбит, разумея необходимость действий",
+     "what_en": "A woman with a hammer in her right hand and a bunch of nails in her left",
+     "meaning_en": "Necessity is a being of a thing such that it cannot be otherwise, and wherever it is found it places an indissoluble bond; for this reason she is likened to one who carries the hammer in one hand and the nails in the other, since it is commonly said, when it is no longer time to determine a thing by deliberation, that the nail is driven, meaning the necessity of operations",
+     "what_frtrans": "Une femme avec un marteau dans la main droite et un paquet de clous dans la gauche",
+     "meaning_frtrans": "La nécessité est un être de la chose tel qu'elle ne puisse être autrement, et partout où elle se trouve elle pose un lien indissoluble ; c'est pourquoi on la compare à quelqu'un qui porte le marteau d'une main et les clous de l'autre, puisque l'on dit communément, quand il n'est plus temps de décider une chose par délibération, que le clou est planté, entendant par là la nécessité des opérations"
+    },
+    {
+     "what": "В сочинениях Платона: женщина на высоком пьедестале, с большим веретеном из алмаза",
+     "meaning": "В тексте не толкуется",
+     "what_en": "In the writings of Plato: a woman on a high pedestal, with a great spindle of diamond",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Dans les écrits de Platon : une femme sur un haut piédestal, avec un grand fuseau de diamant",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "hammer",
+    "nail",
+    "pedestal",
+    "spindle",
+    "diamond"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -52954,6 +53905,29 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в изодранное и разорванное платье, с растрёпанными волосами, лежащая, с песочными часами, положенными поперёк, в руке или на земле",
+     "meaning": "Растрёпанность и плохая одежда — знак того, что беспечный человек не тщателен в своих делах и вообще всем неприятен; лежание означает желание покоя, от которого происходит этот порок; часы, положенные так, что песок не бежит, обозначают потерянное время",
+     "what_en": "A woman dressed in a garment all torn and ripped, dishevelled, lying down, with an hourglass held askew in her hand or on the ground",
+     "meaning_en": "The dishevelment and the bad dress are a sign that the negligent person is not accomplished in his actions and displeases everyone in general; lying down signifies the desire for rest, from which this vice is caused; the hourglass placed in such a way that the sand does not run denotes lost time",
+     "what_frtrans": "Une femme vêtue d'un habit tout déchiré et rompu, échevelée, couchée, avec un sablier de travers à la main ou à terre",
+     "meaning_frtrans": "Les cheveux en désordre et le mauvais vêtement sont le signe que le négligent n'est pas accompli dans ses actions et déplaît généralement à tous ; le fait d'être couchée signifie le désir de repos, d'où ce vice est causé ; le sablier, posé de manière que le sable ne coule pas, dénote le temps perdu"
+    },
+    {
+     "what": "Она же с черепахой, которая ползёт у неё по одежде",
+     "meaning": "Черепаха — потому что она медлительна и беспечна в своих делах из-за тяжести низости души, которая не даёт ей выйти из её природного убожества",
+     "what_en": "The same, with a tortoise walking up over her dress",
+     "meaning_en": "The tortoise, because she is slow and negligent in her actions, through the weight of baseness of spirit, which does not let her leave her natural sordidness",
+     "what_frtrans": "La même, avec une tortue qui lui marche sur le vêtement",
+     "meaning_frtrans": "La tortue, parce qu'elle est lente et négligente dans ses opérations, à cause du poids de la bassesse de l'âme, qui ne la laisse pas sortir de sa sordidité naturelle"
+    }
+   ],
+   "motifs": [
+    "hourglass",
+    "tortoise",
+    "loose-hair"
    ],
    "part": 1,
    "num": "",
@@ -53080,6 +54054,40 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина, богато одетая в тогу, со звездой на голове и со скипетром в руке",
+     "meaning": "Длинную одежду у римлян не дозволялось носить неблагородным; звезда означает блеск души, скипетр — удобства тела: поступок благородной души — сначала склоняться к блеску души, потом к удобствам тела; знатность рождается от добродетели ясной и сияющей души и легко сохраняется посредством мирских богатств",
+     "what_en": "A woman richly dressed in a toga, with a star on her head and a sceptre in her hand",
+     "meaning_en": "Among the Romans the long robe was not permitted to be worn by those who were not noble; the star signifies the splendours of the spirit, the sceptre the comforts of the body: it is the action of a noble spirit to incline first to the splendours of the spirit, then to the comforts of the body; nobility is born of the virtue of a bright and shining spirit, and is easily preserved by means of worldly riches",
+     "what_frtrans": "Une femme richement vêtue de la toge, avec une étoile sur la tête et un sceptre à la main",
+     "meaning_frtrans": "Chez les Romains, il n'était pas permis aux non-nobles de porter la robe longue ; l'étoile signifie les splendeurs de l'âme, le sceptre les commodités du corps : c'est l'action d'une âme noble de s'incliner d'abord vers les splendeurs de l'âme, puis vers les commodités du corps ; la noblesse naît de la vertu d'une âme illustre et resplendissante et se conserve facilement au moyen des richesses mondaines"
+    },
+    {
+     "what": "На медали Геты: женщина в строгом одеянии, с копьём в правой руке, а в левой с изваянием Минервы",
+     "meaning": "Строгость одеяния означает строгие манеры и нравы, которые требуются в благородном человеке; копьё и изваяние Минервы показывают, что благодаря славе либо наук, либо оружия знатность приобретается: Минерва, по мнению поэтов, покровительница тех и других равно, так как она родилась из головы Юпитера, а голова — это рассуждение и разум, посредством которых они обретают доблесть и славу",
+     "what_en": "On a medal of Geta: a woman in a dignified dress, with a spear in her right hand and in her left the statue of Minerva",
+     "meaning_en": "The dignity of the dress signifies the grave manners and customs that are required in the noble person; the spear and the statue of Minerva show that nobility is acquired through the fame either of the sciences or of arms: Minerva is protectress of both alike, according to the belief of the poets, because she was born from the head of Jupiter, which is the discourse and the intellect, by means of which these men have valour and fame",
+     "what_frtrans": "Sur une médaille de Geta : une femme en vêtement grave, avec une lance dans la main droite et, dans la gauche, le simulacre de Minerve",
+     "meaning_frtrans": "La gravité du vêtement signifie les manières et les mœurs graves que l'on recherche chez la personne noble ; la lance et le simulacre de Minerve montrent que c'est par la renommée, soit des sciences, soit des armes, que la noblesse s'acquiert : Minerve est, selon la croyance des poètes, la protectrice des uns comme des autres, pour être née de la tête de Jupiter, qui est le raisonnement et l'entendement, par le moyen desquels ceux-ci ont la valeur et la renommée"
+    },
+    {
+     "what": "Женщина зрелых лет, по лицу довольно крепкая и хорошо сложённая, скромно одетая в чёрное, с двумя венцами в руке: один золотой, другой серебряный",
+     "meaning": "Зрелый возраст — чтобы показать, что ни начала знатности, ни конец, который был бы отмечен старческим возрастом, то есть древность родов, не сохраняющая ничего, кроме имени, нельзя назвать истинной знатностью, как отмечает Арниджо; чёрное платье подобает благородному, чтобы показать, что и без блеска одежд он ясен и славен сам по себе; два венца обозначают блага души и блага тела, которые вместе составляют знатность",
+     "what_en": "A woman of mature age, showing in her face a certain robustness, and well disposed in body, modestly dressed in black, with two crowns in her hand, one of gold, the other of silver",
+     "meaning_en": "The mature age, to show that neither the beginnings of nobility, nor the end, which would be marked by old age, that is the antiquity of houses, which retains nothing but the name, can be called true nobility, as Arnigio notes; the black dress is fitting for the noble person to show that, without the splendour of garments, he is distinguished and illustrious in himself; the two crowns note the goods of the soul and those of the body, which together make nobility",
+     "what_frtrans": "Une femme d'âge mûr, montrant au visage un air assez robuste et le corps bien disposé, vêtue de noir avec décence, avec deux couronnes à la main, l'une d'or, l'autre d'argent",
+     "meaning_frtrans": "L'âge mûr, pour montrer que ni les commencements de la noblesse, ni même la fin, qui se noterait avec l'âge sénile, c'est-à-dire l'ancienneté des maisons qui ne retient rien d'autre que le nom, ne peuvent être dits vraie noblesse, comme le note Arnigio ; le vêtement noir convient au noble pour montrer que, sans éclat de vêtements, il est illustre et célèbre par lui-même ; les deux couronnes notent les biens de l'âme et ceux du corps, qui ensemble font la noblesse"
+    }
+   ],
+   "motifs": [
+    "star",
+    "sceptre",
+    "spear",
+    "statue",
+    "minerva",
+    "crown"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -53155,6 +54163,24 @@
     }
    ],
    "note_split": "Скан 0382: общий заголовок «Le quattro parti de la Notte.» положен сюда, а не в r446.",
+   "attrs": [
+    {
+     "what": "Женщина, одетая в лазурную мантию, сплошь усеянную звёздами, с двумя большими крыльями за плечами, словно в полёте, смуглая, с венком из мака на голове, с белым мальчиком на правой руке и с другим мальчиком, чёрным, на левой, с кривыми ступнями, причём оба мальчика спят",
+     "meaning": "Одежду цвета неба с украшением из звёзд изображают потому, что звёзды появляются только ночью; венок из мака, по его особому свойству усыплять, означает сон, сына и следствие ночи; это обозначено подробнее в мальчике, которого она держит на левой руке спящим, тогда как другой, дурно сложённый и искривлённый, поставлен как смерть",
+     "what_en": "A woman dressed in an azure mantle all full of stars, with two great wings on her shoulders in the act of flying, of dark complexion, with a wreath of poppy on her head, with a white boy in her right arm and another, black boy in her left, with crooked feet, both the said boys being asleep",
+     "meaning_en": "The dress of the colour of the sky with the ornament of the stars is depicted because the stars appear only at night; the wreath of poppy, through its singular property of causing sleep, signifies sleep, the child and effect of night; this is denoted more particularly in the boy held by the left hand, sleeping, while the other, ill-made and distorted, is placed for death",
+     "what_frtrans": "Une femme vêtue d'un manteau azur tout plein d'étoiles, avec deux grandes ailes dans le dos dans l'attitude de voler, de carnation sombre, avec une guirlande de pavot sur la tête, avec un jeune garçon blanc dans le bras droit et un autre jeune garçon noir dans le gauche, aux pieds tordus, les deux jeunes garçons dormant",
+     "meaning_frtrans": "Le vêtement de la couleur du ciel avec l'ornement des étoiles est représenté parce que les étoiles n'apparaissent que la nuit ; la guirlande de pavot, par sa propriété singulière de faire dormir, signifie le sommeil, fils et effet de la nuit ; celui-ci est noté plus particulièrement dans le jeune garçon tenu de la main gauche, endormi, tandis que l'autre, mal fait et tordu, est placé pour la mort"
+    }
+   ],
+   "motifs": [
+    "nyx",
+    "mantle",
+    "star",
+    "wing",
+    "poppy-wreath",
+    "child"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -53266,6 +54292,25 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в серый цвет, с несколькими звёздами над головой и с летящим по воздуху нетопырём, с кремнём в левой руке, на котором лежит кусок трута, и с огнивом в правой, которым она показывает, что ударила по этому кремню, так что в воздухе видны многие искры и зажжённый трут; рядом с ней подсвечник со свечой, чтобы её зажечь",
+     "meaning": "Серый цвет одежды показывает склонение света к тьме ночи; звёзды означают первую часть ночи, так как в это время звёзды начинают появляться; летящий нетопырь тоже обозначает это время, потому что это животное, враг света, как только воздух начинает темнеть, выходит из своего убежища и летает вокруг; удар огнивом по кремню — знак того, что она хочет зажечь стоящую рядом свечу, потому что, когда кончается дневной свет, начинают зажигать огни, чтобы ими побеждать тьму ночи и иметь возможность заниматься теми делами, которые в это время подобают",
+     "what_en": "A woman dressed in grey, with some stars above her head and a bat flying in the air, with a flint in her left hand, on which there is a piece of tinder, and with a fire steel in the right, with which she shows that she has struck the said flint, so that many sparks are seen in the air and the tinder is lit; beside her a candlestick with a candle, to be lit",
+     "meaning_en": "The grey colour of the dress shows the decline of the light into the darkness of the night; the stars signify the first part of the night, since at this time the stars begin to appear; the flying bat likewise denotes this time, because this animal, an enemy of the light, as soon as the air begins to grow dark, comes out of its dwelling and goes flying about; the striking of the flint with the fire steel is a sign that she wants to light the candle at her side, because, when the light of the day ceases, lamps begin to be lit, to conquer with them the darkness of the night, so as to be able to attend to the works that suit this time",
+     "what_frtrans": "Une femme vêtue de couleur grise, avec quelques étoiles au-dessus de sa tête et une chauve-souris qui vole dans l'air, avec une pierre à feu dans la main gauche, sur laquelle est un morceau d'amadou, et un briquet dans la droite, avec lequel elle montre avoir frappé cette pierre, de sorte que l'on voit dans l'air beaucoup d'étincelles et l'amadou allumé ; près d'elle un chandelier avec une chandelle, pour l'allumer",
+     "meaning_frtrans": "La couleur grise du vêtement montre le déclin de la lumière vers les ténèbres de la nuit ; les étoiles signifient la première partie de la nuit, du fait qu'en ce temps les étoiles commencent à apparaître ; la chauve-souris qui vole dénote semblablement ce temps, parce que cet animal ennemi de la lumière, dès que l'air commence à s'assombrir, sort de son gîte et va volant alentour ; le coup de briquet sur la pierre est le signe de vouloir allumer la chandelle qui est à côté d'elle, parce que, la lumière du jour cessant, on commence à allumer les lumières, pour vaincre par elles les ténèbres de la nuit, afin de pouvoir s'adonner aux travaux qui conviennent en ce temps"
+    }
+   ],
+   "motifs": [
+    "star",
+    "bat",
+    "flint",
+    "fire-steel",
+    "tinder",
+    "candlestick",
+    "candle"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -53352,6 +54397,21 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в рыжее, в ночи, с небесной сферой в правой руке, с прекраснейшей грацией, в позе созерцающей её, с маленьким мальчиком, который спит, с одной стороны и с павлином, который хвостом образует красивое колесо, с другой",
+     "meaning": "Рыжий цвет одежды — потому что по мере того, как ночь становится всё глубже, цвет должен приближаться к тьме мрака; небесная сфера, которую она созерцает, — потому что звёзды в это время становятся более видимыми и более пригодными для созерцания; павлин означает то же: по Пьерио Валериано, египтяне обозначают им ясную и звёздную ночь, так как на его хвосте видно столько глаз, сколько звёзд на небе; спящий мальчик — потому что эта часть ночи называется Конкубия: в это время, после того как некоторое время бодрствовали, идут отдыхать",
+     "what_en": "A woman dressed in tawny in a night, with a celestial sphere in her right hand, with very beautiful grace, in the act of contemplating it, with a small boy who sleeps on one side and on the other side a peacock that makes a beautiful wheel with its tail",
+     "meaning_en": "The tawny colour of the dress, because as one goes further into the depth of the night, so the quality of the colour must approach the dark of the shadows; the celestial sphere that she contemplates, because the stars at this time become more visible and better suited to being contemplated; the peacock signifies the same: according to Pierio Valeriano, the Egyptians signify by it the clear and starry night, seeing in its tail so many eyes, like so many stars in the sky; the sleeping small boy, because this part of the night is called concubia: at this time, after having stayed awake for a while, one goes to rest",
+     "what_frtrans": "Une femme vêtue de couleur fauve, dans une nuit, avec une sphère céleste dans la main droite, avec une très belle grâce, dans l'attitude de la contempler, avec d'un côté un petit garçon qui dort, et de l'autre côté un paon qui fait avec la queue une belle roue",
+     "meaning_frtrans": "La couleur fauve du vêtement, parce que, à mesure que l'on va vers le plus profond de la nuit, la qualité de la couleur doit s'approcher de l'obscurité des ténèbres ; la sphère céleste qu'elle contemple, parce que les étoiles en ce temps deviennent plus visibles et plus propres à être contemplées ; le paon signifie la même chose : selon Pierio Valeriano, les Égyptiens signifient par lui la nuit claire et étoilée, voyant dans sa queue autant d'yeux que d'étoiles dans le ciel ; le petit garçon qui dort, parce que cette partie de la nuit s'appelle concubia : en ce temps, après avoir un peu veillé, on va se reposer"
+    }
+   ],
+   "motifs": [
+    "celestial-sphere",
+    "child",
+    "peacock"
    ],
    "part": 1,
    "num": "",
