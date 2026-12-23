@@ -7257,6 +7257,37 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Нагой юноша с одним лишь покровом через плечо, с золотыми волосами, среди которых вплетены золотые перья, или же с небольшой шляпой с двумя крылышками, по одному с каждой стороны, с кадуцеем в руке и с таларами на ногах, стоящий на колеснице с множеством камней, запряжённой двумя аистами",
+     "meaning": "Кадуцеем Меркурий (по мнению язычников) воскрешал мёртвых, как красноречие воскрешает память о людях; талары и перья показывают быстроту слов, которые вмиг исчезают; камни указывают на обычай древних: проходя мимо статуй Меркурия, каждый бросал камень к его ногам; аисты посвящены Меркурию, потому что ибис есть род аиста, рождающийся в Египте, где царствовал Меркурий, и потому, что, спасаясь от Тифея, он превратился в аиста",
+     "what_en": "A naked young man with a single cloth slung across his shoulder, with golden hair among which golden feathers are joined together, or else with a little cap with two small wings, one on each side, with the caduceus in his hand and with the talaria on his feet, standing on a chariot with many stones, drawn by two storks",
+     "meaning_en": "With the caduceus Mercury (according to the pagans) raised the dead, just as eloquence raises the memories of men; the talaria and the feathers show the swiftness of words, which vanish in an instant; the stones allude to the custom of the ancients, who, when they passed near the statues of Mercury, each threw a stone at its feet; the storks are consecrated to Mercury, because the ibis is a kind of stork, born in Egypt, where Mercury reigned, and because, fleeing from Typhoeus, he turned himself into a stork",
+     "what_frtrans": "Un jeune homme nu avec une seule étoffe en bandoulière, avec des cheveux d'or et parmi eux des plumes d'or attachées ensemble, ou bien avec un petit chapeau à deux petites ailes, une de chaque côté, avec le caducée à la main et les talonnières aux pieds, debout sur un char avec de nombreuses pierres, tiré par deux cigognes",
+     "meaning_frtrans": "Avec le caducée Mercure (selon les païens) ressuscitait les morts, comme l'éloquence fait revivre le souvenir des hommes ; les talonnières et les plumes montrent la rapidité des paroles, qui disparaissent en un instant ; les pierres indiquent la coutume des anciens : lorsqu'ils passaient près des statues de Mercure, chacun lui jetait une pierre aux pieds ; les cigognes sont consacrées à Mercure, parce que l'ibis est une espèce de cigogne, qui naît en Égypte, où Mercure régna, et parce que, fuyant Typhée, il se changea en cigogne"
+    },
+    {
+     "what": "Вместо аистов — два петуха",
+     "meaning": "Меркурий, бог красноречия и речи, сродни бдительности, которая обозначается петухом",
+     "what_en": "Instead of the storks, two cocks",
+     "meaning_en": "Mercury, god of eloquence and of speech, has an affinity with vigilance, which is signified by the cock",
+     "what_frtrans": "À la place des cigognes, deux coqs",
+     "meaning_frtrans": "Mercure, dieu de l'éloquence et de la parole, a de la convenance avec la vigilance, qui est signifiée par le coq"
+    }
+   ],
+   "motifs": [
+    "nudity",
+    "feather",
+    "hat",
+    "wing",
+    "caduceus",
+    "talaria",
+    "chariot",
+    "stone",
+    "stork",
+    "rooster",
+    "mercury"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -7367,6 +7398,55 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Молодая, нагая и прекрасная Венера с венком из роз и мирта, с морской раковиной в одной руке",
+     "meaning": "Нагой её представляли из-за влечения к похотливым объятиям, или потому, что тот, кто гонится за похотливыми удовольствиями, остаётся обобранным и лишённым всякого блага; мирт и розы посвящены богине из-за сходства запахов с Венерой и потому, что мирт придаёт похоти силу; раковина показывает, что Венера родилась из моря",
+     "what_en": "A young, naked and beautiful Venus with a wreath of roses and myrtle, with a sea-shell in one hand",
+     "meaning_en": "She was represented naked for the appetite for wanton embraces, or because he who pursues lascivious pleasures remains stripped and deprived of every good; myrtle and roses are consecrated to the goddess because of the conformity of their scents with Venus and because myrtle gives vigour to lust; the shell shows that Venus was born of the sea",
+     "what_frtrans": "Une Vénus jeune, nue et belle, avec une guirlande de roses et de myrte, avec une conque marine dans une main",
+     "meaning_frtrans": "Elle fut représentée nue à cause de l'appétit des embrassements lascifs, ou parce que celui qui court après les plaisirs lascifs reste dépouillé et privé de tout bien ; le myrte et les roses sont consacrés à la déesse à cause de l'affinité de leurs parfums avec Vénus et parce que le myrte apporte de la vigueur à la luxure ; la conque montre que Vénus est née de la mer"
+    },
+    {
+     "what": "По Апулею: колесница Венеры, запряжённая голубями",
+     "meaning": "Голуби сверх меры похотливы, и нет такого времени года, когда бы они не были вместе в своих любовных усладах",
+     "what_en": "According to Apuleius: the chariot of Venus drawn by doves",
+     "meaning_en": "Doves are extremely lascivious, and there is no time of the year in which they do not remain together in their amorous pleasures",
+     "what_frtrans": "Selon Apulée : le char de Vénus tiré par des colombes",
+     "meaning_frtrans": "Les colombes sont lascives à l'excès, et il n'est aucun moment de l'année où elles ne restent ensemble dans leurs plaisirs amoureux"
+    },
+    {
+     "what": "По Горацию, Овидию и Стацию: колесница Венеры, запряжённая лебедями",
+     "meaning": "Услады влюблённых подобны пению лебедя, которое тем слаще, чем ближе это животное к смерти: влюблённый тем больше наслаждается, чем больше мучится в любви",
+     "what_en": "According to Horace, Ovid and Statius: the chariot of Venus drawn by swans",
+     "meaning_en": "The pleasures of lovers are like the song of the swan, which is the sweeter the nearer the animal is to dying: the lover enjoys more the more he suffers in love",
+     "what_frtrans": "Selon Horace, Ovide et Stace : le char de Vénus tiré par des cygnes",
+     "meaning_frtrans": "Les plaisirs des amants sont semblables au chant du cygne, qui est d'autant plus doux que cet animal est plus proche de la mort : l'amoureux jouit d'autant plus qu'il souffre davantage en amour"
+    },
+    {
+     "what": "По Джиральди: нагая Венера на колеснице, запряжённой двумя лебедями и двумя голубями, с головой, обвитой миртом, и с пламенем у груди, с шаром, или сферой в виде мира, в правой руке и тремя золотыми яблоками в левой, позади неё три Грации с переплетёнными руками",
+     "meaning": "Сфера показывает, что Венера — владычица и хранительница вселенной; три яблока — в память о суде Париса, во хвалу её несравненной красоты; Грации — прислужницы Венеры, которые прельщают и легко развращают души, недостаточно утверждённые в добродетели",
+     "what_en": "According to Giraldi: a naked Venus on a chariot drawn by two swans and two doves, with her head girt with myrtle and with a flame at her breast, with a ball, or a globe in the form of the world, in her right hand and three golden apples in her left, and behind her the three Graces with their arms intertwined",
+     "meaning_en": "The globe shows that Venus is mistress and preserver of the universe; the three apples are in memory of the judgement of Paris, in praise of her singular beauty; the Graces are the handmaidens of Venus, who allure and easily corrupt souls that are not well established in virtue",
+     "what_frtrans": "Selon Giraldi : une Vénus nue sur un char tiré par deux cygnes et deux colombes, la tête ceinte de myrte et avec une flamme sur la poitrine, avec une boule, ou bien un globe, en forme du monde, dans la main droite et trois pommes d'or dans la gauche, et derrière elle les trois Grâces, les bras enlacés",
+     "meaning_frtrans": "Le globe montre que Vénus est souveraine et conservatrice de l'univers ; les trois pommes sont en mémoire du jugement de Pâris, à la louange de sa beauté singulière ; les Grâces sont les demoiselles de Vénus, qui attirent et corrompent facilement les âmes mal affermies dans la vertu"
+    }
+   ],
+   "motifs": [
+    "nudity",
+    "rose-wreath",
+    "myrtle-wreath",
+    "shell",
+    "chariot",
+    "dove",
+    "swan",
+    "flame",
+    "ball",
+    "globe",
+    "golden-apple",
+    "grace",
+    "venus"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -7465,6 +7545,36 @@
       9
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Смелый нагой отрок с золотистыми волосами, осыпанными лучами, с вытянутой правой рукой, на раскрытой ладони которой три фигурки, представляющие трёх Граций, с луком и стрелами в левой руке и с убитой стрелами змеёй под ногами, стоящий на колеснице",
+     "meaning": "Юность означает силу Солнца, которое всегда в расцвете своего тепла производит новое и прекрасное; Грации показывают, что всё прекрасное и доброе в этом мире становится видимым благодаря его свету и в большой мере им порождено; мёртвая змея и стрелы намекают на басню о Пифоне, убитом Аполлоном, выдуманную, чтобы показать полезные действия силы Солнца на земле: оно высушивает излишнюю влагу и устраняет гниение",
+     "what_en": "A bold naked youth with golden hair scattered with rays, with his right arm stretched out and in the open hand three small figures representing the three Graces, with the bow and arrows in his left hand and a serpent killed with the darts under his feet, standing on a chariot",
+     "meaning_en": "Youth signifies the power of the Sun, which, ever vigorous in its heat, produces new and beautiful things; the Graces show that whatever is beautiful and good in this world appears by his light and is produced in great part by him; the dead serpent and the arrows allude to the fable of Python killed by Apollo, invented to show the beneficial effects of the force of the Sun on the earth: it dries up the superfluities of the humours and dissolves corruptions",
+     "what_frtrans": "Un adolescent hardi et nu, avec une chevelure dorée parsemée de rayons, le bras droit étendu et dans la main ouverte trois petites figures qui représentent les trois Grâces, avec l'arc et les flèches dans la main gauche et un serpent tué à coups de traits sous les pieds, debout sur un char",
+     "meaning_frtrans": "La jeunesse signifie la vertu du Soleil, qui produit toujours, par la vigueur de sa chaleur, des choses nouvelles et belles ; les Grâces montrent que tout ce qu'il y a de beau et de bon dans ce monde apparaît par sa lumière et en est en grande partie produit ; le serpent mort et les flèches évoquent la fable de Python tué par Apollon, inventée pour montrer les effets bienfaisants de la force du Soleil sur la terre : il dessèche les superfluités des humeurs et dissout les corruptions"
+    },
+    {
+     "what": "Колесница Солнца, украшенная богатыми самоцветами: дышло и ось золотые, изгибы колёс охвачены золотым обручем, спицы из серебра и самоцветов, четыре колеса, запряжена четырьмя конями: красным Пироо, белым Эоо, огненно-красным, переходящим в жёлтое, Этеоном и жёлтым, склоняющимся к чёрному, Флегоном",
+     "meaning": "Четыре колеса — четыре смены времён за годовой путь; кони показывают свойство и ход дня: Пироо красен, потому что при восходе Солнце красно из-за паров; Эоо бел, потому что Солнце, прогнав пары, сияет и ясно; Этеон огненно-красен, потому что Солнце, остановившись на третьей части неба, наиболее сияет; Флегон жёлт, склоняясь к чёрному, потому что Солнце склоняется к земле и, заходя, затемняет её",
+     "what_en": "The chariot of the Sun, adorned with rich gems: pole and axle of gold, wheel rims bound with a band of gold, spokes of silver and gems, four wheels, drawn by four horses: the red Pyrois, the white Eous, the flaming red, tending to yellow, Aethon and the yellow, verging on black, Phlegon",
+     "meaning_en": "The four wheels are four changes of the seasons in the course of a year; the horses show the quality and the course of the day: Pyrois is red because the Sun is red as it rises, the vapours being in the way; Eous is white because the Sun, having driven off the vapours, is resplendent and clear; Aethon is flaming red because the Sun, stationed in the third part of the heaven, shows itself most resplendent; Phlegon is yellow, verging on black, because the Sun declines towards the earth and, setting, darkens it",
+     "what_frtrans": "Le char du Soleil, orné de riches gemmes : timon et essieu d'or, courbures des roues cerclées d'une bande d'or, rayons d'argent et de gemmes, quatre roues, tiré par quatre chevaux : le rouge Pyroïs, le blanc Éoüs, Éthon d'un rouge enflammé tirant sur le jaune et Phlégon jaune, tirant sur le noir",
+     "meaning_frtrans": "Les quatre roues sont quatre changements des saisons dans la course d'une année ; les chevaux montrent la qualité et le cheminement du jour : Pyroïs est rouge parce que le Soleil est rouge à son lever, les vapeurs faisant obstacle ; Éoüs est blanc parce que le Soleil, ayant chassé les vapeurs, est resplendissant et clair ; Éthon est d'un rouge enflammé parce que le Soleil, arrêté au tiers du ciel, se montre plus resplendissant ; Phlégon est jaune, tirant sur le noir, parce que le Soleil décline vers la terre et, en se couchant, l'obscurcit"
+    }
+   ],
+   "motifs": [
+    "nudity",
+    "rays",
+    "grace",
+    "bow",
+    "arrow",
+    "snake",
+    "chariot",
+    "wheel",
+    "horse",
+    "jewel"
    ],
    "part": 1,
    "num": "",
@@ -7578,6 +7688,37 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Свирепый и грозный на вид Марс, вооружённый панцирем, сплошь покрытым устрашающими чудовищами, со шлемом на голове и с дятлом на навершии, с копьём в правой руке, со щитом кровавого блеска на левой руке, с мечом у бедра, стоящий на колеснице, запряжённой двумя хищными волками",
+     "meaning": "Грозный вид внушает ужас и пугает врагов; чудовища на доспехах показывают, что при Марсе неистовство, нечестие и другие подобные страсти; дятел посвящён Марсу за остроту клюва; копьё означает власть; щит — битву; меч — жестокость; стоит на колеснице, потому что в древности сражающиеся пользовались повозками; волки посвящены Марсу и показывают ненасытную жадность тех, кто следует за войсками",
+     "what_en": "A fierce and terrible-looking Mars, armed with a cuirass entirely covered with fearsome monsters, with a helmet on his head and the woodpecker as crest, with a spear in his right hand, with a shield of bloody splendour on his left arm, with a sword at his side, standing on a chariot drawn by two ravenous wolves",
+     "meaning_en": "The terrible aspect inspires terror and frightens enemies; the monsters on the armour show that fury, impiety and other such passions dwell with Mars; the woodpecker is dedicated to Mars for the sharpness of its beak; the spear signifies dominion; the shield, combat; the sword, cruelty; he stands on a chariot because in ancient times fighters used little chariots; the wolves are dedicated to Mars and show the insatiable greed of those who follow armies",
+     "what_frtrans": "Un Mars farouche et terrible d'aspect, armé d'une cuirasse toute couverte de monstres effrayants, avec le heaume sur la tête et le pic pour cimier, avec une lance dans la main droite, avec un bouclier d'un éclat sanguin sur le bras gauche, avec l'épée au flanc, debout sur un char tiré par deux loups rapaces",
+     "meaning_frtrans": "L'aspect terrible donne de la terreur et épouvante les ennemis ; les monstres sur l'armure montrent que, chez Mars, il y a la fureur, l'impiété et d'autres passions semblables ; le pic est dédié à Mars pour l'acuité de son bec ; la lance signifie l'empire ; le bouclier, le combat ; l'épée, la cruauté ; il se tient sur le char parce que, anciennement, les combattants usaient de petits chars ; les loups sont dédiés à Mars et montrent l'insatiable avidité de ceux qui suivent les armées"
+    },
+    {
+     "what": "По Гомеру: колесница Марса, запряжённая двумя конями",
+     "meaning": "Кони — животные, пригодные для боя",
+     "what_en": "According to Homer: the chariot of Mars drawn by two horses",
+     "meaning_en": "Horses are animals fit for fighting",
+     "what_frtrans": "Selon Homère : le char de Mars tiré par deux chevaux",
+     "meaning_frtrans": "Les chevaux sont des animaux propres au combat"
+    }
+   ],
+   "motifs": [
+    "cuirass",
+    "monster",
+    "helmet",
+    "woodpecker",
+    "spear",
+    "shield",
+    "sword",
+    "chariot",
+    "wolf",
+    "mars",
+    "horse"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -7678,6 +7819,33 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Весёлый и благосклонный Юпитер сорока лет, нагой, с лазурной тканью, затканной разными цветами, через плечо, с копьём в правой руке и молнией в левой, стоящий на колеснице, запряжённой двумя орлами",
+     "meaning": "Нагим изображают, потому что в древности образы богов и царей делали нагими, чтобы показать, что их могущество каждому явно; цветы означают веселье и благосклонность планеты; копьё — знак старшинства; молния обозначает наказание, но он держит её левой рукой, чтобы не быть суровым, что показала бы правая рука с замахом для броска; орлы посвящены Юпитеру и обозначают его высокие и благородные помыслы, щедрость и то, что он приносит пользу другим; их дают ему и за доброе знамение перед войной с Сатурном, в которой он остался победителем, и потому, что Юпитер толкуется как самый чистый воздух, откуда рождаются молнии, а орёл один среди всех птиц поднимается на большую высоту",
+     "what_en": "A cheerful and benign Jupiter, forty years old, naked, with an azure cloth woven with various flowers slung across his shoulder, with a spear in his right hand and a thunderbolt in his left, standing upright on a chariot drawn by two eagles",
+     "meaning_en": "He is depicted naked because in ancient times the images of the gods and of kings were made naked, to show that their power was manifest to everyone; the flowers signify the cheerfulness and benignity of this planet; the spear is a sign of pre-eminence; the thunderbolt denotes punishment, but he holds it in his left hand so as not to be severe, which would be shown by the right hand in the act of hurling it; the eagles are dedicated to Jupiter and denote his high and noble thoughts, his liberality and that he is beneficial to others; they are also given to him for the good augury he had before the war against Saturn, from which he emerged victorious, and because Jupiter is interpreted as the purest air, from which lightning is born, and the eagle alone among all the birds rises to a great height",
+     "what_frtrans": "Un Jupiter joyeux et bienveillant, âgé de quarante ans, nu, avec une étoffe azur tissée de diverses fleurs en bandoulière, avec une lance dans la main droite et un foudre dans la gauche, debout sur un char tiré par deux aigles",
+     "meaning_frtrans": "On le représente nu parce qu'anciennement les images des dieux et des rois furent faites nues, pour montrer que leur puissance était manifeste à chacun ; les fleurs signifient la joie et la bienveillance de cette planète ; la lance est un signe de supériorité ; le foudre note le châtiment, mais il le tient de la main gauche pour n'être pas rigoureux, ce que montrerait la main droite dans l'attitude de le lancer ; les aigles sont dédiées à Jupiter et désignent ses pensées hautes et nobles, sa libéralité et le fait d'être utile à autrui ; on les lui donne aussi pour le bon augure qu'il eut avant la guerre contre Saturne, dont il resta vainqueur, et parce que Jupiter est interprété comme l'air le plus pur, d'où naissent les foudres, et que l'aigle seule entre tous les oiseaux s'élève à une grande hauteur"
+    },
+    {
+     "what": "На древних медалях Антонина Пия и Гордиана: нагой Юпитер",
+     "meaning": "Нагим изображают, потому что в древности образы богов и царей делали нагими, чтобы показать, что их могущество каждому явно",
+     "what_en": "On the ancient medals of Antoninus Pius and of Gordian: a naked Jupiter",
+     "meaning_en": "He is depicted naked because in ancient times the images of the gods and of kings were made naked, to show that their power was manifest to everyone",
+     "what_frtrans": "Sur les médailles anciennes d'Antonin le Pieux et de Gordien : un Jupiter nu",
+     "meaning_frtrans": "On le représente nu parce qu'anciennement les images des dieux et des rois furent faites nues, pour montrer que leur puissance était manifeste à chacun"
+    }
+   ],
+   "motifs": [
+    "nudity",
+    "flower",
+    "spear",
+    "lightning",
+    "chariot",
+    "eagle",
+    "jupiter"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -7727,7 +7895,7 @@
     "Мальчик, которого он пожирает, показывает, что время уничтожает те самые дни, отцом и родителем которых оно является.",
     "Чёрных быков дают его колеснице, потому что их приносили ему в жертву, как рассказывает Помпей Фест.",
     "Можно также сказать, что, поскольку он научил земледелию, вспашке и возделыванию полей, без этих животных нельзя обойтись иначе как с неудобством, и потому быки ставятся как знак земледелия.",
-    "Тритон на колеснице с врытыми хвостами означает, что история началась во времена Сатурна и что до него все вещи были неизвестны и темны, что и означают хвосты Тритона, воткнутые и скрытые в земле, потому что до того времени не было материала для истории."
+    "Тритон на колеснице с врытыми хвостами означает, что история началась во времена Сатурна и что до него все вещи были неизвестны и темны, что и означают хвосты Тритона, воткнутые и скрытые в земле, потому что до начала времени не было материала для истории."
    ],
    "text_en": [
     "§Chariot of Saturn",
@@ -7800,6 +7968,26 @@
       12
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Старик, безобразный, грязный и медлительный, с головой, обёрнутой такой же безобразной тканью, печальный на вид, меланхолического темперамента, в разорванной одежде, с серпом в правой руке и с маленьким мальчиком в левой, которого он, раскрыв рот, словно хочет пожрать, стоящий на колеснице, запряжённой двумя чёрными быками или двумя большими змеями; на колеснице Тритон с буккиной у рта, показывающий, что трубит в неё, с хвостами, врытыми в пол колесницы, словно воткнутыми в землю",
+     "meaning": "Печальным изображают, чтобы показать меланхолический темперамент планеты; Сатурн у древних означал время, потому он старик, возрасту которого подобает меланхолия; обёрнутая голова и медлительный вид показывают зловещий аспект звезды Сатурна и её медлительность; грязным — потому что Сатурну свойственно попускать бесчестные нравы; серп — потому что время жнёт и срезает все вещи, или же возделывание полей, которому он научил италийцев; мальчик, которого он пожирает, показывает, что время уничтожает те самые дни, отцом которых оно является; чёрные быки — потому что их приносили ему в жертву, и они знак земледелия; Тритон с врытыми хвостами означает, что история началась во времена Сатурна, а до него всё было неизвестно и темно",
+     "what_en": "An old man, ugly, dirty and slow, with his head wrapped in a cloth that is likewise ugly, sad in countenance, of a melancholic temperament, in tattered dress, with a sickle in his right hand and with a little boy in his left, whom he appears, with his mouth open, to want to devour, standing upright on a chariot drawn by two black oxen or by two great serpents; on the chariot a Triton with the buccina at his mouth, showing that he sounds it, with his tails buried in the floor of the chariot, as if fixed in the ground",
+     "meaning_en": "He is depicted sad to show the melancholic temperament of this planet; Saturn among the ancients signified time, so he is old, an age to which melancholy is suited; the wrapped head and slow aspect show the sinister aspect of the star of Saturn and its slowness; he is dirty because it is proper to Saturn to grant dishonest customs; the sickle, because time reaps and cuts down all things, or the cultivation of the fields, which he taught to the Italians; the boy he devours shows that time destroys those very days of which it is the father; the black oxen, because such were sacrificed to him, and they are an indication of agriculture; the Triton with buried tails signifies that history began in the times of Saturn, and that before him all things were uncertain and obscure",
+     "what_frtrans": "Un vieillard laid, sale et lent, la tête enveloppée d'un linge également laid, d'aspect triste, de complexion mélancolique, avec un vêtement déchiré, avec une faucille dans la main droite et un petit garçon dans la gauche, qu'il montre la bouche ouverte, comme voulant le dévorer, debout sur un char tiré par deux bœufs noirs ou par deux grands serpents ; sur le char un Triton, le buccin à la bouche, faisant mine de le sonner, avec les queues enfoncées dans le plancher du char, comme fichées en terre",
+     "meaning_frtrans": "On le représente triste pour montrer la complexion mélancolique de cette planète ; Saturne signifiait le temps chez les anciens, c'est pourquoi il est vieux, âge auquel convient la mélancolie ; la tête enveloppée et l'aspect lent montrent l'aspect funeste de l'étoile de Saturne et sa lenteur ; il est sale parce qu'il est propre à Saturne de concéder les mœurs déshonnêtes ; la faucille, parce que le temps moissonne et tranche toutes choses, ou la culture des champs, qu'il enseigna aux Italiens ; le garçon qu'il dévore montre que le temps détruit ces mêmes jours dont il est le père ; les bœufs noirs, parce qu'on lui sacrifiait de tels bœufs, et ils sont un indice de l'agriculture ; le Triton aux queues enfoncées signifie que l'histoire commença aux temps de Saturne, et qu'avant lui toutes choses étaient incertaines et obscures"
+    }
+   ],
+   "motifs": [
+    "sickle",
+    "child",
+    "chariot",
+    "bull",
+    "snake",
+    "tritons",
+    "horn",
+    "saturn"
    ],
    "part": 1,
    "num": "",
@@ -7905,6 +8093,29 @@
       10
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Минерва, вооружённая по-старинному, в длинной до ног одежде под доспехами, с высеченной на груди головой Медузы, в шлеме, у которого на навершии сфинкс, а с каждой стороны по грифону, с копьём в руке, на конце которого обвился дракон, со щитом из хрусталя у ног, на который она опирается левой рукой, на колеснице в форме треугольника с тремя равными сторонами, запряжённой двумя совами",
+     "meaning": "Колесница-треугольник означает, что Минерве приписывается изобретение оружия, искусства ткать, вышивать, и архитектуры; вооружена, потому что дух мудрого хорошо подготовлен против ударов судьбы; копьё означает остроту ума; щит — мир, который управляется мудростью; дракон на копье обозначает бдительность в науках или то, что девы должны хорошо себя оберегать; Горгона на панцире показывает страх, который мудрый человек внушает злым; грифоны и сфинкс на шлеме обозначают, что мудрость разрешает всякую неопределённость; совы посвящены Минерве, и глаза богини того же цвета, что у совы, которая видит ночью, как мудрый человек видит трудные и скрытые вещи",
+     "what_en": "Minerva armed in the ancient manner, with a robe under the armour reaching down to her feet, with the head of Medusa carved on her breast, with a helmet which has a sphinx as its crest and a griffin on each side, with a spear in her hand around the end of which a dragon is coiled, with a shield of crystal at her feet on which she rests her left hand, on a chariot in the form of a triangle, equal on all three sides, drawn by two owls",
+     "meaning_en": "The triangular chariot signifies that to Minerva are attributed the invention of arms, of the art of weaving and embroidering, and of architecture; she is armed because the spirit of the wise man stands well prepared against the blows of fortune; the lance signifies the sharpness of wit; the shield, the world, which is ruled with wisdom; the dragon coiled around the lance denotes vigilance in the disciplines, or that virgins must guard themselves well; the Gorgon on the cuirass shows the terror that the wise man inspires in the wicked; the griffins and the sphinx above the helmet denote that wisdom resolves every ambiguity; the owls are consecrated to Minerva, and the eyes of the goddess are of the same colour as those of the owl, which sees well at night, as the wise man sees difficult and hidden things",
+     "what_frtrans": "Minerve armée à l'antique, avec une robe sous l'armure qui descend jusqu'aux pieds, avec la tête de Méduse sculptée sur la poitrine, avec un casque qui a pour cimier un sphinx et de chaque côté un griffon, avec une lance à la main autour de l'extrémité de laquelle est enroulé un dragon, avec un bouclier de cristal aux pieds sur lequel elle appuie la main gauche, sur un char en forme de triangle aux trois côtés égaux, tiré par deux chouettes",
+     "meaning_frtrans": "Le char triangulaire signifie qu'on attribue à Minerve l'invention des armes, de l'art de tisser, de broder, et l'architecture ; elle est armée parce que l'âme du sage est bien préparée contre les coups de la fortune ; la lance signifie l'acuité de l'esprit ; le bouclier, le monde, qui se gouverne par la sagesse ; le dragon enroulé autour de la lance désigne la vigilance dans les disciplines, ou que les vierges doivent bien se garder ; la Gorgone sur la cuirasse montre l'épouvante que l'homme sage inspire aux méchants ; les griffons et le sphinx sur le heaume désignent que la sagesse résout toute ambiguïté ; les chouettes sont consacrées à Minerve, et les yeux de la déesse sont de la même couleur que ceux de la chouette, qui voit fort bien la nuit, comme l'homme sage voit les choses difficiles et cachées"
+    }
+   ],
+   "motifs": [
+    "medusa-head",
+    "helmet",
+    "sphinx",
+    "griffin",
+    "spear",
+    "dragon",
+    "shield",
+    "chariot",
+    "triangle",
+    "owl",
+    "minerva"
    ],
    "part": 1,
    "num": "",
@@ -8021,6 +8232,27 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Нагой, страшный на вид мужчина с венком из кипариса на голове, с небольшим скипетром и ключом в руке, стоящий на колеснице о трёх колёсах, запряжённой тремя свирепейшими конями (Метеем, Астром и Новием), с Цербером о трёх пастях у ног",
+     "meaning": "Нагим изображают, чтобы показать, что души умерших, идущие в царство Плутона, лишены всякого блага и удобства; страшным — потому что так надлежит тем, кто карает злодеев по заслугам; кипарис посвящён Плутону и печален, потому что, будучи срублен, больше не даёт побегов; скипетр показывает, что он царь последней и самой нижней части вселенной; ключ — его знак, потому что из его царства никто не может вернуться; колесница показывает круговороты тех, кто желает разбогатеть, а Плутон — бог богатств; три колеса — труд, опасность и неопределённость будущего; три коня: Метей («тёмный») — безумное решение приобрести то, что мало нужно, Адастр («делающий чёрным») — печаль и страх перед опасностями, Новий («тёплый») — пыл приобретать, сдерживаемый боязнью опасностей; Цербер — страж ада, невероятно свирепый и пожирающий всё",
+     "what_en": "A naked man, frightening in appearance, with a wreath of cypress on his head, with a small sceptre and a key in his hand, standing on a chariot with three wheels, drawn by three very fierce horses (Metheus, Astro and Novius), with Cerberus with three jaws at his feet",
+     "meaning_en": "He is depicted naked to show that the souls of the dead who go into the kingdom of Pluto are deprived of every good and comfort; frightening, because that is how it befits those who punish the wicked as they deserve; the cypress is consecrated to Pluto and is mournful because, once cut, it never sprouts again; the sceptre shows that he is king of the last and lowest part of the universe; the key is his emblem, because no one can return from his kingdom; the chariot shows the circlings of those who desire to grow rich, Pluto being the god of riches; the three wheels, the toil, danger and uncertainty of future things; the three horses: Metheus (“dark”), the mad resolve to acquire what is of little need, Adastro (“makes black”), the sadness and fear concerning dangers, Novius (“lukewarm”), the ardour of acquiring hindered by the fear of dangers; Cerberus is the guardian of hell, of incredible fierceness and a devourer of everything",
+     "what_frtrans": "Un homme nu, effrayant à voir, avec une guirlande de cyprès sur la tête, avec un petit sceptre et une clef à la main, debout sur un char à trois roues, tiré par trois chevaux très farouches (Métheus, Astro et Novius), avec Cerbère à trois gueules aux pieds",
+     "meaning_frtrans": "On le représente nu pour montrer que les âmes des morts qui vont au royaume de Pluton sont privées de tout bien et de tout confort ; effrayant, parce qu'il convient qu'il en soit ainsi de ceux qui doivent châtier les scélérats selon leurs mérites ; le cyprès est consacré à Pluton et est triste parce que, une fois coupé, il ne repousse plus ; le sceptre montre qu'il est roi de la dernière et plus basse partie de l'univers ; la clef est son emblème, parce que nul ne peut revenir de son royaume ; le char montre les détours de ceux qui désirent s'enrichir, Pluton étant le dieu des richesses ; les trois roues, la fatigue, le danger et l'incertitude des choses futures ; les trois chevaux : Métheus (« obscur »), la folle résolution d'acquérir ce dont on a peu besoin, Adastro (« qui noircit »), la tristesse et la peur à propos des dangers, Novius (« tiède »), l'ardeur d'acquérir empêchée par la crainte des dangers ; Cerbère est le gardien de l'enfer, d'une férocité incroyable et dévorant tout"
+    }
+   ],
+   "motifs": [
+    "nudity",
+    "cypress-wreath",
+    "sceptre",
+    "key",
+    "chariot",
+    "wheel",
+    "horse",
+    "cerberus",
+    "pluto"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -8136,7 +8368,7 @@
     "§Chariot of Fire",
     "Vulcan was taken by the ancients to stand for fire, and it was the custom to depict him naked, ugly, smoke-blackened, lame, with a sky-blue hat on his head, holding a hammer in one hand and tongs in the left.",
     "This figure stands on an island, at the foot of which there is a great flame of fire, and in the midst of it various kinds of arms, and the said island is set with fine grace on a chariot drawn by two dogs.",
-    "Boccaccio in the book of the Genealogy of the Gods says that fire is of two kinds. The first is the element of fire, which we do not see, and this the poets often call Jupiter; and the other is elemental fire, which we use on earth, and by this the figure of Vulcan is meant. The first is kindled in the air by the very swift circular motion of the clouds and generates thunder; the second is the fire that we kindle from wood and other things that burn.",
+    "Boccaccio in the book of the Genealogy of the Gods says that fire is of two kinds. The first is the element of fire, which we do not see, and this the poets often call Jupiter; and the other is material fire, which we use on earth, and by this the figure of Vulcan is meant. The first is kindled in the air by the very swift circular motion of the clouds and generates thunder; the second is the fire that we kindle from wood and other things that burn.",
     "He is depicted ugly because he was born so, and by his father, who is said to have been Jupiter, and his mother Juno, he was hurled from heaven, so that he fell onto the island of Lemnos in the Aegean Sea; for this reason the aforesaid island is depicted beside him. From this fall he remained lame and hipshot. Hence he is mocked by the gods at the banquet that Homer invents at the end of the first book of the Iliad, where he says in his own language: ¶Immense laughter arose among the blessed gods, when they saw Vulcan serving through the house. / (Homer)",
     "Not for any other reason than that he limped, a ridiculous imperfection in a person when he moves and performs some action of exercise. Yet from this very imperfection Giovanni Zaratino Castellini, my friend, truly a gentleman of talent and fine letters, took pleasing matter for praise in this epigram of his.",
     "To Venus, on Tityrus the lame shepherd. ¶You are mistaken: he is not your son, Cytherea, Cupid, / foolish one, he resembles neither you his mother nor his father; / for he is blind, while you shine with bright light; / and his father Vulcan limps, while he flies. / Tityrus is wholly like you in his eyes and face, / and like your husband he himself limps in his foot: / let him be your son; now forsake your blind child: / this lame boy is fairer than your blind one. / (Giovanni Zaratino Castellini)",
@@ -8203,6 +8435,28 @@
       12
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Вулкан, нагой, безобразный, закопчённый, хромой, со шляпой небесного цвета на голове, с молотом в одной руке и клещами в левой, стоящий на острове, у подножия которого большое пламя огня, а посреди него различные виды оружия; остров поставлен на колесницу, запряжённую двумя собаками",
+     "meaning": "Вулкан означает огонь, которым мы пользуемся на земле; безобразен, потому что таким родился; остров — Лемнос, куда он упал, сброшенный с неба отцом и матерью, отчего остался хромым; хромота означает, что пламя огня стремится вверх неровно; нагим и в синей шляпе изображают, чтобы показать, что огонь чист и беспримесен; молот и клещи означают железо, сделанное с помощью огня; собаки — потому что в древности верили, что они охраняли храм Вулкана на Монджибелло, лаяли только на нечестивых и злых и ласкались к тем, кто шёл туда почтительно; пламя и оружие — знак победы тех, кто в древности делал из оружия врагов гору и сжигал её в жертву Вулкану",
+     "what_en": "Vulcan, naked, ugly, smoke-blackened, lame, with a sky-blue hat on his head, with a hammer in one hand and tongs in the left, standing on an island, at the foot of which there is a great flame of fire, and in the midst of it various kinds of arms; the island is set on a chariot drawn by two dogs",
+     "meaning_en": "Vulcan stands for the fire that we use on earth; he is ugly because he was born so; the island is Lemnos, where he fell, hurled from heaven by his father and mother, and so remained lame; his lameness signifies that the flame of fire tends upward unevenly; he is depicted naked and with a blue hat to show that fire is pure and sincere; the hammer and the tongs signify iron made with fire; the dogs, because it was believed in ancient times that they guarded the temple of Vulcan on Mount Etna, barked only at the impious and wicked, and fawned on those who went there devoutly; the flame and the arms are a sign of the victory of those who in ancient times made a heap of the enemies' arms and burned it as a sacrifice to Vulcan",
+     "what_frtrans": "Vulcain, nu, laid, enfumé, boiteux, avec un chapeau de couleur bleu céleste sur la tête, avec un marteau dans une main et une tenaille dans la gauche, debout sur une île, au pied de laquelle se trouve une grande flamme de feu, et au milieu d'elle diverses sortes d'armes ; l'île est placée sur un char tiré par deux chiens",
+     "meaning_frtrans": "Vulcain signifie le feu dont nous nous servons sur terre ; il est laid parce qu'il naquit ainsi ; l'île est Lemnos, où il tomba, précipité du ciel par son père et sa mère, ce dont il resta boiteux ; sa claudication signifie que la flamme du feu tend vers le haut de façon inégale ; on le représente nu et avec le chapeau bleu pour montrer que le feu est pur et sincère ; le marteau et la tenaille signifient le fer travaillé par le feu ; les chiens, parce que l'on croyait anciennement qu'ils gardaient le temple de Vulcain sur le Mongibello, n'aboyaient qu'aux impies et aux méchants et faisaient fête à ceux qui y allaient avec dévotion ; la flamme et les armes sont un signe de la victoire de ceux qui, anciennement, faisaient un monceau des armes des ennemis et le brûlaient en sacrifice à Vulcain"
+    }
+   ],
+   "motifs": [
+    "nudity",
+    "hat",
+    "hammer",
+    "pincers",
+    "flame",
+    "weapon",
+    "island",
+    "chariot",
+    "dog",
+    "vulcan"
    ],
    "part": 1,
    "num": "",
@@ -8289,6 +8543,27 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Юнона как воздух: матрона, сидящая на богато украшенном кресле, с белым покрывалом на голове, которую охватывает повязка на манер древнего царского венца, полная зелёных, красных и лазурных драгоценных камней; цвет лица сияющий; одежда цвета стекла, а поверх неё другая, из тёмного покрывала; вокруг колен полоса разных цветов; в правой руке молния, в левой бубен; на колеснице, влекомой двумя прекраснейшими павлинами",
+     "meaning": "Разные цвета и прочее, сказанное выше, означают перемены воздуха по тем явлениям, что в нём возникают: дождь, ясная погода, порыв ветров, туман, буря, снег, роса, молнии, громы (это означает бубен, который она держит в руке), а также кометы, радуга, испарения, воспламенённые зарницы и облака; павлины — птицы, посвящённые этой богине",
+     "what_en": "Juno as air: a matron seated upon a nobly adorned chair, with a white veil covering her head, which is encircled by a band in the manner of an ancient and royal crown, full of green, red and azure jewels; the colour of her face radiant; a dress the colour of glass, and over it another of dark veil; around her knees a band of various colours; a thunderbolt in her right hand and a tambourine in her left; upon a chariot drawn by two most beautiful peacocks",
+     "meaning_en": "The various colours and the other things mentioned above signify the changes of the air, through the phenomena that appear in it, such as rain, fair weather, the violence of the winds, mist, storm, snow, dew, lightning, thunder (and this is what the tambourine she holds in her hand signifies), and besides these, comets, the rainbow, vapours, kindled flashes of lightning and clouds; the peacocks are birds consecrated to this goddess",
+     "what_frtrans": "Junon, pour l'air : une matrone assise sur un siège noblement orné, avec un voile blanc qui lui couvre la tête, laquelle est entourée d'un bandeau à la façon d'une couronne antique et royale, pleine de pierreries vertes, rouges et azur ; la couleur du visage resplendissante ; un vêtement de la couleur du verre, et par-dessus un autre, de voile sombre ; autour des genoux une bande de diverses couleurs ; un foudre dans la main droite et un tambourin dans la gauche ; sur un char tiré par deux très beaux paons",
+     "meaning_frtrans": "Les diverses couleurs et les autres choses susdites signifient les changements de l'air, par les accidents qui y apparaissent, comme la pluie, la sérénité, l'impétuosité des vents, le brouillard, la tempête, la neige, la rosée, les foudres, les tonnerres (et c'est ce que signifie le tambourin qu'elle tient en main), en outre les comètes, l'arc-en-ciel, les vapeurs, les éclairs enflammés et les nuées ; les paons sont des oiseaux consacrés à cette déesse"
+    }
+   ],
+   "motifs": [
+    "juno",
+    "chair",
+    "veil",
+    "headband",
+    "jewel",
+    "lightning",
+    "tambourine",
+    "chariot",
+    "peacock"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -8321,7 +8596,7 @@
     "§Колесница Воды",
     "Нептун изображён Форнутом в первой книге «О природе богов» как вода.",
     "Старик с бородой и волосами цвета морской воды и с тканью на себе того же цвета, в правой руке держит трезубец; эта фигура стоит на морской раковине с колёсами, влекомой двумя китами или двумя морскими конями посреди моря, где видны разные рыбы.",
-    "Нептун был одним из трёх братьев, и ему по жребию досталась вода, потому его назвали богом моря, и древние обычно изображали его то спокойным и тихим, то разгневанным.",
+    "Нептун был одним из трёх братьев, и ему по жребию досталась вода, потому его назвали богом моря, и древние обычно изображали его то спокойным и тихим, то взволнованным.",
     "Цвет бороды и волос, а также ткани, что на нём, означает (как сообщает упомянутый Форнут) цвет моря.",
     "Трезубец указывает на три природы воды, потому что воды источников и рек сладкие, а морские солёные и горькие; озёрные же не горьки, но и вкусу не приятны.",
     "Колесница приписана ему, чтобы показать его движение по поверхности, которое совершается с вращением и шумом, как и свойственно колёсам колесницы.",
@@ -8382,6 +8657,27 @@
       8
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Нептун как вода: старик с бородой и волосами цвета морской воды и с тканью на себе того же цвета, с трезубцем в правой руке; стоящий на морской раковине с колёсами, влекомой двумя китами или двумя морскими конями посреди моря, где видны разные рыбы",
+     "meaning": "Нептуну по жребию досталась вода, потому его назвали богом моря; цвет бороды, волос и ткани означает цвет моря; трезубец указывает на три природы воды: воды источников и рек сладкие, морские солёные и горькие, озёрные не горьки, но и вкусу не приятны; колесница показывает его движение по поверхности, которое совершается с вращением и шумом, как у колёс колесницы; кони — Нептун был их изобретателем (ударив трезубцем по земле, он вывел из неё коня и, по Диодору, первым их укротил)",
+     "what_en": "Neptune as water: an old man, with beard and hair of the colour of sea water and a cloth about him of the same colour, with a trident in his right hand; standing upon a sea-shell with wheels, drawn by two whales, or by two sea-horses, in the midst of the sea, where various fishes are seen",
+     "meaning_en": "To Neptune water fell by lot, and for this reason he was called god of the sea; the colour of the beard, the hair and the cloth signifies the colour of the sea; the trident shows the three natures of water: those of springs and rivers are sweet, those of the sea are salt and bitter, and those of lakes are neither bitter nor pleasant to the taste; the chariot shows his movement on the surface, which takes place with a turning and a noise, as the wheels of a chariot do; the horses show that Neptune was their inventor (striking the earth with his trident, he made a horse come out of it and, according to Diodorus, he was the first to tame them)",
+     "what_frtrans": "Neptune, pour l'eau : un vieillard avec la barbe et les cheveux de la couleur de l'eau marine, et une étoffe de la même couleur sur lui, avec un trident dans la main droite ; se tenant sur une conque marine à roues, tirée par deux baleines, ou bien par deux chevaux marins, au milieu de la mer, où l'on voit divers poissons",
+     "meaning_frtrans": "À Neptune l'eau échut par le sort, et c'est pourquoi on l'appela dieu de la mer ; la couleur de la barbe, des cheveux et de l'étoffe signifie la couleur de la mer ; le trident montre les trois natures de l'eau : celles des fontaines et des fleuves sont douces, celles de la mer sont salées et amères, et celles des lacs ne sont pas amères, ni pourtant agréables au goût ; le char montre son mouvement à la surface, qui se fait avec une révolution et un bruit, comme le font les roues d'un char ; les chevaux montrent que Neptune en fut l'inventeur (en frappant la terre de son trident, il en fit sortir un cheval et, selon Diodore, il fut le premier à les dompter)"
+    }
+   ],
+   "motifs": [
+    "neptune",
+    "beard",
+    "trident",
+    "shell",
+    "chariot",
+    "whale",
+    "sea-horse",
+    "sea",
+    "fish"
    ],
    "part": 1,
    "num": "",
@@ -8493,6 +8789,27 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Матрона с головным убором в виде башенного венца; платье, вышитое разными листьями деревьев, зелёной травой и цветами; в правой руке скипетр, в левой ключ; сидящая на четырёхугольной колеснице о четырёх колёсах, на которой несколько пустых сидений, влекомой двумя львами",
+     "meaning": "Венец в форме башни показывает, что её следует понимать как землю, окружность которой подобна диадеме, украшенной городами, башнями, замками и селениями; платье с вышивкой, трава и цветы обозначают леса и бесчисленные виды вещей, которыми покрыта поверхность земли; скипетр означает царства, богатства и могущество властителей земли; ключ (по Исидору) показывает, что зимой земля запирается и скрывает семя, а весной, когда оно прорастает, говорят, что земля отпирается; львы показывают обычай земледелия при посеве, потому что, идя по пыли, они хвостом портят свои следы, как и земледельцы, засыпающие борозды после посева; пустые сиденья означают, что дома и города часто остаются пустыми из-за войны или чумы, или что на земле много мест необитаемы, или что земля держит много сидений пустыми для тех, кому предстоит родиться",
+     "what_en": "A matron with a headdress in the form of a crown of towers; a robe embroidered with various leaves of trees, with green grasses and flowers; a sceptre in her right hand and a key in her left; seated upon a square chariot with four wheels, upon which there are several empty seats, drawn by two lions",
+     "meaning_en": "The crown in the form of a tower shows that she is to be understood as the earth, the circuit of the earth being like a diadem adorned with cities, towers, castles and villages; the robe with its embroideries, the grasses and the flowers denote the forests and the infinite kinds of things with which the surface of the earth is covered; the sceptre signifies the kingdoms, the riches and the power of the lords of the earth; the key (according to Isidore) shows that in winter the earth shuts itself up and hides the seed, and in spring, when it sprouts, the earth is said to open; the lions show the practice of agriculture in sowing, because lions, when they journey through dust, spoil the traces of their feet with the tail, as farmers do who cover the furrows after sowing; the empty seats mean that houses and cities often remain empty through war or plague, or that many places on the earth are uninhabited, or that the earth keeps many seats empty for those who are yet to be born",
+     "what_frtrans": "Une matrone avec, pour coiffure sur la tête, une couronne de tours ; un vêtement brodé de feuilles variées d'arbres, d'herbes vertes et de fleurs ; un sceptre dans la main droite et une clef dans la gauche ; assise sur un char carré à quatre roues, sur lequel se trouvent plusieurs sièges vides, tiré par deux lions",
+     "meaning_frtrans": "La couronne en forme de tour montre qu'elle doit être comprise comme la terre, le tour de la terre étant à la manière d'un diadème orné de villes, de tours, de châteaux et de villages ; le vêtement avec ses broderies, les herbes et les fleurs dénotent les forêts et les espèces infinies de choses dont la surface de la terre est couverte ; le sceptre signifie les royaumes, les richesses et la puissance des seigneurs de la terre ; la clef (selon Isidore) montre que la terre, au temps de l'hiver, se ferme et cache la semence, et qu'au printemps, quand elle germe, on dit que la terre s'ouvre ; les lions montrent l'usage de l'agriculture dans l'ensemencement, car les lions, quand ils font leur chemin dans la poussière, brouillent avec la queue les traces de leurs pieds, comme le font les cultivateurs qui recouvrent les sillons après avoir semé ; les sièges vides signifient que les maisons et les villes restent souvent vides à cause de la guerre ou de la peste, ou que beaucoup de lieux de la terre sont inhabités, ou que la terre tient toujours beaucoup de sièges vides pour ceux qui doivent naître"
+    }
+   ],
+   "motifs": [
+    "mural-crown",
+    "leaf",
+    "plant",
+    "flower",
+    "sceptre",
+    "key",
+    "chariot",
+    "chair",
+    "lion"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -8562,6 +8879,24 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, подобная матроне, на колеснице о четырёх колёсах; у Тибулла — с двумя чёрными конями, у некоторых других колесницу везут два филина; у Вергилия — с двумя большими чёрными крыльями, распростёртыми так, что кажется, будто она летит; у Овидия — с венком из мака на голове",
+     "meaning": "Четыре колеса показывают четыре стражи ночи; чёрные кони означают темноту ночи; филины — ночные птицы; крыльями она показывает, что покрывает землю; венок из мака означает сон",
+     "what_en": "A woman, like a matron, upon a chariot with four wheels; in Tibullus with two black horses, in some others drawn by two owls; in Virgil with two great black wings, spread in such a way that she seems to fly; in Ovid with her head girded with a wreath of poppy",
+     "meaning_en": "The four wheels show the four watches of the night; the black horses signify the darkness of night; the owls are nocturnal birds; by the wings she shows that she overshadows the earth; the wreath of poppy signifies sleep",
+     "what_frtrans": "Une femme, comme une matrone, sur un char à quatre roues ; chez Tibulle avec deux chevaux noirs, chez d'autres tirée par deux hiboux ; chez Virgile avec deux grandes ailes noires, déployées de façon qu'elle semble voler ; chez Ovide la tête ceinte d'une guirlande de pavot",
+     "meaning_frtrans": "Les quatre roues montrent les quatre veilles de la nuit ; les chevaux noirs signifient l'obscurité de la nuit ; les hiboux sont des oiseaux nocturnes ; par les ailes elle montre qu'elle couvre la terre ; la guirlande de pavot signifie le sommeil"
+    }
+   ],
+   "motifs": [
+    "nyx",
+    "chariot",
+    "horse",
+    "owl",
+    "wing",
+    "poppy-wreath"
    ],
    "part": 1,
    "num": "",
@@ -8662,6 +8997,29 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Весёлый нагой юноша с рысьей шкурой через плечо, увенчанный плющом; в правой руке тирс, также обвитый плющом; на колеснице, со всех сторон украшенной лозами с белыми и чёрными гроздьями и влекомой пантерами и тиграми",
+     "meaning": "Поэты говорят, что Вакх — изобретатель вина и его бог; юноша с венком из плюща: плющ посвящён Вакху и всегда зелен, им обозначается сила вина, которое никогда не стареет, а чем старше, тем сильнее; весёлый — потому что вино веселит сердце людей и, если пить умеренно, придаёт бодрости и увеличивает силы; нагой — потому что те, кто пьёт сверх меры, становятся пьяными и выдают всё, или приходят к большой бедности и остаются нагими, или потому что питьё без меры порождает жар; тирс, обвитый плющом, указывает, что как плющ связывает всё, за что цепляется, так и вино связывает человеческие умы; шкура рыси показывает, что это животное приписано Вакху, а также что вино, принимаемое умеренно, увеличивает отвагу и зоркость, ведь у рыси очень острое зрение; колесница означает непостоянство пьяных, потому что чрезмерное вино кружит голову, как кружатся колёса; тигры показывают жестокость пьяных, потому что бремя вина никого не щадит",
+     "what_en": "A cheerful naked young man with a lynx skin slung from the shoulder, crowned with ivy; a thyrsus in his right hand, likewise wreathed with ivy; upon a chariot adorned all round with vines bearing white and black grapes, drawn by panthers and tigers",
+     "meaning_en": "The poets say that Bacchus was the inventor of wine and the god of it; the young man with the wreath of ivy: ivy is dedicated to Bacchus and is always green, and by it is denoted the vigour of wine, which never grows old but rather, the older it is, the greater its power; cheerful, because wine gladdens the hearts of men and, drunk in moderation, gives vigour and increases strength; naked, because those who drink beyond measure become drunk and reveal everything, or come to great poverty and are left bare, or because drinking beyond bounds generates heat; the thyrsus wreathed with ivy denotes that, just as ivy binds everything to which it clings, so wine binds human minds; the lynx skin shows that this animal is attributed to Bacchus, and also that wine taken in moderation increases boldness and sight, the lynx being said to have most acute sight; the chariot signifies the fickleness of drunkards, because too much wine makes men's brains spin, as the wheels spin; the tigers show the cruelty of drunkards, because the burden of wine spares no one",
+     "what_frtrans": "Un jeune homme joyeux et nu, avec une peau de loup-cervier en bandoulière, couronné de lierre ; un thyrse dans la main droite, lui aussi entouré de lierre ; sur un char orné de tous côtés de vignes avec des raisins blancs et noirs, tiré par des panthères et des tigres",
+     "meaning_frtrans": "Les poètes disent que Bacchus fut l'inventeur du vin et qu'il en est le dieu ; le jeune homme à la guirlande de lierre : le lierre est consacré à Bacchus et il est toujours vert, et par lui on désigne la vigueur du vin, qui ne vieillit jamais mais, au contraire, plus il est ancien, plus grande est sa puissance ; joyeux, parce que le vin réjouit le cœur des hommes et que, bu avec modération, il donne de la vigueur et accroît les forces ; nu, parce que ceux qui boivent sans mesure deviennent ivres et révèlent tout, ou arrivent à la pauvreté et restent nus, ou parce que boire hors des bornes engendre la chaleur ; le thyrse entouré de lierre dénote que, de même que le lierre lie tout ce à quoi il s'accroche, ainsi le vin lie les esprits humains ; la peau du loup-cervier montre que cet animal est attribué à Bacchus, et aussi que le vin pris avec modération accroît l'audace et la vue, car on dit que le loup-cervier a la vue très aiguë ; le char signifie l'instabilité des ivrognes, parce que trop de vin fait tourner la tête aux hommes, comme tournent les roues ; les tigres montrent la cruauté des ivrognes, parce que le poids du vin n'épargne personne"
+    }
+   ],
+   "motifs": [
+    "bacchus",
+    "nudity",
+    "lynx",
+    "ivy-garland",
+    "thyrsus",
+    "ivy",
+    "chariot",
+    "vine",
+    "grapes",
+    "panther",
+    "tiger"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -8752,6 +9110,28 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Девочка такой красоты, какую поэты стараются выразить словами, составляя её из золотых роз, пурпура, росы и подобных прелестей; платье до пояса белоснежное, тонкое и словно прозрачное, от пояса до колен верхнее платье из алой ткани с прорезями и узлами, от колен до ног цвета золота, разрезанное от бёдер, так что видны обнажённые ноги, и платье и верхнее платье развеваются на ветру, образуя складки и трепещущие края; руки обнажённые, цвета роз, одной рукой разбрасывающая разные цветы; за плечами крылья разных цветов; на голове венок из роз, в левой руке зажжённый факел; сидящая на позолоченном кресле на колеснице, влекомой конём Пегасом или же двумя конями, один сияющего белого цвета, другой сияющего красного; или же впереди неё Амур с факелом, а позади другой, который другим факелом будит Тифона",
+     "meaning": "Три цвета платья соответствуют трём состояниям и трём именам Авроры: Белая (Alba), Алая (Vermiglia) и Оранжевая (Rancia); прорези и узлы подражают отблескам на облаках, когда она алая; цвет золота — когда она оранжевая; цветы разбрасывает потому, что с её появлением раскрываются все, что ночью были закрыты; крылья показывают быстроту её движения, потому что, гонимая солнечными лучами, она скоро исчезает; факел означает утренний свет, по которому мы видим, как перед восходом солнца белеет небо; Пегас — потому что Аврора подруга поэтов и всех учёных; белый конь означает, что от рождения Авроры из Солнца происходит ясность неба, которая называется Авророй (по Боккаччо); красный конь — начало утра: пока пары, поднимающиеся от земли, препятствуют, с приходом Солнца Аврора уходит, так что небо краснеет",
+     "what_en": "A girl of that beauty which the poets strive to express in words, composing her of roses of gold, of purple, of dew and similar charms; a robe down to the waist, white, thin and as if transparent; from the waist to the knees an overgarment of scarlet with slashes and knots; from the knees to the feet, of the colour of gold; slit from the thighs, so that her bare legs are shown, both robe and overgarment blown by the wind, making folds and fluttering ends; bare arms, with the complexion of roses, scattering various flowers with one of her hands; at the shoulders wings of various colours; on her head a wreath of roses, in her left hand a lighted torch; seated upon a gilded chair, upon a chariot drawn by the horse Pegasus, or by two horses, one of a shining white colour and the other shining red; or a Cupid is sent ahead of her with a torch, and another after her, who wakes Tithonus with another",
+     "meaning_en": "The three colours of the dress answer to her three states and three names: White (Alba), Vermilion (Vermiglia) and Orange (Rancia); the slashes and knots imitate the reflections in the clouds when she is vermilion; the colour of gold represents her when she is orange; she scatters the flowers because at her appearance all those open that were closed during the night; the wings show the swiftness of her movement, since, driven by the rays of the sun, she soon vanishes; the torch signifies the morning splendour by which we see the sky grow white before the sun rises; Pegasus, since Aurora is a friend of the poets and of all scholars; the white horse denotes that, when Aurora is born from the Sun, there proceeds that brightness of the sky which is called dawn (according to Boccaccio); the red horse denotes the beginning of the morning: since the vapours that rise from the earth stand in the way, through the coming of the Sun Aurora departs, so that the sky turns red",
+     "what_frtrans": "Une fillette d'une beauté que les poètes s'efforcent d'exprimer par des paroles, en la composant de roses d'or, de pourpre, de rosée et d'agréments semblables ; un vêtement jusqu'à la ceinture, d'un blanc éclatant, fin et comme transparent ; de la ceinture jusqu'aux genoux, un surcot d'écarlate avec des crevés et des nœuds ; des genoux jusqu'aux pieds, de couleur d'or ; fendu à partir des cuisses, de sorte qu'on voit ses jambes nues, le vêtement comme le surcot agités par le vent et faisant des plis et des flottements ; les bras nus, de carnation de roses, répandant de diverses fleurs d'une de ses mains ; aux épaules des ailes de couleurs variées ; sur la tête une guirlande de roses, dans la main gauche un flambeau allumé ; assise sur un siège doré, sur un char tiré par le cheval Pégase, ou bien par deux chevaux, l'un d'un éclat blanc et l'autre d'un éclat rouge ; ou bien devant elle un Amour qui porte un flambeau, et un autre derrière, qui réveille Tithon avec un autre flambeau",
+     "meaning_frtrans": "Les trois couleurs du vêtement répondent à ses trois états et à ses trois noms : Blanche (Alba), Vermeille (Vermiglia) et Orangée (Rancia) ; les crevés et les nœuds imitent les reflets dans les nuages quand elle est vermeille ; la couleur d'or la représente quand elle est orangée ; elle répand les fleurs parce qu'à son apparition s'ouvrent toutes celles qui pendant la nuit étaient fermées ; les ailes montrent la vitesse de son mouvement, parce que, poussée par les rayons du soleil, elle disparaît aussitôt ; le flambeau signifie la splendeur matinale par laquelle nous voyons, avant que le soleil se lève, le ciel blanchir ; Pégase, parce que l'Aurore est amie des poètes et de tous ceux qui étudient ; le cheval blanc dénote que, de l'Aurore naissant du Soleil, procède la clarté du ciel qu'on appelle aurore (selon Boccace) ; le cheval rouge dénote le commencement du matin : les vapeurs qui s'élèvent de la terre y faisant obstacle, par la venue du Soleil l'Aurore s'en va, si bien que le ciel rougeoie"
+    }
+   ],
+   "motifs": [
+    "aurora",
+    "rose-wreath",
+    "flower",
+    "wing",
+    "torch",
+    "chair",
+    "chariot",
+    "pegasus",
+    "horse",
+    "cupid"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -8830,6 +9210,22 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Мужчина в круге, с зажжённым факелом в руке, на колеснице, влекомой четырьмя конями",
+     "meaning": "Четыре коня означают четыре части дня: восход, закат и двое сумерек, или же полдень и полночь, которая тоже бежит впереди Солнца",
+     "what_en": "A man in a circle, with a lighted torch in his hand, upon a chariot drawn by four horses",
+     "meaning_en": "The four horses signify the four parts of the day: the rising and the setting, and the two twilights; or midday and midnight, which also runs ahead of the Sun",
+     "what_frtrans": "Un homme dans un cercle, avec un flambeau allumé à la main, sur un char tiré par quatre chevaux",
+     "meaning_frtrans": "Les quatre chevaux signifient les quatre parties du jour : le lever, le coucher et les deux crépuscules ; ou bien le midi et le minuit, qui lui aussi court devant le Soleil"
+    }
+   ],
+   "motifs": [
+    "circle",
+    "chariot",
+    "torch",
+    "horse"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -8899,6 +9295,22 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Мужчина на колеснице, влекомой четырьмя конями, с факелом в руке; его ведёт Аврора",
+     "meaning": "Четыре коня — по причине, сказанной выше (у колесницы естественного дня); факел — из-за света, который он приносит",
+     "what_en": "A man upon a chariot drawn by four horses, with a torch in his hand; guided by Aurora",
+     "meaning_en": "The four horses, for the reason given above (in the Chariot of the Natural Day); the torch, for the light it brings",
+     "what_frtrans": "Un homme sur un char tiré par quatre chevaux, avec un flambeau à la main ; conduit par l'Aurore",
+     "meaning_frtrans": "Les quatre chevaux, pour la raison dite plus haut (au Char du jour naturel) ; le flambeau, pour la lumière qu'il apporte"
+    }
+   ],
+   "motifs": [
+    "chariot",
+    "horse",
+    "torch",
+    "aurora"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -8967,6 +9379,20 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Мужчина на колеснице с четырьмя белыми конями, которых ведут четыре времени года",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A man upon a chariot with four white horses guided by the four seasons",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Un homme sur un char avec quatre chevaux blancs conduits par les quatre saisons",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "chariot",
+    "horse"
    ],
    "part": 1,
    "num": "",
@@ -9052,6 +9478,24 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина на колеснице, влекомой двумя свирепейшими драконами; на голове венок из колосьев пшеницы; в правой руке пучок мака, в левой зажжённый факел",
+     "meaning": "Драконы показывают кривые борозды, которые делают быки при пахоте земли (под Церерой понимают землю), или же змею, изгнанную Эврилохом с острова Саламин, которая, спасшись в храме Цереры, осталась там её служителем; венок из колосьев означает, что Церера — земля, полная и щедрая производительница хлеба; мак — её плодородие; пылающий факел, полагает Рипа, означает время лета, когда сильнее всего жгут лучи Солнца, созревают злаки и выжигают стерню, отчего земля становится жирной и приносит величайшее изобилие",
+     "what_en": "A woman upon a chariot drawn by two most fierce dragons; on her head a wreath of ears of wheat; in her right hand a small bunch of poppy, in her left a lighted torch",
+     "meaning_en": "The dragons show the crooked furrows that oxen make when they plough the earth (Ceres being understood as the earth), or the serpent driven out by Eurylochus from the island of Salamis, which, having taken refuge in the temple of Ceres, stayed there as her minister; the wreath of ears of wheat signifies that Ceres is the earth, full and abundant producer of grain; the poppy signifies its fertility; the burning torch, Ripa believes, is to be understood as the time of summer, when the rays of the Sun burn most, the crops ripen and the stubble is burned, so that the earth becomes fat and yields very great abundance",
+     "what_frtrans": "Une femme sur un char tiré par deux dragons très féroces ; sur la tête une guirlande d'épis de blé ; dans la main droite un petit bouquet de pavot, dans la gauche un flambeau allumé",
+     "meaning_frtrans": "Les dragons montrent les sillons tortueux que font les bœufs quand ils labourent la terre (c'est la terre qu'on entend par Cérès), ou bien le serpent chassé de l'île de Salamine par Eurylokhos, qui, s'étant réfugié dans le temple de Cérès, y demeura comme son ministre ; la guirlande d'épis de blé signifie que Cérès est la terre, pleine et large productrice de blé ; le pavot, sa fertilité ; le flambeau ardent, croit Ripa, doit s'entendre du temps de l'été, quand les rayons du Soleil brûlent le plus, que les blés mûrissent et qu'on brûle le chaume, si bien que la terre devient grasse et rend une très grande abondance"
+    }
+   ],
+   "motifs": [
+    "ceres",
+    "chariot",
+    "dragon",
+    "wheat-wreath",
+    "poppy",
+    "torch"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -9082,7 +9526,7 @@
    "en": "Chariot of Ocean",
    "text_ru": [
     "§Колесница Океана",
-    "Нагой старик почтенного вида, цвета морской воды, с бородой и длинными волосами, полными водорослей и ракушек, и других вещей, подобных тем, что рождаются в море; он стоит на колеснице, устроенной наподобие скалы, полной всех тех вещей, что рождаются на скалах, и, как рассказывает Боккаччо в 7-й книге «Родословной богов», её везут два огромных кита; в руках у него морской старец[?1].",
+    "Нагой старик почтенного вида, цвета морской воды, с бородой и длинными волосами, полными водорослей и маленьких улиток, и других вещей, подобных тем, что рождаются в море; он стоит на колеснице, устроенной наподобие скалы, полной всех тех вещей, что рождаются на скалах, и, как рассказывает Боккаччо в 7-й книге «Родословной богов», её везут два огромных кита; в руках у него морской старец[?1].",
     "Старцем и почтенного вида его изображают потому (как говорит Боккаччо в вышеназванной книге), что Океан — отец богов и всех вещей, и Гомер в «Илиаде», где вводит Юнону, говорит, что Океан — источник рождения всех богов.",
     "Колесница показывает, что Океан идёт вокруг земли, округлость которой показана колёсами колесницы; а везут её киты, потому что они так же пробегают всё море, как вода моря окружает всю землю.",
     "Он держит морского старца, чтобы показать, что, поскольку Океана киты ведут по великому морю, он был богат многими морскими быками и многими сонмами нимф, и то и другое показывают многие свойства вод и разные явления, которые часто в них видны."
@@ -9130,6 +9574,26 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Нагой старик почтенного вида, цвета морской воды, с бородой и длинными волосами, полными водорослей и маленьких улиток и других вещей, подобных тем, что рождаются в море; на колеснице, устроенной наподобие скалы, полной всех тех вещей, что рождаются на скалах, влекомой двумя огромными китами; в руках морской старец",
+     "meaning": "Старцем и почтенного вида его изображают потому, что Океан — отец богов и всех вещей; колесница показывает, что Океан идёт вокруг земли, округлость которой показана колёсами; киты везут её, потому что они так же пробегают всё море, как вода моря окружает всю землю; морского старца он держит, чтобы показать, что он богат многими морскими быками и сонмами нимф, а то и другое показывает многие свойства вод и разные явления в них",
+     "what_en": "A naked old man of venerable aspect, of the colour of sea water, with a beard and long hair full of seaweed and little snails and other things like those that grow in the sea; upon a chariot made in the manner of a rock, full of all those things that grow upon rocks, drawn by two very great whales; in his hands an old man of the sea",
+     "meaning_en": "He is depicted old and of venerable aspect because Ocean is the father of the gods and of all things; the chariot shows that Ocean goes around the earth, whose roundness is shown by the wheels; the whales draw it because they run through the whole sea just as the water of the sea surrounds the whole earth; he holds the old man of the sea to show that he is rich in many sea oxen and in many troops of nymphs, both of which show the many properties of the waters and the various accidents seen in them",
+     "what_frtrans": "Un vieillard nu à l'aspect vénérable, de la couleur de l'eau marine, avec la barbe et les cheveux longs, pleins d'algues, de petits escargots et d'autres choses semblables à celles qui naissent dans la mer ; sur un char fait à la manière d'un rocher, plein de toutes les choses qui naissent sur les rochers, tiré par deux très grandes baleines ; dans les mains un vieillard marin",
+     "meaning_frtrans": "On le représente vieux et d'aspect vénérable parce que l'Océan est le père des dieux et de toutes choses ; le char montre que l'Océan va autour de la terre, dont la rotondité est montrée par les roues ; les baleines le tirent parce qu'elles parcourent ainsi toute la mer, comme l'eau de la mer entoure toute la terre ; il tient le vieillard marin pour montrer qu'il était riche de nombreux bœufs marins et de nombreuses troupes de nymphes, lesquels, l'un et l'autre, montrent les nombreuses propriétés des eaux et les divers accidents qu'on y voit"
+    }
+   ],
+   "motifs": [
+    "oceanus",
+    "nudity",
+    "beard",
+    "seaweed",
+    "chariot",
+    "rock",
+    "whale",
+    "snail"
    ],
    "part": 1,
    "num": "",
@@ -9205,6 +9669,26 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Жестокий отрок на огненной колеснице, влекомой четырьмя конями, много белее снега; с луком в руке и стрелами у боков; на плечах два больших крыла тысячи цветов, всё остальное нагое",
+     "meaning": "Против него не годится ни шлем, ни щит",
+     "what_en": "A cruel youth upon a chariot of fire, drawn by four steeds far whiter than snow; with a bow in his hand and arrows at his sides; upon his shoulders two great wings of a thousand colours, all the rest naked",
+     "meaning_en": "Against him neither helmet nor shield avails",
+     "what_frtrans": "Un garçon cruel sur un char de feu, tiré par quatre destriers bien plus blancs que neige ; l'arc à la main et des flèches aux flancs ; sur les épaules deux grandes ailes de mille couleurs, et tout le reste nu",
+     "meaning_frtrans": "Contre lui ne vaut heaume ni bouclier"
+    }
+   ],
+   "motifs": [
+    "cupid",
+    "chariot",
+    "horse",
+    "bow",
+    "arrow",
+    "wing",
+    "nudity",
+    "flame"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -9273,6 +9757,26 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Красивая женщина, одетая в белое, на колеснице, влекомой двумя единорогами; в правой руке пальмовая ветвь, в левой хрустальный щит, посреди которого колонна из яшмы; у ног связанный Купидон, с руками, заведёнными назад, со сломанными луком и стрелами",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A beautiful woman, dressed in white, upon a chariot drawn by two unicorns; a palm branch in her right hand and in her left a crystal shield, in the middle of which is a column of jasper; at her feet a Cupid bound with his hands behind him, with his bow and arrows broken",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une belle femme, vêtue de blanc, sur un char tiré par deux licornes ; une branche de palmier dans la main droite et dans la gauche un bouclier de cristal, au milieu duquel il y a une colonne de jaspe ; aux pieds un Cupidon lié, les mains derrière le dos, avec l'arc et les flèches brisés",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "chariot",
+    "unicorn",
+    "palm-branch",
+    "shield",
+    "column",
+    "cupid",
+    "bow",
+    "arrow"
    ],
    "part": 1,
    "num": "",
@@ -9348,6 +9852,21 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Смерть с косой в руке, стоящая на колеснице, влекомой двумя чёрными быками, под которой лежат разные мёртвые люди: папы, императоры, цари, кардиналы и другие государи и властители",
+     "meaning": "По Горацию, бледная смерть равной ногой стучит в хижины бедняков и в башни царей",
+     "what_en": "A Death, with a scythe in her hand, standing upon a chariot drawn by two black oxen, beneath which lie various dead persons: popes, emperors, kings, cardinals and other princes and lords",
+     "meaning_en": "According to Horace, pale death knocks with impartial foot at the cottages of the poor and the towers of kings",
+     "what_frtrans": "Une Mort, avec une faux de faucheur à la main, se tenant sur un char tiré par deux bœufs noirs, sous lequel gisent diverses personnes mortes : des papes, des empereurs, des rois, des cardinaux et d'autres princes et seigneurs",
+     "meaning_frtrans": "Selon Horace, la pâle mort frappe d'un pied égal les cabanes des pauvres et les tours des rois"
+    }
+   ],
+   "motifs": [
+    "chariot",
+    "bull",
+    "scythe"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -9416,6 +9935,20 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Молва, такая же, как изображена на своём месте, стоящая на колеснице, влекомой двумя слонами",
+     "meaning": "В тексте не толкуется (Рипа ссылается на объяснение Молвы в другом месте)",
+     "what_en": "Fame, as depicted in her own place, standing upon a chariot drawn by two elephants",
+     "meaning_en": "Not explained in the text (Ripa refers to the explanation of Fame elsewhere)",
+     "what_frtrans": "La Renommée, telle qu'elle est peinte à sa place, se tenant sur un char tiré par deux éléphants",
+     "meaning_frtrans": "Non expliqué dans le texte (Ripa renvoie à l'explication de la Renommée ailleurs)"
+    }
+   ],
+   "motifs": [
+    "chariot",
+    "elephant"
    ],
    "part": 1,
    "num": "",
@@ -9486,6 +10019,23 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Старик с двумя большими крыльями за плечами, опирающийся на два костыля, с песочными часами на макушке; стоящий на колеснице, влекомой двумя быстрейшими оленями",
+     "meaning": "В тексте не толкуется",
+     "what_en": "An old man with two great wings on his shoulders, leaning on two crutches, with an hourglass on the top of his head; standing upon a chariot drawn by two very swift stags",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Un vieillard avec deux grandes ailes aux épaules, appuyé sur deux béquilles, avec un sablier sur le sommet de la tête ; se tenant sur un char tiré par deux cerfs très rapides",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "wing",
+    "crutch",
+    "hourglass",
+    "chariot",
+    "deer"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -9554,6 +10104,20 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Отец, Сын, а над ними Дух Святой на колеснице, влекомой четырьмя евангелистами",
+     "meaning": "В тексте не толкуется",
+     "what_en": "The Father, the Son, and above them the Holy Spirit, in a chariot drawn by the four evangelists",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Le Père, le Fils, et au-dessus d'eux l'Esprit saint, sur un char tiré par les quatre évangélistes",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "chariot",
+    "evangelists"
    ],
    "part": 1,
    "num": "",
@@ -9633,6 +10197,21 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Измождённая и плохо одетая женщина, с ветвью ивы в правой руке и пемзой в левой; рядом тощая корова",
+     "meaning": "Тощесть показывает действие нехватки вещей, необходимых человеческой жизни: деньги, щедро тратимые в счастливые времена, в бесплодные почти целиком переходят во власть немногих, и бедняки остаются измождёнными и плохо одетыми из-за недостатка хлеба и денег; пемза и ива бесплодны, а бесплодие — главная причина недорода, но иногда он возникает и от ненасытной жадности торговцев; тощая корова — знак недорода, как показал Иосиф, истолковав сон фараона",
+     "what_en": "A gaunt and ill-clad woman, with a branch of willow in her right hand and a pumice stone in her left; beside her a lean cow",
+     "meaning_en": "Leanness shows the effect of the lack of the things necessary to human life: money, spent freely in happier times, in barren seasons passes almost wholly into the dominion of a few, and the poor remain gaunt and ill-clad through want of bread and of money; the pumice stone and the willow are sterile, and sterility is the principal cause of dearth, but sometimes it also arises from the insatiable greed of merchants; the lean cow is a sign of dearth, as Joseph showed when he explained the dream of Pharaoh",
+     "what_frtrans": "Une femme émaciée et mal vêtue, avec une branche de saule dans la main droite et une pierre ponce dans la gauche ; près d'elle une vache maigre",
+     "meaning_frtrans": "La maigreur montre l'effet du manque des choses nécessaires à la vie humaine : l'argent, qu'on dépense largement en des temps plus heureux, passe, dans les saisons stériles, presque tout entier au pouvoir d'un petit nombre, et les pauvres restent émaciés et mal vêtus faute de pain et d'argent ; la pierre ponce et le saule sont stériles, et la stérilité est la cause principale de la disette, mais elle naît parfois aussi de l'insatiable cupidité des marchands ; la vache maigre est un signe de disette, comme Joseph le montra quand il expliqua le songe de Pharaon"
+    }
+   ],
+   "motifs": [
+    "willow-branch",
+    "pumice",
+    "cow"
    ],
    "part": 1,
    "num": "",
@@ -9773,6 +10352,40 @@
    ],
    "bind_method": "надпись у гравюры + колонтитул + описание фигуры; заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина, одетая в красное, с пылающим сердцем в правой руке, левой обнимающая мальчика",
+     "meaning": "Милосердие — навык воли, вложенный Богом, склоняющий любить Его как конечную цель, а ближнего как самих себя; пылающее сердце и мальчик на руках указывают, что милосердие — чувство и чистое, и пылающее в душе к Богу и к творениям; сердце горит, когда любит, потому что духи, движимые достойным предметом, стягивают кровь к сердцу, которое от её жара, как говорят, горит по уподоблению; мальчик — согласно слову Христа: «Что сделали одному из малейших Моих, Мне сделали»; красное одеяние по сходству с цветом крови показывает, что истинное милосердие простирается до пролития крови (по свидетельству святого Павла)",
+     "what_en": "A woman dressed in red, with a burning heart in her right hand, embracing a boy with her left",
+     "meaning_en": "Charity is a habit of the will, infused by God, which inclines us to love Him as our last end and our neighbour as ourselves; the burning heart and the boy in her arms note that charity is an affection both pure and ardent in the soul towards God and towards creatures; the heart is said to burn when it loves, because the spirits, moved by some worthy object, make the blood contract towards the heart, which, altered by its heat, is said to burn by similitude; the boy, in conformity with the saying of Christ: “What you have done to one of the least of Mine, you have done to Me”; the red garment, by its likeness to the colour of blood, shows that true charity extends to the shedding of it (according to the testimony of Saint Paul)",
+     "what_frtrans": "Une femme vêtue d'un vêtement rouge, avec un cœur ardent dans la main droite, embrassant de la gauche un jeune garçon",
+     "meaning_frtrans": "La charité est un habitus de la volonté infusé par Dieu, qui nous incline à L'aimer comme notre dernière fin et le prochain comme nous-mêmes ; le cœur ardent et le jeune garçon dans les bras notent que la charité est un sentiment à la fois pur et ardent dans l'âme envers Dieu et envers les créatures ; on dit que le cœur brûle quand il aime, parce que les esprits, mus par quelque objet digne, font refluer le sang vers le cœur, lequel, s'altérant par sa chaleur, est dit brûler par comparaison ; le jeune garçon, conformément à la parole du Christ : « Ce que vous avez fait à l'un de Mes plus petits, c'est à Moi que vous l'avez fait » ; le vêtement rouge, par la ressemblance qu'il a avec la couleur du sang, montre que la vraie charité s'étend jusqu'à l'effusion de celui-ci (selon le témoignage de saint Paul)"
+    },
+    {
+     "what": "Другая: женщина, одетая в красное, с пламенем горящего огня на макушке; на левой руке мальчик, которому она даёт молоко; двое других играют у её ног, один из них обнимает её правую руку",
+     "meaning": "Милосердие называют «дорогим единством» (cara vnità), потому что оно соединяет нас с Богом и с людьми в любви и привязанности; красное одеяние означает милосердие по причине, сказанной выше; потому Невеста в Песни песней любила этот цвет в своём возлюбленном; пламя по своей живости — знак того, что милосердие никогда не перестаёт действовать, любя; Христос также захотел, чтобы под огнём понимали милосердие («Огонь пришёл Я низвести на землю»); трое мальчиков показывают, что милосердие — одна добродетель, но с утроенной силой, ведь без него вера и надежда не имеют никакого значения",
+     "what_en": "Another: a woman dressed in red, with a flame of burning fire on the top of her head; in her left arm a boy, to whom she gives milk; two others play at her feet, one of whom holds her right hand embraced",
+     "meaning_en": "Charity is called dear unity (cara vnità), because it unites us with God and with men in love and affection; the red robe signifies charity, for the reason touched on above; hence the Bride in the Song of Songs loved this colour in her beloved; the flame, by its liveliness, is a sign that charity never ceases to act, loving; Christ also wished fire to be interpreted as charity (“I came to cast fire upon the earth”); the three boys show that, although charity is a single virtue, it has a threefold power, since without it both faith and hope are of no importance",
+     "what_frtrans": "Une autre : une femme vêtue de rouge, avec une flamme de feu ardent sur le sommet de la tête ; dans le bras gauche un jeune garçon, à qui elle donne le lait ; deux autres jouent à ses pieds, l'un d'eux tenant embrassée sa main droite",
+     "meaning_frtrans": "On dit que la charité est une « chère unité » (cara vnità), parce qu'elle nous unit à Dieu et aux hommes en amour et en affection ; le vêtement rouge signifie la charité, pour la raison touchée plus haut ; c'est pourquoi l'Épouse, dans le Cantique des cantiques, aimait cette couleur chez son bien-aimé ; la flamme, par sa vivacité, est le signe que la charité ne cesse jamais d'agir, en aimant ; le Christ voulut aussi que le feu fût interprété comme la charité (« Je suis venu jeter le feu sur la terre ») ; les trois jeunes garçons montrent que la charité, bien qu'une seule vertu, a une triple puissance, la foi et l'espérance n'étant de nul poids sans elle"
+    },
+    {
+     "what": "У синьора Исидоро Руберти: оливковое дерево, у которого начинают засыхать некоторые ветви, из ствола выходит влага, дающая питание травам и деревцам, частью растущим из корней большого дерева, частью дальше от него; над деревом девиз «Moriens reuiuiscit»",
+     "meaning": "Дерево, полагает Рипа, означает, что милосердие и тот, кто хочет его применять, должен отнимать питание у себя, чтобы уделять его другим, сперва ближайшим, а потом дальним; травки, полагает Рипа, означают помощь на выдачу девиц замуж, а деревца — юношей, содержимых на учении в Риме; девиз, кажется, значит, что, пока он стареет и идёт к концу, питая юношей, в них он возрождается",
+     "what_en": "At Signor Isidoro Ruberti's: an olive tree, of which some branches are beginning to dry up, a liquid issuing from its trunk and giving nourishment to herbs and little trees, part of which come out of the roots of the great tree and part farther off; above the tree a motto “Moriens reuiuiscit”",
+     "meaning_en": "The tree, Ripa believes, means that charity, and he who wishes to practise it, must take nourishment from himself in order to share it with others, first with the nearest and then with the more distant; the little herbs, Ripa believes, signify aids for marrying off unmarried girls, and the little trees young men kept at their studies in Rome; the motto seems to say that, as he grows old and goes towards his end, nourishing those young men, he is reborn in them",
+     "what_frtrans": "Chez le seigneur Isidoro Ruberti : un olivier, dont quelques branches commencent à sécher, une liqueur sortant du tronc et donnant nourriture à des herbes et à des arbrisseaux, dont une partie sort des racines du grand arbre et une partie plus loin ; au-dessus de l'arbre une devise « Moriens reuiuiscit »",
+     "meaning_frtrans": "L'arbre, croit Ripa, signifie que la charité, et celui qui veut l'exercer, doit retirer de la nourriture à soi-même pour la distribuer à d'autres, d'abord aux plus proches, puis aux plus éloignés ; les herbettes, croit Ripa, signifient des aides pour marier des jeunes filles, et les arbrisseaux des jeunes gens entretenus aux études à Rome ; la devise semble dire que, tandis qu'il vieillit et va vers sa fin, en nourrissant ces jeunes gens il renaît en eux"
+    }
+   ],
+   "motifs": [
+    "flaming-heart",
+    "child",
+    "flame",
+    "olive-tree",
+    "plant",
+    "sapling"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -9940,6 +10553,50 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в белое, опирающаяся на колонну, на которой стоит решето, полное воды, с веткой коричного дерева в одной руке и сосудом, полным колец, в другой, с мёртвой змеёй под ногами, с деньгами и драгоценными камнями на земле",
+     "meaning": "Белая одежда — чистота души, которая сохраняет эту добродетель; колонна — целомудрие не притворство и не видимость, а нечто прочное и истинное; решето — признак, или символ, целомудрия из-за великого события, случившегося с девой-весталкой; коричное дерево, душистое и драгоценное, — нет ничего драгоценнее и приятнее целомудрия, а то, что оно растёт на скалах и среди шипов, показывает: среди шипов умерщвления самих себя рождается целомудрие, и особенно девственное; кольца — знак супружеского целомудрия; змея — похоть, которая беспрестанно подстрекает нас через любовь; монеты под ногами — бегство от скупости есть подобающее средство сохранить целомудрие",
+     "what_en": "A woman dressed in white, leaning on a column, on top of which stands a sieve full of water, with a branch of cinnamon tree in one hand and a vase full of rings in the other, with a dead serpent under her feet, and with coins and jewels on the ground",
+     "meaning_en": "The white dress is the purity of the spirit that maintains this virtue; the column, that chastity is not feigned and apparent, but lasting and true; the sieve is a sign or symbol of chastity because of the great event that befell the Vestal virgin; the cinnamon tree, fragrant and precious, shows that nothing is more precious and sweet than chastity, and that it grows on cliffs and among thorns shows that chastity, and virginal chastity in particular, is born among the thorns of our own mortification; the rings are a sign of conjugal chastity; the serpent is concupiscence, which continually goads us by means of love; the coins under her feet give a sign that fleeing avarice is a fitting means to preserve chastity",
+     "what_frtrans": "Une femme vêtue de blanc, appuyée à une colonne, sur laquelle se trouve un crible plein d'eau, avec une branche de cinnamome dans une main et un vase plein d'anneaux dans l'autre, avec un serpent mort sous les pieds, et de l'argent et des joyaux par terre",
+     "meaning_frtrans": "Le vêtement blanc est la pureté de l'âme, qui maintient cette vertu ; la colonne, que cette vertu n'est ni feinte ni apparente, mais durable et vraie ; le crible est l'indice ou le symbole de la chasteté à cause du grand événement qui arriva à la vestale ; le cinnamome, odorant et précieux, montre qu'il n'est rien de plus précieux ni de plus suave que la chasteté, et le fait qu'il naisse dans les rochers et parmi les épines montre que c'est parmi les épines de la mortification de nous-mêmes que naît la chasteté, et en particulier la chasteté virginale ; les anneaux sont l'indice de la chasteté conjugale ; le serpent est la concupiscence, qui nous aiguillonne continuellement par le moyen de l'amour ; les pièces de monnaie sous les pieds indiquent que fuir l'avarice est un moyen approprié pour conserver la chasteté"
+    },
+    {
+     "what": "Красивая женщина со скромным лицом, с поднятой плетью в правой руке, как бы готовая бить себя, с Купидоном с завязанными глазами под ногами, в длинном платье, как дева-весталка, опоясанная посередине лентой, как ныне носят в Риме вдовы, с надписью на ленте: «Castigo corpus meum»",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A beautiful woman with a modest face, with a whip raised in her right hand as if to strike herself, and a Cupid with bandaged eyes under her feet, in a long garment, like a Vestal virgin, girded around the middle with a band, as widows wear it in Rome today, with the inscription on it: “Castigo corpus meum”",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une belle femme, au visage honnête, avec un fouet levé dans la main droite, dans l'attitude de se frapper, et un Cupidon aux yeux bandés sous les pieds, vêtue d'une longue robe, comme une vestale, ceinte au milieu du corps d'une bande, comme en portent aujourd'hui à Rome les veuves, avec l'inscription sur celle-ci : « Castigo corpus meum »",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "Женщина с покрытым вуалью лицом, одетая в белое, в позе идущей, со скипетром в правой руке и двумя горлицами в левой",
+     "meaning": "Покрытое вуалью лицо — для целомудренного свойственно сдерживать глаза, которые следует обуздывать как похитителей, увлекающих к греху; белая одежда — целомудрие должно быть чистым и без всякого пятна; поза идущей — не надо пребывать в праздности, причине и источнике всякого зла; горлицы — символ целомудрия, потому что горлица, потеряв подругу, никогда больше не соединяется ни с кем; скипетр — власть, которую целомудренный имеет над собой, потому что, хотя плоть главным образом враг духа, когда он хочет, она никогда не может его сокрушить и победить",
+     "what_en": "A woman with her face veiled, dressed in white, in the act of walking, with a sceptre in her right hand and two turtle doves in her left",
+     "meaning_en": "The veiled face: it is proper to the chaste to restrain the eyes, which must be repressed as abductors leading to guilt; the white garment: chastity must be pure and clean of every stain; the act of walking: one must not remain in idleness, the cause and origin of every evil; the turtle doves are the symbol of chastity, because the turtle dove, once she has lost her mate, never joins with another again; the sceptre signifies the dominion that the chaste person has over himself, because, although the flesh is chiefly the enemy of the spirit, when he so wills, he can never be cast down or conquered by it",
+     "what_frtrans": "Une femme dont le visage est voilé, vêtue de blanc, en train de marcher, avec un sceptre dans la main droite et deux tourterelles dans la gauche",
+     "meaning_frtrans": "Le visage voilé : il est propre au chaste de retenir ses yeux, qu'il faut réprimer comme des ravisseurs qui entraînent à la faute ; le vêtement blanc : la chasteté doit être pure et nette de toute tache ; le fait d'être en train de marcher : il ne faut pas demeurer dans l'oisiveté, cause et origine de tout mal ; les tourterelles sont le symbole de la chasteté, parce que la tourterelle, une fois qu'elle a perdu sa compagne, ne s'accouple plus jamais ; le sceptre signifie l'empire que le chaste exerce sur lui-même, parce que, bien que la chair soit principalement l'ennemie de l'esprit, quand il le veut, il ne peut jamais être abattu ni vaincu par elle"
+    }
+   ],
+   "motifs": [
+    "column",
+    "sieve",
+    "water",
+    "cinnamon-branch",
+    "vessel",
+    "ring",
+    "snake",
+    "coin",
+    "jewel",
+    "scourge",
+    "cupid",
+    "blindfold",
+    "veil",
+    "sceptre",
+    "turtledove",
+    "belt"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -9975,7 +10632,7 @@
     "Женщина, одетая в белое; на голове у неё венок из руты, в правой руке она держит ветку лавра, а в левой — горлицу.",
     "Рута обладает свойством сдерживать похоть остротой своего запаха; он состоит из тонких частиц и по своей теплоте рассеивает ветры и гасит пламя Венеры, как говорит Маттиоли в 3-й книге своих «Комментариев» к Диоскориду.",
     "Она держит ветку лавра, потому что это дерево имеет величайшее сходство с целомудрием: ведь целомудрие должно быть вечным, как вечна зелень лавра, и трещать, и противостоять пламени любви, как трещат и противостоят листья и ветви лавра, брошенные в огонь. Потому Овидий в 1-й книге «Метаморфоз» рассказывает, что Дафна, женщина целомудренная, превратилась в лавр.",
-    "Горлица учит нас собственным примером никогда не оскорблять честь и верность брака, общаясь всегда только с той, которую избрал себе в подруги с самого начала.",
+    "Горлица учит нас собственным примером никогда не осквернять честь и верность брака, общаясь всегда только с той, которую избрал себе в подруги с самого начала.",
     "Можно также изобразить горностая из-за великой заботы, которую он проявляет о том, чтобы не запачкать свою белизну, подобную белизне целомудренного человека."
    ],
    "text_en": [
@@ -10025,6 +10682,30 @@
       6
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в белое, с венком из руты на голове, с веткой лавра в правой руке и горлицей в левой",
+     "meaning": "Рута обладает свойством сдерживать похоть остротой своего запаха и гасит пламя Венеры; ветка лавра — дерево имеет величайшее сходство с целомудрием: оно должно быть вечным, как вечна зелень лавра, и противостоять пламени любви, как листья и ветви лавра, брошенные в огонь; горлица учит собственным примером никогда не осквернять честь и верность брака, общаясь всегда только с той, которую избрал себе в подруги с самого начала",
+     "what_en": "A woman dressed in white, with a wreath of rue on her head, a branch of laurel in her right hand and a turtle dove in her left",
+     "meaning_en": "Rue has the property of restraining lust through the sharpness of its smell, and quenches the flames of Venus; the branch of laurel: this tree bears a very great resemblance to chastity, which must be perpetual, as the green of the laurel is perpetual, and must resist the flames of love, as the leaves and branches of laurel resist when thrown on the fire; the turtle dove teaches us by her own example never to stain the honour and the faith of marriage, associating always only with the one whom she chose at the beginning as her mate",
+     "what_frtrans": "Une femme vêtue de blanc, avec une guirlande de rue sur la tête, une branche de laurier dans la main droite et une tourterelle dans la gauche",
+     "meaning_frtrans": "La rue a la propriété de réprimer la luxure par l'acuité de son odeur et éteint les flammes de Vénus ; la branche de laurier : cet arbre ressemble extrêmement à la chasteté, qui doit être perpétuelle, comme est perpétuel le vert du laurier, et résister aux flammes de l'amour, comme résistent ses feuilles et ses rameaux jetés sur le feu ; la tourterelle nous enseigne par son propre exemple à ne jamais souiller l'honneur et la foi du mariage, en ne vivant toujours qu'avec celle que l'on a choisie dès le début pour compagne"
+    },
+    {
+     "what": "Горностай",
+     "meaning": "Горностая можно изобразить из-за великой заботы, которую он проявляет о том, чтобы не запачкать свою белизну, подобную белизне целомудренного человека",
+     "what_en": "The ermine",
+     "meaning_en": "The ermine can be depicted for the great care it takes not to soil its whiteness, similar to that of a chaste person",
+     "what_frtrans": "L'hermine",
+     "meaning_frtrans": "On peut peindre l'hermine à cause du grand soin qu'elle a de ne pas salir sa blancheur, semblable à celle d'une personne chaste"
+    }
+   ],
+   "motifs": [
+    "rue-wreath",
+    "laurel-branch",
+    "turtledove",
+    "ermine"
    ],
    "part": 1,
    "num": "",
@@ -10101,6 +10782,22 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в зелёное, на лугу, полном разных цветов, с опущенной головой, с кротом рядом",
+     "meaning": "Крот показывает слепоту, лишение света глаз, по древнему обычаю египтян, как рассказывает Гораполлон; голова, склонённая к недолговечным цветам земли, показывает затмение ума: цветы — мирские наслаждения, которые прельщают душу и держат её занятой без пользы",
+     "what_en": "A woman dressed in green, in a meadow full of various flowers, with her head bowed and a mole beside her",
+     "meaning_en": "The mole shows blindness, the privation of the light of the eyes, by the ancient custom of the Egyptians, as Horapollo relates; the head bowed towards the perishable flowers of the earth shows the clouding of the mind: the flowers are worldly delights, which entice the soul and keep it occupied to no profit",
+     "what_frtrans": "Une femme vêtue de vert, dans un pré plein de fleurs variées, la tête baissée, avec une taupe auprès d'elle",
+     "meaning_frtrans": "La taupe figure la cécité, la privation de la lumière des yeux, selon la coutume ancienne des Égyptiens, comme le raconte Horapollon ; la tête penchée vers les fleurs périssables de la terre figure l'obscurcissement de l'esprit : les fleurs sont les délices du monde, qui séduisent l'âme et la tiennent occupée sans profit"
+    }
+   ],
+   "motifs": [
+    "mole",
+    "meadow",
+    "flower",
+    "bowed-head"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -10164,6 +10861,21 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина с молнией в правой руке, с дельфином рядом и ястребом, летящим по воздуху",
+     "meaning": "Молния (по Пьерио Валериано), дельфин и ястреб — знаки быстроты; каждый из них весьма быстр в своём движении, и по знанию этого движения в них легко узнать, что такое быстрота",
+     "what_en": "A woman with a thunderbolt in her right hand, with a dolphin beside her and a sparrowhawk in the air",
+     "meaning_en": "The thunderbolt (after Pierio Valeriano), the dolphin and the sparrowhawk are signs of celerity; each of them is very swift in its movement, and from knowing this movement in them one easily knows what celerity is",
+     "what_frtrans": "Une femme avec un foudre dans la main droite, avec un dauphin à côté d'elle et un épervier dans l'air",
+     "meaning_frtrans": "Le foudre (d'après Pierio Valeriano), le dauphin et l'épervier sont des signes de la célérité ; chacun d'eux est très rapide dans son mouvement, et de la connaissance de ce mouvement on comprend facilement en eux ce qu'est la célérité"
+    }
+   ],
+   "motifs": [
+    "lightning",
+    "dolphin",
+    "falcon"
    ],
    "part": 1,
    "num": "",
@@ -10244,6 +10956,20 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Нагая девушка, окружённая великим сиянием со всех сторон, с солнцем в руке",
+     "meaning": "Ясным называется то, что можно хорошо видеть при помощи света, который его освещает; ясность — слава, которую человек приобретает или знатностью, или добродетелью, а также один из четырёх даров блаженных на небесах; её изображают молодой, потому что в расцвете своих заслуг каждый называется ясным по подобию солнца, которое делает видимым всё",
+     "what_en": "A naked girl, surrounded on all sides by great splendour, with the sun in her hand",
+     "meaning_en": "That is called clear which can be seen well by means of the light that illuminates it; clarity is the fame which a man acquires either through nobility or through virtue, and also one of the four endowments of the blessed in heaven; she is depicted young, because in the flowering of one's merits each person is said to be clear, by similarity with the sun, which makes everything visible",
+     "what_frtrans": "Une jeune fille nue, entourée de beaucoup de splendeur de tous côtés, avec le soleil dans la main",
+     "meaning_frtrans": "On appelle clair ce qui peut être bien vu au moyen de la lumière qui l'éclaire ; la clarté est la renommée que l'homme acquiert soit par la noblesse, soit par la vertu, et aussi l'un des quatre dons des bienheureux dans le ciel ; on la représente jeune, parce que, dans la floraison de ses mérites, chacun est dit clair par la ressemblance avec le soleil, qui rend tout visible"
+    }
+   ],
+   "motifs": [
+    "nudity",
+    "sun"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -10356,6 +11082,43 @@
     }
    ],
    "note_split": "Скан 0094: абзац «Donna che calchi vn monte d'armi…» – второй вариант Clemenza без заголовка; оставлен здесь.",
+   "attrs": [
+    {
+     "what": "На медали императора Севера: женщина, сидящая на льве, с копьём в левой руке и стрелой в правой, которую она не мечет, а отбрасывает прочь, с надписью «INDVLGENTIA AVG. INCAR.»",
+     "meaning": "Лев — символ снисхождения, потому что, как рассказывают знатоки природы, если он силой одолеет человека и повергнет его наземь, то, если тот не ранил его, он не терзает и не вредит ему, кроме разве самого лёгкого толчка; стрела, отброшенная прочь, — знак снисхождения, так как она не пускается в ход во вред тем, кто достоин наказания",
+     "what_en": "On a medal of the Emperor Severus: a woman seated on a lion, with a spear in her left hand and an arrow in her right, which she appears not to hurl but to throw away, with the inscription “INDVLGENTIA AVG. INCAR.”",
+     "meaning_en": "The lion is the symbol of clemency, because, as the naturalists relate, if he overcomes a man by force and throws him to the ground, he does not tear or harm him, provided he has not been wounded by him, except with the very lightest shake; the arrow thrown away is a sign of clemency, since it is not used to the prejudice of those who deserve punishment",
+     "what_frtrans": "Sur une médaille de l'empereur Sévère : une femme assise sur un lion, avec une lance dans la main gauche et une flèche dans la droite, qu'elle semble ne pas lancer mais jeter au loin, avec l'inscription « INDVLGENTIA AVG. INCAR. »",
+     "meaning_frtrans": "Le lion est le symbole de la clémence, parce que, comme le racontent les naturalistes, s'il terrasse un homme de force et le jette à terre, si cet homme ne l'a pas blessé, il ne le déchire ni ne l'offense, sinon d'une très légère secousse ; la flèche jetée au loin est un signe de clémence, puisqu'on ne s'en sert pas au préjudice de ceux qui sont dignes de châtiment"
+    },
+    {
+     "what": "Женщина, попирающая гору оружия, с оливковой ветвью в протянутой правой руке, опирающаяся левой рукой на ствол того же дерева, с которого свисают консульские фасции",
+     "meaning": "Оливковая ветвь — знак мира; опора на ствол оливы показывает, что снисхождение — не что иное, как склонность души к милосердию; оружие, брошенное на землю, с подвешенными консульскими фасциями означает нежелание применять силу против виновных, как можно было бы по строгости справедливости",
+     "what_en": "A woman treading on a mountain of arms, with an olive branch held out in her right hand, leaning with her left arm on a trunk of the same tree, from which hang the consular fasces",
+     "meaning_en": "The olive branch is a sign of peace; leaning on the trunk of the olive shows that clemency is nothing other than the inclination of the spirit towards mercy; the arms thrown on the ground with the consular fasces hung up indicate the unwillingness to exercise force against the guilty, as one could by the rigour of justice",
+     "what_frtrans": "Une femme foulant un monceau d'armes, avec une branche d'olivier tendue dans la main droite, appuyée du bras gauche à un tronc du même arbre, auquel pendent les faisceaux consulaires",
+     "meaning_frtrans": "La branche d'olivier est un signe de paix ; l'appui au tronc de l'olivier montre que la clémence n'est autre chose que l'inclination de l'âme à la miséricorde ; les armes jetées par terre avec les faisceaux consulaires suspendus indiquent le refus d'exercer la force contre les coupables, comme on pourrait le faire par la rigueur de la justice"
+    },
+    {
+     "what": "Женщина с судебным делом в левой руке, которое она перечёркивает пером правой, с несколькими книгами под ногами",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman with a legal case file in her left hand, which she strikes out with a pen with her right, and some books under her feet",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme avec un dossier de procès dans la main gauche, qu'elle raie de la plume de la droite, et quelques livres sous les pieds",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "lion",
+    "spear",
+    "arrow",
+    "olive-branch",
+    "tree",
+    "fasces",
+    "pen",
+    "book",
+    "papers"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -10464,6 +11227,20 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "На медали Вителлия: сидящая женщина с веткой лавра в одной руке и жезлом в другой, поодаль",
+     "meaning": "Сидящая — кротость и покой; жезл показывает, что она может и не хочет применять строгость; ветка лавра показывает, что ею очищались те, кто оскорбил богов",
+     "what_en": "On the medal of Vitellius: a seated woman with a branch of laurel in one hand and a staff in the other, at some little distance",
+     "meaning_en": "Seated, she signifies gentleness and calm; the staff shows that she can use rigour and does not wish to; the branch of laurel shows that with it those who had offended the gods were purified",
+     "what_frtrans": "Sur la médaille de Vitellius : une femme assise, avec une branche de laurier dans une main et un bâton dans l'autre, un peu à l'écart",
+     "meaning_frtrans": "Assise, elle signifie la douceur et le calme ; le bâton montre qu'elle peut user de rigueur et ne le veut pas ; la branche de laurier montre que l'on se purifiait avec elle quand on avait offensé les dieux"
+    }
+   ],
+   "motifs": [
+    "laurel-branch",
+    "staff"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -10538,6 +11315,21 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Сидящая женщина с зажжённым факелом, с раскрытой книгой рядом, на которую она указывает указательным пальцем правой руки",
+     "meaning": "Зажжённый факел означает, что как нашим телесным глазам для видения нужен свет, так нашему внутреннему глазу, который есть разум, для получения познания нужно внешнее орудие чувств, особенно зрения, и это показывается светом факела («Нет ничего в разуме, чего прежде не было бы в чувстве», Аристотель); раскрытая книга показывает то же: познание вещей совершается в нас, когда мы либо видим её, либо слышим, как её читают",
+     "what_en": "A seated woman with a lighted torch, with an open book beside her, which she indicates with the index finger of her right hand",
+     "meaning_en": "The lighted torch signifies that, just as our bodily eyes need light in order to see, so our inner eye, which is the intellect, needs, in order to receive cognition, the extrinsic instrument of the senses, and particularly that of sight, and this is shown by the light of the torch (“Nothing is in the intellect which was not first in the senses”, Aristotle); the open book shows this too: either by seeing it or by hearing it read, the cognition of things comes about in us",
+     "what_frtrans": "Une femme assise, avec une torche allumée, avec un livre ouvert près d'elle, qu'elle indique de l'index de la main droite",
+     "meaning_frtrans": "La torche allumée signifie que, de même que nos yeux corporels ont besoin de la lumière pour voir, de même notre œil intérieur, qui est l'entendement, a besoin, pour recevoir la connaissance, de l'instrument extrinsèque des sens, et particulièrement de celui de la vue, et cela se montre par la lumière de la torche (« Rien n'est dans l'intellect qui n'ait d'abord été dans le sens », Aristote) ; le livre ouvert le montre aussi : soit en le voyant, soit en l'entendant lire, se fait en nous la connaissance des choses"
+    }
+   ],
+   "motifs": [
+    "torch",
+    "book",
+    "pointing-hand"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -10602,6 +11394,21 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина с жезлом или скипетром в правой руке и книгой в левой",
+     "meaning": "Познание вещей приобретается через внимательное чтение книг, что есть власть души",
+     "what_en": "A woman with a wand or a sceptre in her right hand and a book in her left",
+     "meaning_en": "Knowledge of things is acquired by means of the attentive reading of books, which is a dominion of the soul",
+     "what_frtrans": "Une femme avec une baguette, ou bien un sceptre, dans la main droite et un livre dans la gauche",
+     "meaning_frtrans": "La connaissance des choses s'acquiert par la lecture attentive des livres, ce qui est un empire de l'âme"
+    }
+   ],
+   "motifs": [
+    "wand",
+    "sceptre",
+    "book"
    ],
    "part": 1,
    "num": "",
@@ -10692,6 +11499,30 @@
       7
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина в одежде цыганки, но в платье разных цветов, с музыкальным рожком в правой руке и маской в левой, с сокками на ногах",
+     "meaning": "Одежда цыганки — комедия имеет лёгкие предложения и трудные действия, а этот род людей весьма щедр на обещания другим благ судьбы, которые они с трудом могут передать из-за собственной бедности; разнообразие цветов означает различные и разные действия, которые выражаются в этом роде поэзии: случайности человеческой жизни, добродетели, пороки и мирские условия во всяком состоянии и качестве людей, кроме царского состояния; сокки, которые древние употребляли при представлении комедий, показывают средний уровень слога и лиц; рожок и маска употреблялись в комедиях древних и означают: один — созвучие, другая — подражание",
+     "what_en": "A woman in the dress of a gypsy woman, but with a garment of various colours, with a cornett for playing music in her right hand and a mask in her left, and with socks on her feet",
+     "meaning_en": "The dress of a gypsy woman: comedy has easy propositions and difficult actions, and this kind of people is most generous in promising others the goods of fortune, which, because of their own poverty, they can only with difficulty bestow; the diversity of colours denotes the various and diverse actions that are expressed in this kind of poetry: the accidents of human life, virtues, vices, and worldly conditions, in every estate and quality of people, except the royal estate; the socks, which the ancients used in performing comedies, show the middling level of style and of the persons; the cornett and the mask were used in the comedies of the ancients, and they denote, the one harmony, the other imitation",
+     "what_frtrans": "Une femme en habit de bohémienne, mais avec un vêtement de plusieurs couleurs, avec un cornet pour jouer de la musique dans la main droite et un masque dans la gauche, et des socques aux pieds",
+     "meaning_frtrans": "L'habit de bohémienne : la comédie a des propositions faciles et des actions difficiles, et cette sorte de gens est très prodigue en promesses à autrui de biens de fortune, qu'elle peut difficilement communiquer, à cause de sa propre pauvreté ; la diversité des couleurs note les actions variées et diverses qui s'expriment dans cette sorte de poésie : les accidents de la vie humaine, les vertus, les vices et les conditions du monde, en tout état et qualité de gens, sauf dans l'état royal ; les socques, que les anciens employaient pour réciter les comédies, montrent le niveau moyen du style et des personnes ; le cornet et le masque étaient employés dans les comédies des anciens, et ils notent, l'un l'harmonie, l'autre l'imitation"
+    },
+    {
+     "what": "Женщина зрелых лет, благородного вида, с тибией в руке, с сокками на ногах, с множеством завитков и большим переплетением узлов в головном уборе, с девизом «Describo mores hominum»",
+     "meaning": "Сокки — комическая обувь",
+     "what_en": "A woman of mature years and noble aspect, with a tibia in her hand, with socks on her feet, with many twists and a great intricacy of knots in the arrangement of her headdress, with the motto “Describo mores hominum”",
+     "meaning_en": "The socks are comic footwear",
+     "what_frtrans": "Une femme d'âge mûr, d'aspect noble, avec la tibia dans la main, des socques aux pieds, beaucoup de torsions et un grand enchevêtrement de nœuds dans la coiffure, avec la devise « Describo mores hominum »",
+     "meaning_frtrans": "Les socques sont des chaussures comiques"
+    }
+   ],
+   "motifs": [
+    "cornett",
+    "mask",
+    "sock",
+    "tibia"
    ],
    "part": 1,
    "num": "",
