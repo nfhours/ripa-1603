@@ -4732,6 +4732,18 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Beauty",
+    "A woman who has her head hidden among the clouds, the rest of her being barely visible because of the splendour that surrounds her, extends one hand out of the splendour, and in it she holds a lily, while with the other hand she holds out a ball and compasses. Beauty is depicted with her head hidden among the clouds because there is nothing of which it is harder to speak with a mortal tongue, or which can be less known by the human intellect, than beauty. Among created things, speaking metaphorically, it is nothing other than a splendour that derives from the light of the face of God, as the Platonists define it, the first beauty being one thing with him. This first beauty then communicates itself in some manner of idea, through his benevolence, to his creatures, and this is the reason why they understand beauty in some part. But just as those who look at themselves in a mirror immediately forget, as Saint James said in the Catholic Epistle, so we, looking at beauty in mortal things, cannot rise very far to see that pure and simple clarity from which all clarities have their origin, as Dante said in the 13th canto of Paradise: ¶What does not die and what can die is nothing but the splendour of that idea / which our Lord brings forth by loving. (Dante)",
+    "She should therefore be depicted in the aforesaid manner. The hand that extends with the lily signifies the beauty of the features and colours of the female body, in which a great part of that small measure of beauty that is shared and enjoyed on earth seems to be placed, as we have already said above.",
+    "In the other hand she holds the ball with the compasses, to show that all beauty consists in measures and proportions, which are adjusted by time and by place. Place determines beauty in the arrangement of provinces, cities, temples, squares, of man, and of all things subject to the eye, such as well-distinguished colours, in proportioned quantity and measure, and other similar things. By time are determined harmonies, sounds, voices, speeches, combats, and other things which, adjusting themselves with measure, delight and are deservedly called beautiful. And as the lily by the sharpness of its scent moves the sense and awakens the spirits, so likewise beauty moves and awakens souls to love, and to desire to enjoy — in order to give perfection to themselves — the thing that is recognised, through its great beauty, as worthy of consideration and of price. On this a noble and most gentle spirit wrote the present sonnet: ¶Beauty shines, which, springing from the first / splendour, divides into a thousand rays, / and bears witness, as it hurls and shares them out, / to that eternal truth which shines in heaven. / It often varies its colour, now white, now black, / and shines less in one place than in another; / nor may a learned hand hope to portray it on paper, / so far does it surpass every work, every thought. / He who raised[?1] our pole and the other / as it were temples sacred to him, where profound / knowledge, power and zeal are employed, / showed the world only a single spark of it, / and of all that he expressed in imagining / the stars were the notes, and the heavens the paper."
+   ],
+   "text_fr": [
+    "§Beauté",
+    "Une femme qui a la tête cachée parmi les nuées, le reste étant peu visible à cause de la splendeur qui l'entoure, tend une main hors de la splendeur, avec laquelle elle tient un lis, tandis que de l'autre main elle tend une boule et un compas. On représente la Beauté avec la tête cachée parmi les nuées, parce qu'il n'est rien dont on puisse parler plus difficilement avec une langue mortelle, ni que l'on puisse moins connaître par l'entendement humain, que la beauté. Dans les choses créées, elle n'est autre, métaphoriquement parlant, qu'une splendeur qui dérive de la lumière de la face de Dieu, comme la définissent les platoniciens, la première beauté ne faisant qu'un avec lui. Celle-ci, se communiquant ensuite d'une certaine manière d'idée, par sa bonté, à ses créatures, est cause qu'elles comprennent en quelque partie la beauté. Mais, comme ceux qui se regardent dans le miroir oublient aussitôt, ainsi que l'a dit saint Jacques dans l'Épître canonique, nous aussi, en regardant la beauté dans les choses mortelles, nous ne pouvons guère nous élever jusqu'à voir cette clarté pure et simple d'où toutes les clartés tirent leur origine, comme l'a dit Dante au chant 13 du Paradis : ¶Ce qui ne meurt pas, et ce qui peut mourir, n'est rien que la splendeur de cette idée / que notre Seigneur engendre en aimant. / (Dante)",
+    "On la représentera donc de la manière susdite. La main qui s'étend avec le lis signifie la beauté des linéaments et des couleurs du corps féminin, dans lequel il semble que soit placée une grande part de cette petite mesure de beauté qui est partagée et goûtée sur terre, comme nous l'avons déjà dit ci-dessus.",
+    "Dans l'autre main elle tient la boule avec le compas, pour montrer que toute beauté consiste en mesures et proportions, lesquelles s'ajustent par le temps et par le lieu. Le lieu détermine la beauté dans la disposition des provinces, des villes, des temples, des places, de l'homme et de toutes les choses soumises à l'œil, comme des couleurs bien distinctes, d'une quantité et d'une mesure proportionnées, et d'autres choses semblables. Par le temps se déterminent les harmonies, les sons, les voix, les discours, les combats, et d'autres choses qui, en s'ajustant avec mesure, charment et sont à juste titre appelées belles. Et comme le lis, par la vivacité de son odeur, meut le sens et éveille les esprits, de même la beauté meut et éveille les âmes à aimer et à désirer jouir, pour se donner à soi-même la perfection, de la chose que l'on connaît digne de considération et de prix par sa grande beauté. Sur ce sujet un noble et très aimable esprit fit le présent sonnet : ¶La beauté luit, qui, naissant de la première / splendeur, se partage en mille rayons, / et fait foi, tandis qu'elle les darde et les partage, / de ce vrai éternel qui resplendit au Ciel. / Souvent elle varie de couleur, tantôt blanche, tantôt noire, / et luit en un lieu moins qu'en un autre ; / et que nulle main savante n'espère la tirer sur le papier, / tant elle surpasse toute œuvre, toute pensée. / Celui qui fit croître[?1] notre pôle et l'autre, / comme des temples qui lui sont consacrés, où s'emploient le profond / savoir, et la puissance, et le zèle, / n'en montra au monde qu'une seule étincelle, / et de ce qu'il exprima en l'imaginant / les étoiles furent les notes, et le Ciel le papier."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -4745,6 +4757,12 @@
    ],
    "qm_ru": {
     "1": "«cresse»: так напечатано (проверено по снимкам H и IA, буква c, а не e); по смыслу, возможно, опечатка вместо eresse («воздвиг»), но однозначности нет; переведено как напечатано: «взрастил»."
+   },
+   "qm_en": {
+    "1": "“cresse”: printed “cresse”, which is not a regular form; the sense probably requires “eresse” (“raised, erected”), as the temples suggest; translated as “raised”."
+   },
+   "qm_fr": {
+    "1": "« cresse » : imprimé ainsi (vérifié sur les images) ; le sens demande peut-être « eresse » (« éleva »), mais rien n'est sûr ; traduit comme imprimé : « fit croître »."
    }
   },
   {
@@ -5589,6 +5607,20 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Caprice",
+    "A youth dressed in various colours wears on his head a little hat like the garment, on which there are various feathers. In his right hand he holds a bellows, and in his left a spur.",
+    "Those are called capricious who make their own actions depend on ideas different from the ordinary ones of other men, but with mobility from one to another, though of the same kind. By way of analogy, those ideas are called caprices which, in painting, or in music, or in some other way, show themselves remote from the ordinary manner. Inconstancy is shown by the age of childhood, variety by the diversity of colours.",
+    "The hat with the various feathers shows that these diversities of non-ordinary actions are placed chiefly in the fancy.",
+    "The spur and the bellows show the capricious man ready to flatter the virtue of others, or to sting vices."
+   ],
+   "text_fr": [
+    "§Caprice",
+    "Un adolescent vêtu de couleurs variées, qui porte sur la tête un petit chapeau pareil au vêtement, sur lequel se trouvent diverses plumes, tient dans la main droite un soufflet et dans la gauche un éperon.",
+    "On appelle capricieux ceux qui font dépendre leurs propres actions d'idées différentes des idées ordinaires des autres hommes, mais avec une mobilité de l'une à l'autre, pourtant du même genre. Et par analogie on appelle caprices les idées qui, en peinture, ou en musique, ou d'une autre manière, se manifestent éloignées de la manière ordinaire. L'inconstance se montre dans l'âge enfantin, la variété dans la diversité des couleurs.",
+    "Le chapeau aux plumes variées montre que c'est principalement dans la fantaisie que sont placées ces diversités d'actions non ordinaires.",
+    "L'éperon et le soufflet montrent que le capricieux est prompt à flatter la vertu d'autrui ou à piquer les vices."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -12599,6 +12631,36 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Morning Twilight",
+    "A boy of dark complexion, with wings at the shoulders of the same colour, in the act of flying upward, has on the top of his head a large and shining star. With his left hand he holds an urn turned upside down, pouring from it very fine drops of water, and with his right a lighted torch, turned towards the back, and in the air there is a little swallow.",
+    "Twilight (according to what Boccaccio reports in the first book of the Genealogy of the Gods) is said to come from crepero, which means “doubtful”, since it seems one doubts whether that space of time should be granted to the night that has passed or to the day that is coming, being on the boundaries between the one and the other. For this reason we shall depict twilight in a dark colour.",
+    "We represent him as a winged boy, as being a part of time, and to signify the speed of this interval, which passes quickly.",
+    "Flying upward shows that the morning twilight rises, extinguished[?1] by the dawn that appears in the East.",
+    "The large and shining star that he has above his head is called Lucifer, that is, bringer of light, and by it the Egyptians (as Pierio Valeriano reports in the 46th book of his Hieroglyphica) signified the morning twilight. And Petrarch, in the Triumph of Fame, wishing to show that this star appears at the time of twilight, says: ¶As at daybreak the amorous star / usually comes from the East before the Sun. (Petrarch)",
+    "The scattering of very fine drops of water from the urn shows that in summer dew falls, and in winter, because of the frost, rime. Hence Ariosto spoke thus about it: ¶The shore was left behind, and wretched / Olimpia, who slept without waking, / until Aurora scattered the frozen rime / on the earth from her golden wheels. (Ariosto)",
+    "And Giulio Camillo in a sonnet of his: ¶Dewy sweetnesses in morning / heavenly humours that silver the woods, / now between the dark and shining confines / of night and day, etc. (Giulio Camillo)",
+    "The burning torch turned in the manner we described shows that the morning twilight is the herald of the day.",
+    "The swallow usually begins singing before day, in the twilight, as Dante shows in chapter 23 of Paradise, saying thus: ¶At the hour when she begins her sad laments, / the little swallow near the morning, / perhaps in memory of her sad woes. (Dante)",
+    "And Anacreon, the Greek poet, said as follows in that lyric of his, in substance.",
+    "“To the Swallow.” ¶With what punishments, chattering one, with what / shall I punish you, swallow? / Do you want me to cut off your swift / wings / or sever the root of your tongue? / Or do to you what that Tereus / is said to have done long ago? / For why, before daylight, / chirping at my ears, / from blessed dreams (Anacreon)",
+    "“Do you snatch Bathyllus from me?” This was imitated by Signor Filippo Alberti in those quatrains of his: ¶So that I may weep at your weeping, / importunate little swallow, before day, / from my sweetnesses / you, singing, call me back to weeping. (Filippo Alberti)"
+   ],
+   "text_fr": [
+    "§Crépuscule du matin",
+    "Un jeune garçon à la carnation brune, qui a aux épaules des ailes de la même couleur, en train de voler vers le haut, a au sommet de la tête une grande étoile rayonnante, et tient de la main gauche une urne renversée vers le bas, en versant de très fines gouttes d'eau, et de la droite un flambeau allumé, tourné vers l'arrière ; et dans l'air une petite hirondelle.",
+    "Le crépuscule (selon ce que rapporte Boccace au premier livre de la Généalogie des dieux) tire son nom de crepero, qui signifie « douteux », parce qu'il semble que l'on doute si cet espace de temps doit être accordé à la nuit passée ou au jour qui vient, puisqu'il se trouve aux confins de l'un et de l'autre. C'est pourquoi nous représenterons le crépuscule de couleur brune.",
+    "Nous le représentons en jeune garçon ailé, comme partie du temps, et pour signifier la rapidité de cet intervalle qui passe vite.",
+    "Le vol vers le haut montre que le crépuscule du matin s'élève, éteint[?1] par l'aube qui apparaît à l'Orient.",
+    "La grande étoile rayonnante qu'il a au-dessus de la tête s'appelle Lucifer, c'est-à-dire porteur de lumière, et par elle les Égyptiens (comme le rapporte Pierio Valeriano au livre 46 de ses Hiéroglyphiques) signifiaient le crépuscule du matin. Et Pétrarque, dans le Triomphe de la Renommée, voulant montrer que cette étoile apparaît au temps du crépuscule, dit ainsi : ¶Comme au point du jour l'étoile amoureuse / a coutume de venir d'Orient devant le Soleil. / (Pétrarque)",
+    "Le fait de répandre avec l'urne de très fines gouttes d'eau montre qu'en été tombe la rosée, et en hiver, à cause du gel, le givre. C'est pourquoi l'Arioste a dit ceci à ce propos : ¶Le rivage resta derrière, et la malheureuse / Olimpia, qui dormait sans s'éveiller, / jusqu'à ce que l'Aurore répandît sur la terre le givre gelé / de ses roues dorées. / (L'Arioste)",
+    "Et Giulio Camillo dans l'un de ses sonnets : ¶Douceurs rosées, en matinales / célestes humeurs, qui argentez les bois / maintenant entre les confins obscurs et lumineux / de la nuit et du jour, etc. / (Giulio Camillo)",
+    "Le flambeau ardent, tourné de la manière que nous avons dite, nous montre que le crépuscule du matin est le messager du jour.",
+    "L'hirondelle a coutume de commencer à chanter avant le jour, dans le crépuscule, comme le montre Dante au chant 23 du Paradis en disant ainsi : ¶À l'heure où commence ses tristes plaintes / la petite hirondelle près du matin, / peut-être en souvenir de ses tristes malheurs. / (Dante)",
+    "Et Anacréon, poète grec, a dit en substance, dans cette ode lyrique qui est la sienne :",
+    "À l'hirondelle. ¶Par quels supplices, bavarde, par quels / te châtierai-je, hirondelle ? / Veux-tu que je te coupe / les ailes, / ou que je tranche le bas de ta langue ? / Que je te fasse ce que ce Térée / est dit avoir fait jadis ? / Car toi, pourquoi, avant le jour, / en bruissant à mes oreilles, / de mes songes bienheureux / (Anacréon)",
+    "m'enlèves-tu Bathylle ? Ce qui fut imité par le seigneur Filippo Alberti dans ses quatrains : ¶Pour que je pleure à ton pleur, / hirondelle importune, avant le jour, / de mes douceurs / tu me rappelles pourtant, en chantant, au pleur. / (Filippo Alberti)"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -12612,6 +12674,12 @@
    ],
    "qm_ru": {
     "1": "«spento»: так напечатано («погашенные зарёй»); возможно, опечатка вместо spinto («подгоняемые зарёй»); переведено как напечатано."
+   },
+   "qm_en": {
+    "1": "“spento”: printed “spento” (“extinguished”); the sense may require “spinto” (“driven”), but nothing is certain; translated as printed."
+   },
+   "qm_fr": {
+    "1": "« spento » : imprimé ainsi (« éteint par l'aube ») ; peut-être faute d'impression pour « spinto » (« poussé par l'aube ») ; traduit comme imprimé."
    }
   },
   {
@@ -17477,6 +17545,70 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Eternity",
+    "A woman with three heads, who holds a circle in her left hand, while her right hand has the index finger raised.",
+    "Eternity, not being a thing perceptible to the senses, cannot be known by the human intellect, which depends on the senses, except by negation. It is said to be place without variety, motion without motion, change and time without before or after, without was or will be, end or beginning. For this reason Petrarch, describing the circumstances of eternity, said in the last of the Triumphs: ¶There will be no place for was, will be, nor used to be, / but is only in the present, and now, and today, / and eternity alone, gathered and true. (Petrarch)",
+    "So the heads are the three parts of time, that is, present, past and to come, which in eternity are contracted into one alone.",
+    "The raised index finger is a sign of the stable firmness that is in eternity, remote from every kind of change, such a gesture being usually made by those who wish to give a sign of a constant spirit and do not change from a purpose already made.",
+    "The circle is the symbol of eternity, because it has neither beginning nor end, and because it is the most perfect among all the others.",
+    "§Eternity",
+    "On the medal of Faustina.",
+    "A woman stands in the dress of a matron, holds the world in her right hand, and has on her head a veil that covers her shoulders.",
+    "Her standing without any show of movement makes us understand that in eternity there is neither motion nor change of time or of natural or intelligible things. For this reason Petrarch said of the time of eternity: ¶What wonder I felt when I saw him stand / on one foot, he who never stood still / but, running about, usually changes everything. (Petrarch)",
+    "The reason why this figure is not depicted seated, although sitting is an indication of greater stability, is that sitting is usually taken to mark almost always that rest which is correlative to motion and without which it cannot be understood. And since the rest of eternity is not comprised under this genus, neither should it be expressed in this manner, even though this is not observed by everyone, as will be said below.",
+    "She is depicted as a woman because of the conformity of the name, as a matron because of her settled age.",
+    "She holds the world in her hand, because the world produces time through its mobility, and this signifies that eternity is outside the world.",
+    "The veil, which covers both her shoulders, shows that the time that is not present in eternity is hidden, since it is there eminently.",
+    "§Eternity on the medal of Titus",
+    "A woman in armour holds a spear in her right hand and a cornucopia in her left, and has a globe beneath her feet. By the said figure, with the word eternity, one must not understand the real eternity spoken of above[?1], but a certain very long civil duration, which arises from good government. This consists chiefly in providing the things necessary to life, for the citizens, recognising the abundance of the prince's beneficence, continually have their spirit turned to repaying the obligation with concord and fidelity. So the ancients depicted this duration and perpetuity with the cornucopia full of fruits. The long duration of states likewise arises from keeping war on foot against barbarian and enemy nations, and for two reasons. One is that the peoples are kept warlike and expert, to resist the audacity and impetus of other, foreign peoples who might wish to offend. The other is that peace and concord among the citizens are secured, because the whole is united with its parts so much the more, the more it is assailed by its contrary. This has been seen, and is still seen, in many cities and kingdoms, where the citizens are the more disunited among themselves the less they are troubled by enemies, and civil dissensions multiply, to the ease and laughter of the enemy. For this reason eternity is depicted with the spear and with armour.",
+    "§Eternity",
+    "Described by Francesco Barberini of Florence in his treatise on love.",
+    "Francesco Barberini of Florence, in his treatise on love, which is found in manuscript in the hands of Monsignor Maffeo Barberini, Clerk of the Chamber and of the same family, has described eternity with a very beautiful invention. Having seen it with particular pleasure, I have thought to represent it here, according to the copy that the said Monsignor was pleased to let me take from the original.",
+    "He pictures her as a woman of venerable form, with golden hair, rather long and falling over her shoulders. On her left and right side, where the thighs should extend, two half-circles lengthen in their place, one bending to the right and the other to the left, and they go round the said woman up to above her head, where they join together. She has two golden balls, one in each hand, raised upward, and is dressed entirely in starry sky-blue azure. Each of these things is very suitable for denoting Eternity, since the circular form has neither beginning nor end.",
+    "Gold is incorruptible and, among all the metals, the most perfect, and starry azure represents to us the heavens, than which nothing appears further from corruption.",
+    "§Eternity",
+    "A woman in the dress of a matron has in her right hand a serpent coiled in a circle, holding its tail in its mouth, and this figure has a veil on her head that covers both her shoulders.",
+    "She covers her shoulders, because past time is not seen in eternity.",
+    "The coiled serpent shows that eternity feeds on itself and is not nourished by anything external. Among the ancients it signified the world and the year, which (according to some philosophers) revolve perpetually in themselves. For this reason the memory of it was revived a few years ago, and the occasion of this was the device of Pope Gregory XIII and the year brought back to its proper course[?2] by his work. And this will be worthy testimony of the eternity of the fame of so great a prince.",
+    "§Eternity",
+    "A young woman, dressed in green, to show that she is not subject to time nor consumed by its forces, sits on a chair, with a spear in her left hand set on the ground, and with her right she holds out a genius. So she is seen sculpted on an ancient medal, with an inscription reading: “CLOD. SEPT. ALB. AVG.” (“Clodius Septimius Albinus Augustus”).",
+    "She also has on her head a golden basilisk. This animal was among the Egyptians a sign of eternity, because it cannot be killed by any animal, as Horapollo says in his Hieroglyphica. On the contrary, it easily kills beasts and men with its breath alone, and dries up herbs and plants. It is made of gold, because gold is less subject to corruption than the other metals.",
+    "§Eternity on the medal of Hadrian",
+    "A woman who holds up two crowned heads, one in each hand, with this inscription: “AETERNITAS AVGVSTI” (“Eternity of Augustus”) and “S.C.” (“by decree of the Senate”); see Sebastiano Erizzo."
+   ],
+   "text_fr": [
+    "§Eternité",
+    "Une femme à trois têtes, qui tient dans la main gauche un cercle, et dont la droite a l'index levé.",
+    "L'éternité, n'étant pas une chose sensible, ne peut être connue de l'entendement humain, qui dépend des sens, que par négation, en disant qu'elle est lieu sans variété, mouvement sans mouvement, changement, et temps sans avant ni après, sans « fut » ni « sera », sans fin ni commencement. C'est pourquoi Pétrarque, décrivant les circonstances de l'éternité, dit dans le dernier des Triomphes : ¶Il n'y aura plus de place pour « fut », « sera », ni « était », / mais elle est seulement au présent, et maintenant, et aujourd'hui, / et seule éternité recueillie et vraie. / (Pétrarque)",
+    "C'est pourquoi les têtes sont les trois parties du temps, à savoir le présent, le passé et l'avenir, qui sont resserrées en une seule dans l'éternité.",
+    "L'index levé est signe de la ferme stabilité qui est dans l'éternité, éloignée de toute sorte de changement. Un tel geste est en effet habituel à ceux qui veulent donner signe d'une âme constante et ne changent pas de dessein une fois qu'ils l'ont pris.",
+    "Le cercle est le symbole de l'éternité, parce qu'il n'a ni commencement ni fin, et parce qu'il est le plus parfait de tous les autres.",
+    "§Eternité",
+    "Sur la médaille de Faustine.",
+    "Une femme debout, en habit de matrone, tient dans la main droite le monde, et a sur la tête un voile qui lui couvre les épaules.",
+    "Le fait qu'elle se tient debout sans aucune marque de mouvement nous fait comprendre que dans l'éternité il n'y a ni mouvement ni changement du temps, ni des choses naturelles, ni des intelligibles. C'est pourquoi Pétrarque a dit du temps de l'éternité : ¶Quelle merveille j'eus quand je vis rester / sur un seul pied celui qui jamais ne s'arrêta, / mais, en courant, a coutume de tout changer. / (Pétrarque)",
+    "La raison pour laquelle cette figure n'est pas représentée assise, alors que le fait d'être assis est signe d'une plus grande stabilité, est que l'on a coutume de noter presque toujours, par la position assise, ce repos qui est corrélatif du mouvement, et sans lequel le repos ne peut se comprendre. Le repos de l'éternité n'étant pas compris sous ce genre, il ne faut pas non plus l'exprimer de cette manière, bien que tous ne l'observent pas, comme on le dira ci-dessous.",
+    "On la représente en femme par conformité avec le nom, en matrone pour l'âge stable.",
+    "Elle tient le monde dans la main, parce que le monde produit le temps par sa mobilité, et cela signifie que l'éternité est hors du monde.",
+    "Le voile, qui lui couvre les deux épaules, montre que ce temps qui n'est pas présent dans l'éternité s'y cache, puisqu'il s'y trouve éminemment.",
+    "§Eternité sur la médaille de Titus",
+    "Une femme armée, qui tient dans la main droite une lance et dans la gauche une corne d'abondance, et a sous les pieds un globe. Par la figure susdite, avec le mot éternité, on ne doit pas entendre l'éternité réelle dont on a parlé plus haut[?1], mais une certaine durée civile très longue, qui naît du bon gouvernement, lequel consiste principalement à pourvoir aux choses nécessaires à la vie. En effet les citoyens, reconnaissant l'abondance de la bienfaisance du prince, ont continuellement l'âme tournée à compenser l'obligation par la concorde et par la fidélité, et c'est pourquoi les anciens ont représenté cette durée et perpétuité avec la corne d'abondance pleine de fruits. La longue durée des États naît pareillement de ce que l'on maintient la guerre sur pied contre les nations barbares et ennemies, et pour deux raisons. L'une est que les peuples se maintiennent belliqueux et expérimentés, pour résister à l'audace et à l'élan d'autres peuples étrangers qui voudraient les offenser ; l'autre est que l'on assure la paix et la concorde entre les citoyens, parce que le tout s'unit d'autant plus avec les parties qu'il est plus combattu par son contraire. Et cela s'est vu, et se voit encore, dans beaucoup de villes et de royaumes, où les citoyens sont d'autant plus désunis entre eux qu'ils sont moins tourmentés par les ennemis, et où les dissensions civiles se multiplient, dans la tranquillité et le rire de l'ennemi. C'est pourquoi on représente l'éternité avec la lance et avec l'armure.",
+    "§Eternité",
+    "Décrite par Francesco Barberini, Florentin, dans son traité d'amour.",
+    "Francesco Barberini, Florentin, dans son traité qu'il a fait sur l'amour, qui se trouve manuscrit entre les mains de Monseigneur Maffeo Barberini, clerc de la Chambre et de la même famille, a décrit l'éternité avec une invention très belle. L'ayant vue avec un plaisir particulier, j'ai pensé la représenter ici, d'après la copie que ce Monseigneur a bien voulu me laisser tirer de l'original.",
+    "Il la figure en femme de forme vénérable, aux cheveux d'or assez longs et retombant sur les épaules. Du côté gauche et du côté droit, où devraient s'étendre les cuisses, deux demi-cercles se prolongent à leur place : l'un se courbant vers la droite, l'autre vers la gauche, ils vont entourant cette femme jusqu'au-dessus de la tête, où ils s'unissent ensemble. Elle a deux boules d'or, une dans chaque main, levées en haut, et elle est vêtue tout entière d'azur céleste étoilé. Chacune de ces choses convient très bien pour dénoter l'Éternité, puisque la forme circulaire n'a ni commencement ni fin.",
+    "L'or est incorruptible et, parmi tous les métaux, le plus parfait, et l'azur étoilé nous représente le Ciel, dont aucune chose ne paraît plus éloignée de la corruption.",
+    "§Eternité",
+    "Une femme en habit de matrone, qui a dans la main droite un serpent en rond qui se tient la queue dans la bouche, et cette image a sur la tête un voile qui lui recouvre les deux épaules.",
+    "Elle se couvre les épaules, parce que le temps passé ne se voit pas dans l'éternité.",
+    "Le serpent en rond montre que l'éternité se nourrit d'elle-même et ne s'entretient d'aucune chose extérieure. Chez les anciens il signifiait le monde et l'année, qui tournent perpétuellement en eux-mêmes (selon certains philosophes). C'est pourquoi la mémoire en a été renouvelée il y a peu d'années, ainsi que l'occasion de l'enseigne du pape Grégoire XIII et de l'année remise en ordre[?2] par son œuvre. Et cela sera un témoignage digne de l'éternité de la renommée d'un si grand prince.",
+    "§Eternité",
+    "Une jeune femme vêtue de vert, pour montrer qu'elle n'est pas soumise au temps ni consumée par ses forces, est assise sur un siège, avec une lance dans la main gauche posée à terre, et de la droite tend un génie. Ainsi on la voit sculptée sur une médaille antique, avec une inscription qui dit : « CLOD. SEPT. ALB. AVG. » (« Clodius Septimius Albinus Auguste »).",
+    "Elle a encore sur la tête un basilic d'or. Cet animal était chez les Égyptiens signe de l'éternité, parce qu'aucun animal ne peut le tuer, comme le dit Horapollon dans ses Hiéroglyphiques ; bien plus, il tue facilement de son seul souffle les bêtes sauvages et les hommes, et dessèche les herbes et les plantes. On le figure en or, parce que l'or est moins sujet à la corruption que les autres métaux.",
+    "§Eternité sur la médaille d'Hadrien",
+    "Une femme qui soutient deux têtes couronnées, une dans chaque main, avec cette inscription : « AETERNITAS AVGVSTI » (« Éternité d'Auguste ») et « S.C. » (« par décret du Sénat »). Voir Sebastiano Erizzo."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -17493,6 +17625,14 @@
     "1": "«il mondo»: здесь мир – вселенная, предмет в руке, а не «покой»; на медалях его изображали шаром, но слова «шар» у Рипы нет.",
     "2": "«dell'eternità di sopra reale»: «di sopra» может значить «о которой сказано выше» или «высшая, горняя»; переведено «действительную, о которой сказано выше».",
     "3": "«se n'è rinouata … la memoria, & l'occasione dell'insegna di Papa Gregorio XIII.»: синтаксис тёмен (память и повод возобновились благодаря эмблеме и календарной реформе); «Ritornato al suo sesto» — «возвращённый в должный порядок»."
+   },
+   "qm_en": {
+    "1": "“dell'eternità di sopra reale”: “di sopra” may mean “spoken of above” or “higher, heavenly”; translated “the real eternity spoken of above”.",
+    "2": "“se n'è rinouata … la memoria, & l'occasione dell'insegna di Papa Gregorio XIII.”: the syntax is obscure (memory and occasion revived through the papal device and the calendar reform); “ritornato al suo sesto” rendered “brought back to its proper course”."
+   },
+   "qm_fr": {
+    "1": "« di sopra reale » : « di sopra » peut signifier « dont on a parlé plus haut » ou « d'en haut, céleste » ; traduit « réelle dont on a parlé plus haut ».",
+    "2": "« se n'è rinouata … la memoria, & l'occasione dell'insegna di Papa Gregorio XIII. » : syntaxe obscure (la mémoire et l'occasion se seraient renouvelées grâce à l'emblème du pape et à la réforme du calendrier) ; « ritornato al suo sesto » : locution « in sesto », « en ordre » ; traduit « remise en ordre »."
    }
   },
   {
@@ -17760,6 +17900,16 @@
      ]
     }
    ],
+   "text_en": [
+    "§Fame",
+    "A woman dressed in a thin veil, girded crosswise and gathered at mid-leg, so that she appears to run lightly, has two great wings and is covered all over with feathers, and everywhere on her there are as many eyes as feathers, and among these there are many mouths and ears; in her right hand she holds a trumpet. So Virgil described her, and for greater clarity we shall write his very words, translated into our language, as follows: ¶Fame is an evil, than which no other / is swifter, and of fickleness / alone she lives, and gains strength as she goes, / small at first through fear, and then rises / to the stars, and enters the earth, / and among the clouds still extends her head. / (Virgil)",
+    "And a little later he adds: ¶Swift of foot and light of wing, / a horrible and huge monster, in whom as many / feathers as there are on the body, so many eyes, / watchful beneath, and so many tongues, / (a marvel to tell) and so many mouths / sound in her, and so many ears she raises, / she flies by night through mid-heaven, shrieking, / and through the earthly shade, and never lowers / her eyes to sweet sleep, and by day she sits / on guard at the top of some roof, / or upon high and eminent towers, / bewildering great cities, and of the false / as of the true she is a tenacious messenger."
+   ],
+   "text_fr": [
+    "§Renommée",
+    "Une femme vêtue d'un voile fin, retroussé en biais, relevé à mi-jambe, qui semble courir légèrement, a deux grandes ailes, est toute couverte de plumes, et partout il y a autant d'yeux que de plumes, et parmi eux beaucoup de bouches et d'oreilles ; dans la main droite elle tient une trompette. C'est ainsi que Virgile l'a décrite, et pour plus de clarté nous écrirons ses propres paroles, traduites en notre langue, ainsi : ¶La renommée est un mal, dont aucun autre n'est plus rapide / et qui ne vit que de mobilité, / et en marchant acquiert des forces, / petite d'abord par crainte, puis elle s'élève / jusqu'aux étoiles et entre dans la terre, / et parmi les nuées elle étend encore la tête / (Virgile)",
+    "Et peu après il ajoute : ¶Rapide des pieds et légère des ailes, / monstre horrible et grand, auquel, autant / qu'il y a de plumes sur le corps, autant d'yeux / vigilants en dessous, et autant de langues / (merveille à dire) et autant de bouches / résonnent en elle, et elle dresse autant d'oreilles ; / elle vole de nuit au milieu du ciel en sifflant, / à travers l'ombre terrestre, et jamais ne ferme / les yeux pour un doux sommeil ; et le jour elle siège / en sentinelle au faîte de quelque toit / ou sur de hautes et éminentes tours, / jetant l'épouvante dans les grandes cités, et du faux / comme du vrai messagère tenace / (Virgile)"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -18010,6 +18160,24 @@
    ],
    "bind_method": "надпись у гравюры + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Glorious Fame on the medal of Antinous",
+    "A most beautiful naked figure of a Mercury with the talaria on his feet and on his head, who holds over his left arm a cloth with fine grace, and in his hand the caduceus[?1], and in his right hand, by the bridle, the horse Pegasus, which rears up with its feet in the air in order to fly.",
+    "The figure of Mercury with the talaria and caduceus signifies glorious fame, because the ancients imagined him as the messenger of Jupiter, and by him is understood speech, that is, the efficacy of the voice and of the cry, which spreads and diffuses itself everywhere.",
+    "The talaria and the wings that he has on his head signify swift words.",
+    "The horse Pegasus is understood as the glorious fame of Antinous, swiftly carried and scattered throughout the universe.",
+    "The bridle of this horse, guided by Mercury, indicates to us that fame is carried by words and by the voice that sounds from the virtues of the illustrious deeds of men, and that this fame reaches the world so much the more or the less as it is increased and spread by the tongues and the speech of men.",
+    "And the Roman people, in order to honour Domitian, had the horse Pegasus struck on a medal, signifying the fame of him that had spread through the world; see Sebastiano Erizzo."
+   ],
+   "text_fr": [
+    "§Glorieuse Renommée sur la médaille d'Antinoüs",
+    "Une très belle figure nue d'un Mercure, avec des talonnières aux pieds et à la tête, tient avec grâce une étoffe sur le bras gauche, et dans la main[?1] le caducée, et dans la droite, par la bride, un cheval Pégase qui se cabre, les pieds en l'air, pour s'envoler.",
+    "La figure de Mercure avec les talonnières et le caducée signifie la glorieuse renommée, parce que les anciens l'ont imaginé messager de Jupiter, et par lui on entend la parole, c'est-à-dire l'efficacité de la voix et du cri, qui se répand et se diffuse partout.",
+    "Les talonnières et les ailes qu'il a à la tête signifient les paroles rapides.",
+    "Le cheval Pégase s'entend de la glorieuse renommée d'Antinoüs, portée rapidement et répandue dans l'univers.",
+    "La bride de ce cheval, conduit par Mercure, nous indique que la renommée est portée par les paroles et par la voix qui résonne des vertus des actions illustres des hommes, et que cette renommée parvient au monde d'autant plus ou d'autant moins qu'elle est accrue et répandue par les langues et par la parole des hommes.",
+    "Et le peuple romain, pour honorer Domitien, fit frapper sur une médaille le cheval Pégase, signifiant la renommée qui s'était répandue de lui par le monde ; voir Sebastiano Erizzo."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -18023,6 +18191,12 @@
    "caption": "FAMA CHIARA.",
    "qm_ru": {
     "1": "«in mano il caduceo»: рука не названа (стоит между левой рукой с тканью и правой с конём); переведено «в руке», без уточнения. По ходу фразы это левая рука: правая названа следом и занята уздой; на гравюре кадуцей тоже в левой."
+   },
+   "qm_en": {
+    "1": "“in mano il caduceo”: the hand is not named (it stands between the left arm with the cloth and the right hand with the horse); translated “in his hand” without specifying. By the flow of the sentence it is the left, since the right is named next and holds the bridle."
+   },
+   "qm_fr": {
+    "1": "« in mano il caduceo » : la main n'est pas nommée (la phrase vient après le bras gauche portant l'étoffe et avant la main droite tenant le cheval) ; traduit « dans la main », sans précision."
    }
   },
   {
@@ -19187,6 +19361,22 @@
    ],
    "bind_method": "колонтитул FELICITA подходит трём статьям; трон, кадуцей и рог изобилия - только у r204",
    "bind_conf": "по описанию",
+   "text_en": [
+    "§Felicity on the medal of Julia Mamaea with this inscription",
+    "§“FELICITAS PVBLICA” (“Public felicity”)",
+    "A woman who sits on a fine royal seat, holds the caduceus in her right hand and in her left the cornucopia full of fruits, and is wreathed with flowers.",
+    "Felicity is a repose of the spirit in a good supremely known, desired and desirable, so she is depicted seated, with the caduceus as a sign of peace and of wisdom.",
+    "The cornucopia hints at the fruit obtained from labours, without which it is impossible to arrive at felicity, which through them is known and desired.",
+    "Flowers are a sign of joy, from which the happy state is never separated. The caduceus also signifies virtue, and the cornucopia wealth, so happy among us are those who have so many temporal goods that they can provide for the needs of the body, and are so virtuous that they can lighten those of the soul."
+   ],
+   "text_fr": [
+    "§Félicité sur la médaille de Julia Mammaea, avec cette inscription",
+    "§« FELICITAS PVBLICA » (« Félicité publique »)",
+    "Une femme, qui est assise dans un beau siège royal, tient dans la main droite le caducée et dans la gauche la corne d'abondance pleine de fruits, et a la tête ceinte d'une guirlande de fleurs.",
+    "La félicité est un repos de l'âme dans un bien souverainement connu, désiré et désirable, c'est pourquoi on la représente assise, avec le caducée en signe de paix et de sagesse.",
+    "La corne d'abondance indique le fruit obtenu des fatigues, sans lesquelles il est impossible d'arriver à la félicité, que par elles on connaît et désire.",
+    "Les fleurs sont signe d'allégresse, dont l'état heureux ne se sépare jamais ; le caducée signifie aussi la vertu, et la corne d'abondance la richesse, c'est pourquoi sont heureux parmi nous ceux qui ont tant de biens temporels qu'ils peuvent pourvoir aux nécessités du corps, et sont assez vertueux pour alléger celles de l'âme."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -19566,6 +19756,14 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Firmness of Love",
+    "A woman dressed in a most ornate garment, with two anchors as a headdress, which in the middle, with a fine binding, hold a human heart, with a motto encircling it and saying: “Mens est firmissima” (“The mind is most firm”)."
+   ],
+   "text_fr": [
+    "§Fermeté d'Amour",
+    "Une femme vêtue d'un habit très orné a pour coiffure deux ancres qui, au milieu, maintiennent par un beau lien un cœur humain, avec une devise qui l'entoure et dit : « Mens est firmissima » (« L'esprit est très ferme »)."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -19622,6 +19820,12 @@
     }
    ],
    "note_split": "Только общий заголовок раздела; описания – в следующих статьях.",
+   "text_en": [
+    "§Rivers"
+   ],
+   "text_fr": [
+    "§Fleuves"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -22345,6 +22549,14 @@
    ],
    "bind_method": "надпись у гравюры + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Strength of Love by Sea and Land",
+    "A naked boy, with wings on his shoulders, holds a fish in his right hand and a bunch of flowers in his left; so Alciato translated it from the Greek: ¶Do you see how naked Cupid laughs and gazes serenely? / He has neither torches nor a bow that he might bend, / but one of his hands bears flowers, the other a fish, / to give laws, of course, to the land and to the sea. / (Alciato)"
+   ],
+   "text_fr": [
+    "§Force d'Amour par mer & par terre",
+    "Un jeune garçon nu, avec des ailes aux épaules, tient dans la main droite un poisson et dans la gauche un bouquet de fleurs, ainsi qu'Alciat l'a traduit du grec : ¶Vois-tu comme Amour nu rit et regarde avec sérénité ? / Il n'a ni flambeaux ni arc dont il plierait les cornes, / mais l'une de ses mains porte des fleurs, l'autre un poisson, / pour donner, bien sûr, des lois à la terre et à la mer. / (Alciat)"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -22999,6 +23211,36 @@
    ],
    "bind_method": "надпись у гравюры + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Fury",
+    "A man who shows rage in his face, with a band tied over his eyes, in vigorous movement and in the act of wishing to hurl far away a great bundle of various kinds of polearms, which he holds pressed between his arms, and dressed in a short garment.",
+    "The band tied over the eyes shows that the intellect is left deprived when Fury takes dominion in the soul, Fury being nothing other than blindness of the mind, wholly deprived of intellectual light, which leads a man to do everything contrary to reason:",
+    "The weapons that he holds between his arms are a sign that Fury carries of itself the instruments for taking vengeance and for feeding itself.",
+    "He is dressed in a short garment because he heeds neither decency nor decorum.",
+    "§Fury",
+    "A man of horrible aspect, who, seated upon various war gear, shows himself to rage, having his hands bound behind his shoulders with many chains, and makes an effort to break them with the impetus of flight.",
+    "Fury is the minister of war, as Virgil indicates in that verse: ¶And now torches and stones fly, fury supplies arms. / (Virgil)",
+    "And so the same poet elsewhere depicted him seated upon a mountain of arms of several sorts, as if in time of war he supplied them to those whose spirit is inflamed with vengeance.",
+    "He is bound in order to show that Fury is a kind of madness, which must be bound and conquered by reason.",
+    "And he is horrible in aspect because a man who has gone out of himself through the sudden impetus of anger takes on the nature and likeness of a wild beast, or of some other still more frightening thing.",
+    "§Fury",
+    "A horrible man, with dishevelled hair, carries in his right hand a great lighted torch and in his left the head of Medusa."
+   ],
+   "text_fr": [
+    "§Fureur",
+    "Un homme qui montre de la rage sur le visage a un bandeau noué sur les yeux, est dans un mouvement vigoureux et dans l'attitude de vouloir lancer au loin un gros faisceau de diverses sortes d'armes d'hast, qu'il tient serrées dans ses bras, et est vêtu d'un habit court.",
+    "Le bandeau noué sur les yeux montre que l'entendement reste privé de lumière quand la Fureur prend l'empire sur l'âme, la Fureur n'étant autre chose qu'une cécité de l'esprit entièrement privée de la lumière intellectuelle, qui porte l'homme à tout faire hors de raison :",
+    "Les armes qu'il tient dans ses bras sont l'indice que la Fureur porte d'elle-même les instruments pour se venger et pour s'attiser elle-même.",
+    "Il est vêtu court, parce qu'il ne regarde ni la bienséance ni le décorum.",
+    "§Fureur",
+    "Un homme d'aspect horrible, qui, assis sur divers attirails de guerre, montre qu'il frémit, ayant les mains liées derrière les épaules par de nombreuses chaînes, et s'efforce de les rompre par l'élan de sa fuite.",
+    "La Fureur est ministre de la guerre, comme Virgile l'indique dans ce vers : ¶Déjà volent les torches et les pierres, la fureur fournit les armes / (Virgile)",
+    "Et c'est pourquoi le même poète l'a dépeinte ailleurs assise sur un monceau d'armes de plusieurs sortes, comme si, en temps de guerre, elle les fournissait à ceux qui ont l'âme enflammée par la vengeance.",
+    "On la lie, pour montrer que la Fureur est une espèce de folie, qui doit être liée et vaincue par la raison.",
+    "Et il est horrible d'aspect, parce qu'un homme sorti de lui-même, par un soudain emportement de colère, prend la nature et l'apparence d'une bête sauvage, ou de quelque autre chose plus épouvantable.",
+    "§Fureur",
+    "Un homme horrible, aux cheveux hérissés, porte dans la main droite une grande torche allumée et dans la gauche la tête de Méduse."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -32372,6 +32614,38 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Wrath",
+    "A young woman of a red, dark complexion. And since it belongs to the bodily constitution of the irascible, as Aristotle says in the sixth and ninth chapters of the Physiognomy, to have large shoulders, a swollen face, red eyes, a round forehead, a sharp nose and open nostrils, this too may be observed. She is armed, and for a crest bears a bear's head, from which flame and smoke issue; she holds a bare sword in her right hand, and in her left has a lighted torch, and is dressed in red.",
+    "Wrath is depicted young because (as Aristotle relates in the second book of the Rhetoric) young men are irascible and quick to anger, and apt to carry out the impetus of anger, and for the most part are overcome by it. This happens because, being ambitious, they cannot bear to be despised, but rather grieve bitterly when they think they have been wronged.",
+    "The bear's head is depicted because this animal is most inclined to Wrath, and so the proverb was born: “Do not touch the smoking nose of a bear”, as if smoke and[?1] fire, which is depicted beside it, signified Wrath and disturbance of the spirit. See Pierio, Book 11.",
+    "The bare sword signifies that Wrath at once stretches out its hand to the iron and makes its way to vengeance.",
+    "The lighted torch is the heart of the angry man, which continually kindles and consumes itself.",
+    "She has a swollen face because Wrath often changes and alters the body through the boiling of the blood, which also makes the eyes inflamed.",
+    "§Wrath",
+    "A woman dressed in red embroidered with black, who is blind, with foam at her mouth, has on her head as a headdress the head of a rhinoceros, and beside her there is a cynocephalus. Statius, in Book 7 of the Thebaid, describing the house of Mars in the land of the Thracians, says that among many others Wrath was there, and calls her red, saying: ¶From the doors, blind wickedness and red angers / (Statius)",
+    "because it arises from the motion of the blood and always pursues vengeance through harm and through the death of others, so the garment is embroidered with black.",
+    "The rhinoceros is an animal that is slow to anger and must be provoked for a long time beforehand; but when it is angered it becomes most ferocious; so Martial in Book 1 of his Epigrams said: ¶Fearful trainers provoke the rhinoceros, and the anger of the great beast gathers itself for a long while / (Martial)",
+    "The Egyptians, when they wished to represent anger, depicted a cynocephalus, as being more irascible than any other animal. See Pierio Valeriano, Book 6.",
+    "She is represented blind and with foam at her mouth because a man overcome by anger loses the light of reason and seeks to offend others with deeds and with words, and so it is said: ¶A cruel, violent movement is Wrath, / that veils the wretched spirit in a dark cloud / and surrounds the heart with bitter boiling, / covering the lips with raging foam, / and kindles in the breast a fiery desire / of ruinous destruction and of vengeance / that drives a man to impious and swift fury, / which blinds the intellect in mad daring, / and removes every divine inspiration / from the base soul, and leads it to death / deprived of grace and of eternal salvation.",
+    "And Petrarch in Sonnet 197: ¶Wrath is a brief fury, and for him who does not curb it / it is a long fury, which its possessor / often leads to shame, and at times to death / (Petrarch)"
+   ],
+   "text_fr": [
+    "§Ire",
+    "Une jeune femme, de carnation rouge, sombre. Et comme il appartient à la constitution du corps des irascibles, ainsi que le dit Aristote aux sixième et neuvième chapitres de la Physiognomonie, d'avoir les épaules larges, le visage gonflé, les yeux rouges, le front rond, le nez aigu et les narines ouvertes, on pourra observer cela aussi. Elle est armée, et porte pour cimier une tête d'ours, de laquelle sortent flamme et fumée ; elle tient dans la main droite une épée nue, et dans la gauche a un flambeau allumé, et est vêtue de rouge.",
+    "On représente l'Ire jeune, parce que (comme le rapporte Aristote au deuxième livre de la Rhétorique) les jeunes gens sont irascibles, prompts à s'irriter et aptes à exécuter l'élan de la colère, et en sont vaincus la plupart du temps. Et cela arrive parce que, étant ambitieux, ils ne peuvent souffrir d'être méprisés, mais au contraire s'affligent amèrement quand il leur semble être injuriés.",
+    "On représente la tête d'ours parce que cet animal est très enclin à l'Ire, et de là est né le proverbe : « Ne touche pas le museau fumant de l'ours », comme si la fumée et[?1] le feu, qui sont représentés à côté, signifiaient l'Ire et le trouble de l'âme. Voir Pierio au livre 11.",
+    "L'épée nue signifie que l'Ire tend aussitôt la main au fer et se fraie la voie vers la vengeance.",
+    "Le flambeau allumé est le cœur de l'homme irrité, qui continuellement s'enflamme et se consume.",
+    "Elle a le visage gonflé, parce que l'Ire change souvent et transforme le corps par le bouillonnement du sang, qui rend aussi les yeux enflammés.",
+    "§Ire",
+    "Une femme vêtue de rouge brodé de noir est aveugle, avec l'écume à la bouche, a sur la tête pour coiffure une tête de rhinocéros, et près d'elle se trouve un cynocéphale. Stace, au livre 7 de la Thébaïde, décrivant la maison de Mars dans le pays des Thraces, dit qu'il y avait entre autres l'Ire, et il l'appelle rouge en disant : ¶Des portes, l'impiété aveugle et les colères rougeoyantes / (Stace)",
+    "Parce qu'elle naît du mouvement du sang et recherche toujours la vengeance par le dommage et par la mort d'autrui, c'est pourquoi le vêtement est brodé de noir.",
+    "Le rhinocéros est un animal qui s'irrite tard, et il faut l'irriter longtemps auparavant ; mais quand il est irrité, il devient très féroce ; c'est pourquoi Martial, au 1er livre de ses Épigrammes, a dit : ¶Les dresseurs craintifs irritent le rhinocéros, et la colère de la grande bête se rassemble longtemps en elle-même / (Martial)",
+    "Les Égyptiens, quand ils voulaient représenter la colère, dessinaient un cynocéphale, parce qu'il est plus irascible que tout autre animal. Voir Pierio Valeriano, livre 6.",
+    "On la représente aveugle, avec l'écume à la bouche, parce que l'homme, vaincu par la colère, perd la lumière de la raison et cherche, par des actes et par des paroles, à offenser autrui, et c'est pourquoi l'on dit : ¶Un mouvement cruel et violent est l'Ire, / qui voile l'âme triste d'un sombre nuage / et entoure le cœur d'une amère ébullition, / couvrant les lèvres d'une écume enragée, / et allume dans la poitrine un désir enflammé / de ruine dommageable et de vengeance, / qui pousse l'homme à une fureur impie et prompte, / qui aveugle l'intellect d'une folle audace, / et écarte toute inspiration divine / de l'âme vile, et la conduit à la mort, / privée de grâce et de salut éternel.",
+    "Et Pétrarque, au sonnet 197 : ¶L'ire est une brève fureur, et pour qui ne la freine pas / elle est une fureur longue, qui son possesseur / mène souvent à la honte, et parfois à la mort / (Pétrarque)"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -32385,6 +32659,12 @@
    ],
    "qm_ru": {
     "1": "«il fumo è fuoco»: напечатано «è» («есть»), по смыслу ожидается «e» («и»); переведено «дым и огонь»."
+   },
+   "qm_en": {
+    "1": "“il fumo è fuoco”: printed “è” (“is”), the sense requires “e” (“and”); translated “smoke and fire”."
+   },
+   "qm_fr": {
+    "1": "« il fumo è fuoco » : imprimé « è » (« est »), le sens demande « e » (« et ») ; traduit « la fumée et le feu »."
    }
   },
   {
@@ -51931,6 +52211,14 @@
      ]
     }
    ],
+   "text_en": [
+    "§Rage",
+    "See “Fury”."
+   ],
+   "text_fr": [
+    "§Rage",
+    "Voir « Fureur »."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -51951,6 +52239,20 @@
     [
      "",
      "Vedi à Furore",
+     "r249"
+    ]
+   ],
+   "links_en": [
+    [
+     "See “",
+     "Fury",
+     "r249"
+    ]
+   ],
+   "links_fr": [
+    [
+     "Voir « ",
+     "Fureur",
      "r249"
     ]
    ]
@@ -53704,6 +54006,14 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Uproar",
+    "A man in arms, who shoots arrows; so the Egyptians depicted him, in Horapollo."
+   ],
+   "text_fr": [
+    "§Tumulte",
+    "Un homme armé, qui lance des flèches ; c'est ainsi que le représentaient les Égyptiens chez Horapollon."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -57790,6 +58100,14 @@
    ],
    "bind_method": "заголовок над гравюрой + колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Substance",
+    "A woman dressed in gold holds in her right hand a bunch of ears of wheat and in her left some bunches of grapes, with milk spurting from her breasts."
+   ],
+   "text_fr": [
+    "§Substance",
+    "Une femme vêtue d'or tient dans la main droite un bouquet d'épis de blé et dans la gauche quelques grappes de raisin, en faisant jaillir du lait de ses mamelles."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
