@@ -39830,6 +39830,25 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Прекраснейшая женщина в пышном и богатом одеянии, сидящая на шаре, с головой, увенчанной венцом из башен и стен, со скипетром или копьём в правой руке и рогом изобилия, полным разных плодов, в левой, с прекраснейшей звездой над головой",
+     "meaning": "Красота — достоинство и великое превосходство вещей, которые в Италии находили и находят; богатое и пышное одеяние — многие реки, озёра, источники, жилы целебнейших вод, разные рудники металлов, мраморы и прочие тонкие камни; венец из башен и стен — украшение и благородство городов, местечек, замков и селений; скипетр или копьё — власть и господство над всеми прочими народами благодаря превосходству редких доблестей, не только в оружии, но и в словесности; рог изобилия, полный разных плодов, — плодородие, большее, чем у всех прочих провинций мира; звезда над головой — звезда Венеры, вечером называемая Геспером, по которой Италию назвали Гесперией; сидение на шаре — Италия госпожа и царица всего мира",
+     "what_en": "A most beautiful woman dressed in a sumptuous and rich garment, sitting on a globe, with her head crowned with a crown of towers and walls, with a sceptre or a spear in her right hand and a cornucopia full of various fruits in her left, with a most beautiful star above her head",
+     "meaning_en": "Beauty — the dignity and great excellence of the things that have been and are still found in Italy; rich and sumptuous garment — the many rivers, lakes, fountains, veins of most healthful waters, various mines of metals, marbles and other fine stones; crown of towers and walls — the ornament and nobility of the cities, towns, castles and villages; sceptre or spear — the empire and dominion over all the other nations through the excellence of her rare virtues, not only in arms but also in letters; cornucopia full of various fruits — a fertility greater than that of all the other provinces of the world; star above her head — the star of Venus, in the evening called Hesperus, after which Italy was called Hesperia; sitting on the globe — Italy is lady and queen of the whole world",
+     "what_frtrans": "Une très belle femme vêtue d'un vêtement somptueux et riche, assise sur un globe, la tête couronnée de tours et de murailles, avec un sceptre ou une lance dans la main droite et une corne d'abondance pleine de fruits divers dans la main gauche, avec une très belle étoile au-dessus de la tête",
+     "meaning_frtrans": "La beauté — la dignité et la grande excellence des choses qui se sont toujours trouvées et se trouvent encore en Italie ; le vêtement riche et somptueux — les nombreux fleuves, les lacs, les fontaines, les sources d'eaux très salutaires, diverses mines de métaux, les marbres et d'autres pierres fines ; la couronne de tours et de murailles — l'ornement et la noblesse des villes, bourgs, châteaux et villages ; le sceptre ou la lance — l'empire et la domination sur toutes les autres nations par l'excellence de ses rares vertus, non seulement dans les armes, mais aussi dans les lettres ; la corne d'abondance pleine de fruits variés — une fertilité plus grande que celle de toutes les autres provinces du monde ; l'étoile au-dessus de la tête — l'étoile de Vénus, appelée le soir Hespérus, d'après laquelle l'Italie fut appelée Hespérie ; l'assise sur le globe — l'Italie est la maîtresse et la reine du monde entier"
+    }
+   ],
+   "motifs": [
+    "globe",
+    "mural-crown",
+    "sceptre",
+    "spear",
+    "cornucopia",
+    "fruit",
+    "star"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -39957,6 +39976,26 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Худая женщина мужественного и свирепого вида на утёсе или камне, в подобранном платье с золотым шитьём, с корселетом на теле и шлемом на голове, с раскрытой правой рукой, посередине которой нарисован глаз, и с пальмовой ветвью, которую она изящно подаёт левой рукой, с рулём у правого бока и щитом с двумя или тремя дротиками у левого",
+     "meaning": "Худая и на камне — большая часть провинции бесплодна; платье с золотым шитьём — великое обилие денег, золота, серебра и прочих богатств; пальмовая ветвь в левой руке — провинция получает немалую честь каждый год от этого растения, так как Верховный Понтифик в Великий пост благословляет его белые ветви и раздаёт кардиналам, прелатам и прочим первым лицам; раскрытая правая рука с глазом посередине — усердие народов, которым они восполняют природную скудость страны; свирепый вид, корселет, шлем, щит, дротики и подобранная одежда — лигуры всегда были отличными и доблестными солдатами, пользовались щитами и были хорошими метателями; руль — наилучшее правление республики и управление мореплаванием",
+     "what_en": "A lean woman of manly and fierce aspect, upon a rock or stone, in a girt-up dress with gold embroidery, with a corselet on her body and a helmet on her head, with her right hand open and an eye painted in the middle of it, and a branch of palm which she offers with great grace with her left hand, with a rudder beside her on the right side and, on the left, a shield with two or three darts",
+     "meaning_en": "Lean and upon a stone — the greater part of the province is barren; dress with gold embroidery — the great abundance of money, gold, silver and other riches; branch of palm in the left hand — the province receives no small honour every year from this plant, since the supreme pontiff in Lent blesses its white branches and distributes them to cardinals, prelates and other principal persons; open right hand with an eye in the middle — the industry of these peoples, with which they make up for the natural deficiency of the country; fierce aspect, corselet, helmet, shield, darts and girt-up dress — the Ligurians have always been excellent and valiant soldiers, used shields and were good throwers of spears; rudder — the excellent government of the Republic and the handling of navigation",
+     "what_frtrans": "Une femme maigre, d'aspect viril et farouche, sur un rocher ou une pierre, en vêtement retroussé brodé d'or, avec un corselet sur le corps et un heaume sur la tête, la main droite ouverte avec un œil peint au milieu, et un rameau de palmier qu'elle présente avec une belle grâce de la main gauche, avec un gouvernail près de son côté droit et, du côté gauche, un bouclier avec deux ou trois dards",
+     "meaning_frtrans": "Maigre et sur une pierre — la plus grande partie de la province est stérile ; vêtement brodé d'or — la grande abondance de deniers, d'or, d'argent et d'autres richesses ; rameau de palmier dans la main gauche — la province reçoit chaque année un honneur considérable de cette plante, puisque le souverain pontife, pendant le Carême, bénit ses rameaux blancs et les distribue aux cardinaux, aux prélats et à d'autres personnages éminents ; main droite ouverte avec un œil au milieu — l'industrie de ces peuples, par laquelle ils suppléent au manque naturel du pays ; aspect farouche, corselet, heaume, bouclier, dards et vêtement retroussé — les Ligures ont toujours été d'excellents et vaillants soldats, se servaient de boucliers et étaient bons lanceurs ; gouvernail — l'excellent gouvernement de la république et la conduite de la navigation"
+    }
+   ],
+   "motifs": [
+    "rock",
+    "cuirass",
+    "helmet",
+    "eye",
+    "palm-branch",
+    "rudder",
+    "shield",
+    "javelin"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40040,7 +40079,7 @@
     "Cette province a eu beaucoup de noms, dont l'un fut Tyrrhénie, comme le raconte Bérose le Chaldéen au livre 1 des Antiquités, et Trogue au livre 2, qui dit que ce pays fut ainsi nommé d'après Tyrrhénus, fils d'Atys, lequel, selon ce que raconte Strabon au livre 5, dit qu'il envoya de Lydie[?1] des habitants en ce lieu. Atys, en effet, l'un des descendants d'Hercule et d'Omphale, contraint par la faim et la disette d'envoyer au-dehors une partie de son peuple, tira au sort et, donnant à Tyrrhénus la plus grande part des gens, l'envoya au-dehors. Celui-ci, venu dans ce pays, l'appela Tyrrhénie. Elle fut ensuite appelée par les Romains Étrurie, selon Denys d'Halicarnasse, d'après l'intelligence et l'expérience dans l'administration du culte divin, en quoi ses habitants surpassaient toutes les autres nations. C'est pourquoi ces peuples étaient en si grande estime auprès des Romains que (comme le dit Denys avec Tite-Live) ceux-ci envoyaient leurs fils dans cette province pour apprendre non seulement les lettres, mais aussi les mœurs et la religion. Enfin elle prit le nom de Tuscie ou de Toscane (selon Pompeius Festus) d'après Tuscus, leur premier roi, fils d'Hercule et d'Arassa, qui vint ici des régions du Tanaïs et fut créé Cosito par les Janigènes, puis roi. Ce nom fut ensuite confirmé par l'excellence de la manière de sacrifier qu'employaient ces peuples, comme nous l'avons dit, et Pline en fait mention au livre 3, chapitre 5.",
     "On la représente belle, parce que cette très noble province, joyau de l'Italie, est très resplendissante et très charmante, ayant tous les dons de la nature et de l'art qu'on peut désirer : un ciel très bénin, la salubrité de l'air, la fertilité des terres, car elle abonde en mers, ports, fleuves, sources, jardins. Elle est bien pleine de villes célèbres et grandes, d'édifices très somptueux, tant publics que privés, et de richesses innombrables. Elle l'est aussi parce qu'elle est féconde en esprits rares dans tous les arts, dans toute étude et toute science, fameux aussi bien à la guerre qu'en temps de paix.",
     "Le vêtement et la couronne du grand-duché servent à désigner cette célèbre province par la prérogative qui l'orne le plus, car la Sérénissime maison des Médicis a rendu la Toscane extrêmement illustre, non moins par des œuvres glorieuses que par des titres fameux. En effet, à qui ne sont pas connus les noms et les actions remarquables et héroïques des Laurent, des Côme et de leurs très dignes successeurs, par la valeur et la grandeur desquels les maisons les plus illustres et les plus royales du monde ont voulu avoir avec eux consanguinité et alliance ?",
-    "Elle tient dans la main le lis rouge pour mieux désigner cette province par l'emblème de sa ville principale, qui est la métropole et presque la maîtresse de toute la Toscane.",
+    "Elle tient dans la main le lis rouge pour mieux désigner cette province par l'emblème de sa ville principale, qui est la métropole et la maîtresse de presque toute la Toscane.",
     "Le livre indique que cette très noble province est très féconde en hommes lettrés dans toutes les sciences, car à elle seule elle tient ouvertes trois célèbres universités, à savoir celles de Pérouse, de Pise et de Sienne.",
     "Le vêtement blanc que cette figure porte dessous signifie la loyauté des mœurs, la pureté de l'esprit, la foi sincère, conformément à ce qu'on dira plus bas de la Religion.",
     "On met à côté d'elle l'Arno, comme fleuve principal qui traverse le milieu de la Toscane et dont elle reçoit beaucoup de commodités et d'avantages, comme on pourra le voir dans la description de ce fleuve, à sa place.",
@@ -40103,6 +40142,32 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Красивая женщина в богатых тканях, поверх которых мантия Великого герцогства из красного бархата, подбитая горностаем, с венцом великого герцога на голове, в одежде под мантией, подобной белой альбе из тончайшего льна; с левой стороны разное оружие и Арно, река, то есть старик с бородой и длинными волосами, лежащий, опираясь локтем на урну, из которой течёт вода, с головой, охваченной венком из бука, и с лежащим рядом львом; с правой стороны древний алтарь с разными орудиями жрецов; с красной лилией и книгой в левой руке",
+     "meaning": "Красота — провинция, жемчужина Италии, имеет все дары природы и искусства; одежда и венец Великого герцогства — преимущество, которое более всего украшает провинцию: Светлейший дом Медичи; красная лилия — герб главнейшего города, столицы и правительницы почти всей Тосканы; книга — провинция плодовита учёными людьми во всех науках и одна держит открытыми три университета: в Перудже, Пизе и Сиене; белая одежда под мантией — верность нравов, чистота ума, искренняя вера; Арно рядом — главная река, текущая посреди Тосканы, от которой она получает много удобств и пользы; оружие — в Тоскане есть и всегда были люди, прославленные в ратном деле, особенно луккцы; древний алтарь с орудиями — знак ложной религии древних богов, столь знаменитой в Тоскане",
+     "what_en": "A beautiful woman dressed in rich cloths, over which she wears the mantle of the Grand Duchy, of red velvet lined with ermine, with the crown of the Grand Duke on her head, in a garment beneath the mantle like a white alb of the finest linen; on the left side various arms and the river Arno, that is, an old man with a beard and long hair, lying down, resting with one elbow on an urn from which water flows, with his head girt with a wreath of beech, and a lion lying beside him; on the right an ancient altar with various priestly instruments; with a red lily and a book in her left hand",
+     "meaning_en": "Beauty — the province, the jewel of Italy, has all the gifts of nature and art; dress and crown of the Grand Duchy — the prerogative that most adorns the province, the Most Serene House of the Medici; red lily — the emblem of the principal city, the metropolis and governor of almost all Tuscany; book — the province is very fruitful in men of letters in all the sciences, she alone keeping open three universities, those of Perugia, Pisa and Siena; white garment beneath the mantle — loyalty of conduct, purity of mind, sincere faith; the Arno beside her — the principal river, which passes through the middle of Tuscany and from which she receives many comforts and advantages; arms — in Tuscany there are, and always have been, men illustrious in the profession of arms, in particular the Lucchesi; ancient altar with the instruments — a sign of that false religion towards the ancient gods, so celebrated in Tuscany",
+     "what_frtrans": "Une belle femme vêtue de riches étoffes, par-dessus lesquelles elle porte le manteau du grand-duché, de velours rouge doublé d'hermine, avec la couronne du grand-duc sur la tête, dans un vêtement de dessous, sous le manteau, semblable à une aube blanche de lin très fin ; du côté gauche diverses armes et l'Arno, fleuve, c'est-à-dire un vieillard avec une barbe et de longs cheveux, couché, appuyé d'un coude sur une urne d'où sort de l'eau, la tête ceinte d'une guirlande de hêtre, avec un lion couché à côté de lui ; du côté droit un autel à l'antique avec divers instruments sacerdotaux ; avec un lis rouge et un livre dans la main gauche",
+     "meaning_frtrans": "La beauté — la province, joyau de l'Italie, a tous les dons de la nature et de l'art ; le vêtement et la couronne du grand-duché — la prérogative qui orne le plus la province : la Sérénissime maison des Médicis ; le lis rouge — l'emblème de la ville principale, métropole et maîtresse de presque toute la Toscane ; le livre — la province est très féconde en hommes lettrés dans toutes les sciences, car à elle seule elle tient ouvertes trois universités, celles de Pérouse, de Pise et de Sienne ; le vêtement blanc sous le manteau — la loyauté des mœurs, la pureté de l'esprit, la foi sincère ; l'Arno à côté d'elle — le fleuve principal qui traverse le milieu de la Toscane et dont elle reçoit beaucoup de commodités et d'avantages ; les armes — il y a, et il y a toujours eu, en Toscane des hommes illustres dans la profession des armes, en particulier les Lucquois ; l'autel à l'antique avec les instruments — le signe de cette fausse religion envers les anciens dieux, si célèbre en Toscane"
+    }
+   ],
+   "motifs": [
+    "mantle",
+    "crown",
+    "weapon",
+    "river",
+    "beard",
+    "urn",
+    "water",
+    "beech-wreath",
+    "lion",
+    "altar",
+    "priestly-instruments",
+    "lily",
+    "book",
+    "fur"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40145,7 +40210,7 @@
    "en": "Umbria",
    "text_ru": [
     "§Умбрия",
-    "Старуха, одетая по-старинному, со шлемом на голове, стоит посреди подножий нескольких очень высоких гор, которые затеняют часть её тела. Поднятой правой рукой она держит вне тени храм, на который смотрят несколько лучей. Левой рукой она опирается на скалу, с которой стремительно низвергается множество воды, а над самой скалой — небесная дуга. С одной стороны от неё близнецы, которые держат рог изобилия, полный цветов и плодов, а с другой — большой белый бык; вокруг разные холмы и просторные равнины.",
+    "Старуха, одетая по-старинному, со шлемом на голове, стоит посреди подножий нескольких очень высоких гор, которые затеняют часть её тела. Поднятой правой рукой она держит вне тени храм с несколькими лучами и смотрит на него. Левой рукой она опирается на скалу, с которой стремительно низвергается множество воды, а над самой скалой — небесная дуга. С одной стороны от неё близнецы, которые держат рог изобилия, полный цветов и плодов, а с другой — большой белый бык; вокруг разные холмы и просторные равнины.",
     "Эту область назвали Умбрией (по мнению некоторых) от слов ab imbre, то есть от дождя, потому что греки полагали, что её жители остались целы от дождей всемирного потопа. Это чистая басня, потому что Священное Бытие утверждает противное. Поэтому лучше говорят те, кто считает, что Умбрия названа от тени, и что этот край тенист из-за высоты и близости Апеннинских гор.",
     "Позднее часть её стали называть герцогством Сполето; это имя оно получило (как рассказывает Бьондо) от Лонгина, первого экзарха Италии. Я сказал «часть», потому что собираюсь описать Умбрию по описанию древних авторов, в которое входят и умбры-сабиняне.",
     "Старухой и одетой по-старинному её изображают потому, что умбры — один из древнейших народов Италии, как свидетельствует Плиний в 3-й книге, глава 14. Так что некоторые, чтобы показать её великую древность, говорили об умбрах то, во что басенно верили греки, как сказано выше. Но верно, что Умбрия очень древняя, как говорит Плиний в вышеуказанном месте и другие авторы. И Проперций, её питомец, в первой элегии четвёртой книги: ¶Умбрия, древняя, произвела тебя от известных пенатов. / (Проперций)",
@@ -40167,7 +40232,7 @@
    ],
    "text_en": [
     "§Umbria",
-    "An old woman dressed in the ancient manner, with a helmet on her head, stands in the midst of the roots of several very high mountains, which shade part of her body. With her right hand raised she holds up a temple outside the shade, with a few rays looking upon it. With her left she leans on a rock, from which a great quantity of water falls headlong, and above this rock there is a rainbow. On one side are the twins, who hold a cornucopia full of flowers and fruits, and on the other a large white bull, with various hills and spacious plains around.",
+    "An old woman dressed in the ancient manner, with a helmet on her head, stands in the midst of the roots of several very high mountains, which shade part of her body. With her right hand raised she holds up a temple outside the shade, with a few rays, gazing upon it. With her left she leans on a rock, from which a great quantity of water falls headlong, and above this rock there is a rainbow. On one side are the twins, who hold a cornucopia full of flowers and fruits, and on the other a large white bull, with various hills and spacious plains around.",
     "This province was called Umbria (according to some) ab imbre, that is, from the rain, because the Greeks believed that its inhabitants were saved from the rains of the universal flood. This is sheer fable, since Holy Genesis says the contrary. Hence those say better who hold that Umbria was named from the shade, and that the region is shady because of the height and nearness of the Apennine mountains.",
     "In more recent times, part of it has been called the Duchy of Spoleto, a name it took (as Biondo relates) from Longinus, the first exarch of Italy. I have said “part” because I intend to describe Umbria according to the description of the ancient authors, in which the Umbrian Sabines are also included.",
     "She is depicted old and dressed in the ancient manner because the Umbrians are among the most ancient peoples of Italy, as Pliny attests in book 3, chapter 14. So much so that, to show her great antiquity, some have said of the Umbrians what the Greeks fabulously believed, as was said above. It is nevertheless true that Umbria is very ancient, as Pliny says in the place cited above, and other authors. And Propertius, her foster-son, in the first elegy of the fourth book: ¶Ancient Umbria brought you forth from familiar household gods. / (Propertius)",
@@ -40189,7 +40254,7 @@
    ],
    "text_fr": [
     "§Ombrie",
-    "Une vieille femme vêtue à l'antique, un heaume sur la tête, se tient au milieu des racines de plusieurs montagnes très hautes, qui couvrent d'ombre une partie de son corps. De la main droite levée, elle soutient un temple hors de l'ombre, que regardent quelques rayons ; et de la gauche elle s'appuie sur un rocher d'où tombe à pic une grande quantité d'eaux, et au-dessus de ce rocher il y a un arc-en-ciel. D'un côté se trouvent ensuite des jumeaux, qui tiennent une corne d'abondance pleine de fleurs et de fruits, et de l'autre un grand taureau blanc, avec diverses collines et de vastes plaines alentour.",
+    "Une vieille femme vêtue à l'antique, un heaume sur la tête, se tient au milieu des racines de plusieurs montagnes très hautes, qui couvrent d'ombre une partie de son corps. De la main droite levée, elle soutient un temple hors de l'ombre, avec quelques rayons, en le regardant ; et de la gauche elle s'appuie sur un rocher d'où tombe à pic une grande quantité d'eaux, et au-dessus de ce rocher il y a un arc-en-ciel. D'un côté se trouvent ensuite des jumeaux, qui tiennent une corne d'abondance pleine de fleurs et de fruits, et de l'autre un grand taureau blanc, avec diverses collines et de vastes plaines alentour.",
     "Cette province fut appelée Ombrie (selon certains) de la pluie (ab imbre), parce que les Grecs ont cru que ses habitants avaient été sauvés des pluies du déluge universel, ce qui est une pure fable, car la sainte Genèse dit le contraire. Aussi disent mieux ceux qui prétendent que l'Ombrie fut nommée d'après l'ombre, et que cette région est ombreuse, par la hauteur et le voisinage des monts Apennins.",
     "Plus récemment, une partie de cette province a été appelée duché de Spolète, nom qu'elle reçut (selon le récit de Biondo) de Longin, premier exarque d'Italie. J'ai dit « une partie », parce que j'entends décrire l'Ombrie selon la description des auteurs anciens, dans laquelle sont compris aussi les Ombriens Sabins.",
     "On la représente vieille et vêtue à l'antique, parce que les Ombriens sont l'un des plus anciens peuples d'Italie, comme l'atteste Pline, livre 3, chapitre 14, au point que, pour montrer sa grande antiquité, certains ont dit des Ombriens ce que les Grecs croyaient fabuleusement, comme on l'a dit plus haut. Il est bien vrai que l'Ombrie est très ancienne, comme le dit Pline à l'endroit cité plus haut, et d'autres auteurs. Et Properce, son enfant d'adoption, dans la première élégie du quatrième livre : ¶L'antique Ombrie t'a donné le jour sous des pénates bien connus / (Properce)",
@@ -40274,6 +40339,29 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Старуха, одетая по-старинному, со шлемом на голове, стоящая посреди подножий нескольких очень высоких гор, которые затеняют часть её тела, с поднятой правой рукой, держащей вне тени храм с несколькими лучами, на который она смотрит, с левой рукой, опирающейся на скалу, с которой стремительно низвергается множество воды, над скалой небесная дуга; с одной стороны от неё близнецы, которые держат рог изобилия, полный цветов и плодов, с другой — большой белый бык; вокруг разные холмы и просторные равнины",
+     "meaning": "Старуха в старинной одежде — умбры один из древнейших народов Италии; шлем — умбры были очень могущественны и грозны в оружии; посреди подножий гор — горы затеняют места, над которыми возвышаются, отсюда название Умбрия, и область лежит посреди Италии, ведь Умбрию называют пупом Италии; сияющий храм в правой руке — в Умбрии два великих главы религиозных орденов, святой Бенедикт Нурсийский и святой Франциск Ассизский; скала с водой и небесная дуга — водопад озера Велино, заметный во всей Италии: от подъёма паров лучи Солнца образуют небесную дугу, Ириду; рог изобилия — вся область весьма плодородна; близнецы, держащие рог, — в Умбрии животные дважды в год рождают потомство, часто двойни, а деревья вдвойне приносят и цветы, и плоды; белый бык — в области рождаются прекраснейшие быки, большие и белые, которых римляне высоко ценили для триумфов и жертвоприношений; холмы и равнины — природа места, Умбрия наделена прекраснейшими долинами, холмами и равнинами",
+     "what_en": "An old woman dressed in the ancient manner, with a helmet on her head, standing in the midst of the roots of several very high mountains, which shade part of her body, with her right hand raised, holding up a temple outside the shade, with a few rays, and gazing upon it, with her left hand leaning on a rock, from which a great quantity of water falls headlong, and above the rock a rainbow; on one side the twins, who hold a cornucopia full of flowers and fruits, and on the other a large white bull, with various hills and spacious plains around",
+     "meaning_en": "The old woman in ancient dress — the Umbrians are among the most ancient peoples of Italy; the helmet — the Umbrians were very powerful and formidable in arms; in the midst of the roots of mountains — mountains shade the places over which they stand, hence the name Umbria, and the province lies in the middle of Italy, for Umbria is called the navel of Italy; the resplendent temple in the right hand — in Umbria there are two great heads of religious orders, Saint Benedict of Norcia and Saint Francis of Assisi; the rock with water and the rainbow — the waterfall of the Velino lake, notable in the whole of Italy: through the rising of the vapours the rays of the Sun form a rainbow, Iris; the cornucopia — the whole region is most fertile; the twins holding the cornucopia — in Umbria the animals bear young twice a year, often twins, and the trees produce flowers and fruit twice over; the white bull — very beautiful bulls are born in the province, large and white, which the Romans held in great esteem for triumphs and sacrifices; hills and plains — the nature of the place, Umbria being endowed with very beautiful valleys, hills and plains",
+     "what_frtrans": "Une vieille femme vêtue à l'antique, un heaume sur la tête, debout au milieu des racines de plusieurs montagnes très hautes, qui couvrent d'ombre une partie de son corps, la main droite levée, soutenant hors de l'ombre un temple avec quelques rayons, qu'elle regarde, la gauche appuyée sur un rocher d'où tombe à pic une grande quantité d'eaux, et au-dessus du rocher un arc-en-ciel ; d'un côté des jumeaux, qui tiennent une corne d'abondance pleine de fleurs et de fruits, et de l'autre un grand taureau blanc, avec diverses collines et de vastes plaines alentour",
+     "meaning_frtrans": "La vieille vêtue à l'antique — les Ombriens sont l'un des plus anciens peuples d'Italie ; le heaume — les Ombriens furent très puissants et redoutables par les armes ; au milieu des racines des montagnes — les montagnes rendent ombreuses les parties qu'elles dominent, d'où le nom d'Ombrie, et la province est au milieu de l'Italie, car l'Ombrie s'appelle le nombril de l'Italie ; le temple resplendissant dans la main droite — dans l'Ombrie se trouvent deux grands chefs d'ordres religieux, saint Benoît de Nursie et saint François d'Assise ; le rocher et l'eau, et l'arc-en-ciel — la chute du lac Velino, notable dans toute l'Italie : par l'élévation des vapeurs, les rayons du Soleil forment un arc-en-ciel, Iris ; la corne d'abondance — toute la région est très fertile ; les jumeaux qui tiennent la corne — dans l'Ombrie les animaux mettent bas deux fois l'an, très souvent des jumeaux, et les arbres produisent doublement fleurs et fruits ; le taureau blanc — dans cette province naissent de très beaux taureaux, grands et blancs, que les Romains estimaient beaucoup pour les triomphes et les sacrifices ; les collines et les plaines — la nature du lieu, l'Ombrie étant dotée de très belles vallées, collines et plaines"
+    }
+   ],
+   "motifs": [
+    "helmet",
+    "mountain",
+    "temple",
+    "rays",
+    "rock",
+    "water",
+    "rainbow",
+    "cornucopia",
+    "flower",
+    "fruit",
+    "bull"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40399,6 +40487,35 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Древний Сатурн, то есть мужчина с длинной, густой, седой бородой, в пещере, с серпом в руке",
+     "meaning": "Сатурн в пещере обозначает эту область: она получила название Лаций оттого, что там скрывался Сатурн, когда бежал от своего сына Юпитера, лишившего его царства; серп — собственное орудие, или знак, Сатурна: ему приписывают его потому, что, как говорят некоторые, он был изобретателем серпа и учил жителей Италии возделывать поля и собирать урожай зерна и всех хлебов; другие говорят, что это оружие дала ему мать, когда он выступил против отца, и что им он оскопил Небо",
+     "what_en": "Ancient Saturn, that is, a man with a long, thick, grey beard, in a cave, with a sickle in his hand",
+     "meaning_en": "Saturn in the cave designates this province: it acquired the name of Latium from Saturn's having hidden there while fleeing from his son Jupiter, who had deprived him of his kingdom; the sickle is Saturn's proper instrument, or device: it is attributed to him because, as some say, he was its inventor and taught the inhabitants of Italy to cultivate the fields and to harvest grain and all the crops; others say that this weapon was given to him by his mother when he went against his father, and that with it he castrated Uranus",
+     "what_frtrans": "L'antique Saturne, c'est-à-dire un homme à la barbe longue, épaisse et blanche, dans une grotte, une faucille à la main",
+     "meaning_frtrans": "Saturne dans la grotte désigne cette province : elle a reçu le nom de Latium de ce que Saturne s'y cacha lorsqu'il fuyait son fils Jupiter, qui l'avait privé de son royaume ; la faucille est l'instrument propre, ou enseigne, de Saturne : on la lui attribue parce que, disent certains, il en fut l'inventeur et enseigna aux habitants de l'Italie à cultiver les champs et à faire la récolte du blé et de toutes les céréales ; d'autres disent que cette arme lui fut donnée par sa mère quand il alla contre son père, et qu'avec elle il castra Uranus"
+    },
+    {
+     "what": "Женщина, сидящая над пещерой на куче разного оружия и доспехов, с большим шлемом на голове, украшенным сверху красивыми перьями, с венцом или ветвью лавра в правой руке и с паразонием, то есть коротким, широким мечом с тупым концом, в левой",
+     "meaning": "Женщина, сидящая над пещерой, показывает Рим: расположенный в Лации, он как знаменитейшее место особо обозначает эту страну и делает общим с ней весь свой блеск и свою славу, и в древности Рим назывался Сатурнией; ветвь лавра или венец — победа и триумфы, в знак чего их изображают над оружием, а также обилие лавров в этой области и рассказ Плиния: орёл, похитив белую курицу с веточкой лавра во рту, уронил её невредимой на колени Ливии Друзиллы; гадатели велели сохранить курицу и цыплят, а ветку посадить, и от неё выросла большая роща, из которой императоры, торжествуя, брали ветвь в руку и венец на голову",
+     "what_en": "A woman seated above the cave on a heap of various arms and armour, with a great helmet on her head adorned at the top with fine feathers, with a crown or a branch of laurel in her right hand and the parazonium, which is a short, broad sword with a blunt point, in her left",
+     "meaning_en": "The woman seated above the cave shows Rome: situated in Latium, she, as a most famous thing, declares this country in a singular way and makes all her splendour and glory common to it, and in ancient times Rome was named Saturnia; the branch of laurel or the crown — victory and triumphs, as a sign of which it is represented above the arms, and also the abundance of laurels in this province and Pliny's story: an eagle, having snatched a white hen with a sprig of laurel in its mouth, let it fall unharmed into the lap of Livia Drusilla; the soothsayers said that the hen and her chicks should be preserved and the branch planted, and from it grew a great wood, from which the emperors, when triumphing, carried a branch in their hand and a crown on their head",
+     "what_frtrans": "Une femme assise au-dessus de la grotte sur un monceau d'armes et d'armures diverses, avec un grand heaume sur la tête orné au sommet de belles plumes, une couronne ou un rameau de laurier dans la main droite et le parazonium, qui est une épée courte, large et sans pointe, dans la gauche",
+     "meaning_frtrans": "La femme assise au-dessus de la grotte montre Rome : située dans le Latium, elle fait, comme chose très fameuse, singulièrement connaître ce pays et lui communique tout son éclat et sa gloire, et Rome eut anciennement le nom de Saturnia ; le rameau de laurier ou la couronne — victoire et triomphes, en signe de quoi on le représente au-dessus des armes, et aussi l'abondance de lauriers dans cette province et le récit de Pline : un aigle, ayant ravi une poule blanche qui avait dans le bec un petit rameau de laurier, la laissa tomber saine et sauve dans le giron de Livie Drusilla ; les devins dirent de conserver la poule et les poussins et de planter le rameau, d'où poussa une grande forêt, de laquelle les empereurs, lorsqu'ils triomphaient, portaient un rameau en main et une couronne sur la tête"
+    }
+   ],
+   "motifs": [
+    "saturn",
+    "beard",
+    "cave",
+    "sickle",
+    "helmet",
+    "feather",
+    "laurel-crown",
+    "laurel-branch",
+    "sword"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40536,6 +40653,40 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Вакх и Церера на цветущем поле, в позе борьбы, так что нельзя различить преимущества в силе у одного больше, чем у другой; на голове у Вакха венок из виноградной лозы, с листьями и виноградом, у Цереры — венок из колосьев пшеницы; со стороны Вакха огромные вязы с зеленеющими лозами, поднимающимися до их вершин, отягощённые виноградом, и, для большей красоты, рядом с ним тигр, животное, ему посвящённое; с другой стороны, со стороны Цереры, поле высоких, колосистых хлебов и большая змея, тоже животное Цереры",
+     "meaning": "Борьба Вакха и Цереры — басня древних греков (по Плинию): эта равнина — ристалище, где они непрерывно борются, чтобы показать, что Церера в производстве хлеба не уступает плодовитости Вакха в производстве вин, и Вакх не уступает обилию Цереры; плодородие обоих столь велико, что они борются со времён греков до сих пор, никто не устал и не хочет уступить, и нельзя судить, кто из них сильнее",
+     "what_en": "Bacchus and Ceres in a flowering field, in the act of wrestling, so that no advantage of strength is discerned more in the one than in the other; on Bacchus's head a wreath of vine, with leaves and grapes, on Ceres's a wreath of ears of wheat; on Bacchus's side very large elms with green vines that climb to the top of those trees, laden with grapes, and, for greater beauty, beside him a tiger, an animal dedicated to him; on the other side, Ceres's, a field of tall, eared wheat and a great serpent, also an animal of Ceres",
+     "meaning_en": "The wrestling of Bacchus and Ceres is a fable of the ancient Greeks (according to Pliny): this plain is the lists where they continually fight, to show that Ceres in producing grain does not yield to the fecundity of Bacchus in producing wines, and Bacchus does not yield to the abundance of Ceres; the fertility of both is so great that they have been fighting from the time of the Greeks until now, neither is weary or willing to yield, and it cannot be judged which of them is the stronger",
+     "what_frtrans": "Bacchus et Cérès dans un champ fleuri, en train de lutter, sans que l'on discerne d'avantage de force plus chez l'un que chez l'autre ; sur la tête de Bacchus une guirlande de vigne, avec pampres et raisins, sur celle de Cérès une guirlande d'épis de blé ; du côté de Bacchus d'immenses ormes aux vignes verdoyantes, chargées de raisins, qui montent jusqu'à la cime de ces arbres, et, pour plus de beauté, près de lui un tigre, animal qui lui est dédié ; de l'autre côté, du côté de Cérès, un champ de blés hauts et épiés et un grand serpent, lui aussi animal de Cérès",
+     "meaning_frtrans": "La lutte de Bacchus et de Cérès est une fable des anciens Grecs (selon Pline) : cette campagne est le champ clos où ils luttent continuellement, pour montrer que Cérès, à produire des grains, ne le cède pas à la fécondité de Bacchus à produire des vins, et que Bacchus ne le cède pas à l'abondance de Cérès ; la fertilité de l'un et de l'autre est si grande qu'ils combattent depuis le temps des Grecs jusqu'à présent, qu'aucun n'est las ni ne veut céder, et qu'on ne peut juger lequel des deux est le plus fort"
+    },
+    {
+     "what": "Красивая и миловидная девушка в приятном месте, с венком на голове, сплетённым из разных цветов, в одежде зелёного цвета, тоже расписанной разноцветными цветами, со связкой колосьев пшеницы под правой рукой и с зеленеющей лозой, которая кажется плодовитейшей своим плодом, в левой руке, с большой грацией; рядом пещера, из которой выходят дым и вода",
+     "meaning": "Красота, миловидность, одежда и венок из цветов — Природа пожелала показать, сколь приятна и плодородна эта область, и дала древним повод назвать её Счастливой Кампанией; связка колосьев пшеницы и зеленеющая, плодовитая лоза, отягощённая виноградом, — величайшее обилие хлебов и вин; пещера, из которой выходят дым и вода, — целебнейшие купальни этой области; их много, хотя изображена только одна, и по части следует понимать целое",
+     "what_en": "A beautiful and graceful girl in a pleasant place, with a wreath on her head woven of various flowers, in a green dress, likewise painted with flowers of various colours, with a bundle of ears of wheat under her right arm and, with fine grace, a green vine, which shows that it is most fruitful in its fruit, in her left hand; beside her a cave from which come smoke and water",
+     "meaning_en": "Her beauty, grace, dress and wreath of flowers — Nature wished to show how pleasant and fruitful this province is, and gave the ancients occasion to call it Campania Felix; the bundle of ears of wheat and the green, fruitful vine laden with grapes — a very great abundance of grain and wines; the cave from which come smoke and water — the most health-giving baths of this province, which are many although only one is represented, and the whole must be understood by the part",
+     "what_frtrans": "Une belle et gracieuse jeune fille dans un lieu agréable, avec sur la tête une guirlande tissée de fleurs variées, vêtue de vert, d'un vêtement également peint de fleurs de diverses couleurs, avec un faisceau d'épis de blé sous le bras droit et, de la main gauche, avec belle grâce, une vigne verdoyante, qui montre être très féconde de son fruit ; à côté une caverne d'où sortent fumée et eau",
+     "meaning_frtrans": "La beauté, la grâce, le vêtement et la guirlande de fleurs — la Nature a voulu montrer combien cette province est agréable et fructueuse, et a donné occasion aux anciens de l'appeler Campanie heureuse ; le faisceau d'épis de blé et la vigne verdoyante et féconde chargée de raisins — une très grande abondance de grains et de vins ; la caverne d'où sortent fumée et eau — les bains très salutaires de cette province, qui sont nombreux, bien qu'un seul soit représenté, et par la partie on doit entendre le tout"
+    }
+   ],
+   "motifs": [
+    "bacchus",
+    "ceres",
+    "vine-wreath",
+    "wheat-wreath",
+    "elm",
+    "vine",
+    "tiger",
+    "snake",
+    "ears-of-grain",
+    "flower-wreath",
+    "cave",
+    "smoke",
+    "water",
+    "grapes"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40649,6 +40800,26 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина тёмного цвета кожи, одетая в красное, с красивым венком из листьев ясеня, усыпанных манной, на голове, с рогом изобилия, полным винограда разных сортов, белого и чёрного, в правой руке и с ветвью дрока, отягощённой шёлковыми коконами, и ветвью хлопчатника с листьями и плодом в левой; на земле связка сахарного тростника",
+     "meaning": "Тёмный цвет кожи и красная одежда — действие жара Солнца, которое ей весьма дружественно; венок из ясеня с манной — небо здесь весьма благосклонно и щедро проливает радостную и целебную росу манны, а манна, собираемая на ясене, лучшая и совершеннейшая, потому венок из этого дерева; разные сорта винограда — обилие благородных вин, делающих памятными страну и её имя; ветвь дрока с шёлковыми коконами, хлопок и сахарный тростник — прочие особые плоды, которыми область более всего представляется: там делают огромное количество шёлка, хлопка и сахара",
+     "what_en": "A woman of dark complexion dressed in red, with a fine wreath of ash leaves strewn with manna on her head, with a cornucopia full of grapes of various kinds, white and black, in her right hand and a branch of broom laden with silk cocoons and a branch of cotton with leaves and fruit in her left; on the ground a bundle of sugar canes",
+     "meaning_en": "The dark complexion and the red dress — the workings of the heat of the Sun, which is very friendly to her; the wreath of ash with manna — the sky here is most benign and a joyful and health-giving dew of manna rains abundantly, and the manna gathered on the ash is the best and most perfect, hence the wreath of this tree; the various grapes — the abundance of the generous wines that make the country and its name memorable; the branch of broom with silk cocoons, the cotton and the sugar canes — the other more special fruits by which the province is chiefly represented: a very great quantity of silk, cotton and sugar is made there",
+     "what_frtrans": "Une femme de carnation sombre, vêtue de rouge, avec une belle guirlande de feuilles de frêne parsemées de manne sur la tête, avec une corne d'abondance pleine de raisins de diverses espèces, blancs et noirs, dans la main droite et un rameau de genêt chargé de cocons de soie et un rameau de cotonnier avec les feuilles et le fruit dans la gauche ; à terre un faisceau de cannes à sucre",
+     "meaning_frtrans": "La carnation sombre et le vêtement rouge — l'action de la chaleur du Soleil, qui lui est très amie ; la guirlande de frêne chargée de manne — le ciel en ce lieu est très bénin et il y pleut largement une rosée joyeuse et salutaire de manne, et celle que l'on récolte sur le frêne est la meilleure et la plus parfaite, c'est pourquoi la guirlande est de cet arbre ; les diverses espèces de raisins — l'abondance des vins généreux qui rendent mémorables le pays et son nom ; le rameau de genêt aux cocons de soie, le coton et les cannes à sucre — les autres fruits plus spéciaux par lesquels la province est représentée davantage : on en fait une très grande quantité de soie, de coton et de sucre"
+    }
+   ],
+   "motifs": [
+    "ash-wreath",
+    "manna",
+    "cornucopia",
+    "grapes",
+    "broom-branch",
+    "cocoon",
+    "cotton-branch",
+    "sugar-cane"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40759,6 +40930,27 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина смуглого цвета кожи, одетая в тонкое покрывало, на котором несколько тарантулов, похожих на крупных пауков, полосатых, разных цветов, в позе танцующей, с красивым венком из оливы с плодами на голове, с пучком колосьев пшеницы и ветвью миндаля с листьями и плодами в правой руке; с одной стороны от неё аист со змеёй в клюве, с другой — разные музыкальные инструменты, в частности тамбурин и дудка",
+     "meaning": "Смуглая кожа и тонкое покрывало — великий жар и сухость, которые в Апулии большей частью бывают; тарантулы — животные самые известные и единственные в этой провинции, они показывают разнообразие их яда; разные музыкальные инструменты — яд смягчается и побеждается музыкой, поэтому играют днём и ночью, пока укушенный не исцелится; поза танцующей — долгая пляска вызывает пот и побеждает злокачественность яда; аист со змеёй в клюве — это животное ни в какой другой части Италии не вьёт гнезда, а за убийство аистов грозит смерть, потому что они держат страну чистой от змей; колосья пшеницы, венок из оливы и ветвь миндаля — изобилие в этой провинции пшеницы, ячменя, масла и миндаля",
+     "what_en": "A woman of sunburnt complexion, dressed in a thin veil on which there are some tarantulas, like large spiders striped in various colours, in the act of dancing, with a fine wreath of olive with its fruit on her head, with a bunch of ears of wheat and a branch of almond with leaves and fruits in her right hand; on one side of her a stork with a serpent in its mouth, on the other various instruments for playing, in particular a tambourine and a fife",
+     "meaning_en": "The sunburnt complexion and the thin veil show the great heat and dryness that are for the most part found in Apulia; the tarantulas are animals very well known and found only in this province, and show the diversity of their venom; the various instruments for playing show that the venom is relieved and overcome by music, so it is the custom to have music played day and night until the victim is healed; the act of dancing, because long dancing provokes sweat and overcomes the malignity of the venom; the stork with the serpent in its mouth, because this animal makes its nest nowhere else in Italy but in this province, and there is a penalty of death for anyone who kills storks, because they keep the country clean of serpents; the ears of wheat, the wreath of olive and the branch of almond show the abundance in this province of wheat, barley, oil and almonds",
+     "what_frtrans": "Une femme à la carnation brûlée, vêtue d'un voile léger sur lequel se trouvent quelques tarentules, semblables à de grosses araignées rayées de diverses couleurs, en train de danser, avec une belle guirlande d'olivier avec son fruit sur la tête, avec un bouquet d'épis de blé et un rameau d'amandier avec ses feuilles et ses fruits dans la main droite ; d'un côté d'elle une cigogne qui tient un serpent dans le bec, de l'autre divers instruments de musique, en particulier un tambourin et un fifre",
+     "meaning_frtrans": "La carnation brûlée et le voile léger montrent la grande chaleur et la sécheresse que l'on trouve le plus souvent dans les Pouilles ; les tarentules sont des animaux très connus et propres à cette province, et montrent la diversité de leur venin ; les divers instruments de musique montrent que le venin s'apaise et se vainc par la musique, c'est pourquoi l'on fait jouer sans cesse, jour et nuit, jusqu'à ce que la personne mordue soit guérie ; l'attitude de danser, parce que la longue danse, en provoquant la sueur, finit par vaincre la malignité du venin ; la cigogne avec le serpent dans le bec, parce que cet animal ne fait son nid en aucune autre partie de l'Italie que dans celle-ci, et qu'il y a peine de mort pour qui tue les cigognes, à cause du bienfait qu'elles apportent en tenant le pays net de serpents ; les épis de blé, la guirlande d'olivier et le rameau d'amandier montrent qu'il y a dans cette province une abondance de blé, d'orge, d'huile et d'amandes"
+    }
+   ],
+   "motifs": [
+    "veil",
+    "tarantula",
+    "olive-crown",
+    "ears-of-grain",
+    "almond-branch",
+    "stork",
+    "snake",
+    "tambourine",
+    "flute"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40875,6 +41067,23 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина мужественного и крепкого вида, одетая в зелёное, стоящая в крутом и гористом месте, с копьём в правой руке и с корзинкой, полной шафрана, в левой, которую она с большой грацией протягивает; рядом с ней, с одной из сторон, прекраснейший конь",
+     "meaning": "Крутое и гористое место — такова эта провинция; зелёная одежда и мужественный, крепкий вид — люди, живущие в горах, сильны, крепки и выносливее тех, кто живёт в местах ровных, так как больше упражняют тело; корзина, полная шафрана, — область производит величайшее количество шафрана; конь — благородные и очень известные кони Королевства, самые сильные из которых в этой стране, и конь, животное по природе благородное и служащее делу войны, приписывается воинственным самнитам; копьё — их собственное имя, так как греческое слово σαυνία означает «копьё», а также знак доблести и великой отваги",
+     "what_en": "A woman of virile and robust appearance, dressed in green, standing in a steep and mountainous place, with a spear in her right hand and with a small basket full of saffron in her left, which she graciously offers; beside her, on one side, a most beautiful horse",
+     "meaning_en": "The steep and mountainous place, because the province is of such a kind; the green dress and the virile, robust appearance, because men who live in the mountains are vigorous, robust and stronger than those who live in flat places, since they exercise the body more; the basket full of saffron, because this region produces a very great quantity of saffron; the horse denotes the noble and very famous horses of the Kingdom, of which the strongest are in this country, and the horse, a noble animal by nature and serving in war, is attributed to the warlike Samnites; the spear stands for their own name, since the Greek word σαυνία means “spear”, and is also a sign of virtue and great valour",
+     "what_frtrans": "Une femme d'aspect viril et robuste, vêtue de vert, se tenant en un lieu escarpé et montagneux, avec une lance dans la main droite et avec une petite corbeille pleine de safran dans la gauche, qu'elle présente avec grâce ; près d'elle, d'un côté, un très beau cheval",
+     "meaning_frtrans": "Le lieu escarpé et montagneux, parce que cette province est ainsi faite ; la robe verte et l'aspect viril et robuste, parce que les hommes qui habitent les montagnes sont vigoureux, robustes et plus forts que ceux qui habitent les lieux plats, exerçant plus leur corps ; la corbeille pleine de safran, parce que cette région produit une très grande quantité de safran ; le cheval désigne les chevaux généreux et très renommés du Royaume, dont les plus forts se trouvent dans ce pays, et le cheval, animal généreux de sa nature et servant à la guerre, est attribué aux Samnites, hommes belliqueux ; la lance signifie leur propre nom, le mot grec σαυνία signifiant lance, et elle est aussi signe de vertu et de grande valeur"
+    }
+   ],
+   "motifs": [
+    "spear",
+    "basket",
+    "saffron",
+    "horse",
+    "mountain"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40974,6 +41183,24 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Красивая женщина мужественного вида, опирающаяся правой рукой на щит, пересечённый древковым оружием; на голове шлем с навершием в виде дятла; в левой руке пучок колосьев пшеницы, который она словно протягивает; рядом с ней собака",
+     "meaning": "Красота — прелесть провинции, хорошо разделённой природой на долины, холмы, равнины, ручьи и реки; мужественный вид, рука, опирающаяся на щит и другое оружие, — добрые воины, которые выходят из этой провинции; дятел на шлеме — герб этого края: дятел, птица Марса, был вожатым и вёл легионы сабинян в Марке; собака — верность жителей и то, что в этой провинции есть собаки большой цены и доброты",
+     "what_en": "A beautiful woman of virile appearance, who leans with her right hand on a targe crossed by pole-arms; with a helmet on her head and a woodpecker as its crest; with a bunch of ears of wheat in her left hand, as if offering them; beside her a dog",
+     "meaning_en": "The beauty shows the loveliness of the province, which nature has well divided into valleys, hills, plains, brooks and rivers; the virile appearance and the hand leaning on the targe and other arms show the good soldiers who come from this province; the woodpecker as crest is the emblem of this region: the woodpecker, a bird of Mars, was the guide who led the legions of the Sabines into the Marches; the dog shows the loyalty of its people and that in this province there are dogs of great esteem and goodness",
+     "what_frtrans": "Une belle femme d'aspect viril, qui s'appuie de la main droite sur une targe traversée d'armes d'hast ; avec le heaume sur la tête et, pour cimier, un pic ; avec un bouquet d'épis de blé dans la main gauche, comme pour les présenter ; près d'elle un chien",
+     "meaning_frtrans": "La beauté montre l'agrément de la province, que la nature a bien divisée en vallées, collines, plaines, ruisseaux et fleuves ; l'aspect viril et la main appuyée sur la targe et sur d'autres armes montrent les bons soldats qui sortent de cette province ; le pic en cimier est l'armoirie de cette région : le pic, oiseau de Mars, fut le guide qui conduisit les légions des Sabins dans les Marches ; le chien montre leur fidélité et qu'il y a dans cette province des chiens de grande estime et de grande qualité"
+    }
+   ],
+   "motifs": [
+    "shield",
+    "weapon",
+    "helmet",
+    "woodpecker",
+    "ears-of-grain",
+    "dog"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
