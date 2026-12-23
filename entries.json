@@ -40396,6 +40396,32 @@
      ]
     }
    ],
+   "text_en": [
+    "§Death",
+    "A pale woman, with closed eyes, dressed in black, according to the way the poets speak, who by the deprivation of light understand dying, as Virgil does in many places, and in the second book of the Aeneid: ¶They sent him down to death; now they mourn one robbed of light. / (Virgil)",
+    "And Lucretius in the fifth book: ¶They left the sweet light of life amid lamentations. / (Lucretius)",
+    "Or because, as sleep is a brief death, so death is a long sleep, and in Holy Scripture sleep itself is often taken for Death.",
+    "§Death",
+    "Camillo of Ferrara, a skilled painter, painted death with the skeleton, muscles and sinews all sculpted, and the garment a mantle of gold made of raised brocade, because she strips the powerful and others of their riches, as she strips the wretched and the poor of their hardship and pain. On her head he made her a delicate mask of most beautiful physiognomy and colour, because she does not show herself the same to everyone, but, continually changing with a thousand faces, to some she is displeasing, to others dear; some desire her, others flee her. And she is the end of a dark prison to gentle souls, but to the rest she is a nuisance. And so it may be said that the opinions [?1] of men are the masks of Death.",
+    "And because in civil life Religion, the Fatherland, fame and the preservation of states matter greatly to us, we judge it beautiful to die for these causes, and what makes us desire it is the conviction that a beautiful death honours a whole life, which may also allude to the garment.",
+    "This painter crowned the bone of her head with a wreath of green laurel, to show her empire over all mortals, and her perpetual law. In her left hand he painted her a knife wrapped about with an olive branch, because worldly peace and comfort cannot draw near without death drawing near too, and because death by herself brings peace and quiet, and her wound is one of peace and not of war, there being no one to resist her.",
+    "She holds a pilgrim's staff on her shoulder, laden with crowns, mitres, hats, books, musical instruments, knights' collars, wedding rings and jewels, all of them instruments of worldly joys, which Nature and art create. And she, rivalling both, goes everywhere restlessly wandering, to steal and take back everything that they gave as a gift to human industry and knowledge.",
+    "§Death",
+    "She can also be represented with a sword in her hand in a threatening attitude, and in the other with a flame of fire, signifying that Death cuts and divides the mortal from the immortal, and with the flame burns all the sensitive faculties, taking the vigour from the senses and reducing them, together with the body, to ashes and smoke."
+   ],
+   "text_fr": [
+    "§Mort",
+    "Une femme pâle, aux yeux fermés, vêtue de noir, selon le langage des poètes, qui, par la privation de la lumière, entendent le mourir, comme Virgile en maint endroit et au deuxième livre de l'Énéide : ¶Ils l'ont livré à la mort, et maintenant ils pleurent celui qui est privé de la lumière / (Virgile)",
+    "Et Lucrèce au 5e livre : ¶Ils quittaient en gémissant la douce lumière de la vie / (Lucrèce)",
+    "Ou bien parce que, comme le sommeil est une brève mort, ainsi la mort est un long sommeil, et dans l'Écriture sainte on prend souvent pour la Mort le sommeil lui-même.",
+    "§Mort",
+    "Camillo de Ferrare, peintre habile, a peint la mort avec l'ossature, les muscles et les nerfs tous sculptés, et pour vêtement un manteau d'or en brocart bouclé, parce qu'elle dépouille de leurs richesses les puissants et les autres, comme elle dépouille les misérables et les pauvres de leur peine et de leur douleur. Sur la tête il lui fit un délicat masque, d'une très belle physionomie et d'une très belle couleur, parce qu'elle ne se montre pas à tous la même : mais, se transformant continuellement en mille visages, elle déplaît aux uns, est chère aux autres, les uns la désirent, les autres la fuient. Elle est la fin d'une prison obscure pour les âmes nobles, et pour les autres un ennui ; et ainsi l'on pourra dire que les opinions [?1] des hommes sont les masques de la Mort.",
+    "Et parce que, dans la vie civile, la Religion, la Patrie, la renommée et la conservation des États nous tiennent fort à cœur, nous jugeons beau de mourir pour ces causes, et ce qui nous la fait désirer, c'est la persuasion qu'une belle mort honore toute la vie ; ce qui pourra aussi faire allusion au vêtement.",
+    "Ce peintre couronna l'os de sa tête d'une guirlande de laurier vert, pour montrer son empire sur tous les mortels, et la loi perpétuelle ; dans la main gauche il lui peignit un couteau entouré d'un rameau d'olivier, parce que la paix et le confort mondain ne peuvent approcher sans que la mort aussi approche ; et la mort par elle-même apporte paix et repos, et sa blessure est une blessure de paix, et non de guerre, n'ayant personne qui lui résiste.",
+    "Elle tient sur l'épaule un bourdon de pèlerin, chargé de couronnes, de mitres, de chapeaux, de livres, d'instruments de musique, de colliers de chevaliers, d'anneaux de mariage et de pierreries, tous instruments des joies mondaines que fabriquent la Nature et l'art. Et elle, qui rivalise avec les deux, va partout, inquiète, en pérégrinant, pour dérober et reprendre tout ce dont ils firent don à l'industrie et au savoir humain.",
+    "§Mort",
+    "On peut aussi la figurer avec une épée à la main, en attitude menaçante, et dans l'autre avec une flamme de feu, ce qui signifie que la Mort tranche et sépare le mortel de l'immortel, et que par la flamme elle brûle toutes les puissances sensitives, ôtant aux sens leur vigueur, et les réduit avec le corps en cendre et en fumée."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40408,6 +40434,12 @@
    ],
    "qm_ru": {
     "1": "«opinioae»: возможна ошибка итальянского текста: напечатано opinioae, по смыслу opinione («мнение»); переведено «мнения»."
+   },
+   "qm_en": {
+    "1": "“opinioae”: possible printing error: printed opinioae, the sense requires opinione (“opinion”); translated “opinions”."
+   },
+   "qm_fr": {
+    "1": "« opinioae » : imprimé opinioae, le sens demande opinione (« opinion »)."
    }
   },
   {
@@ -40456,6 +40488,14 @@
      ]
     }
    ],
+   "text_en": [
+    "§Murmuring",
+    "See “Detraction”."
+   ],
+   "text_fr": [
+    "§Murmure",
+    "Voir « Detraction »."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40476,6 +40516,20 @@
     [
      "",
      "Vedi à Detrattione",
+     "r147"
+    ]
+   ],
+   "links_en": [
+    [
+     "See “",
+     "Detraction",
+     "r147"
+    ]
+   ],
+   "links_fr": [
+    [
+     "Voir « ",
+     "Detraction",
      "r147"
     ]
    ]
@@ -40525,6 +40579,14 @@
       2
      ]
     }
+   ],
+   "text_en": [
+    "§Monsters",
+    "Since it often happens that various monsters have to be represented, terrestrial, aquatic and airborne alike, I have found some poets who mention them; so it seems to me appropriate to mix them together, for whoever will need them."
+   ],
+   "text_fr": [
+    "§Monstres",
+    "Parce qu'il arrive souvent de devoir représenter divers monstres, tant terrestres qu'aquatiques et aériens, j'ai trouvé quelques poètes qui en font mention ; c'est pourquoi il me semble à propos de les rassembler, pour qui en aura besoin."
    ],
    "part": 1,
    "num": "",
@@ -40610,6 +40672,32 @@
      ]
     }
    ],
+   "text_en": [
+    "§Scylla",
+    "According to Homer in the Odyssey.",
+    "A horrendous monster inside a sea cave, with twelve feet and six necks with as many heads, and each of them has a great mouth with three rows of teeth, from which deadly venom is seen to drip.",
+    "She is in the act of thrusting the frightful heads out of the cave, as if to see whether she might make prey of seafarers, as she once did of the companions of Ulysses, of whom as many were devoured as the cruel monster had voracious mouths. She barks like a dog. And Ovid in book 14 depicts her in a pool poisoned by Circe, and speaks thus: ¶Scylla looks better, and still does not believe it, / yet she touches the shaggy, hard skin; / but when at last she plainly knows and sees / that below the waist she is all dog, / she tears her hair, her face, she beats her breast / and has such shame and fear of herself / that she flees the new dog, is angry with herself, / but wherever she flees she carries it with her. / (Ovid)",
+    "And Virgil in the third book of the Aeneid said: ¶Scylla lurks in the dark ambushes / of a cave, and thrusts her mouth outside / and drags ships in among the hidden rocks. / Her face is human, and in her graceful aspect / she seems a virgin, and the hindmost parts / of a fearful and huge sea monster / are joined [?1] to the fierce belly of a wolf, / and at the end she bears a dolphin's proud tails. / (Virgil)",
+    "Scylla and Charybdis are two rocks placed in the sea of Sicily, and they have always been most dangerous to seafarers, so the ancient poets gave them the shape of sea monsters, oppressors [?2] of all who pass near them.",
+    "§Scylla",
+    "A monster on the medal of Sextus Pompey.",
+    "A woman naked to the navel, who with both hands holds a ship's rudder, and seems to want to deal a blow with it. From the navel down she is a fish, and divides into two twisted tails, and below the navel come out what look like three dogs, which hold half their bodies outside, and they seem to bark.",
+    "She holds the rudder in a threatening and harmful attitude, to signify that Scylla, being a very dangerous passage for seafarers, usually shatters ships and kills sailors.",
+    "The dogs show the great din that the stormy sea makes when it beats on those rocks, which is like the barking of dogs, and the harm that those who are driven onto the rocks suffer from the ferocity of Scylla; so Virgil speaks thus with these verses in the sixth eclogue: ¶that she, her white loins girdled with barking monsters, / harassed the Dulichian ships, and in the deep whirlpool / ah [?3], tore the fearful sailors with sea dogs. / (Virgil)"
+   ],
+   "text_fr": [
+    "§Scylla",
+    "Selon Homère dans l'Odyssée.",
+    "Un monstre horrible à l'intérieur d'une caverne marine, avec douze pieds et six cous, avec autant de têtes, et chacune d'elles a une grande gueule à trois rangées de dents, d'où l'on voit tomber un venin mortel.",
+    "Elle est en posture de faire saillir hors de l'antre ses têtes épouvantables, comme pour guetter si elle pourrait faire proie des navigateurs, comme jadis elle le fit des compagnons d'Ulysse, dont furent dévorés autant que le cruel monstre avait de gueules voraces. Il aboie comme un chien. Et Ovide, au livre 14, la dépeint dans un lac empoisonné par Circé, et il dit ainsi : ¶Scylla y regarde mieux, et ne le croit pas encore, / et pourtant le touche, et la peau hirsute et dure ; / mais quand enfin elle reconnaît clairement et voit / que tout est chien sous la ceinture, / elle s'arrache les cheveux, le visage, se frappe la poitrine, / et en a telle honte et telle peur d'elle-même / qu'elle fuit le chien nouveau, s'irrite contre soi, / mais où qu'elle veuille fuir, elle l'emporte avec elle. / (Ovide)",
+    "Et Virgile au 3e livre de l'Énéide dit : ¶Scylla se tient resserrée dans les embuscades obscures / d'une caverne, et en dehors avance la gueule, / et attire les navires vers les écueils cachés ; / elle a un visage humain, et dans son gracieux aspect / semble une vierge, et les dernières parties / d'un monstre marin épouvantable et grand / sont jointes [?1] à un fier ventre de loup, / de dauphin elle porte enfin les queues altières. / (Virgile)",
+    "Scylla et Charybde sont deux écueils situés dans la mer de Sicile, et ils ont toujours été très dangereux pour les navigateurs ; c'est pourquoi les poètes antiques leur donnèrent la figure de monstres marins, oppresseurs [?2] de tous ceux qui passent près d'eux.",
+    "§Scylla",
+    "Monstre sur la médaille de Sextus Pompée.",
+    "Une femme nue jusqu'au nombril, qui des deux mains tient un gouvernail de navire, et semble vouloir en porter un coup. Du nombril vers le bas elle est poisson, et se divise en deux queues entortillées, et sous le nombril sortent comme trois chiens, qui tiennent la moitié du corps dehors, et semblent aboyer.",
+    "Elle tient le gouvernail en attitude menaçante et nuisible pour signifier que, Scylla étant un passage très dangereux pour les navigateurs, elle a coutume de briser les navires et de tuer les marins.",
+    "Les chiens figurent le grand fracas que fait la mer tempétueuse lorsqu'elle bat ces écueils, fracas qui ressemble à l'aboiement des chiens, et le dommage que reçoivent de la férocité de Scylla ceux qui font naufrage ; d'où Virgile dit ainsi par ces vers dans la sixième églogue : ¶Qu'elle, l'aine blanche ceinte de monstres aboyants, / a tourmenté les vaisseaux de Dulichium, et dans le gouffre profond, / ah [?3] ! mis en pièces les marins timides avec ses chiens marins. / (Virgile)"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40624,6 +40712,16 @@
     "1": "«Congiunge son»: напечатано Congiunge, по смыслу Congiunte son («соединены»): задние части чудовища соединены с волчьим чревом, как у Вергилия; переведено по этому чтению.",
     "2": "«oppressosi»: возможна ошибка итальянского текста: напечатано oppressosi, по смыслу oppressori («губители, притеснители»); переведено «губителей».",
     "3": "«Ab timidos»: напечатано Ab, у Вергилия междометие «a!»; переведено «ах»."
+   },
+   "qm_en": {
+    "1": "“Congiunge son”: printed Congiunge son, the sense requires Congiunte son (“are joined”): the hindmost parts of the monster are joined to the belly of a wolf; translated accordingly.",
+    "2": "“oppressosi”: possible printing error: printed oppressosi, the sense requires oppressori (“oppressors”); translated “oppressors”.",
+    "3": "“Ab timidos”: printed Ab, in Virgil the interjection “a!”; translated “ah”."
+   },
+   "qm_fr": {
+    "1": "« Congiunge son » : imprimé Congiunge, le sens demande Congiunte son (« sont jointes ») : les parties de loup sont jointes au ventre, comme chez Virgile ; traduit selon cette lecture.",
+    "2": "« oppressosi » : erreur possible du texte italien : imprimé oppressosi, le sens demande oppressori (« oppresseurs ») ; traduit « oppresseurs ».",
+    "3": "« Ab timidos » : imprimé Ab, Virgile a l'interjection « a ! » ; traduit « ah »."
    }
   },
   {
@@ -40677,6 +40775,18 @@
       4
      ]
     }
+   ],
+   "text_en": [
+    "§Charybdis",
+    "Charybdis is then the other rock, likewise most dangerous, where the water, twisting round about, many times swallows ships, and sometimes rises above the mountains in such a way that it causes seafarers very great terror.",
+    "So the poets said that she was of most hideous aspect, with the hands and feet of a bird of prey and with an open mouth.",
+    "Scylla and Charybdis are close to one another, and where they lie it is dangerous to sail because of the waves of two opposing seas, which, meeting there together, fight; and for this reason Petrarch said: ¶My ship laden with forgetfulness passes / between Scylla and Charybdis, etc. / (Petrarch)"
+   ],
+   "text_fr": [
+    "§Charybde",
+    "Charybde est ensuite l'autre écueil, lui aussi très dangereux, où l'eau, tourbillonnant alentour, engloutit souvent les navires, et parfois s'élève au-dessus des monts de telle sorte qu'elle donne aux navigateurs une très grande épouvante.",
+    "C'est pourquoi les poètes ont dit qu'elle était d'un aspect très laid, avec les mains et les pieds d'un oiseau rapace, et la bouche ouverte.",
+    "Scylla et Charybde sont voisines l'une de l'autre, et là où elles sont situées il est dangereux de naviguer à cause des ondes de deux mers contraires qui, s'y rencontrant, combattent ; et c'est pourquoi Pétrarque a dit : ¶Ma nef chargée d'oubli passe / entre Scylla et Charybde, etc. / (Pétrarque)"
    ],
    "part": 1,
    "num": "",
@@ -40737,6 +40847,16 @@
      ]
     }
    ],
+   "text_en": [
+    "§Chimera",
+    "Lucretius and Homer say that the Chimera has the head of a lion, the belly of a goat and the tail of a dragon, and that she throws flames from her mouth, as Virgil also relates, who imagines her at the first entrance of hell together with other monsters.",
+    "What the poets said in their fables about the Chimera was founded on the story of a mountain of Lycia, from whose summit flames issue continually, and which has a great quantity of lions around it, while farther down, toward the middle of its height, there is great abundance of trees and pastures."
+   ],
+   "text_fr": [
+    "§Chimère",
+    "Lucrèce et Homère disent que la Chimère a la tête d'un lion, le ventre d'une chèvre et la queue d'un dragon, et qu'elle jette des flammes par la bouche, comme le raconte aussi Virgile, qui la place à la première entrée de l'enfer avec d'autres monstres.",
+    "Ce que les poètes ont dit en fabulant de la Chimère se fonde sur l'histoire d'une montagne de Lycie, du sommet de laquelle sortent continuellement des flammes, et qui a tout autour une grande quantité de lions. Plus bas, vers le milieu de sa hauteur, se trouvent en abondance des arbres et des pâturages."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40796,6 +40916,16 @@
      ]
     }
    ],
+   "text_en": [
+    "§Griffin",
+    "It is depicted with the head, wings and claws resembling an eagle's, and with the rest of the body, the hind feet and the tail those of a lion.",
+    "Many say that these animals are found in the mountains of Armenia, and the griffin is the device of Perugia, my homeland, given to it long ago by the Armenians. They came there with their sons and grandsons, and, being infinitely pleased with the site, which nature had endowed with all the goods necessary for human use, they lawfully settled there, giving origin to the present noble, unconquered and generous posterity."
+   ],
+   "text_fr": [
+    "§Griffon",
+    "On le représente avec la tête, les ailes et les serres semblables à celles de l'aigle, et avec le reste du corps, les pieds postérieurs et la queue semblables à ceux du lion.",
+    "Beaucoup disent que ces animaux se trouvent dans les montagnes de l'Arménie. Le griffon est l'emblème de Pérouse, ma patrie, qui lui fut donné jadis par les Arméniens ; ceux-ci, passés là avec leurs fils et leurs petits-fils, et le site leur plaisant infiniment, car il est doté par la nature de tous les biens nécessaires à l'usage humain, s'y établirent légitimement, donnant commencement à la présente postérité noble, invaincue et généreuse."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40854,6 +40984,16 @@
       3
      ]
     }
+   ],
+   "text_en": [
+    "§Sphinx",
+    "The Sphinx, as Aelian relates, has the face, down to the breasts, of a girl, and the rest of the body of a lion, and the Gallic poet Ausonius adds besides that she has two great wings.",
+    "The Sphinx, according to the fable that is told, lived near Thebes, upon a certain rock, and to anyone who passed that way she put this riddle, namely: What animal is that which has two feet, and the same has three feet and four feet. Those who could not solve this saying of hers were miserably killed and devoured. Oedipus solved it, saying that it was man, who in childhood, supporting himself on his hands and feet, has four feet; when grown, walks on two feet; but in old age, making use of a stick, has three feet. Whereupon the monster, hearing her riddle explained, hurled herself headlong down from the mountain where she was."
+   ],
+   "text_fr": [
+    "§Sphinx",
+    "La Sphinx, comme le raconte Élien, a le visage, jusqu'aux mamelles, d'une jeune fille, et le reste du corps d'un lion, et Ausone le Gaulois dit en outre qu'elle a deux grandes ailes.",
+    "La Sphinx, selon la fable que l'on raconte, se tenait près de Thèbes, sur un certain rocher, et à toute personne qui passait par là elle proposait cette énigme : quel était cet animal qui a deux pieds, et qui a aussi trois pieds et quatre pieds. Ceux qui ne savaient pas résoudre cette parole restaient misérablement tués et dévorés. Œdipe la résolut en disant que c'était l'homme, qui dans l'enfance, s'appuyant sur les mains et sur les pieds, est à quatre pieds, quand il est grand marche sur deux pieds, mais dans la vieillesse, se servant du bâton, est à trois pieds. Alors le monstre, entendant son énigme expliquée, se précipita d'un bond du haut de la montagne où il se tenait."
    ],
    "part": 1,
    "num": "",
@@ -40917,6 +41057,18 @@
      ]
     }
    ],
+   "text_en": [
+    "§Harpies",
+    "The poets imagined the harpies in the form of filthy and stinking birds, and said that they were sent into the world as a punishment for Phineus, King of Arcadia, who had blinded two of his sons to comply with the wish of their stepmother, his wife. These birds, he being blinded, befouled him and snatched away his food while he was eating. Afterwards these harpies were driven away by the Argonauts, in the service of the said king, into the Aonian [?1] sea, to the islands called Strophades, as Apollonius relates at length. Virgil relates in the third book of the Aeneid that one of them [?2] foretold to the Trojans their unhappy arrival and the troubles they would have to bear as a penalty for having tried to kill them, and Ariosto describes them thus, after Virgil's example: ¶They were seven in one band, and all / had a woman's face, pale and deathly, / thin and dried up from long hunger, / more horrible to see than death; / the great wings they had were misshapen and ugly, / the hands rapacious, and the nails curved and twisted, / the belly big and foul, and a long tail / like a serpent's that coils and uncoils. / (Ariosto)",
+    "The harpies were called hounds of Jupiter, because they are the same as the Furies depicted in hell with a dog's face, as Virgil said in the sixth book of the Aeneid: ¶And dogs were seen to howl through the shadow. / (Virgil)",
+    "It is said that these birds have perpetual hunger, in the likeness of the avaricious."
+   ],
+   "text_fr": [
+    "§Harpies",
+    "Les poètes imaginèrent les harpies en forme d'oiseaux sales et fétides, et dirent qu'elles furent envoyées au monde pour châtier Phinée, roi d'Arcadie, qui, pour complaire au désir de sa femme, leur marâtre, avait aveuglé deux de ses fils. Ces oiseaux, alors qu'il était aveugle, le souillaient et lui enlevaient les mets tandis qu'il mangeait. Puis ces harpies furent chassées par les Argonautes, au service de ce roi, dans la mer Aonienne [?1], dans les îles appelées Strophades, comme le raconte longuement Apollonios. Virgile, au 3e livre de l'Énéide, raconte que l'une d'elles [?2] prédit aux Troyens leur venue malheureuse et les ennuis qu'ils devraient supporter en châtiment d'avoir essayé de les tuer ; et à l'imitation de Virgile l'Arioste les décrit ainsi : ¶Elles étaient sept en une troupe, et toutes / avaient un visage de femme, pâles et blêmes, / amaigries et desséchées par une longue faim, / plus horribles à voir que la mort ; / elles avaient les ailes grandes, difformes et laides, / les mains rapaces, et les ongles recourbés et tordus, / le ventre grand et fétide, et la queue longue / comme celle d'un serpent qui s'enroule et se dénoue. / (L'Arioste)",
+    "Les harpies furent appelées chiens de Jupiter, parce qu'elles sont les mêmes que les Furies représentées dans l'enfer avec un visage de chien, comme le dit Virgile au sixième livre de l'Énéide : ¶Et l'on vit des chiennes hurler à travers l'ombre / (Virgile)",
+    "On dit que ces oiseaux ont une faim perpétuelle, à la ressemblance des avares."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40930,6 +41082,14 @@
    "qm_ru": {
     "1": "«mare Aonio»: напечатано «Аонийское море»; возможна ошибка итальянского текста (по смыслу, вероятно, Ionio, «Ионическое»); переведено как напечатано.",
     "2": "«vna di queste racconta Virgilio … vna di queste predicesse»: «vna di queste» («одна из них») напечатано дважды, видимо, повтор набора; переведено один раз: «рассказывает, что одна из них предсказала»."
+   },
+   "qm_en": {
+    "1": "“mare Aonio”: printed Aonio (“Aonian”); possible error in the Italian text (the sense probably requires Ionio, “Ionian”); translated as printed.",
+    "2": "“vna di queste racconta Virgilio … vna di queste predicesse”: “vna di queste” (“one of these”) is printed twice, apparently a repetition in the typesetting; translated once: “relates that one of them foretold”."
+   },
+   "qm_fr": {
+    "1": "« mare Aonio » : imprimé Aonio (« Aonienne ») ; erreur possible du texte italien (le sens demande probablement Ionio, « Ionienne ») ; traduit comme imprimé.",
+    "2": "« vna di queste racconta Virgilio … vna di queste predicesse » : « vna di queste » (« l'une d'elles ») est imprimé deux fois, apparemment une répétition de composition ; traduit une seule fois : « raconte que l'une d'elles prédit »."
    }
   },
   {
@@ -40981,6 +41141,16 @@
      ]
     }
    ],
+   "text_en": [
+    "§Hydra",
+    "The hydra is depicted as a frightful serpent, which, as Ovid relates in book 9 of the Metamorphoses, has several heads, and Hercules spoke thus of it when he fought Achelous transformed into a serpent: ¶You joust with me here with a single head; / the hydra had a hundred, and I did not esteem it, / and for every one that I cut off, out of the wind [?1] / I saw two more of greater terror spring. / (Ovid)",
+    "There are some who depict her with seven heads, representing the seven mortal sins."
+   ],
+   "text_fr": [
+    "§Hydre",
+    "On représente l'hydre comme un serpent épouvantable, lequel, comme le raconte Ovide au livre 9 des Métamorphoses, a plusieurs têtes, et d'elle Hercule parla ainsi quand il combattit Achéloos transformé en serpent : ¶Toi, avec une seule tête, tu joutes ici contre moi ; / l'hydre en avait cent, et je ne l'estimai pas, / et pour chacune que je tranchai, de vent [?1] / j'en vis naître deux de plus d'épouvante. / (Ovide)",
+    "Il y en a qui la représentent avec sept têtes, figurant les sept péchés mortels."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -40992,6 +41162,12 @@
    ],
    "qm_ru": {
     "1": "«di vento»: слово подтверждено рифмой (vento – spauento); видимо, «из воздуха», «из ничего»; переведено «из воздуха»."
+   },
+   "qm_en": {
+    "1": "“di vento”: the word is confirmed by the rhyme (vento – spauento); apparently “out of the wind”, “out of nothing”; translated “out of the wind”."
+   },
+   "qm_fr": {
+    "1": "« di vento » : le mot est confirmé par la rime (vento – spauento) ; sens probable « d'air », « de rien » ; traduit « de vent » à la lettre."
    }
   },
   {
@@ -41049,6 +41225,20 @@
      ]
     }
    ],
+   "text_en": [
+    "§Cerberus",
+    "Seneca describes him in this way: ¶The terrible dog that stands guard / over the lost kingdom, and with three mouths / makes it resound with horrible voice, / giving heavy fear to the sad shades; / his head and neck are girt with serpents, / and his tail is a fierce dragon, which / hisses, coils, thrashes all over. / (Seneca)",
+    "Apollodorus likewise describes him, but says besides that the hairs of his back are all little serpents.",
+    "And Dante also says thus: ¶Cerberus, cruel and strange beast, / barks doglike with three throats / over the people who are sunk here; / eyes vermilion, beard greasy and black, / belly wide, and hands clawed, / he scratches the spirits, swallows them and quarters them. / (Dante)",
+    "Some say that Cerberus is to be understood as the earth, which devours dead bodies."
+   ],
+   "text_fr": [
+    "§Cerbère",
+    "Sénèque le décrit de cette manière : ¶Le terrible chien qui se tient à la garde / du royaume perdu, et de trois gueules / le fait résonner d'une voix horrible, / donnant une grave crainte aux tristes ombres ; / la tête et le cou, il les a ceints de serpents, / et la queue est un fier dragon qui / siffle, se tord, tout se débat. / (Sénèque)",
+    "Apollodore le décrit de même, mais dit de plus que les poils du dos sont tous de petits serpents.",
+    "Et Dante dit aussi ainsi : ¶Cerbère, bête cruelle et étrange, / avec trois gorges aboie à la façon des chiens / sur la gent qui là est submergée ; / les yeux vermeils, la barbe onctueuse et noire, / le ventre large, et les mains griffues, / il égratigne les esprits, les engloutit et les écartèle. / (Dante)",
+    "Certains disent que par Cerbère on entend la terre, qui dévore les corps morts."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -41095,7 +41285,7 @@
     "§Музыка",
     "Женщина в одежде, полной различных инструментов и различных свитков, на которых обозначены ноты и все их длительности. На голове у неё гвидонова рука, уложенная среди волос, а в руке — виола да гамба или другой музыкальный инструмент.",
     "§Музыка",
-    "Изображают на берегу светлого источника, как бы кругом, множество лебедей, а посредине — отрока с крыльями за плечами, с лицом мягким и нежным, с венком из цветов на голове. Он представляет Зефира который надувает щёки и пускает лёгкий ветер в сторону этих лебедей; от удара этого ветра кажется, что их перья мягко колышутся. Потому что, как говорит Элиан, эти птицы никогда не поют, если не дует Зефир, как музыканты, которые не любят петь, пока не повеет какой-нибудь ветер их похвал и пока рядом не окажутся люди, ценящих их гармонию.",
+    "Изображают на берегу светлого источника, как бы кругом, множество лебедей, а посредине — отрока с крыльями за плечами, с лицом мягким и нежным, с венком из цветов на голове. Он представляет Зефира, который надувает щёки и пускает лёгкий ветер в сторону этих лебедей; от удара этого ветра кажется, что их перья мягко колышутся. Потому что, как говорит Элиан, эти птицы никогда не поют, если не дует Зефир, как музыканты, которые не любят петь, пока не повеет какой-нибудь ветер их похвал и пока рядом не окажутся люди, ценящие их гармонию.",
     "§Музыка",
     "Женщина, играющая на кифаре, у которой порвана одна струна, и вместо струны на ней цикада; на голове у неё соловей, птица известнейшая; у ног — большой сосуд с вином и лира со своим смычком.",
     "Цикада, помещённая на кифаре, означает Музыку из-за случая, происшедшего с неким Эвномом. Однажды, когда он состязался с музыкантом Аристоксеном, в самом сладком звучании у него порвалась струна, и тотчас на эту кифару прилетела цикада, которая своим пением восполняла недостаток струны, и так он стал победителем в музыкальном состязании. Потому благодаря цикаде, в память об этом событии, греки воздвигли названному Эвному статую с кифарой, на которой сидит цикада, и поставили её как иероглиф Музыки.",
@@ -41166,6 +41356,54 @@
      ]
     }
    ],
+   "text_en": [
+    "§Music",
+    "A young woman sits on a ball of sky-blue colour, with a pen in her hand; she keeps her eyes fixed on a sheet of music spread on an anvil, with scales at her feet, inside which are some iron hammers.",
+    "Her sitting shows that music is a singular repose for the troubled spirit.",
+    "The ball reveals that all the harmony of sensible Music rests and is founded on the harmony of the heavens, known to the Pythagoreans, in which we too, by virtue of them, share, and so we gladly lend our ears to harmonic and musical consonances. And it is the opinion of many ancient pagans that without musical consonances one could not obtain the perfection of the light needed to find the consonances of the soul, and the symmetry, as the Greeks say, of the virtues.",
+    "For this reason it is written by poets, who were the authentic secretaries of true Philosophy, that when the Curetes and Corybantes had taken Jupiter, still a boy, from the cruelty of Saturn his father, they led him to Crete, so that he might be nourished and brought up, and along the way they went always playing cymbals and other instruments of copper. Jupiter is interpreted morally as goodness and acquired wisdom, which cannot be nourished or grow in us without the help of the musical harmony of all things. This harmony, occupying [?1] the soul all around, does not allow the habits contrary to virtue, which are fathers [?2], to penetrate to our understanding, because the inclination to sin is in us before the inclination to acts that are virtuous and praiseworthy.",
+    "And Jupiter, escaped unharmed [?3] from the hands of Saturn, is that purest part of incorruptible heaven, against which time, devourer of all the Elements and consumer of all material compositions, cannot exercise its forces.",
+    "There were some among the pagans who said that the gods were composed of numbers and harmonies, as men are of soul and body, and that for this reason in their sacrifices they gladly heard music and the sweetness of sounds; and of all this the figure gives a hint and indication, which sits and is supported upon heaven.",
+    "The book of music shows the true rule for making others share in the harmonies, in the way that is possible by means of the eyes.",
+    "The scales show that exactness is required in voices, by the judgement of the ears, no less than in weight, by the judgement of the other senses.",
+    "The anvil is placed because it is written and believed that this art had its origin from it, and it is said that Avicenna by this means came to knowledge, and set himself to write about the concord and measure of musical tones and voices, and so added a graceful ornament to the society and conversation of men.",
+    "§Music",
+    "A woman who holds Apollo's lyre with both hands, and has various musical instruments at her feet.",
+    "For Music the Egyptians imagined a tongue with four teeth, as Pierio Valeriano, a diligent observer of antiquity, has gathered.",
+    "§Music",
+    "A woman with a dress full of various instruments and various scrolls, on which are marked the notes and all their time values. On her head she has a Guidonian hand, set among her hair, and in her hand a viola da gamba, or another musical instrument.",
+    "§Music",
+    "Many swans are depicted on the bank of a clear fountain, almost in a circle, and in the middle a youth with wings on his shoulders, with a soft and delicate face, wearing on his head a wreath of flowers. He represents Zephyrus in the act of puffing out his cheeks and blowing a light wind toward the said swans. From the beating of this wind their feathers seem to move gently. This is because, as Aelian says, these birds never sing except when Zephyrus blows, like musicians, who are not accustomed to sing willingly unless some wind of praise for them blows, and in the presence of persons who appreciate their harmony.",
+    "§Music",
+    "A woman who plays the cithara, which has a broken string, and in place of the string there is a cicada; on her head a nightingale, a very well-known bird; at her feet a large vase of wine, and a lyre with its bow.",
+    "The cicada placed on the cithara signifies Music, because of an incident that befell a certain Eunomus. Playing one day in competition with the musician Aristoxenus, he had a string break at the sweetest moment of his playing, and at once a cicada came flying onto that cithara, and with its song made up for the lack of the string, and so he won the musical contest. Hence, thanks to the cicada, in memory of this event, the Greeks set up a statue to the said Eunomus with a cithara with the cicada upon it, and established it as the hieroglyph of Music.",
+    "The nightingale was a symbol of Music for the varied, sweet and delightful melody of its voice; because the ancients noticed in the voice of this bird the whole perfect science of Music, that is the voice now low and now high, with all the others that are observed for giving delight.",
+    "The wine is placed because Music was invented to keep spirits cheerful, as wine does, and also because good and delicate wine gives much help to the melody of the voice; so the ancient writers said that they [?4] go in the company of Bacchus."
+   ],
+   "text_fr": [
+    "§Musique",
+    "Une jeune femme assise sur une boule de couleur bleu céleste, avec une plume à la main, tient les yeux fixés sur une feuille de musique étendue sur une enclume, avec des balances à ses pieds, dans lesquelles se trouvent quelques marteaux de fer.",
+    "Le fait d'être assise montre que la musique est un singulier repos de l'âme tourmentée.",
+    "La boule révèle que toute l'harmonie de la Musique sensible repose et se fonde sur l'harmonie des Cieux connue des Pythagoriciens, à laquelle nous aussi nous participons par leur vertu, et c'est pourquoi nous prêtons volontiers l'oreille aux consonances harmoniques et musicales. Et c'est l'opinion de beaucoup d'anciens païens que, sans consonances musicales, on ne pourrait avoir la perfection de la lumière pour trouver les consonances de l'âme, et la symétrie, comme les Grecs le disent des vertus.",
+    "C'est pourquoi les poètes, qui furent les secrétaires authentiques de la vraie Philosophie, écrivent que les Curètes et les Corybantes, ayant enlevé Jupiter encore enfant à la cruauté de Saturne son père, le conduisirent en Crète, afin qu'il y fût nourri et élevé, et que sur le chemin ils allèrent toujours en sonnant des cymbales et d'autres instruments de cuivre. Jupiter s'interprète moralement comme la bonté et la sagesse acquises, laquelle ne peut être élevée ni croître en nous sans l'aide de l'harmonie musicale de toutes choses ; celle-ci, en occupant [?1] tout autour l'âme, ne laisse pas pénétrer jusqu'à notre intelligence les habitus contraires à la vertu, qui sont pères [?2], parce qu'en nous l'inclination au péché est première, avant celle aux actes qui sont vertueux et louables.",
+    "Et Jupiter [?3], échappé sain et sauf des mains de Saturne, est cette partie plus pure du Ciel incorruptible, contre laquelle ne peut exercer ses forces le temps, dévoreur de tous les Éléments et consommateur de toutes les compositions matérielles.",
+    "Il y eut certains des païens qui dirent que les dieux sont composés de nombres et d'harmonies, comme les hommes d'âme et de corps, et que c'est pourquoi, dans leurs sacrifices, ils entendaient volontiers la musique et la douceur des sons ; et de tout cela donne signe et indice la figure, qui est assise et se soutient sur le Ciel.",
+    "Le livre de musique montre la règle vraie pour faire participer autrui aux harmonies de la manière dont on le peut, par le moyen des yeux.",
+    "Les balances montrent que la justesse est requise dans les voix, selon le jugement des oreilles, non moins que dans le poids selon le jugement des autres sens.",
+    "L'enclume est placée parce qu'on écrit, et l'on croit, que de là cet art a tiré son origine, et l'on dit qu'Avicenne par ce moyen vint à la connaissance et se mit à écrire de la convenance et de la mesure des tons musicaux et des voix, et ainsi accrut d'un gracieux ornement la société et la conversation des hommes.",
+    "§Musique",
+    "Une femme qui des deux mains tient la lyre d'Apollon, et a à ses pieds divers instruments musicaux.",
+    "Les Égyptiens figuraient pour la Musique une langue avec quatre dents, comme l'a recueilli Pierio Valeriano, diligent observateur de l'antiquité.",
+    "§Musique",
+    "Une femme avec un vêtement plein de divers instruments et de divers cartouches, sur lesquels sont marquées les notes et tous leurs temps. Sur la tête elle a une main guidonienne, arrangée parmi ses cheveux, et à la main une viole de gambe, ou un autre instrument musical.",
+    "§Musique",
+    "On représente au bord d'une claire fontaine, presque en cercle, de nombreux cygnes, et au milieu un adolescent avec des ailes aux épaules, au visage mou et délicat, portant sur la tête une guirlande de fleurs. Il représente Zéphyr en acte de gonfler les joues et de souffler un vent léger vers ces cygnes, et par la répercussion de ce vent il semble que leurs plumes se meuvent doucement. Car, comme le dit Élien, ces oiseaux ne chantent jamais, sinon quand souffle Zéphyr, comme les musiciens, qui n'ont pas coutume de chanter volontiers si ne souffle quelque vent de leurs louanges, et auprès de personnes qui goûtent leur harmonie.",
+    "§Musique",
+    "Une femme qui joue de la cithare, laquelle a une corde rompue, et à la place de la corde se trouve une cigale ; sur la tête elle a un rossignol, oiseau très connu ; à ses pieds un grand vase de vin, et une lyre avec son archet.",
+    "La cigale posée sur la cithare signifie la Musique, à cause d'un cas advenu à un certain Eunome. Un jour qu'il jouait en concurrence avec le musicien Aristoxène, dans le plus doux du jeu une corde se rompit, et aussitôt sur cette cithare vint voler une cigale, laquelle par son chant suppléait au manque de la corde, et ainsi il fut vainqueur du concours musical. C'est pourquoi, grâce à la cigale, en mémoire de ce fait, les Grecs dressèrent à cet Eunome une statue avec une cithare ayant la cigale dessus, et la posèrent pour hiéroglyphe de la Musique.",
+    "Le rossignol était symbole de la Musique à cause de la mélodie variée, suave et agréable de sa voix ; parce que les anciens remarquèrent dans la voix de cet oiseau toute la science parfaite de la Musique, c'est-à-dire la voix tantôt grave, tantôt aiguë, avec toutes les autres que l'on observe pour délecter.",
+    "Le vin est mis parce que la Musique fut inventée pour tenir les âmes joyeuses comme le fait le vin, et aussi parce que le bon vin délicat donne beaucoup d'aide à la mélodie de la voix ; c'est pourquoi les anciens écrivains dirent qu'ils [?4] vont en compagnie de Bacchus."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -41181,6 +41419,18 @@
     "2": "«che sono padri»: по грамматике относится к навыкам (habiti); неясно, в каком смысле они «отцы» (видимо, первые в нас, раз склонность к греху раньше); возможна ошибка набора; переведено дословно.",
     "3": "«E Gioue scampato sano…»: напечатано E («и»), по смыслу È («есть»): Юпитер, спасшийся от Сатурна, — это чистейшая часть неба; переведено по этому чтению.",
     "4": "«vadino»: подлежащее не названо (музыка и вино? музыканты? Музы?); переведено «они»."
+   },
+   "qm_en": {
+    "1": "“occopando”: possible printing error: printed occopando, the sense requires occupando (“occupying, surrounding”); translated “occupying”.",
+    "2": "“che sono padri”: grammatically refers to the habits (habiti); it is unclear in what sense they are “fathers” (apparently first in us, since the inclination to sin comes first); possible typesetting error; translated literally.",
+    "3": "“E Gioue scampato sano…”: printed E (“and”), the sense requires È (“is”): Jupiter, escaped from Saturn, is the purest part of heaven; translated according to this reading.",
+    "4": "“vadino”: the subject is not named (music and wine? musicians? the Muses?); translated “they”."
+   },
+   "qm_fr": {
+    "1": "« occopando » : erreur possible du texte italien : imprimé occopando, le sens demande occupando (« occupant, entourant ») ; traduit « en occupant … tout autour ».",
+    "2": "« che sono padri » : grammaticalement se rapporte aux habitus (habiti) ; on ne voit pas en quel sens ils sont « pères » (peut-être : premiers en nous, l'inclination au péché étant antérieure) ; erreur de composition possible ; traduit à la lettre.",
+    "3": "« E Gioue scampato sano… » : imprimé E (« et »), le sens demande È (« est ») : Jupiter échappé à Saturne est la partie la plus pure du Ciel ; traduit selon cette lecture.",
+    "4": "« vadino » : le sujet n'est pas nommé (la musique et le vin ? les musiciens ? les Muses ?) ; traduit « ils »."
    }
   },
   {
@@ -41585,6 +41835,248 @@
      ]
     }
    ],
+   "text_en": [
+    "§The Nine Muses",
+    "The Muses were represented by the ancients as young, graceful and virgin, as they are described in the epigram of Plato reported by Diogenes Laertius, to this effect: ¶Thus Venus to the Muses: Fear Venus, Nymphs, / or armed Love will leap upon you. / Then the Muses to Venus: Take away, we pray, these charming jests, / that winged boy does not fly here to us. / (Plato)",
+    "And Eusebius, in the book of the Preparation for the Gospel, says that the Muses are named from the Greek word μυέω, which means “to instruct in honest and good discipline”; hence Orpheus in his hymns sings how the Muses showed religion and good living to men. The names of these Muses are as follows: Clio, Euterpe, Thalia, Melpomene, Polyhymnia, Erato, Terpsichore, Urania and Calliope.",
+    "§Clio",
+    "Clio is represented as a maiden with a laurel wreath, who holds a trumpet in her right hand and in her left a book, on the outside of which is written “TVCIDIDES” (“Thucydides”).",
+    "This Muse is called Clio from the Greek word κλέα, which means “to praise”, or from the other, κλέως, meaning glory and celebration of the things she sings; or else for the glory that poets have among learned men, as Cornutus says, and also for the glory that is received by the men who are celebrated by poets.",
+    "She is depicted with the book “Tucidides” (“Thucydides”), because history is attributed to this Muse, as Virgil says in the short work On the Muses: ¶Clio, singing of deeds, brings back the times that are past / (Virgil)",
+    "It is fitting that this be shown by means of the works of a famous historian, such as the said Thucydides was.",
+    "The laurel crown shows that, just as the laurel is always green and lasts a very long time, so through the works of history things past live for ever, as do those of the present.",
+    "§Euterpe",
+    "A beautiful young girl; she has her head girded with a wreath of various flowers and holds in both hands various wind instruments.",
+    "Euterpe, according to the Greek word, means joyful and delightful, because of the pleasure that is taken from good learning, as Diodorus says in book 5, chapter 1; and the Latins call her “She who delights well” (Bene delectans).",
+    "Some hold that this Muse presides over dialectic, but most say that she delights in the tibiae and other wind instruments, as Horace says in the first ode of book 1: ¶If Euterpe does not hold back the tibiae / (Horace)",
+    "And Virgil in the short work On the Muses: ¶Euterpe urges the reeds with sweet-speaking breaths / (Virgil)",
+    "She is given the wreath of flowers because the ancients gave the Muses wreaths of flowers, to express the joyfulness of the meaning proper to her name, and the effect of the sound with which she deals.",
+    "§Thalia",
+    "A girl with a wanton and cheerful face; on her head she has a wreath of ivy, in her left hand she holds a ridiculous mask, and on her feet she wears the socks.",
+    "The work of comedy is attributed to this Muse, as Virgil says in the short work On the Muses: ¶Comic Thalia delights in wanton speech / (Virgil)",
+    "Therefore a cheerful and wanton face suits her, as does the wreath of ivy, as a sign of her pre-eminence over comic poetry.",
+    "The ridiculous mask signifies the representation of a laughable subject, which is proper to comedy.",
+    "The socks, being footwear that the performers of comedy used to wear in antiquity, further explain our figure.",
+    "§Melpomene",
+    "A maiden of grave aspect and dress, with a rich and lovely headdress; in her left hand she holds sceptres and crowns raised on high, and likewise other sceptres and crowns lie before her, thrown on the ground, and in her right hand she holds a drawn dagger, and on her feet she wears buskins. Virgil attributes the work of tragedy to this Muse with this verse: ¶Melpomene, sorrowful, cries out with a tragic roar / (Virgil)",
+    "Although others make her the inventor of song, from which she has also received her name, since she is called after the Greek word μολπὴ, which means “chant” and “melody”, by which listeners are soothed. Hence Horace says in ode 24 of book 1: ¶To whom the father gave a clear voice together with the cithara / (Horace)",
+    "She is represented with a grave aspect and a grave dress, because the subject of tragedy is of such a kind, being an action known by report or by histories; this gravity is attributed to her by Ovid: ¶Tragedy surpasses every kind of writing in gravity / (Ovid)",
+    "The crowns and sceptres, partly in her hand and partly on the ground, and the drawn dagger signify the decline of the worldly happiness and unhappiness of men, because tragedy contains the passage from happiness to miseries, or the opposite, from miseries to happiness.",
+    "The buskins that she wears on her feet are instruments of tragedy itself.",
+    "Hence Horace in the Art of Poetry says that Aeschylus gave her such instruments: ¶After him Aeschylus, inventor of the mask and the honourable robe, / both laid a stage on modest beams, / and taught men to speak grandly and to stride on the buskin / (Horace)",
+    "§Polyhymnia",
+    "She stands in the attitude of an orator, holding up the index finger of her right hand:",
+    "The headdress is charmingly adorned [?1] with pearls and jewels of various and lovely colours. The dress is all white, and in her left hand she holds a volume on which is written “SVADERE” (“Persuade”).",
+    "Standing in the attitude of an orator and holding up the index finger of her right hand shows that this Muse presides (in the opinion of some) over rhetoricians, as Virgil says in the short work On the Muses: ¶She signals everything with her hand, Polyhymnia speaks with gesture / (Virgil)",
+    "And Ovid in book 5 of the Fasti brings her in speaking in this way: ¶The goddesses disagreed, and Polyhymnia began among them / (Ovid)",
+    "The pearls and jewels that she has around her hair denote her gifts and virtues. For rhetoric makes use of invention, arrangement, memory and delivery, the more so as the name of Polyhymnia is composed of the words πολλυ and μ [?2], which mean “much memory”.",
+    "The white dress denotes purity and sincerity, things that give the orator sure credit concerning what he says more than any other thing.",
+    "The volume, with the motto “suadere” (“persuade”), is to declare fully the sum of rhetoric, its final aim being to persuade.",
+    "§Erato",
+    "A graceful and festive maiden; she has her temples girded with a crown of myrtle and roses, in her left hand she holds a lyre, and in the other the plectrum, and beside her is a winged little Cupid with a torch in his hand, with a bow and a quiver.",
+    "Erato is named from the Greek word ἔρος, meaning love, as Ovid shows in book 2 of the Art of Love, saying thus: ¶Now, if ever, be favourable to me, Boy and Cytherea [?3], / now Erato, for you have the name of love / (Ovid)",
+    "She is given a crown of myrtle and roses because, this Muse dealing with amorous things, Cupid, the myrtle and the rose are fitting beside her. For they are under the protection of Venus, mother of the loves, hence Ovid says in book 4 of the Fasti: ¶Lightly my temples with myrtle / Pontano made happy, the tastes of Venus, myrtle [?4] / (Ovid)",
+    "And Anacreon [?5] in the ode on the rose says: ¶The rose dedicated to the loves / (Anacreon)",
+    "The lyre and the plectrum are given to her on the authority of the poet who says thus in the short work On the Muses: ¶Bearing plectra [?6], Erato dances with foot, with song, with face",
+    "§Terpsichore",
+    "She is likewise depicted as a maiden of graceful and lovely aspect, and holds the cithara, showing that she is playing it; she has on her head a wreath of feathers of various colours, among which are those of magpies, and she stands in a graceful attitude of dancing.",
+    "The cithara is given to her on the authority of the poet who in the said short work says of Terpsichore: ¶She moves the passions with citharas, commands, increases",
+    "The wreath is given to her, as has been said, because the ancients sometimes used to crown the Muses with feathers of various colours, showing by them the trophy of the victory that the Muses had for having defeated the Sirens at singing, as Pausanias writes in book 9 of his book on Greece. They also defeated the nine daughters of Pierus and Euripe [?7], who were changed into magpies, as Ovid says in book 5 of the Metamorphoses.",
+    "These feathers also signify the agility and motion of the said Muse, Terpsichore presiding over dances.",
+    "§Urania",
+    "She has a wreath of shining stars, is dressed in azure, and has in her hand a globe representing the celestial spheres.",
+    "The present Muse is called by the Latins celestial, since οὐρανός means the same as heaven. Some hold that she is so called because she lifts learned men up to heaven.",
+    "She is given the crown of stars and the azure dress, and the spherical globe, in conformity with her meaning, as Virgil says in the short work On the Muses: ¶Urania searches the motions of heaven and the stars / (Virgil)",
+    "§Calliope",
+    "She too is a girl, and has her brow girded with a circlet of gold; on her left arm she holds many laurel wreaths, and in her right hand three books, on each of which its own title appears, namely on one “Odissea” (“Odyssey”), on another “Ilias” (“Iliad”), and on the third “Eneide” (“Aeneid”).",
+    "Calliope is named from her beautiful voice, as if from ἀπὸ τ' δαλῆς ὄπος [?8]; hence Homer too calls her “the goddess who calls out”.",
+    "Her brow is girded with the circlet of gold because, according to Hesiod, she is the most worthy and the first among her companions, as Ovid also shows in book 5 of the Fasti: “Calliope was the first of her chorus to begin”.",
+    "And Lucan and Lucretius, book 6: ¶Calliope, rest of men and delight of the gods / (Lucan, Lucretius)",
+    "The laurel wreaths show that she makes poets, these wreaths being their reward and the symbol of poetry.",
+    "The books are the works of the most illustrious poets in heroic verse, which verse is attributed to this Muse by the verse of Virgil in the short work: ¶Calliope entrusts heroic songs to books / (Virgil)",
+    "To these verses of Virgil that we have cited correspond the images of the Muses that are impressed in the book of Fulvio Orsini On the Roman Families, on the medals of the gens Pomponia.",
+    "§The Nine Muses",
+    "Copied from certain ancient medals by Signor Vincenzo della Porta, most excellent in antiquities [?9].",
+    "§Clio",
+    "She holds a trumpet, to show the praises that she makes resound for the deeds of illustrious men.",
+    "§Euterpe",
+    "With two tibiae.",
+    "§Thalia",
+    "With a mask, because they hold that comedy was dedicated to this Muse; she wears the socks on her feet.",
+    "§Melpomene",
+    "With a large mask as a sign of tragedy; she wears buskins on her feet.",
+    "§Terpsichore",
+    "This Muse holds a cithara.",
+    "§Erato",
+    "With the lyre and long hair, as the giver of elegy.",
+    "§Polyhymnia",
+    "With a barbiton in one hand and a pen in the other.",
+    "§Urania",
+    "With compasses, drawing a circle; but it is much better that she hold a sphere, since astrology is attributed to her.",
+    "§Calliope",
+    "With a volume, to write the deeds of illustrious men.",
+    "§The Nine Muses",
+    "Painted with very great diligence; the paintings of them are owned by Signor Francesco Bonaventura, a Florentine gentleman, a lover of fine letters and very knowledgeable in them.",
+    "§Clio",
+    "With a trumpet in her hand.",
+    "§Euterpe",
+    "With a flute in her hand, and with many other wind instruments at her feet.",
+    "§Thalia",
+    "With a volume.",
+    "§Melpomene",
+    "With a mask.",
+    "§Terpsichore",
+    "With a harp.",
+    "§Erato",
+    "With a set square.",
+    "§Polyhymnia",
+    "With an air [?10] near her mouth as a sign of the voice, and one hand raised for the gestures that the orator uses.",
+    "§Urania",
+    "With a celestial globe.",
+    "§Calliope",
+    "With a book.",
+    "§The Nine Muses",
+    "As painted by the Most Illustrious Cardinal of Ferrara at Monte Cavallo in his garden.",
+    "§Clio",
+    "In her right hand she holds a trumpet, and in her left a volume, and on the same side there is a little child who holds a lit torch in each hand, with a wreath on his head.",
+    "§Euterpe",
+    "She holds a mask with both hands.",
+    "§Thalia",
+    "In her right hand she holds a mask with horns, and in her left a cornucopia full of leaves and ears of wheat, but green; and on the ground a plough.",
+    "§Melpomene",
+    "In her right hand she holds a mask, and in her left a trumpet, and on the ground lies an open book of music.",
+    "§Terpsichore",
+    "In her left hand she holds a lyre, and in her right the plectrum.",
+    "§Erato",
+    "In her right hand she holds a cornucopia full of fronds, flowers and various fruits, and in her left hand a flute, and on the same side there is a Cupid, who in his left hand holds a mask and in his right a bow with the string slackened.",
+    "§Polyhymnia",
+    "In her right hand she holds a piece of wood like a measure, and in her left a mask, and on the ground a plough.",
+    "§Calliope",
+    "In her right hand she holds a book, and in her left a fife, and on the ground a mask.",
+    "§Urania",
+    "In her right hand she holds a white tablet, resting against her thigh, and in her left a mirror."
+   ],
+   "text_fr": [
+    "§Les neuf Muses",
+    "Les anciens représentaient les Muses jeunes, gracieuses et vierges, telles qu'on les décrit dans l'épigramme de Platon rapportée par Diogène Laërce, en ce sens : ¶Vénus dit aux Muses : redoutez Vénus, nymphes, / sinon Amour armé s'élancera sur vous. / Alors les Muses à Vénus : retire, nous t'en prions, ces plaisanteries charmantes, / cet enfant ailé ne vole pas jusqu'à nous. / (Platon)",
+    "Et Eusèbe, dans le livre de la Préparation évangélique, dit que les Muses sont appelées d'après le mot grec μυέω, qui signifie instruire dans une discipline honnête et bonne ; c'est pourquoi Orphée, dans ses hymnes, chante comment les Muses ont montré aux hommes la religion et la bonne manière de vivre. Les noms de ces Muses sont les suivants : Clio, Euterpe, Thalie, Melpomène, Polymnie, Érato, Terpsichore, Uranie et Calliope.",
+    "§Clio",
+    "Nous représenterons Clio en demoiselle avec une guirlande de laurier, qui tient de la main droite une trompette et de la gauche un livre sur lequel est écrit à l'extérieur « TVCIDIDES » (« Thucydide »).",
+    "Cette Muse est appelée Clio d'après le mot grec κλέα, qui signifie louer, ou d'après l'autre, κλέως, qui signifie gloire et célébration des choses qu'elle chante, ou encore à cause de la gloire que les poètes ont auprès des hommes doctes, comme le dit Cornutus, ainsi qu'à cause de la gloire que reçoivent les hommes célébrés par les poètes.",
+    "On la représente avec le livre « Tucidides » (« Thucydide »), parce que l'histoire est attribuée à cette Muse, comme le dit Virgile dans le petit ouvrage sur les Muses : ¶Clio, chantant les hauts faits, rend les temps passés / (Virgile)",
+    "Il convient de le montrer par les œuvres d'un historien célèbre, tel que fut ce Thucydide.",
+    "La couronne de laurier montre que, de même que le laurier est toujours vert et se conserve très longtemps, de même, grâce aux œuvres de l'histoire, les choses passées vivent à jamais, comme aussi les présentes.",
+    "§Euterpe",
+    "Une belle jeune fille a la tête ceinte d'une guirlande de fleurs variées et tient des deux mains divers instruments à vent.",
+    "Euterpe, d'après le mot grec, signifie joyeuse et agréable, à cause du plaisir que l'on prend à la bonne érudition, comme le dit Diodore, livre 5, chapitre 1 ; et les Latins l'appellent Euterpe : « Bene delectans » (« qui charme bien »).",
+    "Certains soutiennent que cette Muse préside à la dialectique, mais la plupart disent qu'elle se plaît aux tibias et aux autres instruments à vent, comme le dit Horace dans la première ode du livre 1 : ¶Si Euterpe ne retient pas les tibias / (Horace)",
+    "Et Virgile dans le petit ouvrage sur les Muses : ¶Euterpe presse les roseaux de ses souffles au doux parler / (Virgile)",
+    "On lui donne la guirlande de fleurs parce que les anciens donnaient aux Muses des guirlandes de fleurs, pour exprimer la gaieté propre à la signification de son nom et à l'effet du son dont elle traite.",
+    "§Thalie",
+    "Une jeune fille au visage enjoué et gai a sur la tête une guirlande de lierre, tient de la main gauche un masque comique et a aux pieds les socques.",
+    "À cette Muse on attribue l'art de la comédie, comme le dit Virgile dans le petit ouvrage sur les Muses : ¶La comique Thalie se réjouit d'un langage enjoué / (Virgile)",
+    "C'est pourquoi le visage gai et enjoué lui convient, ainsi que la guirlande de lierre en signe de sa prérogative sur la poésie comique.",
+    "Le masque comique signifie la représentation du sujet plaisant, propre à la comédie.",
+    "Les socques, étant des chaussures que les acteurs de comédie portaient anciennement, éclairent encore davantage notre figure.",
+    "§Melpomène",
+    "Une demoiselle d'aspect et de vêtement graves, avec une coiffure riche et belle, tient de la main gauche des sceptres et des couronnes levés en l'air, et de même d'autres sceptres et couronnes sont jetés à terre devant elle, et de la main droite elle tient un poignard nu, et elle a aux pieds les cothurnes. Virgile attribue à cette Muse l'art de la tragédie par ce vers : ¶Melpomène, affligée, proclame d'un mugissement tragique / (Virgile)",
+    "Bien que d'autres la fassent inventrice du chant, d'où elle a aussi reçu son nom, parce qu'elle est dite d'après le nom grec μολπὴ, qui veut dire cantilène et mélodie, par laquelle les auditeurs sont adoucis. De là Horace dit, ode 24 du livre 1 : ¶À qui le père a donné la voix limpide avec la cithare / (Horace)",
+    "On la représente d'aspect et de vêtement graves parce que le sujet de la tragédie est tel, étant une action connue par la renommée ou par les histoires, gravité que lui attribue Ovide : ¶La tragédie l'emporte par la gravité sur tout genre d'écrit / (Ovide)",
+    "Les couronnes et les sceptres, en partie dans la main et en partie à terre, et le poignard nu signifient la chute de la félicité et de l'infélicité mondaines des hommes, parce que la tragédie contient le passage de la félicité aux misères, ou au contraire des misères à la félicité.",
+    "Les cothurnes qu'elle a aux pieds sont des instruments de cette tragédie.",
+    "C'est pourquoi Horace, dans l'Art poétique, dit qu'Eschyle lui a donné de tels instruments : ¶Après lui, Eschyle, inventeur du masque et de la robe honorable, / dressa aussi la scène sur de modestes poutres, / et enseigna à parler avec grandeur et à s'appuyer sur le cothurne / (Horace)",
+    "§Polymnie",
+    "Elle se tient en posture d'orateur, tenant levé l'index de la main droite :",
+    "La coiffure de la tête est joliment ornée[?1] de perles et de joyaux de couleurs variées et belles. Le vêtement est tout blanc, et de la main gauche elle tient un volume sur lequel est écrit « SVADERE » (« persuader »).",
+    "Le fait de se tenir en posture d'orateur et de tenir en haut l'index de la main droite montre que cette Muse préside (selon l'opinion de certains) aux rhéteurs, comme le dit Virgile dans le petit ouvrage sur les Muses : ¶Polymnie désigne tout de la main, parle par le geste / (Virgile)",
+    "Et Ovide, au livre 5 des Fastes, la fait parler de cette manière : ¶Les déesses furent en désaccord ; Polymnie commença / (Ovide)",
+    "Les perles et les joyaux qu'elle a autour des cheveux désignent ses dons et ses vertus, la rhétorique se servant de l'invention, de la disposition, de la mémoire et de la prononciation, d'autant que le nom de Polymnie est composé des mots πολλυ et μ[?2], qui signifient beaucoup de mémoire.",
+    "Le vêtement blanc désigne la pureté et la sincérité, choses qui, plus que toute autre, donnent à l'orateur une confiance sûre dans ce qu'il dit.",
+    "Le volume portant le mot « suadere » (« persuader ») sert à indiquer pleinement la somme de la rhétorique, qui a pour fin dernière de persuader.",
+    "§Érato",
+    "Une demoiselle gracieuse et enjouée a les tempes ceintes d'une couronne de myrte et de roses ; de la main gauche elle tient une lyre, et de l'autre le plectre, et près d'elle se trouve un petit Amour ailé avec une torche à la main, l'arc et le carquois.",
+    "Érato est ainsi nommée d'après le mot grec ἔρος, qui signifie amour, ce que montre Ovide au livre 2 de l'Art d'aimer, disant ainsi : ¶Maintenant, enfant[?3] et Cythérée, par votre faveur, / maintenant, Érato, car tu as le nom de l'amour / (Ovide)",
+    "On lui donne une couronne de myrte et de roses, parce que, cette Muse traitant de choses amoureuses, Cupidon, le myrte et la rose lui conviennent à ses côtés. Ils sont sous la tutelle de Vénus, mère des amours ; c'est pourquoi Ovide dit ainsi au livre 4 des Fastes : ¶Légèrement mes tempes de myrte / Pontano[?4] a rendu heureux les parfums de Vénus, le myrte / (Ovide)",
+    "Et Anacréon[?5] dit dans l'ode de la rose : ¶La rose consacrée aux amours / (Anacréon)",
+    "On lui donne la lyre et le plectre sur l'autorité du poète qui dit ainsi dans le petit ouvrage sur les Muses : ¶Portant les plectres[?6], Érato danse du pied, du chant, du visage",
+    "§Terpsichore",
+    "On la représente de même en demoiselle d'aspect gracieux et beau ; elle tient la cithare comme si elle en jouait, a sur la tête une guirlande de plumes de couleurs variées, parmi lesquelles se trouvent celles des pies, et elle est en posture gracieuse de danse.",
+    "On lui donne la cithare sur l'autorité du poète qui, dans ce même petit ouvrage, dit de Terpsichore : ¶Elle émeut, commande et accroît les passions par les cithares",
+    "On lui donne la guirlande, comme on l'a dit, parce que les anciens avaient coutume de couronner parfois les Muses de plumes de diverses couleurs, montrant par elles le trophée de la victoire que les Muses eurent pour avoir vaincu les Sirènes au chant, comme l'écrit Pausanias au livre 9 de la Grèce ; et elles vainquirent aussi les neuf filles de Piérus et d'Euripe[?7] et les changèrent en pies, comme le dit Ovide au livre 5 des Métamorphoses.",
+    "Ces plumes signifient aussi l'agilité et le mouvement de cette Muse, Terpsichore présidant aux danses.",
+    "§Uranie",
+    "Elle a une guirlande d'étoiles brillantes, est vêtue d'azur et tient à la main un globe représentant les sphères célestes.",
+    "La Muse présente est appelée par les Latins céleste, car οὐρανός signifie la même chose que le ciel. Certains soutiennent qu'elle est ainsi nommée parce qu'elle élève au ciel les hommes doctes.",
+    "On lui donne la couronne d'étoiles et le vêtement azur en conformité avec sa signification, ainsi que le globe sphérique, Virgile disant ainsi dans le petit ouvrage sur les Muses : ¶Uranie scrute les mouvements du ciel et les astres / (Virgile)",
+    "§Calliope",
+    "Une jeune fille, elle aussi, qui a le front ceint d'un cercle d'or ; sur le bras gauche elle tient de nombreuses guirlandes de laurier, et de la main droite trois livres, sur chacun desquels apparaît son propre titre, à savoir sur l'un « Odissea » (« Odyssée »), sur l'autre « Ilias » (« Iliade ») et sur le troisième « Eneide » (« Énéide »).",
+    "Calliope est ainsi nommée d'après la belle voix, comme si ἀπὸ τ' δαλῆς ὄπος[?8], d'où Homère aussi l'appelle « déesse qui crie ».",
+    "On lui ceint le front du cercle d'or parce que, selon Hésiode, elle est la plus digne et la première parmi ses compagnes, comme le montre aussi Ovide au livre 5 des Fastes : « Calliope, la première de son chœur, commença ».",
+    "Et Lucain, et Lucrèce au livre 6 : ¶Calliope, repos des hommes et joie des dieux / (Lucain et Lucrèce)",
+    "Les couronnes de laurier montrent qu'elle fait les poètes, celles-ci étant leur récompense et le symbole de la poésie.",
+    "Les livres sont les œuvres des plus illustres poètes en vers héroïque, vers qui est attribué à cette Muse par le vers de Virgile dans le petit ouvrage : ¶Calliope confie aux livres les chants héroïques / (Virgile)",
+    "À ces vers de Virgile que nous avons cités conviennent les simulacres des Muses qui sont imprimés dans le livre de Fulvio Orsini sur les familles romaines, sur les médailles de la gens Pomponia.",
+    "§Les neuf Muses",
+    "Tirées de certaines médailles antiques par le seigneur Vincenzo della Porta, très éminent dans les antiquités[?9].",
+    "§Clio",
+    "Elle tient une trompette, pour montrer les louanges qu'elle fait résonner pour les actions des hommes illustres.",
+    "§Euterpe",
+    "Avec deux tibias.",
+    "§Thalie",
+    "Avec un masque, parce qu'on soutient que la comédie a été dédiée à cette Muse ; elle a aux pieds les socques.",
+    "§Melpomène",
+    "Avec un grand masque en signe de la tragédie ; elle a aux pieds les cothurnes.",
+    "§Terpsichore",
+    "Cette Muse tient une cithare.",
+    "§Érato",
+    "Avec la lyre et de longs cheveux, comme dispensatrice de l'élégie.",
+    "§Polymnie",
+    "Avec le barbiton dans une main et la plume dans l'autre.",
+    "§Uranie",
+    "Avec un compas traçant un cercle ; mais il vaut bien mieux qu'elle tienne une sphère, puisqu'on lui attribue l'astrologie.",
+    "§Calliope",
+    "Avec un volume, pour écrire les actions des hommes illustres.",
+    "§Les neuf Muses",
+    "Peintes avec un très grand soin ; les peintures en sont possédées par le seigneur Francesco Bonaventura, gentilhomme florentin, amateur et très connaisseur des belles lettres.",
+    "§Clio",
+    "Avec une trompette à la main.",
+    "§Euterpe",
+    "Avec une flûte à la main et avec beaucoup d'autres instruments à vent aux pieds.",
+    "§Thalie",
+    "Avec un volume.",
+    "§Melpomène",
+    "Avec un masque.",
+    "§Terpsichore",
+    "Avec une harpe.",
+    "§Érato",
+    "Avec une équerre.",
+    "§Polymnie",
+    "Avec un air[?10] près de la bouche en signe de la voix, et une main levée pour les gestes dont se sert l'orateur.",
+    "§Uranie",
+    "Avec un globe céleste.",
+    "§Calliope",
+    "Avec un livre.",
+    "§Les neuf Muses",
+    "Telles que les a peintes l'Illustrissime cardinal de Ferrare à Monte Cavallo, dans son jardin.",
+    "§Clio",
+    "De la main droite elle tient une trompette, et de la gauche un volume, et du même côté se trouve un petit enfant qui tient dans chaque main une torche allumée et porte sur la tête une guirlande.",
+    "§Euterpe",
+    "Des deux mains elle tient un masque.",
+    "§Thalie",
+    "De la main droite elle tient un masque à cornes, et de la gauche une corne d'abondance pleine de feuilles et d'épis de blé, mais verts, et à terre une charrue.",
+    "§Melpomène",
+    "De la main droite elle tient un masque, et de la gauche une trompette, et à terre se trouve un livre de musique ouvert.",
+    "§Terpsichore",
+    "De la main gauche elle tient une lyre, et de la droite le plectre.",
+    "§Érato",
+    "Elle tient de la main droite une corne d'abondance pleine de feuillages, de fleurs et de fruits divers, et de la main gauche une flûte, et du même côté se trouve un Cupidon qui tient de la main gauche un masque, et de la droite un arc à la corde détendue.",
+    "§Polymnie",
+    "Elle tient de la main droite un bois semblable à une mesure, et de la gauche un masque, et à terre une charrue.",
+    "§Calliope",
+    "De la main droite elle tient un livre, et de la gauche un fifre, et à terre un masque.",
+    "§Uranie",
+    "Elle tient de la main droite une tablette blanche, appuyée sur la cuisse, et de la gauche un miroir."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -41610,6 +42102,30 @@
     "8": "«ἀπὸ τ' δαλῆς ὄπος»: греческие слова напечатаны искажённо (δ вместо κ, τ' вместо τῆς); по смыслу ἀπὸ τῆς καλῆς ὀπός («от прекрасного голоса»); дано по этому чтению.",
     "9": "«Atichità»: возможна ошибка итальянского текста: напечатано Atichità, по смыслу Antichità («древности»).",
     "10": "«vn aria»: неясно, что имеется в виду («воздух», «дуновение» или «напев»); переведено «воздух»."
+   },
+   "qm_en": {
+    "1": "“orneta”: printed orneta, the sense requires ornata; translated “adorned”.",
+    "2": "“πολλυ & μ”: the Greek word breaks off; only πολλυ and μ are printed; translated according to the sense, “much memory”.",
+    "3": "“quando … fauore”: the verse is corrupt; Ovid has “Nunc mihi, si quando, puer et Cytherea, favete”; translated according to that reading.",
+    "4": "“Leuiter mea tempora mirto / Pontano beauit Veneris sapora mirtus”: the Latin is corrupt (Pontano, sapora, mirtus); the author is named as Ovid but the verse is not recognised; translated by the literal sense of the words, “Pontano” left as printed.",
+    "5": "“Anacheonte”: printed Anacheonte, the sense requires Anacreonte; translated “Anacreon”.",
+    "6": "“Pletira”: printed Pletira, the sense requires plectra (“plectra”).",
+    "7": "“Euripe”: in Ovid (Metamorphoses 5) the mother of the Pierides is Euippe; printed Euripe, given as printed.",
+    "8": "“ἀπὸ τ' δαλῆς ὄπος”: the Greek words are printed corruptly (δ for κ, τ' for τῆς); the sense is ἀπὸ τῆς καλῆς ὀπός (“from the beautiful voice”); given as printed, translated by that reading.",
+    "9": "“Atichità”: printed Atichità, the sense requires Antichità (“Antiquities”).",
+    "10": "“vn aria”: unclear what is meant (“an air”, “a breath” or “a tune”); translated “an air”."
+   },
+   "qm_fr": {
+    "1": "«orneta»: imprimé orneta, le sens demande ornata ; traduit « ornée ».",
+    "2": "«πολλυ & μ»: le mot grec est interrompu, seuls πολλυ et μ sont imprimés ; traduit d'après le sens, « beaucoup de mémoire ».",
+    "3": "«quando … fauore»: vers altéré ; chez Ovide « Nunc mihi, si quando, puer et Cytherea, favete » ; traduit d'après cette leçon.",
+    "4": "«Leuiter mea tempora mirto / Pontano beauit Veneris sapora mirtus»: latin altéré (Pontano, sapora, mirtus) ; traduit littéralement, « Pontano » conservé tel qu'imprimé ; le vers n'est pas reconnu chez Ovide.",
+    "5": "«Anacheonte»: coquille pour Anacreonte ; traduit « Anacréon ».",
+    "6": "«Pletira»: imprimé Pletira, le sens demande plectra (« les plectres »).",
+    "7": "«Euripe»: chez Ovide (Métamorphoses, 5) la mère des Piérides est Euippé ; imprimé Euripe, rendu tel qu'imprimé.",
+    "8": "«ἀπὸ τ' δαλῆς ὄπος»: mots grecs imprimés de façon altérée ; le sens demande ἀπὸ τῆς καλῆς ὀπός (« de la belle voix ») ; donné tel qu'imprimé, traduit d'après cette leçon.",
+    "9": "«Atichità»: imprimé Atichità, le sens demande Antichità (« antiquités »).",
+    "10": "«vn aria»: on ne sait pas ce que l'auteur entend (« air », « souffle » ou « mélodie ») ; traduit « un air »."
    }
   },
   {
@@ -41666,6 +42182,20 @@
       5
      ]
     }
+   ],
+   "text_en": [
+    "§Nature",
+    "A naked woman, with breasts full of milk and a vulture in her hand, as is seen on a medal of the Emperor Hadrian. Nature, as Aristotle defines it in book 2 of the Physics, is the principle, in the thing in which it is found, of motion and change, through which every corruptible thing is generated.",
+    "She is depicted as a woman, and naked; and since this principle is divided into active and passive, they called the active by the name of form, and the passive by the name of matter.",
+    "The active is indicated by the breasts full of milk, because it is form that nourishes and sustains all created things, as with her breasts a woman nourishes and sustains children.",
+    "The vulture, a bird most greedy for prey, shows in particular the other principle, called matter, which, moving and altering itself through its appetite for form, destroys little by little all corruptible things."
+   ],
+   "text_fr": [
+    "§Nature",
+    "Une femme nue, aux mamelles pleines de lait, et avec un vautour à la main, comme on le voit sur une médaille de l'empereur Hadrien. La nature, comme la définit Aristote au livre 2 de la Physique, est le principe, dans la chose où elle se trouve, du mouvement et du changement, par lequel s'engendre toute chose corruptible.",
+    "On la représente en femme et nue ; et ce principe se divisant en actif et passif, on a appelé l'actif du nom de forme, et le passif du nom de matière.",
+    "L'actif se note par les mamelles pleines de lait, parce que c'est la forme qui nourrit et soutient toutes les choses créées, comme la femme, avec ses mamelles, nourrit et soutient les enfants.",
+    "Le vautour, oiseau très avide de proie, montre en particulier l'autre principe, appelé matière, laquelle, mue et altérée par l'appétit de la forme, détruit peu à peu toutes les choses corruptibles."
    ],
    "part": 1,
    "num": "",
@@ -41736,6 +42266,22 @@
      ]
     }
    ],
+   "text_en": [
+    "§Navigation",
+    "A woman who with a graceful attitude holds a sail from which the rigging hangs, over a ship's rudder, and stands in the act of looking attentively at a kite that goes flying through the air, and in the distance on the sea a ship is seen running under full sail.",
+    "The sail, the rigging, the rudder and the ship are things known in themselves, and give knowledge of the figure without much difficulty.",
+    "The kite, a rapacious and greedy bird, is placed here on the authority of Pliny in the Natural History, where he says that the ancients learned to fit the rudder to the ship from the flight of the kite. They observed that, just as this bird, through the spacious field of the air, goes now here, now there, gracefully moving the feathers of its tail, to give itself aid in turning and wheeling its body, while accompanying its flight with its wings. So likewise one could, with the rudder placed behind the ship, turning it in the way this bird turned its tail, plough the sea with the aid of the sail, even when it was stormy. Having made trial of this with happy success, they wished this bird to be the hieroglyph of Navigation, as is read in Pierio Valeriano in its place.",
+    "§Navigation",
+    "A naked woman, prostrate on the ground, with very long hair, which, spreading over the ground, makes waves like those of the sea; she holds an oar in one hand, and in the other the chart and compass for navigating."
+   ],
+   "text_fr": [
+    "§Navigation",
+    "Une femme qui, d'une attitude gracieuse, tient une voile d'où pendent les agrès au-dessus d'un gouvernail de navire, et qui est en posture de regarder avec attention un milan volant dans l'air, et au loin, sur la mer, on voit un navire qui court à pleines voiles.",
+    "La voile, les agrès, le gouvernail et le navire sont des choses connues par elles-mêmes, et font connaître la figure sans grande difficulté.",
+    "Le milan, oiseau rapace et vorace, y est placé sur l'autorité de Pline dans l'Histoire naturelle, où il dit que les anciens apprirent à ajuster le gouvernail au navire d'après le vol du milan. Ils observèrent que, comme cet oiseau va çà et là dans le vaste champ de l'air, mouvant avec grâce les plumes de sa queue pour s'aider lui-même à tourner et à faire virer son corps, et accompagnant le vol de ses ailes, de même on pouvait, avec le gouvernail placé derrière le navire, en le tournant comme cet oiseau tournait sa queue, sillonner la mer à l'aide de la voile, même agitée. Et en ayant fait l'épreuve avec un heureux succès, ils voulurent que cet oiseau fût l'hiéroglyphe de la navigation, comme on le lit chez Pierio Valeriano à l'endroit qui s'y rapporte.",
+    "§Navigation",
+    "Une femme nue, prosternée à terre, dont les cheveux très longs, en s'étalant à terre, forment des ondes semblables à celles de la mer, tenant d'une main une rame et de l'autre la carte et la boussole de navigation."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -41795,6 +42341,16 @@
      ]
     }
    ],
+   "text_en": [
+    "§Nymphs in General",
+    "From the fictions of the ancients, there is no doubt that many and various benefits can be gathered, showing the power and providence of God; for some of them teach precepts of religion, morality and other similar benefits. So now, in particular, by the allegory of the Nymphs the work of nature is denoted, the vegetative power consisting in prepared moisture being signified by those Nymphs, through which the generation, nutrition and growth of things take place. Hence the Nymphs are said to be daughters of Oceanus, mothers of the river, nurses of Bacchus; they are called fruitful, fond of flowers, said to feed the herds and sustain the life of mortals, and the mountains, valleys, meadows, woods and trees are said to be in their tutelage and care. And this is for no other reason than that this power of moisture is spread through all the aforesaid things and produces similar natural effects, as Orpheus understood, celebrating the said Nymphs in one of his hymns, to this effect: ¶Nurses of Bacchus, whose home is hidden, / you who are fruitful and glad [?1] with the flowers of the meadows, / you feed both the flocks and help mortals yourselves. / With Ceres and Bacchus you, nurslings, bore life. / (Orpheus)",
+    "Let these things be said here in general of the Nymphs, so as not to have to repeat the same things in the explanation of the particular figures that follow."
+   ],
+   "text_fr": [
+    "§Nymphes en général",
+    "Il n'est aucun doute que des fictions des anciens on puisse recueillir de nombreuses et diverses utilités, qui montrent la puissance et la providence de Dieu ; car les unes enseignent des préceptes de religion, de morale et d'autres bienfaits semblables, comme maintenant, par l'allégorie des nymphes, on désigne l'œuvre de la nature. Ces nymphes signifient la vertu végétative consistant dans l'humeur préparée, par laquelle se font la génération, la nutrition et l'accroissement des choses. De là on dit que les nymphes sont filles de l'Océan, mères du fleuve, nourrices de Bacchus, qu'on les dit fécondes, éprises de fleurs, qu'elles font paître les troupeaux, entretiennent la vie des mortels, et que les monts, les vallées, les prés, les bois et les arbres sont sous leur tutelle et leur soin. Et cela pour nulle autre cause que parce que cette vertu de l'humeur est répandue dans toutes les choses susdites et produit de semblables effets naturels, comme l'entendit Orphée, célébrant dans l'un de ses hymnes lesdites nymphes, en ce sens : ¶Nourrices de Bacchus, dont la demeure est cachée, / vous qui êtes fécondes et joyeuses[?1] de fleurs des prés, / vous faites paître les troupeaux et vous-mêmes apportez aux mortels le secours. / Avec Cérès et Bacchus, nourricières, vous avez porté la vie. / (Orphée)",
+    "Ces choses sont dites ici en commun des nymphes pour ne pas avoir à répéter les mêmes choses dans l'explication des figures particulières qui suivront ensuite."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -41807,6 +42363,12 @@
    ],
    "qm_ru": {
     "1": "«latæ»: по смыслу lætæ («радостные»); переведено по этому чтению."
+   },
+   "qm_en": {
+    "1": "“latæ”: the sense requires lætæ (“glad”); translated by that reading."
+   },
+   "qm_fr": {
+    "1": "«latæ»: le sens demande lætæ (« joyeuses ») ; traduit d'après cette leçon."
    }
   },
   {
@@ -41860,6 +42422,18 @@
       4
      ]
     }
+   ],
+   "text_en": [
+    "§Hymnids and Napaeae",
+    "They are graceful maidens; their dress is girt up and, as is usually said, nymph-like, of green colour; their headdress is adorned with various sorts of flowers mingled together and of various colours; they also show a great quantity of little herbs and flowers gathered in the lap, holding it with both hands spread out on this side and on that in a fair gesture.",
+    "Boccaccio in the book of the Genealogy of the Gods reports that the Nymphs of the meadows and of flowers are called Hymnids; but Natale Conti, in book 5 of the Mythologies, chapter 12, On the Nymphs, says that such Nymphs are called Napaeae, a word derived from the Greek napos, which means “hill” and “pasture”.",
+    "The green colour of the dress, the tender little herbs and the flowers show what is natural to them."
+   ],
+   "text_fr": [
+    "§Hymnides et Napées",
+    "Ce sont des demoiselles gracieuses ; leur vêtement est retroussé et, comme on dit, de nymphe, de couleur verte ; elles ornent leur coiffure de diverses sortes de fleurs mêlées entre elles, de couleurs variées ; elles montrent aussi une grande quantité de petites herbes et de fleurs recueillies dans leur giron, qu'elles tiennent des deux mains de part et d'autre, étendu d'un beau geste.",
+    "Boccace, dans le livre de la Généalogie des dieux, rapporte que les nymphes des prés et des fleurs s'appellent Hymnides ; mais Natale Conti, livre 5 de ses Mythologies, au chapitre 12 sur les nymphes, dit que ces nymphes s'appellent Napées, mot dérivé du grec napos, qui signifie colline et pâturage.",
+    "La couleur verte du vêtement, les tendres herbes et les fleurs montrent ce qui leur est naturel."
    ],
    "part": 1,
    "num": "",
@@ -41925,6 +42499,20 @@
       5
      ]
     }
+   ],
+   "text_en": [
+    "§Dryads and Hamadryads",
+    "They are depicted as rough women, without any ornament on the head; instead of hair one may give them a mane of tree moss or down, such as is seen hanging around the branches of trees.",
+    "The dress is dark green, the buskins of tree bark; in each hand she holds a branch of a wild tree with its fruit, namely some of juniper, some of oak, some of Turkey oak, and other similar ones.",
+    "The Dryads and Hamadryads are Nymphs of the woods and of the oaks. Mnesimachus holds that they are named Dryads because they spend their life in the oaks, and that they are called Hamadryads because they are produced together with the oaks; or, as the Commentator on Apollonius and Isaac Tzetzes say, because they perish with the oaks.",
+    "The philosophical mystery contained under these fictions has been explained above, when the Nymphs in general were discussed."
+   ],
+   "text_fr": [
+    "§Dryades et Hamadryades",
+    "On les représente en femmes rustiques, sans aucun ornement de tête ; au lieu de cheveux, on pourra même leur faire une chevelure de mousse d'arbre ou de duvet, qui se voit pendre autour des branches des arbres.",
+    "Le vêtement est vert sombre, les brodequins d'écorce d'arbres ; dans chaque main elle tient une branche d'arbre sauvage avec son fruit, c'est-à-dire l'une de genévrier, l'autre de chêne, l'autre de chêne chevelu, et d'autres semblables.",
+    "Les Dryades et Hamadryades sont des nymphes des forêts et des chênes. Mnésimaque soutient qu'elles sont nommées Dryades parce qu'elles passent leur vie dans les chênes, et qu'elles sont dites Hamadryades parce qu'elles sont produites avec les chênes, ou bien, comme le disent le commentateur d'Apollonios et Isaac Tzetzès, parce qu'elles périssent avec les chênes.",
+    "Le mystère philosophique contenu sous ces fictions a été exposé plus haut, quand on a parlé des nymphes en général."
    ],
    "part": 1,
    "num": "",
@@ -41994,6 +42582,22 @@
      ]
     }
    ],
+   "text_en": [
+    "§Nymphs of Diana",
+    "All the Nymphs of Diana are dressed in a girt-up dress, and of white colour, as a sign of their virginity.",
+    "They have their arms and shoulders almost bare, with a bow in the hand and a quiver at the side.",
+    "Claudian depicts them thus in book 3 of the Praises of Stilicho when he says: ¶And you gather the inviolable council of your quiver-bearing [?1] companions: / they come, their shoulders and arms bare / (Claudian)",
+    "In the palace of the Most Illustrious and Most Reverend Lord Cardinal Farnese there is one of these Nymphs, very graceful, and made with the same observances.",
+    "Besides the girt-up dress, one could also adorn them with the skins of various animals, as a sign that they are huntresses."
+   ],
+   "text_fr": [
+    "§Nymphes de Diane",
+    "Toutes les nymphes de Diane sont vêtues d'un habit retroussé, de couleur blanche en signe de leur virginité.",
+    "Elles ont les bras et les épaules presque nus, avec l'arc à la main et le carquois au flanc.",
+    "Ainsi les décrit Claudien au livre 3 de l'Éloge de Stilicon, quand il dit : ¶Et tu rassembles l'inviolable assemblée de ces compagnes porte-carquois[?1] ; / elles viennent, les épaules et les bras nus. / (Claudien)",
+    "Dans le palais de l'Illustrissime et Révérendissime seigneur cardinal Farnèse se trouve une de ces nymphes, très gracieuse et faite avec les mêmes observations.",
+    "On pourrait aussi, outre le vêtement retroussé, les orner de peaux de divers animaux, en signe qu'elles sont chasseresses."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42005,6 +42609,12 @@
    ],
    "qm_ru": {
     "1": "«pharetra tarum»: одно слово pharetratarum («колчаноносных»), разорвано пробелом; переведено по этому чтению."
+   },
+   "qm_en": {
+    "1": "“pharetra tarum”: printed as two words, the sense requires one word, pharetratarum (“quiver-bearing”); translated by that reading."
+   },
+   "qm_fr": {
+    "1": "«pharetra tarum»: un seul mot, pharetratarum (« porte-carquois »), coupé par une espace ; traduit d'après cette leçon."
    }
   },
   {
@@ -42066,6 +42676,24 @@
       7
      ]
     }
+   ],
+   "text_en": [
+    "§Naiads, Nymphs of the Rivers",
+    "They are graceful maidens, with arms and legs bare, with hair shining and clear as if of silver and crystal, scattered over their shoulders.",
+    "Each has on her head a wreath of reed leaves, and under her left arm an urn from which water pours.",
+    "Boccaccio says in book 7 of the Genealogy of the Gods that the Naiads are named from a word signifying flow, and that commotion which is seen in waters while they run.",
+    "They are depicted with arms, legs and feet bare, to signify the simplicity of waters, being an element without mixture.",
+    "The clear, shining and scattered hair signifies running waters.",
+    "The vessel and the wreath of reeds are a sign of their power over waters, and for the same reason for which urns and wreaths are given to rivers."
+   ],
+   "text_fr": [
+    "§Naïades, nymphes des fleuves",
+    "Ce sont des demoiselles élégantes, aux bras et aux jambes nus, aux cheveux brillants et clairs comme d'argent et de cristal, répandus sur les épaules.",
+    "Chacune a sur la tête une guirlande de feuilles de roseau et, sous le bras gauche, une urne d'où sort de l'eau.",
+    "Boccace dit au livre 7 de la Généalogie des dieux que les Naïades sont nommées d'après un mot signifiant flux, et cette agitation que l'on voit dans les eaux tandis qu'elles s'écoulent.",
+    "On les représente avec les bras, les jambes et les pieds nus, pour signifier la simplicité des eaux, étant un élément sans mélange.",
+    "Les cheveux clairs, brillants et répandus signifient les eaux courantes.",
+    "Le vase et la guirlande de roseaux sont en signe de leur pouvoir sur les eaux, et pour la raison pour laquelle on donne les urnes et les guirlandes aux fleuves."
    ],
    "part": 1,
    "num": "",
@@ -42135,6 +42763,22 @@
      ]
     }
    ],
+   "text_en": [
+    "§The Sea",
+    "An old man with long hair and a thick, unkempt beard, naked and dreadful, but around him is seen a hanging which, fluttering, covers the front parts for him; under one foot a dolphin is seen, and under the other a sea shell, and in his hand a rudder of a ship or of other vessels for ploughing the sea.",
+    "The sea is depicted as an old man, because it is most ancient and coeval with our mother earth.",
+    "It is depicted as dreadful and terrifying because of its commotions.",
+    "The sheet around him serves as a sail, and the rudder that he holds in his hand, being instruments signifying the operations of navigating, declare the condition of the sea itself.",
+    "The dolphin and the shell have the same effect, being animals that are generated and live in this wide field."
+   ],
+   "text_fr": [
+    "§Mer",
+    "Un vieillard aux longs crins, à la barbe épaisse, en désordre, est nu et horrible, mais autour de lui on voit un rideau qui, flottant, lui couvre les parties de devant ; sous un pied on voit un dauphin, et sous l'autre un coquillage marin, et il tient à la main un gouvernail de navire, ou d'autres vaisseaux propres à sillonner la mer.",
+    "On représente la mer en vieillard, parce qu'elle est très ancienne et contemporaine de notre mère la terre.",
+    "On la représente horrible et épouvantable à cause de ses agitations.",
+    "Le drap autour de lui lui fait voile, et le gouvernail qu'il tient à la main, étant des instruments qui signifient les opérations de la navigation, déclarent la condition de cette mer.",
+    "Le dauphin et le coquillage font le même effet, étant des animaux qui s'engendrent et vivent dans ce vaste champ."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42203,6 +42847,22 @@
      ]
     }
    ],
+   "text_en": [
+    "§Thetis, Nymph of the Sea",
+    "A woman of dark complexion, with her hair scattered about her head; a wreath of clams and sea snails is made for her; she has for dress a veil of blue colour, and holds in her hand a fine branching plant of corals.",
+    "Thetis was feigned to be a sea goddess, and by her is understood that mass of water, or let us say moisture prepared and conducive [?1] to generation and nutrition, because she is called Thetys, as if tithyj, that is nurse, since moisture nourishes everything. Or else by her is understood the element of water, which is most abundantly enclosed by the sea, as Virgil understood in his Pollio with these verses: ¶Yet a few traces of ancient deceit will remain, / which will urge men to tempt Thetis with ships, to gird / towns with walls, etc. / (Virgil)",
+    "From Thetis takes its surname, in Perugia, my native city, the ancient family honoured today in the person of Signor Girolamo Teti, a gentleman of the rarest qualities.",
+    "The colour of the flesh and of the veil of Thetis show that of sea waters.",
+    "The clams, the snails and the plant of corals are things of the sea, apt to make our figure more manifest."
+   ],
+   "text_fr": [
+    "§Thétis, nymphe de la mer",
+    "Une femme au teint brun a les cheveux répandus autour de la tête ; on lui fait une guirlande de palourdes et d'escargots de mer ; elle a pour vêtement un voile de couleur bleue et tient à la main une belle plante rameuse de coraux.",
+    "Thétis fut feinte déesse marine, et l'on entend par elle cette masse d'eau, ou si l'on veut cette humeur préparée et concourant[?1] à la génération et à la nutrition, parce qu'elle est appelée Thetys, comme tithyj, c'est-à-dire nourrice, parce que l'humeur nourrit toute chose. Ou bien l'on entend l'élément de l'eau, qui est contenu très abondamment par la mer, ce que Virgile a entendu dans son Pollion par ces vers : ¶Pourtant il subsistera quelques traces de l'antique tromperie, / qui poussent à tenter Thétis avec des navires, à ceindre de murs / les villes, etc. / (Virgile)",
+    "De Thétis tient son surnom, à Pérouse ma patrie, l'antique famille honorée aujourd'hui en la personne du seigneur Girolamo Teti, gentilhomme de très rares qualités.",
+    "La couleur des chairs et du voile de Thétis montre celle des eaux marines.",
+    "Les palourdes, les escargots de mer et la plante de coraux sont des choses de mer propres à rendre notre figure plus manifeste."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42215,6 +42875,12 @@
    ],
    "qm_ru": {
     "1": "«consparente»: по-видимому, conspirante («содействующая»); переведено по этому чтению."
+   },
+   "qm_en": {
+    "1": "“consparente”: apparently conspirante (“conducive”, “co-operating”); translated by that reading."
+   },
+   "qm_fr": {
+    "1": "«consparente»: apparemment conspirante (« concourant ») ; traduit d'après cette leçon."
    }
   },
   {
@@ -42272,6 +42938,20 @@
      ]
     }
    ],
+   "text_en": [
+    "§Galatea.",
+    "A young woman, very white. Her hair is loose and shining, almost like threads of silver. She wears hanging from her ears pendants of very clear and very fine pearls, of which she has also a necklace, and for dress a veil white as milk, partly wrapped round the body and partly spread out to the air. With one hand she holds the veil and with the other a sponge. Her feet rest on a very white shell.",
+    "Galatea is so called from the word gada[?1], which means “milk”, so the whiteness of her flesh and of her veil corresponds to the meaning of the name and to her being.",
+    "The pearls and the shells are a sign that she is a deity of the sea.",
+    "As for the sponge, Boccaccio relates in book 7 of the Genealogy of the Gods that Galatea, goddess of whiteness, denotes the foam, which is generated by the sea waves as they are beaten, gathering air among themselves; this foam is very white, and from it the sponges are then generated."
+   ],
+   "text_fr": [
+    "§Galatée",
+    "Une jeune femme très blanche, aux cheveux épars et resplendissants, comme des fils d'argent, porte aux oreilles des perles pendantes très claires et très fines, dont elle a aussi un collier, et pour vêtement un voile blanc comme le lait, en partie enroulé autour du corps et en partie déployé dans l'air ; d'une main elle tient le voile, et de l'autre une éponge ; ses pieds reposent sur une coquille très blanche.",
+    "Galatée est ainsi nommée du mot gada[?1], qui signifie “lait” ; c'est pourquoi la blancheur de la chair et du voile répond à la signification du nom et à son être.",
+    "Les perles et les coquilles sont le signe qu'elle est une divinité de la mer.",
+    "Quant à l'éponge, Boccace raconte au livre 7 de la Généalogie des dieux que par Galatée, déesse de la blancheur, on désigne l'écume, qui est très blanche et qui naît des ondes marines battues, lorsque l'air s'y rassemble entre elles ; et c'est de cette écume que sont ensuite engendrées les éponges."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42283,6 +42963,12 @@
    ],
    "qm_ru": {
     "1": "«gada»: по-видимому, опечатка вместо gala (греч. «молоко»); оставлено как напечатано."
+   },
+   "qm_en": {
+    "1": "“gada”: printed so (checked against the facsimile); probably a misprint for “gala” (Greek gala, “milk”). Translated as printed."
+   },
+   "qm_fr": {
+    "1": "« gada » : probablement une erreur d'impression pour gala (grec « lait ») ; laissé tel qu'imprimé."
    }
   },
   {
@@ -42329,6 +43015,12 @@
     }
    ],
    "note_split": "Скан 0376: только общий заголовок «NINFE DE L'ARIA.» без текста; отдельные нимфы – r436–r441.",
+   "text_en": [
+    "§Nymphs of the Air."
+   ],
+   "text_fr": [
+    "§Nymphes de l'air"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42400,6 +43092,24 @@
      ]
     }
    ],
+   "text_en": [
+    "§Iris.",
+    "A girl with wings spread out in the shape of a semicircle, bordered in different bands, namely of purple, violet, azure and green. Her hair is spread loose in front of her face, her breast is in the form of mist and of fine drops of water that fall over her person, among which the various mingled colours of her dress can be seen; from the knee downwards she is covered by clouds and misty air, and in her right hand she holds a cerulean lily.",
+    "Iris is the arc that is commonly called the rainbow.",
+    "She is depicted as a winged girl because, as Phornutus reports in the first book of the Nature of the Gods, she is called by the poets swift and messenger of the gods, and above all of Juno, of whom she is said to be a nymph, since Virgil in the fifth book of the Aeneid has Juno send her as ambassador: ¶Saturnian Juno[?1] sent Iris from heaven / to the Trojan fleet, and breathes winds upon her as she goes, / turning over many thoughts, her ancient grief not yet sated. / She, hastening her way along a bow of a thousand colours, / seen by none, swiftly runs down the path, a maiden. (Virgil)",
+    "Or we may say that she is a messenger because she announces the rain to come, or fair weather. The bands of colour on the wings are there to represent those that are seen in the rainbow. The hair shown as mist and fine drops represents the fine rain without which no rainbow would be made. The said figure is not seen from the knees downwards, because the rainbow is never a perfect circle.",
+    "The blue lily that she holds in her hand is fitting for her because of the various colours that the rainbow has, hence she is called Iris. Very beautiful descriptions of her bow, and of Iris, appear in the minor works of Virgil, one of which is this: ¶The offspring of Thaumas, varying her shapes with her garment, / many-coloured, flies down through the clouds with a painted bow, / when the Sun has cast its burning rays into the clouds. (Virgil)",
+    "And further down: ¶The messenger of Juno, adorned with varied colour, / embraces the cloud-bearing air with her splendid orb, / when Phoebus has cast his rays into the watery cloud. (Virgil)"
+   ],
+   "text_fr": [
+    "§Iris",
+    "Une fillette aux ailes déployées en forme de demi-cercle, bordées de bandes de diverses couleurs, à savoir de pourpre, de violet, d'azur, de vert ; ses cheveux sont épars devant le visage, sa poitrine est en forme de brume et de fines gouttelettes d'eau qui tombent sur la personne, parmi lesquelles se voient diverses couleurs mêlées du vêtement ; du genou vers le bas elle est couverte de nuées et d'air brumeux, et de la main droite elle tient un lis céruléen.",
+    "L'iris est l'arc que l'on appelle communément arc-en-ciel.",
+    "On la représente comme une fillette ailée parce que, selon ce que rapporte Phornutus au livre premier de la Nature des dieux, les poètes l'appellent rapide et messagère des dieux, et surtout de Junon, dont on dit qu'elle est nymphe, car Virgile, au cinquième livre de l'Énéide, fait que Junon l'envoie comme ambassadrice : ¶la Saturnienne Junon[?1] envoya Iris du ciel / vers la flotte troyenne, et souffle des vents à son passage, / roulant bien des pensées, sa vieille douleur pas encore apaisée ; / elle, hâtant sa route par un arc de mille couleurs, / vue de personne, descend vite par son sentier, la vierge (Virgile)",
+    "Ou bien disons qu'elle est messagère parce qu'elle annonce la pluie à venir, ou le beau temps. Les bandes de couleurs sur les ailes sont là pour représenter celles que l'on voit dans l'arc-en-ciel. Les cheveux figurés avec de la brume et de fines gouttelettes montrent cette pluie fine sans laquelle il ne se ferait pas d'arc. Cette figure ne se voit pas des genoux vers le bas, parce que l'arc-en-ciel n'est jamais un cercle parfait.",
+    "Le lis bleu qu'elle tient à la main lui convient pour les diverses couleurs que possède l'arc-en-ciel ; c'est pourquoi on l'appelle Iris. De son arc, et d'Iris, on trouve de très belles descriptions dans les opuscules de Virgile, dont l'une est celle-ci : ¶la fille de Thaumas, d'un vêtement aux figures changeantes, / multicolore, vole à travers les nuées sur son arc peint, / quand le soleil a jeté ses rayons ardents dans les nuées (Virgile)",
+    "Et plus bas : ¶La messagère de Junon, parée de couleurs variées, / embrasse l'éther porteur de nuées d'un cercle splendide, / quand Phébus a jeté ses rayons dans la nuée pleine d'eau (Virgile)"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42412,6 +43122,12 @@
    ],
    "qm_ru": {
     "1": "«Iunio»: возможна ошибка латинского текста: напечатано Iunio, по смыслу Iuno (Юнона); переведено «Юнона»."
+   },
+   "qm_en": {
+    "1": "“Iunio”: printed Iunio; the sense requires Iuno (Juno), probably an error in the Latin text; translated “Juno”."
+   },
+   "qm_fr": {
+    "1": "« Iunio » : possible erreur du texte latin ; imprimé Iunio, le sens demande Iuno (Junon) ; traduit « Junon »."
    }
   },
   {
@@ -42465,6 +43181,18 @@
      ]
     }
    ],
+   "text_en": [
+    "§Serenity of the Day, Nymph of the Air",
+    "A young girl dressed as a nymph, of yellow colour[?1], with long blonde braids adorned with pearls and with veils of several colours. Above her hair rests a clear and very beautiful Sun, at the foot of which hangs a veil of gold, which falls gracefully over the shoulders of the said figure.",
+    "The colour of the dress is blue, and on her feet she has buskins of gold.",
+    "This is how I have observed the serenity of the day to be depicted in many places; so we can say that the beauty and the adornments of this figure signify how lovely and beautiful the clear and calm day is, which the colour of the dress and the shining Sun also show."
+   ],
+   "text_fr": [
+    "§Sérénité du jour, nymphe de l'air",
+    "Une jeune fille en habit de nymphe, de couleur jaune[?1], avec de longues tresses blondes ornées de perles et de voiles de plusieurs couleurs ; sur la chevelure repose un soleil clair et très beau, au pied duquel pend un voile d'or, qui retombe avec une belle grâce sur les épaules de cette figure.",
+    "La couleur du vêtement est bleue, et aux pieds elle a des brodequins d'or.",
+    "Ainsi ai-je observé que la sérénité du jour est peinte en maints endroits ; c'est pourquoi nous pouvons dire que la beauté et les ornements de cette figure signifient combien le jour clair et serein est charmant et beau, ce que montrent aussi la couleur du vêtement et le soleil resplendissant."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42476,6 +43204,12 @@
    ],
    "qm_ru": {
     "1": "«di colore giallo»: в [3] цвет одежды назван синим (torchino); неясно, к чему относится жёлтый; переведено как напечатано."
+   },
+   "qm_en": {
+    "1": "“di colore giallo”: in paragraph 3 the colour of the dress is given as blue (torchino); it is unclear what the yellow refers to; translated as printed."
+   },
+   "qm_fr": {
+    "1": "« di colore giallo » : au paragraphe [3] la couleur du vêtement est dite bleue (torchino) ; on ne voit pas à quoi se rapporte le jaune ; traduit tel qu'imprimé."
    }
   },
   {
@@ -42523,6 +43257,14 @@
       2
      ]
     }
+   ],
+   "text_en": [
+    "§Serenity of the Night.",
+    "She too has a nymph-like dress of azure colour, all woven with very bright stars of gold. Her complexion is dark, her hair is somewhat dusky, and her braids are adorned with pearls and with violet veils, on which rests a moon of silver, with a veil of silver and of azure silk that falls gracefully over her shoulders."
+   ],
+   "text_fr": [
+    "§Sérénité de la nuit",
+    "Elle aussi, en habit de nymphe de couleur azur, tout tissé d'étoiles d'or très brillantes, est de carnation sombre. Ses cheveux sont quelque peu sombres et ses tresses sont ornées de perles et de voiles violets, sur lesquels repose une lune d'argent, avec un voile d'argent et de soie azurée qui lui descend sur les épaules avec une belle grâce."
    ],
    "part": 1,
    "num": "",
@@ -42594,6 +43336,24 @@
      ]
     }
    ],
+   "text_en": [
+    "§Rain, Nymph of the Air",
+    "A girl dressed in grey. On her head she has a wreath of seven stars, one of which is dark, and on her breast she has another 17, of which seven are dark and ten bright. In her hand she holds a spider that is making its web.",
+    "The seven stars that she wears on her head are the Pleiades, which often bring rain; so Statius in book 4 of the Thebaid says thus: ¶Inachian Persa; nor does a more violent / river issue from the ground[?1] / when it has drunk in the Bull or the rainy Pleiades. (Statius)",
+    "And by the seventeen stars of the breast Orion is understood, a figure that, when it appears, brings much rain and storm; so Virgil in the first book of the Aeneid says thus: ¶When suddenly, rising from the flood, stormy Orion. (Virgil)",
+    "And Propertius in book 2 of his Elegies: ¶The Pleiades do not cause this, nor rainy Orion. (Propertius)",
+    "The spider is given to her, as we said, because when it is time for rain it makes its web with more haste and assiduity than when the weather is fair, making use of the benefit of the time, which is then more suitable, because of the damp, for that work than in fair and dry weather; so Pliny in book 11 of the Natural History, speaking of this, says thus: ¶The same spiders do not weave in fair weather, they weave in cloudy weather, and therefore many a spider is a sign of showers. (Pliny)",
+    "The grey colour of the dress, as we said, is the proper colour, and the sign, of a sky disposed to rain; so on this matter Tibullus in book 2 says thus: ¶Although the present sky, painted with a dusky hue, / the rain-bearing bow admits the coming water. (Tibullus)"
+   ],
+   "text_fr": [
+    "§Pluie, nymphe de l'air",
+    "Une fillette vêtue de gris, qui a sur la tête une guirlande de sept étoiles, dont une est sombre, et sur la poitrine 17 autres, dont sept sont obscures et dix claires ; elle tient à la main une araignée qui fait sa toile.",
+    "Les sept étoiles qu'elle porte sur la tête sont les Pléiades, qui amènent souvent la pluie ; c'est pourquoi Stace, au livre 4 de la Thébaïde, dit ainsi : ¶Persa d'Inachos ; et il ne sort pas de terre plus violent / le fleuve[?1] / quand il absorbe le Taureau ou les Pléiades pluvieuses (Stace)",
+    "Et par les dix-sept étoiles de la poitrine on entend Orion, qui est une figure qui, en apparaissant, fait beaucoup de pluies et de tempêtes ; c'est pourquoi Virgile dit ainsi au premier livre de l'Énéide : ¶quand soudain, surgissant de la vague, Orion chargé d'orages (Virgile)",
+    "Et Properce, au livre 2 de ses Élégies : ¶Ce ne sont pas les Pléiades qui font cela, ni Orion pluvieux (Properce)",
+    "On lui donne l'araignée, comme nous l'avons dit, parce que, quand vient le temps de pleuvoir, elle fait sa toile avec plus de hâte et d'assiduité que par temps serein, se servant de l'avantage du temps, qui est alors plus propice, à cause de l'humidité, à faire cet ouvrage que le temps serein et sec ; c'est pourquoi Pline, au livre 11 de l'Histoire naturelle, en parlant de cela, dit ainsi : ¶Elles ne tissent pas par temps serein, elles tissent par temps nuageux, et c'est pourquoi beaucoup d'araignées sont des signes de pluies (Pline)",
+    "La couleur grise du vêtement est, comme nous l'avons dit, la couleur propre et le signe du ciel disposé à pleuvoir ; c'est pourquoi, là-dessus, Tibulle au livre 2 dit ainsi : ¶Bien que le ciel présent, peint d'une sombre teinte de rouille, / l'arc porteur de pluie admette l'eau qui vient (Tibulle)"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42606,6 +43366,12 @@
    ],
    "qm_ru": {
     "1": "«Inachæ Persa: neque violentior exit Amnis humo Cum Taurum, aut Pleiadas ausit aquosa»: латинский стих Стация искажён и не складывается в грамматическую фразу; печатный текст искажён (ausit вместо hausit, aquosa вместо aquosas, строка «Amnis humo» оторвана); переведено по смыслу."
+   },
+   "qm_en": {
+    "1": "“Inachæ Persa: neque violentior exit / Amnis humo”: the printed Latin is corrupt and does not read as Statius; ausit is evidently for hausit and aquosa for aquosas; translated by the sense."
+   },
+   "qm_fr": {
+    "1": "« Inachæ Persa: neque violentior exit Amnis humo Cum Taurum, aut Pleiadas ausit aquosa » : le vers latin de Stace est altéré et ne forme pas une phrase grammaticale (ausit pour hausit, aquosa pour aquosas, « Amnis humo » détaché) ; traduit d'après le sens."
    }
   },
   {
@@ -42655,6 +43421,16 @@
       3
      ]
     }
+   ],
+   "text_en": [
+    "§Dew, Nymph of the Air",
+    "A woman dressed in green. On her head she has a headdress of bushes and tree trunks all full of dew, as is also all the rest of her figure. She has likewise above all the bushes a full moon. The dress is depicted green to signify the grassy meadows and green countryside where the dew rests and remains for a long time.",
+    "The full Moon denotes the time suited to its generation, since Aristotle, writing in book 3 of the Meteorology on dew and hoarfrost, says that the greater the light and heat of the Moon, the more strength it has to raise a greater quantity of vapours and to keep them suspended in this third region of the air. Then, not being drawn higher up to the second region by a sufficient force, they fall back down and make much dew, according to the multitude of the said vapours."
+   ],
+   "text_fr": [
+    "§Rosée, nymphe de l'air",
+    "Une femme vêtue de vert, qui a sur la tête une coiffure de buissons et de troncs d'arbres tout couverts de rosée, comme aussi tout le reste de sa figure ; elle a de même, au-dessus de tous les buissons, une lune pleine. Le vêtement est représenté de couleur verte pour signifier les prés herbeux et les campagnes verdoyantes où la rosée se repose et se maintient longtemps.",
+    "La lune pleine dénote le temps opportun à sa génération, Aristote écrivant au livre 3 des Météorologiques, à propos de la rosée et de la gelée blanche, que la lumière et la chaleur de la lune, plus elles sont grandes, ont plus de force pour élever une plus grande quantité de vapeurs et pour les tenir suspendues dans cette troisième région de l'air. Ces vapeurs, n'étant plus ensuite tirées plus haut vers la seconde région par une force suffisante, retombent vers le bas et font beaucoup de rosée, selon la multitude desdites vapeurs."
    ],
    "part": 1,
    "num": "",
@@ -42721,6 +43497,20 @@
       5
      ]
     }
+   ],
+   "text_en": [
+    "§Comet, Nymph of the Air",
+    "A young girl of fierce aspect, with red complexion and dress, with loose hair that is likewise ablaze. She has a star on her forehead; in one hand she holds a branch of laurel and one of vervain, and in the other a piece of sulphur.",
+    "She is depicted with a terrible aspect, with flaming hair, with the red dress and the star on her forehead; because the Comet is in itself frightening, always threatening some ill-omened and grave event in the world; as Silius Italicus signifies in the first book, where he said: ¶As the comet with flame-bearing hair terrifies the savage realms, / scattering bloody fire, the dark torch vomits red / rays into the sky, and with cruel light the flashing / star glitters, and threatens the lands with ruin. (Silius Italicus)",
+    "The piece of sulphur is given to her in her hand because the Comet, as Aristotle writes in book 3 of the Meteorology, is of a sulphurous nature, and was held by the ancients to be a portentous thing; Pliny also writes of it in book 2 of the Natural History, and Virgil in the first book of the Georgics: ¶Lightnings; nor did dire comets blaze so often. (Virgil)",
+    "The branches of laurel and of vervain are given to her in her hand because with them the ancients performed the purifications of the evil portents that appeared to them, as Pliny writes of vervain in book 22 and of laurel in book 16, and again of sulphur, of which we have spoken, in book 35 of his Natural History."
+   ],
+   "text_fr": [
+    "§Comète, nymphe de l'air",
+    "Une jeune fille d'aspect farouche, de carnation et de vêtement rouges, aux cheveux épars et pareillement enflammés, a sur le front une étoile ; d'une main elle tient un rameau de laurier et un de verveine, et de l'autre un morceau de soufre.",
+    "On la représente d'aspect terrible, avec les cheveux flamboyants, avec le vêtement rouge et l'étoile au front, parce que la comète est effrayante par elle-même, menaçant toujours quelque accident funeste et grave dans le monde, comme le signifie Silius Italicus au premier livre, où il dit : ¶Comme la comète, de sa chevelure porteuse de flammes, effraie les royaumes sauvages, / répandant un feu sanglant, elle vomit, sombre / torche, dans le ciel des rayons rougeoyants, et d'une lumière cruelle l'astre étincelant / scintille et menace les terres des pires maux (Silius Italicus)",
+    "On lui donne le morceau de soufre en main parce que la comète, comme l'écrit Aristote au livre 3 des Météorologiques, est de nature sulfureuse, et a été tenue par les anciens pour une chose prodigieuse ; Pline l'écrit aussi au livre 2 de l'Histoire naturelle, et Virgile dans le premier livre des Géorgiques : ¶des éclairs ; et jamais tant de comètes funestes n'ont brûlé (Virgile)",
+    "On lui met en main les rameaux de laurier et de verveine parce que les anciens faisaient avec eux les purifications des mauvais prodiges qui leur apparaissaient, comme Pline l'écrit de la verveine au livre 22 et du laurier au livre 16, et encore du soufre, dont nous avons parlé, au livre 35 de son Histoire naturelle."
    ],
    "part": 1,
    "num": "",
@@ -42794,6 +43584,20 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Necessity.",
+    "A woman who holds in her right hand a hammer and in her left a bunch of nails.",
+    "Necessity is a being of a thing such that it cannot be otherwise, and wherever it is found it places an indissoluble bond. For this reason she is likened to one who carries the hammer in one hand and the nails in the other, since it is commonly said, when it is no longer time to determine a thing by deliberation, that the nail is driven, meaning the necessity of operations.",
+    "§Necessity.",
+    "A woman on a high pedestal, who holds a great spindle of diamond, as is read in the writings of Plato."
+   ],
+   "text_fr": [
+    "§Necessité",
+    "Une femme qui tient dans la main droite un marteau et dans la gauche un paquet de clous.",
+    "La nécessité est un être de la chose tel qu'elle ne puisse être autrement, et partout où elle se trouve elle pose un lien indissoluble. C'est pourquoi on la compare à quelqu'un qui porte le marteau d'une main et les clous de l'autre, puisque l'on dit communément, quand il n'est plus temps de décider une chose par délibération, que le clou est planté, entendant par là la nécessité des opérations.",
+    "§Necessité",
+    "Une femme sur un haut piédestal, qui tient un grand fuseau de diamant, comme on le lit dans les écrits de Platon."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42859,6 +43663,20 @@
       5
      ]
     }
+   ],
+   "text_en": [
+    "§Nonchalance.",
+    "A woman dressed in a garment all torn and ripped, dishevelled, lying down, with an hourglass held askew in her hand or on the ground.",
+    "Nonchalance is depicted dishevelled and badly dressed, as a sign that the negligent person is not accomplished in his actions and displeases everyone in general.",
+    "Lying down signifies the desire for rest, from which this vice is caused.",
+    "The hourglass placed in such a way that the sand does not run denotes lost time, and this vice is the child of Sloth, or born at one birth with her. So she may be depicted with a tortoise walking up over her dress, because she is slow and negligent in her actions, through the weight of baseness of spirit, which does not let her leave her natural sordidness."
+   ],
+   "text_fr": [
+    "§Nonchalance",
+    "Une femme vêtue d'un habit tout déchiré et rompu, échevelée, couchée, avec un sablier de travers à la main ou à terre.",
+    "On représente la Nonchalance échevelée et mal vêtue, en signe que le négligent n'est pas accompli dans ses actions et déplaît généralement à tous.",
+    "Le fait d'être couchée signifie le désir de repos, d'où ce vice est causé.",
+    "Le sablier, posé de manière que le sable ne coule pas, dénote le temps perdu ; et ce vice est fils de la Paresse, ou bien né d'un même accouchement avec elle. C'est pourquoi on pourra la représenter avec une tortue qui lui marche sur le vêtement, parce qu'elle est lente et négligente dans ses opérations, à cause du poids de la bassesse de l'âme, qui ne la laisse pas sortir de sa sordidité naturelle."
    ],
    "part": 1,
    "num": "",
@@ -42955,6 +43773,36 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "text_en": [
+    "§Nobility.",
+    "A woman richly dressed in a toga, with a star on her head and a sceptre in her hand.",
+    "Among the Romans the long robe was not permitted to be worn by those who were not noble.",
+    "The star placed on the head and the sceptre in the hand show that it is the action of a noble spirit to incline first to the splendours of the spirit, signified by the star, then to the comforts of the body, signified by the sceptre, and that Nobility is born of the virtue of a bright and shining spirit, and is easily preserved by means of worldly riches.",
+    "§Nobility.",
+    "A woman in a dignified dress, with a spear in her right hand and in her left the statue of Minerva, as is seen on the medal of Geta.",
+    "The dignity of the dress signifies the grave manners and customs that are required in the noble person.",
+    "The spear and the statue of Minerva show that nobility is acquired through the fame either of the sciences or of arms; Minerva being protectress of both alike, according to the belief of the poets, because she was born from the head of Jupiter, which is the discourse and the intellect, by means of which these men have valour and fame.",
+    "§Nobility.",
+    "A woman of mature age, showing in her face a certain robustness, and well disposed in body. She is dressed modestly in black and carries in her hand two crowns, one of gold, the other of silver.",
+    "She is depicted at a mature age to show that neither the beginnings of nobility, nor the end, which would be marked by old age, that is the antiquity of Houses, which retains nothing but the name, can be called true nobility, as Arnigio notes in his Vigils. The black dress is fitting for the noble person to show that, without the splendour of garments, he is distinguished and illustrious in himself.",
+    "By the two crowns are noted the goods of the soul and those of the body, which together make nobility.",
+    "§Nobility."
+   ],
+   "text_fr": [
+    "§Noblesse",
+    "Une femme richement vêtue de la toge, avec une étoile sur la tête et un sceptre à la main.",
+    "Chez les Romains, il n'était pas permis aux non-nobles de porter la robe longue.",
+    "L'étoile placée sur la tête et le sceptre à la main montrent que c'est l'action d'une âme noble de s'incliner d'abord vers les splendeurs de l'âme, signifiées par l'étoile, puis vers les commodités du corps, signifiées par le sceptre, et que la Noblesse naît de la vertu d'une âme illustre et resplendissante et se conserve facilement au moyen des richesses mondaines.",
+    "§Noblesse",
+    "Une femme en vêtement grave, avec une lance dans la main droite et, dans la gauche, le simulacre de Minerve, comme on le voit sur la médaille de Geta.",
+    "La gravité du vêtement signifie les manières et les mœurs graves que l'on recherche chez la personne noble.",
+    "La lance et le simulacre de Minerve montrent que c'est par la renommée, soit des sciences, soit des armes, que la noblesse s'acquiert, Minerve étant, selon la croyance des poètes, la protectrice des uns comme des autres. Elle l'est pour être née de la tête de Jupiter, qui est le raisonnement et l'entendement, par le moyen desquels ceux-ci ont la valeur et la renommée.",
+    "§Noblesse",
+    "Une femme d'âge mûr, montrant au visage un air assez robuste et le corps bien disposé, est vêtue de noir avec décence ; elle porte à la main deux couronnes, l'une d'or, l'autre d'argent.",
+    "On la représente d'âge mûr pour montrer que ni les commencements de la noblesse, ni même la fin, qui se noterait avec l'âge sénile, c'est-à-dire cette ancienneté des maisons qui ne retient rien d'autre que le nom, ne peuvent être dits vraie noblesse, comme le note Arnigio dans ses Veilles. Le vêtement noir convient au noble pour montrer que, sans éclat de vêtements, il est illustre et célèbre par lui-même.",
+    "Par les deux couronnes on note les biens de l'âme et ceux du corps, qui ensemble font la noblesse.",
+    "§Noblesse"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -43018,6 +43866,18 @@
     }
    ],
    "note_split": "Скан 0382: общий заголовок «Le quattro parti de la Notte.» положен сюда, а не в r446.",
+   "text_en": [
+    "§Night with Its Four Parts.",
+    "A woman dressed in an azure mantle all full of stars, and she has on her shoulders two great wings in the act of flying. Her complexion is dark, and on her head she has a wreath of poppy; in her right arm she holds a white boy and in her left another, black boy, and she has crooked feet[?1]; and both the said boys are asleep. Hesiod writes almost all of this; and the dress of the colour of the sky with the ornament of the stars is depicted because it appears only at night.",
+    "The wreath of poppy, through its singular property of causing sleep, signifies sleep, the child and effect of night; this is denoted more particularly in the boy held by the left hand[?2], sleeping, while the other, ill-made and distorted, is placed for death. So Pausanias, a Greek writer, relates in his Elis that in their time a statue was found inside a temple in the province of the Eleans.",
+    "§The Four Parts of the Night."
+   ],
+   "text_fr": [
+    "§Nuit avec ses quatre parties",
+    "Une femme vêtue d'un manteau azur tout plein d'étoiles, qui a dans le dos deux grandes ailes dans l'attitude de voler ; elle est de carnation sombre et a sur la tête une guirlande de pavot, et dans le bras droit elle tient un jeune garçon blanc, et dans le gauche un autre jeune garçon noir, et elle a les pieds tordus[?1] ; et les deux jeunes garçons dorment. Presque tout cela, Hésiode l'écrit ; et l'on représente le vêtement de la couleur du ciel avec l'ornement des étoiles parce que cela n'apparaît que la nuit.",
+    "La guirlande de pavot, par sa propriété singulière de faire dormir, signifie le sommeil, fils et effet de la nuit ; celui-ci est noté plus particulièrement dans le jeune garçon tenu de la main gauche[?2], endormi, tandis que l'autre, mal fait et tordu, est placé pour la mort. Ainsi raconte Pausanias, écrivain grec, dans l'Élide, qu'on trouva de leur temps une statue à l'intérieur d'un temple dans la province des Éléens.",
+    "§Les quatre parties de la nuit"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -43030,7 +43890,15 @@
    ],
    "qm_ru": {
     "1": "«hauerà i piedi storti»: неясно, у кого кривые ступни – у Ночи или у чёрного мальчика (в [3] искривлён мальчик-смерть); переведено без указания.",
-    "2": "«da la sinistra mano»: в [2] спящий мальчик-сон на правой руке; противоречие оригинала, переведено как напечатано."
+    "2": "«da la sinistra mano»: в [2] спят оба мальчика и не сказано, который из них сон; если сон — белый (как у Павсания), он на правой руке; возможное противоречие оригинала, переведено как напечатано."
+   },
+   "qm_en": {
+    "1": "“hauerà i piedi storti”: it is unclear whose feet are crooked, those of Night or of the black boy (in paragraph 3 the boy standing for death is “distorto”); grammatically the phrase refers to Night; translated without further precision.",
+    "2": "“da la sinistra mano”: in paragraph 2 both boys sleep and it is not said which one is sleep; if sleep is the white boy (as in Pausanias), he is in the right arm, not the left; translated as printed."
+   },
+   "qm_fr": {
+    "1": "« hauerà i piedi storti » : on ne voit pas clairement à qui sont les pieds tordus, à la Nuit ou au garçon noir (en [3] c'est le garçon-mort qui est tordu) ; la phrase italienne les attribue grammaticalement à la Nuit ; traduit sans autre précision.",
+    "2": "« da la sinistra mano » : en [2] les deux garçons dorment et il n'est pas dit lequel est le sommeil ; si c'est le blanc (comme chez Pausanias), il est sur le bras droit ; contradiction possible de l'original, traduit tel qu'imprimé."
    }
   },
   {
@@ -43099,6 +43967,28 @@
      ]
     }
    ],
+   "text_en": [
+    "§First Part of the Night.",
+    "Macrobius in the first book of the Saturnalia, chapter 3, divides the night into seven times; others nevertheless have divided it into four, imagining that the night has a chariot with four wheels, understanding by them the four parts of the night. This division, as Boccaccio says in the first book of the Genealogy of the Gods, has been observed by soldiers and by helmsmen in their watches.",
+    "Therefore it has pleased us also to divide the night likewise into four times, not to represent the watches of the soldiers or the watches of the helmsmen, but to describe these parts in general by their best-known and most fitting signs and effects. I say, then, that we shall represent the first part of the night as a woman dressed in grey, with some stars to be seen above her head and a bat flying in the air.",
+    "She holds in her left hand a flint, on which there is a piece of tinder, and with the right[?1] she holds a fire steel, with which she shows that she has struck the said flint, and many sparks are seen in the air, and the tinder is lit.",
+    "Beside the said figure there is a candlestick with a candle, to be lit.",
+    "The colour of the dress, grey, shows the decline of the light into the darkness of the night.",
+    "The stars, as we have said, signify, as Boccaccio reports in the first book of the Genealogy, the first part, since at this time the stars begin to appear.",
+    "The flying bat likewise denotes this time, because this animal, an enemy of the light, as soon as the air begins to grow dark, comes out of its dwelling and goes flying about.",
+    "She is depicted as having struck the flint with the fire steel with her right hand, as a sign that she wants to light the candle that is at her side, because, as Boccaccio relates, when the light of the day ceases, lamps begin to be lit, to conquer with them the darkness of the night, so as to be able to attend to the works that suit this time."
+   ],
+   "text_fr": [
+    "§Première partie de la nuit",
+    "Macrobe, au livre premier des Saturnales, chapitre 3, divise la nuit en sept temps ; d'autres cependant l'ont divisée en quatre, feignant que la nuit a un char à quatre roues, entendant par celles-ci les quatre parties de la nuit. Cette division, comme le dit Boccace au premier livre de la Généalogie des dieux, a été observée par les soldats et par les marins dans leurs gardes.",
+    "C'est pourquoi il nous a plu à nous aussi de diviser la nuit de la même façon en quatre temps, non pour représenter les veilles des soldats ou les gardes des marins, mais pour décrire en général ces parties au moyen de leurs signes et effets les plus connus et les plus convenables. Je dis donc que nous représentons la première partie de la nuit par une femme vêtue de couleur grise, avec quelques étoiles que l'on voit au-dessus de sa tête et, dans l'air, une chauve-souris qui vole.",
+    "Elle tient de la main gauche une pierre à feu, sur laquelle est un morceau d'amadou, et de la droite[?1] un briquet, avec lequel elle montre avoir frappé cette pierre ; et l'on voit dans l'air beaucoup d'étincelles et l'amadou allumé.",
+    "Près de cette figure il y a un chandelier avec une chandelle, pour l'allumer.",
+    "La couleur grise du vêtement montre le déclin de la lumière vers les ténèbres de la nuit.",
+    "Les étoiles, comme nous l'avons dit, signifient, comme le rapporte Boccace au premier livre de la Généalogie, la première partie, du fait qu'en ce temps les étoiles commencent à apparaître.",
+    "La chauve-souris qui vole dénote semblablement ce temps, parce que cet animal ennemi de la lumière, dès que l'air commence à s'assombrir, sort de son gîte et va volant alentour.",
+    "On représente qu'elle a frappé de la main droite la pierre à feu avec le briquet, en signe de vouloir allumer la chandelle qui est à côté d'elle, parce que, comme le raconte Boccace, la lumière du jour cessant, on commence à allumer les lumières, pour vaincre par elles les ténèbres de la nuit, afin de pouvoir s'adonner aux travaux qui conviennent en ce temps."
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -43110,6 +44000,12 @@
    ],
    "qm_ru": {
     "1": "«con la sinistra»: напечатано «левой» дважды (кремень и огниво); возможна ошибка итальянского текста: напечатано «con la sinistra», по смыслу «con la destra» (в [9] огниво в правой руке); переведено по смыслу: «в правой»."
+   },
+   "qm_en": {
+    "1": "“con la sinistra”: printed “left” twice (“terrà con la sinistra mano… con la sinistra tenga”); the sense requires “right” for the second, as paragraph 9 says that she strikes the flint with the right hand. Printed so in the edition (checked against the facsimile); translated by the sense: “with the right”."
+   },
+   "qm_fr": {
+    "1": "« con la sinistra » : imprimé « con la sinistra » deux fois (pierre et briquet) ; possible erreur du texte italien : imprimé « con la sinistra », le sens demande « con la destra » (en [9] le briquet est dans la main droite) ; traduit d'après le sens : « de la droite »."
    }
   },
   {
@@ -43165,6 +44061,20 @@
       5
      ]
     }
+   ],
+   "text_en": [
+    "§Second Part of the Night.",
+    "A woman dressed in tawny in a night, who holds with her right hand, with very beautiful grace, a celestial sphere, in the act of contemplating it; on one side a small boy who sleeps, and on the other side a peacock that makes a beautiful wheel with its tail. She is depicted dressed in tawny because, as one goes further into the depth of the night, so the quality of the colour must approach the dark of the shadows.",
+    "She holds the celestial sphere, contemplating it, because the stars at this time become more visible and better suited to being contemplated.",
+    "The same can be said to be signified by the peacock in the manner that we said; since, as Pierio Valeriano reports in book 24, the Egyptians signify by it the clear and starry night, seeing in its tail so many eyes, like so many stars in the sky.",
+    "This part of the night is called concubia, of which Boccaccio, so often cited, bears witness; since at this time, after having stayed awake for a while, one goes to rest, and for this meaning the small boy who sleeps is placed beside the above-mentioned image."
+   ],
+   "text_fr": [
+    "§Deuxième partie de la nuit",
+    "Une femme vêtue de couleur fauve, dans une nuit, qui tient de la main droite avec une très belle grâce une sphère céleste, dans l'attitude de la contempler, avec d'un côté un petit garçon qui dort, et de l'autre côté un paon qui fait avec la queue une belle roue. On la représente vêtue de fauve parce que, à mesure que l'on va vers le plus profond de la nuit, la qualité de la couleur doit s'approcher de l'obscurité des ténèbres.",
+    "Elle tient la sphère céleste en la contemplant, parce que les étoiles en ce temps deviennent plus visibles et plus propres à être contemplées.",
+    "On peut dire que le paon signifie la même chose, de la manière que nous avons dite ; car, comme le rapporte Pierio Valeriano au livre 24, les Égyptiens signifient par lui la nuit claire et étoilée, voyant dans sa queue autant d'yeux que d'étoiles dans le ciel.",
+    "Cette partie de la nuit s'appelle concubia, ce dont fait foi Boccace, plusieurs fois cité ; car en ce temps, après avoir un peu veillé, on va se reposer, et c'est pour cette signification que l'on place à côté de cette image le petit garçon qui dort."
    ],
    "part": 1,
    "num": "",
