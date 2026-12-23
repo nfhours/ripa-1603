@@ -23783,6 +23783,30 @@
    ],
    "bind_method": "колонтитул FEDE NELL'AMICITIA, но на гравюре ключ и собака, как у Fedeltà",
    "bind_conf": "по описанию",
+   "attrs": [
+    {
+     "what": "Женщина, одетая в белое, как Вера, с кольцом или печатью между двумя пальцами правой руки, а рядом с ней белая собака",
+     "meaning": "Печать — знак Верности, потому что ею запирают и скрывают тайны; собака — вернейшее из животных, поэтому она занимает место возле этого образа по свидетельству Плиния (собака Тита Лабиена)",
+     "what_en": "A woman dressed in white, like Faith, with a ring or seal between two fingers of her right hand, and beside her a white dog",
+     "meaning_en": "The seal is a sign of Fidelity, because with it secrets are locked up and hidden; the dog, being most faithful, has a place beside this image on the authority of Pliny (the dog of Titus Labienus)",
+     "what_frtrans": "Une femme vêtue de blanc, comme la Foi, avec un anneau ou un sceau entre deux doigts de la main droite, et à côté d'elle un chien blanc",
+     "meaning_frtrans": "Le sceau est un signe de Fidélité, parce qu'avec lui on ferme et l'on cache les secrets ; le chien, parce qu'il est très fidèle, a sa place auprès de cette image, d'après l'autorité de Pline (le chien de Titus Labienus)"
+    },
+    {
+     "what": "Женщина, одетая в белое, с ключом в правой руке и собакой у ног",
+     "meaning": "Ключ — знак скрытности, которую следует хранить в делах, относящихся к верности дружбы; верность, по особому природному инстинкту, обозначается собакой",
+     "what_en": "A woman, dressed in white, with a key in her right hand and a dog at her feet",
+     "meaning_en": "The key is a sign of the secrecy that must be kept in matters belonging to the fidelity of friendship; fidelity is also signified by the dog, through a singular instinct of nature",
+     "what_frtrans": "Une femme, vêtue de blanc, avec une clé dans la main droite et un chien à ses pieds",
+     "meaning_frtrans": "La clé est l'indice du secret qu'il faut garder sur les choses qui touchent à la fidélité de l'amitié ; cette fidélité est signifiée aussi, par un singulier instinct de nature, par le chien"
+    }
+   ],
+   "motifs": [
+    "ring",
+    "seal",
+    "dog",
+    "key"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -23984,6 +24008,24 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Нагая девушка с золотыми косами, увенчанная лавром, прекрасная и сияющая, сидящая на звёздном небе, с пальмой в левой руке и языком огня в правой, с глазами, поднятыми вверх, с признаками радости",
+     "meaning": "Девушка — потому что вечное блаженство несёт с собой только вечную радость, истинное здоровье, нетленное благо и все особые прелести юности; нагая — потому что ей не нужно покрываться бренными земными вещами, всё благо её и чужое рождается из неё самой; золотые волосы — сладостные мысли о вечном мире и надёжном согласии; сидит на звёздном небе — потому что истинное блаженство, которым наслаждаются только на небе, не подвластно быстрому течению звёзд и сменяющемуся движению времён; лавровый венец с пальмой — к небесному блаженству можно прийти только через многие скорби (по святому Павлу); пылающий огонь — любовь к Богу, взгляд вверх — созерцание Его, потому что в этом заключается блаженство и совершенное счастье",
+     "what_en": "A girl, naked, with golden tresses, crowned with laurel, beautiful and radiant, seated above the starry heaven, with a palm in her left hand and a flame of fire in her right, her eyes raised on high, with signs of joy",
+     "meaning_en": "A girl, because eternal felicity brings with it only perpetual joy, true health, incorruptible good and all the particular graces of youth; naked, because she has no need to veil herself with the perishable things of the earth, and all her own good and that of others springs from herself; the golden hair, the sweet thoughts of everlasting peace and secure concord; seated above the starry heaven, because true felicity, which is enjoyed only in heaven, is not subject to the rapid course of the stars or to the changing movement of the seasons; the crown of laurel with the palm, that one cannot attain the felicity of heaven except through many tribulations (according to Saint Paul); the burning flame, the love of God, and the looking on high, the contemplation of Him, because blessedness and complete felicity consist in both",
+     "what_frtrans": "Une jeune fille nue, aux tresses d'or, couronnée de laurier, belle et resplendissante, assise sur le ciel étoilé, avec une palme dans la main gauche et une flamme de feu dans la droite, les yeux levés en haut, avec des signes d'allégresse",
+     "meaning_frtrans": "Jeune, parce que la félicité éternelle n'a avec elle que l'allégresse perpétuelle, la vraie santé, le bien incorruptible et toutes les grâces particulières de la jeunesse ; nue, parce qu'elle n'a pas besoin de se voiler des choses périssables de la terre, et tout son bien, et celui d'autrui, naît d'elle-même ; les cheveux d'or, les pensées suaves d'une paix sempiternelle et d'une concorde sûre ; assise sur le ciel étoilé, parce que la vraie félicité, dont on ne jouit qu'au ciel, n'est pas soumise au cours rapide des étoiles ni au mouvement changeant des temps ; la couronne de laurier avec la palme, qu'on ne peut aller à la félicité du ciel que par beaucoup de tribulations (d'après saint Paul) ; la flamme ardente, l'amour de Dieu, et le regard levé en haut, la contemplation de Lui, parce que c'est dans ces deux choses que consistent la béatitude et la félicité accomplie"
+    }
+   ],
+   "motifs": [
+    "nudity",
+    "laurel-crown",
+    "palm-branch",
+    "flame",
+    "raised-eyes",
+    "star"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -24016,7 +24058,7 @@
    "text_ru": [
     "§Недолгое счастье",
     "Женщина, одетая в белое и жёлтое, на голове у неё золотой венец, она опоясана разными драгоценными камнями. В правой руке у неё скипетр, рука поднята, и вокруг него [?1] обвивается листьями тыква, которая растёт из земли возле её ног. В левой руке она держит таз, полный монет и самоцветов.",
-    "Белая и жёлтая одежда — знак довольства, венец и скипетр — власти, таз — больших богатств, в которых и состоит недолгое и суетное счастье. Оно подобно тыкве, которая за очень короткое время вырастает очень высокой, а потом за совсем малое время теряет всю свою силу и падает на землю. Это согласуется с тем, что сказал о ней Альциато в переводе на наш язык: ¶Тыква выросла до такой высоты, что / переросла верхушку высочайшей сосны, / и, обнимая то здесь, то там, / его ветви, гордая сверх всякой меры, / сосна засмеялась и так ей говорит: / «Недолга твоя слава, потому что не раньше / придёт зима, окружённая снегом и льдом, / чем вся твоя сила будет совсем угашена». / (Альциато)"
+    "Белая и жёлтая одежда — знак довольства, венец и скипетр — власти, таз — больших богатств, в которых и состоит недолгое и суетное счастье. Оно подобно тыкве, которая за очень короткое время вырастает очень высокой, а потом за совсем малое время теряет всю свою силу и падает на землю. Это согласуется с тем, что сказал о ней Альциато в переводе на наш язык: ¶Тыква выросла до такой высоты, что / переросла верхушку высочайшей сосны, / и пока она, гордая сверх всякой меры, / обнимает то здесь, то там её ветви, / сосна смеётся над этим и так ей говорит: / «Недолга твоя слава, потому что не раньше / придёт зима, окружённая снегом и льдом, / чем вся твоя сила будет совсем угашена». / (Альциато)"
    ],
    "text_en": [
     "§Brief Felicity",
@@ -24053,6 +24095,24 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в белое и жёлтое, с золотым венцом на голове, опоясанная разными драгоценными камнями; в правой руке скипетр, рука поднята, и вокруг него обвивается листьями тыква, растущая из земли возле её ног; в левой руке таз, полный монет и самоцветов",
+     "meaning": "Белая и жёлтая одежда — знак довольства, венец и скипетр — власти, таз — больших богатств, в которых и состоит недолгое и суетное счастье; оно подобно тыкве, которая за очень короткое время вырастает очень высокой, а потом за малое время теряет всю силу и падает на землю (как сказал Альциато)",
+     "what_en": "A woman dressed in white and yellow, with a crown of gold on her head, girded with various gems; a sceptre in her right hand, the arm raised, around which a gourd twines with its leaves, rising from the ground near her feet; in her left hand a basin full of coins and gems",
+     "meaning_en": "The white and yellow dress is a sign of contentment, the crown and sceptre of dominion, and the basin of great riches, in which brief and vain felicity consists; it resembles the gourd, which grows very tall in a very short space of time and then in a very short time loses all its vigour and falls to the ground (as Alciato said)",
+     "what_frtrans": "Une femme vêtue de blanc et de jaune, avec une couronne d'or sur la tête, ceinte de diverses gemmes ; dans la main droite un sceptre, le bras levé, auquel s'enlace avec son feuillage une courge qui sort de terre près de ses pieds ; dans la main gauche un bassin plein de monnaies et de gemmes",
+     "meaning_frtrans": "Le vêtement blanc et jaune est l'indice du contentement, la couronne et le sceptre de la souveraineté, et le bassin de grandes richesses, choses dans lesquelles consiste la félicité brève et vaine ; elle ressemble à la courge, qui, devenue très haute en un très bref espace de temps, perd ensuite en très peu de temps toute sa vigueur et tombe à terre (comme l'a dit Alciat)"
+    }
+   ],
+   "motifs": [
+    "crown",
+    "jewel",
+    "sceptre",
+    "gourd",
+    "vessel",
+    "coin"
    ],
    "part": 1,
    "num": "",
@@ -24133,6 +24193,20 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина с мощными членами, крепкого вида, одетая в лазурное, расшитое серебром, словно звёздами, с башней в обеих руках",
+     "meaning": "Цвет одежды с вышитыми на ней неподвижными звёздами показывает твёрдость по подобию твёрдости неба, которое по своему совершенству не подвержено ни перемене места, ни порче и никоим образом не может колебаться ни в какой своей части",
+     "what_en": "A woman with stout limbs and a sturdy appearance, dressed in azure embroidered with silver, as with stars, with a tower in both hands",
+     "meaning_en": "The colour of the dress, with the fixed stars sculpted upon it, shows firmness, by similarity to the firmness of heaven, which by its perfection is not subject to change of place or to corruption and cannot waver in any way in any part",
+     "what_frtrans": "Une femme aux membres épais, d'aspect robuste, vêtue d'azur, brodé d'argent comme d'étoiles, avec une tour dans les deux mains",
+     "meaning_frtrans": "La couleur du vêtement, avec les étoiles fixes qui y sont sculptées, montre la fermeté, par similitude avec la fermeté du ciel, qui, par sa perfection, n'est soumis ni au changement local ni au changement corruptif et ne peut d'aucune manière vaciller en aucune de ses parties"
+    }
+   ],
+   "motifs": [
+    "tower",
+    "star"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -24195,6 +24269,20 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "У египетских жрецов (по Пьерио): Меркурий на четырёхугольном основании без ног",
+     "meaning": "Показывает твёрдость и силу произносимых слов, которые без помощи рук или ног могут сами делать то дело, которого от них ждут",
+     "what_en": "Among the Egyptian priests (according to Pierio): Mercury on a square base without feet",
+     "meaning_en": "It shows the firmness and force of words carried out, which without the help of hands or feet can by themselves perform the office that is expected of them",
+     "what_frtrans": "Chez les prêtres égyptiens (d'après Pierio) : Mercure sur une base carrée sans pieds",
+     "meaning_frtrans": "Cela montre la fermeté et la force des paroles exécutées, lesquelles, sans l'aide des mains ni des pieds, peuvent d'elles-mêmes remplir l'office qu'on attend d'elles"
+    }
+   ],
+   "motifs": [
+    "mercury",
+    "pedestal"
    ],
    "part": 1,
    "num": "",
@@ -24429,7 +24517,7 @@
     "La corne d'abondance avec la diversité des fruits signifie la fertilité du pays où il passe.",
     "La rame montre que c'est un fleuve navigable et commode pour les marchandises.",
     "§Tibre, tel que Virgile le dépeint au septième livre de l'Énéide",
-    "¶Quand, sur la rive du fleuve, le père Énée, / couché sous le ciel ouvert, / eut enfin donné à ses membres un bref repos, / et voici que le dieu du lieu, le Tibre lui-même, / d'entre les érables touffus, parmi les feuillages épais, / sembla sortir du fleuve tranquille, / vêtu d'un fin voile céruléen / et les cheveux ceints de roseau feuillu.",
+    "¶Quand, sur la rive du fleuve, le père Énée, / couché sous le ciel ouvert, / eut enfin donné à ses membres un bref repos, / et voici que le dieu du lieu, le Tibre lui-même, / d'entre les peupliers touffus, parmi les feuillages épais, / sembla sortir du fleuve tranquille, / vêtu d'un fin voile céruléen / et les cheveux ceints de roseau feuillu.",
     "On fait le vêtement de couleur céruléenne pour montrer la clarté des eaux, qui est plus grande quand elles reçoivent mieux la couleur du ciel. C'est pourquoi le Tibre fut appelé au début Albula, puis, d'après Tiberinus, roi des Albains noyé dans le Tibre, il fut appelé Tiberi, et aujourd'hui Tibre.",
     "On pourra aussi faire le voile de couleur jaune, parce que c'est ainsi que Virgile le dépeint au livre 7 de l'Énéide.",
     "« Et le Tibre, jaune de beaucoup de sable. » Et Horace : « Nous avons vu le Tibre jaune. »",
@@ -24482,6 +24570,49 @@
       14
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "На прекраснейшей мраморной статуе в Ватикане: лежащий, под правой рукой волчица, под которой двое маленьких мальчиков, берущих у неё ртом молоко; под той же рукой урна, из которой в величайшем изобилии течёт вода; в левой руке рог изобилия, полный разных плодов, в правой — весло; с бородой и длинными волосами, увенчанный прекрасным венком из разных плодов и цветов",
+     "meaning": "Реки изображают лежащими, чтобы показать, что их свойство — течь по земле; двое мальчиков с волчицей — в память о братьях Ромуле и Реме, основателях Рима, найденных брошенными на берегу Тибра; рог изобилия с разнообразием плодов — плодородие страны, по которой он течёт; весло — судоходная река, удобная для торговли; увенчание — в память о победах римлян",
+     "what_en": "On a very beautiful marble statue in the Vatican: reclining, a she-wolf under the right arm, beneath her two tiny boys who take milk from her with their mouths; under the same arm an urn, from which water issues in very great abundance; in the left hand a cornucopia full of various fruits, in the right an oar; with a beard and long hair, crowned with a beautiful wreath of various fruits and flowers",
+     "meaning_en": "Rivers are depicted lying down, to show that their property is to go over the land; the two tiny boys with the wolf, in memory of the brothers Romulus and Remus, founders of Rome, who were found exposed on the bank of the Tiber; the cornucopia with its variety of fruits, the fertility of the country through which he passes; the oar, that it is a navigable river, convenient for trade; the crowning, in memory of the victories of the Romans",
+     "what_frtrans": "Sur une très belle statue de marbre au Vatican : couché, sous le bras droit une louve, sous laquelle deux tout petits garçons qui prennent avec la bouche le lait d'elle ; sous le même bras une urne, de laquelle sort de l'eau en très grande abondance ; dans la main gauche une corne d'abondance pleine de fruits divers, dans la droite une rame ; avec la barbe et les cheveux longs, couronné d'une belle guirlande de fruits divers et de fleurs",
+     "meaning_frtrans": "On représente les fleuves couchés, pour montrer que leur propriété est d'aller par terre ; les deux petits garçons avec la louve, en mémoire de Romulus et Rémus, frères, fondateurs de Rome, trouvés exposés sur la rive du Tibre ; la corne d'abondance avec la diversité des fruits, la fertilité du pays où il passe ; la rame, que c'est un fleuve navigable et commode pour les marchandises ; le couronnement, en mémoire des victoires des Romains"
+    },
+    {
+     "what": "Тот же, но в некоторых местах увенчанный не только цветами и плодами, но и лавром",
+     "meaning": "Увенчание — в память о победах римлян",
+     "what_en": "The same, but in some places crowned not only with flowers and fruits but with laurel",
+     "meaning_en": "The crowning is in memory of the victories of the Romans",
+     "what_frtrans": "Le même, mais en certains endroits couronné non seulement de fleurs et de fruits, mais de laurier",
+     "meaning_frtrans": "Le couronnement est en mémoire des victoires des Romains"
+    },
+    {
+     "what": "Как изображён Вергилием («Энеида», 7): бог этого места, выходящий из спокойной реки среди густых деревьев и частых листьев, одетый в тонкое лазурное покрывало (можно сделать его и жёлтым), с волосами, увенчанными тростником с листьями",
+     "meaning": "Лазурный цвет одежды показывает ясность воды, которая тогда яснее всего, когда лучше воспринимает цвет неба; покрывало можно сделать и жёлтым, потому что так изображает его Вергилий («жёлтый от многого песка»); венок из тростника подходит ко всем рекам, потому что тростник легко растёт в местах, богатых водой",
+     "what_en": "As depicted by Virgil (Aeneid, book 7): the god of the place, coming forth from the calm river among thick trees and dense foliage, clothed in a fine cerulean veil (it can also be made yellow), with his hair girt with leafy reed",
+     "meaning_en": "The cerulean colour of the dress shows the clearness of the water, which is clearer when it better takes on the colour of the sky; the veil can also be made yellow, because Virgil depicts him so (“yellow with much sand”); the wreath of reed suits all rivers, because reeds readily grow in watery places",
+     "what_frtrans": "Tel que Virgile le dépeint (Énéide, livre 7) : le dieu du lieu, sortant du fleuve tranquille parmi des arbres touffus et des feuillages épais, vêtu d'un fin voile céruléen (on peut aussi le faire jaune), les cheveux ceints de roseau feuillu",
+     "meaning_frtrans": "La couleur céruléenne du vêtement montre la clarté des eaux, qui est plus grande quand elles reçoivent mieux la couleur du ciel ; on pourra aussi faire le voile jaune, parce que c'est ainsi que Virgile le dépeint (« jaune de beaucoup de sable ») ; la guirlande de roseau convient à tous les fleuves, parce que les roseaux naissent facilement dans des lieux aquatiques"
+    }
+   ],
+   "motifs": [
+    "wolf",
+    "child",
+    "urn",
+    "water",
+    "cornucopia",
+    "fruit",
+    "flower",
+    "oar",
+    "beard",
+    "laurel-crown",
+    "veil",
+    "tiber",
+    "reed-wreath",
+    "river",
+    "tree"
    ],
    "part": 1,
    "num": "",
@@ -24573,6 +24704,33 @@
       7
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Старик с бородой и длинными волосами, лежащий, опираясь локтем на урну, из которой течёт вода, с головой, охваченной венком из бука; рядом лежащий лев, держащий лапами красную лилию",
+     "meaning": "Лев и красная лилия означают древний герб Флоренции, главного города Тосканы, через который проходит Арно (флорентийцы избрали красную лилию на белом поле и льва — царя всех животных); венок из бука — Арно выходит из правого бока горы Апеннин из места Фальтерона, где много буков",
+     "what_en": "An old man with a beard and long hair, lying, resting with one elbow on an urn from which water flows, with his head girt with a beech wreath; beside him a lion lying, holding a red lily in its paws",
+     "meaning_en": "The lion and the red lily denote the ancient arms of Florence, the principal city of Tuscany, through the middle of which the Arno passes (the Florentines chose the red lily on a white field and the lion, as king of all animals); the beech wreath, because the Arno issues from the right side of the Apennine mountain, from a place called Falterona, where there is a great abundance of beeches",
+     "what_frtrans": "Un vieillard à la barbe et aux cheveux longs, couché, accoudé sur une urne d'où sort de l'eau, avec la tête ceinte d'une guirlande de hêtre ; à côté de lui un lion couché, tenant dans ses pattes un lis rouge",
+     "meaning_frtrans": "Le lion et le lis rouge désignent les anciennes armes de Florence, principale ville de la Toscane, par le milieu de laquelle passe l'Arno (les Florentins choisirent le lis rouge sur champ blanc et le lion, comme roi de tous les animaux) ; la guirlande de hêtre, parce que l'Arno sort du côté droit du mont Apennin, d'un lieu appelé Falterona, où il y a grande abondance de hêtres"
+    },
+    {
+     "what": "Та же фигура, но с рогом изобилия",
+     "meaning": "Рог изобилия — потому что там, где он протекает, лежат плодородные места Тосканы",
+     "what_en": "The same figure, but with the cornucopia",
+     "meaning_en": "The cornucopia, since where he passes there are fertile places of Tuscany",
+     "what_frtrans": "La même figure, mais avec la corne d'abondance",
+     "meaning_frtrans": "La corne d'abondance, puisque les lieux par où il passe sont fertiles, en Toscane"
+    }
+   ],
+   "motifs": [
+    "beard",
+    "urn",
+    "water",
+    "beech-wreath",
+    "lion",
+    "lily",
+    "cornucopia"
    ],
    "part": 1,
    "num": "",
@@ -24682,6 +24840,36 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "По изображению разных авторов, в частности Проба: опирающийся, как другие реки, на урну, с головой, охваченной венком из тростника, с бычьим лицом и рогами",
+     "meaning": "Бычье лицо и рога — потому что шум течения этой реки похож на рёв быка, а её берега изогнуты наподобие рогов (по Сервию и Пробу); венок из тростника — древние увенчивали реки тростником, потому что тростник лучше растёт в местах, богатых водой, чем в сухих",
+     "what_en": "As depicted by various authors, in particular by Probus: leaning, like the other rivers, on the urn, with his head girt with a wreath of reeds, with the face of a bull with horns",
+     "meaning_en": "The bull's face and horns, because the sound made by the course of this river is like the bellowing of an ox and its banks are curved in the manner of horns (according to Servius and Probus); the wreath of reed, since the ancients crowned rivers with reeds, because the reed grows better in watery places than in dry ones",
+     "what_frtrans": "Selon la peinture de divers auteurs, en particulier de Probus : appuyé, comme les autres fleuves, sur l'urne, la tête ceinte d'une guirlande de roseaux, avec un visage de taureau à cornes",
+     "meaning_frtrans": "Le visage de taureau et les cornes, parce que le bruit que fait le cours de ce fleuve est semblable au mugissement du bœuf et que ses rives sont courbées en forme de cornes (d'après Servius et Probus) ; la guirlande de roseau, car les anciens couronnaient les fleuves de roseaux, parce que le roseau naît et croît mieux dans les lieux aquatiques que dans les lieux arides"
+    },
+    {
+     "what": "Старик с длинными седыми волосами и бородой, опирающийся на урну, из которой течёт много воды и которая даёт семь рукавов, и в ней лебедь; в одной руке рог изобилия, в другой — ветвь дерева, с которой сочится жёлтая влага; на голове венок из тополя",
+     "meaning": "Венок из тополя — не только потому, что река окружена этими деревьями, но и в память о баснословном рассказе о сёстрах Фаэтона, превращённых в тополя на берегу По, а лебедь — в память о Кикне, царе Лигурии, превращённом в лебедя, и потому, что лебедей в реке много; рог изобилия — По разливается, когда тают снега, но не присваивает ничего из отнятого, а там, где проходит, оставляет землю более тучной и богатой (Плиний); ветвь — вокруг По без посадки растут деревья, которые к концу лета выделяют жёлтую влагу наподобие слёз, из неё делают янтарь (Боккаччо)",
+     "what_en": "An old man with long white hair and beard, leaning on the urn, from which a great quantity of water flows and which makes seven branches, with a swan in it; in one hand a cornucopia, in the other a branch of a tree, from which a yellow humour is seen to weep; on his head a wreath of poplar",
+     "meaning_en": "The poplar wreath, not only because the river is surrounded by these trees but in memory of the fabulous tale of the sisters of Phaethon, transformed into poplars on the bank of the Po; the swan, in memory of Cycnus, king of Liguria, changed into a swan, and because a great quantity of swans are seen in the river; the cornucopia, because the Po swells when the snows melt but does not appropriate anything of what it takes away, and where it passes leaves the land richer and more abundant (Pliny); the branch, because around the Po trees grow without being planted, which towards the end of summer sweat a yellow humour in the manner of tears, made into amber (Boccaccio)",
+     "what_frtrans": "Un vieillard aux cheveux et à la barbe longs et blancs, appuyé sur l'urne, d'où sort une abondance d'eau qui forme sept bras, avec un cygne dans celle-ci ; dans une main la corne d'abondance, dans l'autre un rameau d'arbre, duquel on voit couler goutte à goutte une humeur jaune ; sur la tête une guirlande de peuplier",
+     "meaning_frtrans": "La guirlande de peuplier, non seulement parce que le fleuve est entouré de ces arbres, mais en mémoire de ce que l'on raconte fabuleusement des sœurs de Phaéton, transformées en peupliers sur la rive du Pô ; le cygne, en mémoire de Cycnus, roi de Ligurie, changé en cygne, et parce qu'on voit une grande quantité de cygnes dans ce fleuve ; la corne d'abondance, parce que le Pô grossit quand les neiges fondent, mais ne s'approprie rien de ce qu'il enlève, et là où il passe, le terrain reste plus gras et plus riche (Pline) ; le rameau, parce qu'autour du Pô naissent des arbres sans être plantés, qui vers la fin de l'été suent une humeur jaune en manière de larmes, qu'on compose en ambre (Boccace)"
+    }
+   ],
+   "motifs": [
+    "urn",
+    "reed-wreath",
+    "bull",
+    "horns",
+    "beard",
+    "water",
+    "swan",
+    "cornucopia",
+    "branch",
+    "poplar-wreath"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -24761,6 +24949,24 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Старик, лежащий, как остальные, опираясь на урну, из которой течёт много воды, увенчанный венком из разных цветов и плодов, с веслом в правой руке",
+     "meaning": "Венок из разных цветов и плодов — там, где он проходит, приятно и плодородно (как показывает Вергилий); весло — благородная река судоходна, потому что по ней возят разные вещи для употребления людей",
+     "what_en": "An old man, lying, like the others, leaning on an urn from which a great quantity of water flows, crowned with a wreath of various flowers and fruits, with an oar in his right hand",
+     "meaning_en": "The wreath of various flowers and fruits, to show that wherever he passes the country is pleasant and fruitful (as Virgil shows); the oar, that this noble river is navigable, because by it various things are conveyed for the use of men",
+     "what_frtrans": "Un vieillard, couché, comme les autres, appuyé sur une urne d'où sort une abondance d'eau, couronné d'une guirlande de fleurs diverses et de fruits, avec une rame dans la main droite",
+     "meaning_frtrans": "La guirlande de fleurs diverses et de fruits, pour montrer que là où il passe, c'est agréable et fertile (comme le montre Virgile) ; la rame, que ce noble fleuve est navigable, parce que par lui on transporte diverses choses pour l'usage des hommes"
+    }
+   ],
+   "motifs": [
+    "urn",
+    "water",
+    "wreath",
+    "flower",
+    "fruit",
+    "oar"
    ],
    "part": 1,
    "num": "",
@@ -24857,6 +25063,29 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "На мраморной статуе в Ватикане: лежащий, с длинными волосами и бородой, с головой, увенчанной цветами, листвой и плодами, опирающийся левой рукой на сфинкса, у которого лицо девушки до самой груди, а остальное тело льва; между сфинксом и телом Нила выходит большое количество воды; левой рукой он держит рог изобилия, полный листвы, цветов и плодов; на самом теле реки и на лежащем рядом крокодиле шестнадцать маленьких мальчиков, радостно резвящихся",
+     "meaning": "Сфинкс — знаменитое чудовище Египта, где протекает река; крокодил — тоже животное Египта, большей частью живущее на берегу Нила; большое количество воды — разлив Нила; шестнадцать мальчиков — шестнадцать локтей высоты разлива, самого большого из бывших, а радость младенцев — выгода, которую получают от разлива жители сухих и безводных мест; от него земли становятся плодородными, что означают рог изобилия и венок",
+     "what_en": "On a marble statue in the Vatican: reclining, with long hair and beard, his head garlanded with flowers, leaves and fruits, with his left arm resting on a sphinx, which has the face of a young girl as far as the breasts and the rest of the body of a lion; between the sphinx and the body of the Nile a great quantity of water coming out; in his left hand a cornucopia full of leaves, flowers and fruits; upon the person of the river, as also upon a crocodile placed beside him, sixteen tiny boys, joyfully playing",
+     "meaning_en": "The sphinx, a famous monster of Egypt, where the river passes; the crocodile, also an animal of Egypt, usually staying on the bank of the Nile; the great quantity of water, the flooding of the Nile; the sixteen boys, sixteen cubits of height of the flood, the greatest it has ever made, and the joy of the little boys, the benefit the people of those arid and dry places draw from the flood; by it the lands are made fertile, which the cornucopia and the wreath signify",
+     "what_frtrans": "Sur une statue de marbre au Vatican : couché, avec une chevelure et une barbe longues, la tête enguirlandée de fleurs, de feuillages et de fruits, le bras gauche appuyé sur un sphinx, dont le visage jusqu'aux mamelles est celui d'une jeune fille et le reste du corps celui d'un lion ; entre le sphinx et le corps du Nil une grande quantité d'eau qui sort ; dans la main gauche une corne d'abondance pleine de feuillages, de fleurs et de fruits ; sur la personne du fleuve, ainsi que sur un crocodile placé à côté de lui, seize tout petits garçons, qui ont l'air de jouer avec allégresse",
+     "meaning_frtrans": "Le sphinx, monstre fameux de l'Égypte, où passe le fleuve ; le crocodile, lui aussi animal de l'Égypte, qui se tient le plus souvent sur la rive du Nil ; la grande quantité d'eau, l'inondation du Nil ; les seize enfants, seize coudées de hauteur de l'inondation, la plus grande qu'il ait faite, et l'allégresse des petits enfants, l'utilité que tirent de cette inondation les gens de ces lieux arides et secs ; par elle les terres deviennent fertiles, ce que signifient la corne d'abondance et la guirlande"
+    }
+   ],
+   "motifs": [
+    "beard",
+    "wreath",
+    "flower",
+    "leaf",
+    "fruit",
+    "sphinx",
+    "water",
+    "cornucopia",
+    "crocodile",
+    "child",
+    "nile"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -24945,6 +25174,20 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "На медали Траяна: старик, лежащий, как остальные, с урной с одной стороны, а с другой — тигр",
+     "meaning": "Название Тигр река получила за быстроту, а также потому, что в местах, где она проходит, как говорят, много этих зверей",
+     "what_en": "On the medal of Trajan: an old man, lying, like the others, with the urn at one side and on the other a tiger",
+     "meaning_en": "The river is said to have had the name of Tigris from its swiftness, and also because in the place where it passes there are said to be a quantity of these wild beasts",
+     "what_frtrans": "Sur la médaille de Trajan : un vieil homme, couché, comme les autres, avec l'urne d'un côté et de l'autre un tigre",
+     "meaning_frtrans": "On dit que le fleuve a eu ce nom de Tigre à cause de sa vitesse, ainsi que parce que, dans le lieu où il passe, il y a quantité de ces bêtes sauvages"
+    }
+   ],
+   "motifs": [
+    "urn",
+    "tiger"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -25018,6 +25261,21 @@
       4
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "На медали Траяна: старик, как остальные опирающийся на урну, из которой льётся вода, с головой, покрытой покрывалом",
+     "meaning": "Голову покрывают покрывалом потому, что достоверно не знали, откуда он берёт начало (по Авсонию)",
+     "what_en": "On the medal of Trajan: an old man leaning, like the others, on the urn, which pours out water, with his head covered with a veil",
+     "meaning_en": "The head is covered with a veil, because the origin of his birth was not known for certain (according to Ausonius)",
+     "what_frtrans": "Sur la médaille de Trajan : un vieillard qui s'appuie, comme les autres, sur l'urne, laquelle verse de l'eau, avec la tête couverte d'un voile",
+     "meaning_frtrans": "On lui couvre la tête d'un voile, parce qu'on ne savait pas avec certitude l'origine de sa naissance (d'après Ausone)"
+    }
+   ],
+   "motifs": [
+    "urn",
+    "water",
+    "veil"
    ],
    "part": 1,
    "num": "",
@@ -25107,6 +25365,24 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "В описании Овидия («Метаморфозы», 9): с бородой и длинными волосами; с одной стороны лба рог, а с другой стороны другого нет, и видно место, где он сломан; увенчанный ивой и тростником; под одной из рук две урны: из одной течёт вода, а из другой нет",
+     "meaning": "Сломанный рог — Геркулес победил Ахелоя, обратившегося в быка, сломав и отняв у него рог; венцы из тростника и ивы скрывают на лбу этот ущерб (слова самой реки у Овидия); одна урна изливает воду, а другая нет — потому что Геркулес собрал воды реки, текшей двумя руслами и затоплявшей поля, в одном месте и сделал страну плодородной и обильной",
+     "what_en": "As described by Ovid (Metamorphoses, book 9): with a beard and long hair; a horn on one side of the forehead, and on the other side, the other horn being absent, the break of it is seen; garlanded with willow and reeds; under one of his arms two urns, from one of which water issues, and from the other none",
+     "meaning_en": "The broken horn: Hercules defeated Achelous, changed into a bull, by breaking off and taking one horn; the crowns of reeds and willow hide the harm to his brow (the river's own words in Ovid); one urn pours water and the other does not, because Hercules gathered the waters of the river, which ran in two beds and flooded the fields, into a single place and made the country fertile and abundant",
+     "what_frtrans": "Tel que le décrit Ovide (Métamorphoses, livre 9) : avec la barbe et les cheveux longs ; d'un côté du front une corne, et de l'autre côté, l'autre n'y étant pas, on voit la cassure de celle-ci ; enguirlandé de saule et de roseaux ; sous l'un de ses bras deux urnes, de l'une desquelles sort de l'eau, et de l'autre non",
+     "meaning_frtrans": "La corne cassée : Hercule vainquit Achéloos, changé en taureau, en lui brisant et lui arrachant une corne ; les couronnes de roseaux et de saule cachent à son front le dommage (paroles du fleuve lui-même chez Ovide) ; une urne verse de l'eau et l'autre non, parce qu'Hercule rassembla en un seul lieu les eaux du fleuve, qui coulait en deux lits et inondait les champs, et rendit le pays fertile et abondant"
+    }
+   ],
+   "motifs": [
+    "beard",
+    "horns",
+    "willow-wreath",
+    "reed-wreath",
+    "urn",
+    "water"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -25175,6 +25451,22 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "В описании Овидия («Метаморфозы», слова Галатеи): прекрасный юноша посреди источника, выступающий по грудь, с лбом, украшенным двумя рогами, полным величия и блеска, с телом светлым и хрустальным, с волосами, украшенными венцом и тростником",
+     "meaning": "В тексте не толкуется",
+     "what_en": "As described by Ovid (Metamorphoses, the words of Galatea): a handsome young man in the middle of the spring, appearing as far as the chest, his forehead adorned with two horns, full of majesty and splendour, his flesh shining and crystalline, his hair adorned with a crown and reeds",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Tel que le décrit Ovide (Métamorphoses, paroles de Galatée) : un beau jeune homme au milieu de la source, apparaissant jusqu'à la poitrine, le front orné de deux cornes, plein de majesté et de splendeur, les chairs lumineuses et cristallines, les cheveux ornés de couronne et de roseaux",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "horns",
+    "crown",
+    "reed",
+    "fountain"
    ],
    "part": 1,
    "num": "",
@@ -25253,6 +25545,20 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Река блёклого рыжевато-коричневого цвета, выбрасывающая из урны воду и песок",
+     "meaning": "Вода и песок из урны — по Вергилию («Энеида»): водоворот, мутный от грязи, кипит и выбрасывает весь песок Коцита",
+     "what_en": "A river of a faded tawny colour, throwing water and sand out of its urn",
+     "meaning_en": "The water and sand from the urn, according to Virgil (Aeneid): a whirlpool, turbid with mud, seethes and belches out all the sand of Cocytus",
+     "what_frtrans": "Un fleuve d'un tanné terne, jetant par l'urne de l'eau et du sable",
+     "meaning_frtrans": "L'eau et le sable de l'urne, d'après Virgile (Énéide) : un tourbillon, trouble de vase, bouillonne et rejette tout le sable du Cocyte"
+    }
+   ],
+   "motifs": [
+    "urn",
+    "water"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -25330,6 +25636,20 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Река вся чёрного цвета, изливающая из урны воду того же цвета",
+     "meaning": "Чёрный цвет — по Вергилию («Энеида», 6): Коцит обтекает чёрным изгибом",
+     "what_en": "A river entirely black in colour, pouring out of its urn water of the same colour",
+     "meaning_en": "The black colour, according to Virgil (Aeneid, book 6): Cocytus flows around in a dark winding",
+     "what_frtrans": "Un fleuve tout de couleur noire, versant par l'urne de l'eau de la même couleur",
+     "meaning_frtrans": "La couleur noire, d'après Virgile (Énéide, livre 6) : le Cocyte coule tout autour dans un sein noir"
+    }
+   ],
+   "motifs": [
+    "urn",
+    "water"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -25398,6 +25718,21 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Нимфа тёмного рыжевато-коричневого цвета, изливающая из урны воду того же цвета",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A nymph of a dark tawny colour, pouring out of the urn water of the same colour",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une nymphe de couleur tanné sombre, versant par l'urne de l'eau de la même couleur",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "nymphs",
+    "urn",
+    "water"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -25465,6 +25800,20 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Река вся красного цвета, с урной того же цвета на плече, из которой изливается вода, красная и кипящая",
+     "meaning": "Красная кипящая вода — по Данте («Ад», 14): кипенье красной воды",
+     "what_en": "A river entirely red in colour, with the urn on his shoulder of the same colour, from which he pours water that is both red and boiling",
+     "meaning_en": "The red and boiling water, according to Dante (Inferno, canto 14): the boiling of the red water",
+     "what_frtrans": "Un fleuve tout de couleur rouge, avec l'urne sur l'épaule, de la même couleur, de laquelle il verse de l'eau, rouge et bouillante",
+     "meaning_frtrans": "L'eau rouge et bouillante, d'après Dante (Enfer, chant 14) : le bouillonnement de l'eau rouge"
+    }
+   ],
+   "motifs": [
+    "urn",
+    "water"
    ],
    "part": 1,
    "num": "",
@@ -25553,6 +25902,23 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "С важным и благосклонным видом, с венком из цветов и плодов на голове; с одной стороны опирающийся на урну, а с другой рядом с ним верблюд",
+     "meaning": "Венок из цветов и плодов — знак того, что страна, орошаемая им, сверх меры плодородна, а её жители живут благоустроенно; верблюд — животное, весьма свойственное стране, где находится эта река",
+     "what_en": "Of grave and jovial appearance, with a wreath of flowers and fruits on his head, leaning on one side on the urn, and on the other a camel beside him",
+     "meaning_en": "The wreath of flowers and fruits, a sign that the country watered by him is fertile beyond measure and its inhabitants live in a civilised way; the camel, an animal very characteristic of the country where this river is",
+     "what_frtrans": "D'aspect grave et jovial, avec une couronne de fleurs et de fruits sur la tête, appuyé d'un côté sur l'urne ; de l'autre côté un chameau",
+     "meaning_frtrans": "La couronne de fleurs et de fruits, signe que le pays arrosé par lui est fertile outre mesure et que ses habitants vivent civilement ; le chameau, animal très propre au pays où est ce fleuve"
+    }
+   ],
+   "motifs": [
+    "wreath",
+    "flower",
+    "fruit",
+    "urn",
+    "camel"
    ],
    "part": 1,
    "num": "",
@@ -25648,6 +26014,31 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "С суровым видом, с пальмовым венцом на голове; с одной стороны, как и другие реки, опирающийся на урну, а с другой рядом с ним носорог",
+     "meaning": "Суровый вид — потому что его жители мало привержены к возделыванию земли и, следовательно, мало цивилизованны; носорог — животное страны, где проходит эта река",
+     "what_en": "Of a stern appearance, with a crown of palm on his head, leaning on one side, like the other rivers, on the urn, and on the other side a rhinoceros beside him",
+     "meaning_en": "The stern appearance, since his inhabitants are little given to cultivation and consequently little civilised; the rhinoceros, an animal of the country where this river passes",
+     "what_frtrans": "D'aspect rigide, avec une couronne de palme sur la tête, appuyé d'un côté, comme les autres fleuves, sur l'urne ; de l'autre côté un rhinocéros",
+     "meaning_frtrans": "L'aspect rigide, ses habitants étant peu adonnés à la culture et, par conséquent, peu civilisés ; le rhinocéros, animal du pays où passe ce fleuve"
+    },
+    {
+     "what": "Как изображён на похоронах Микеланджело Буонарроти во Флоренции: старик, увенчанный самоцветами, как другие реки, с урной, а рядом птица грифон",
+     "meaning": "В тексте не толкуется",
+     "what_en": "As depicted at the funeral of Michelangelo Buonarroti in Florence: an old man garlanded with gems, like the other rivers, with the urn, and beside him the griffin bird",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Tel qu'il est peint dans les obsèques de Michel-Ange Buonarroti à Florence : un vieillard enguirlandé de gemmes, comme les autres fleuves, avec l'urne, et à côté l'oiseau griffon",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "palm-crown",
+    "urn",
+    "jewel",
+    "griffin",
+    "rhinoceros"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -25721,6 +26112,21 @@
       4
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Мужчина-мавр, с венцом из лучей вокруг головы, опирающийся на урну, а с одной стороны рядом с ним лев",
+     "meaning": "Лучи на голове и тёмная кожа — потому что река находится под знойным поясом, а жители тех мест — мавры, словно обожжённые Солнцем; лев — главнейшее животное страны, которую орошает эта река",
+     "what_en": "A Moorish man, with a crown of rays around his head, leaning on the urn, and on one side a lion beside him",
+     "meaning_en": "The rays on the head and the dark complexion, because the river lies under the torrid zone, and the inhabitants where it passes are Moors, almost burnt by the Sun; the lion, the most important animal of the country that this river waters",
+     "what_frtrans": "Un homme maure, avec une couronne de rayons autour de la tête, appuyé sur l'urne, et d'un côté un lion",
+     "meaning_frtrans": "Les rayons sur la tête et la carnation maure, parce que le fleuve est sous la zone torride et que les habitants du pays où il passe sont maures et presque brûlés par le Soleil ; le lion, l'animal le plus important du pays que ce fleuve arrose"
+    }
+   ],
+   "motifs": [
+    "radiant-crown",
+    "urn",
+    "lion"
    ],
    "part": 1,
    "num": "",
@@ -25877,6 +26283,31 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Молодая красивая женщина в позе человека, погружённого в великие мысли, прикрытая одеждой, разорванной во многих местах, так что во многих местах видно голое тело, поднимающаяся на очень трудную и каменистую гору, вне дороги и в необитаемом месте, с закрытой книгой под мышкой",
+     "meaning": "Юная, как дочь добродетели, вне дороги и в необитаемом месте — чтобы показать причастность к материнскому нраву и склонности; юность — также любопытство её вопросов; прекрасный и свежий возраст многих привлекает, но их отталкивают трудность пути и нищенская бедность одежд; задумчивость — потому что она одинока, одинока — чтобы искать самоё себя в покое, избегая тревог мирских собраний; плохая одежда — потому что человек, занятый самим собой вдали от обитаемых мест, мало заботится об украшениях тела; закрытая книга — тайны природы, которые трудно познать, и их причины, которые трудно постичь",
+     "what_en": "A young and beautiful woman in the attitude of one with great thoughts, covered with a garment torn in various parts, so that the bare flesh appears in many places, climbing a very rough and stony mountain, off the road and in an uninhabited place, with a closed book under her arm",
+     "meaning_en": "Young, as a daughter of virtue, off the road and in an uninhabited place, to show that she shares in the genius and inclination of her mother; her youth is also the curiosity of her enquiries; her fair and fresh age attracts many, but they are drawn back by the difficulty of the road and the beggarly poverty of her clothes; pensiveness is because she is solitary, and solitary in order to seek herself in quiet, fleeing the troubles of worldly company; poor dress is because a man who, away from inhabited places, attends to himself pays little heed to the adornments of the body; the closed book is the secrets of nature, which are known with difficulty, and their causes, which can be grasped only with difficulty",
+     "what_frtrans": "Une jeune femme belle, dans l'attitude d'avoir de grandes pensées, recouverte d'un vêtement déchiré en divers endroits, de sorte que la chair nue apparaisse en de nombreux endroits, gravissant une montagne très difficile et rocailleuse, hors de la route et en un lieu inhabité, avec un livre fermé sous le bras",
+     "meaning_frtrans": "Jeune, comme fille de la vertu, hors de la route et en un lieu inhabité, pour montrer la participation au génie et à l'inclination maternels ; la jeunesse, c'est aussi la curiosité de ses questions ; l'âge beau et frais en attire beaucoup, mais ils sont tirés en arrière par la difficulté du chemin et par la pauvreté mendiante des vêtements ; la pensivité, parce qu'elle est solitaire, solitaire pour se chercher elle-même dans la quiétude, fuyant les tracas des conversations mondaines ; le mauvais vêtement, parce qu'un homme qui, hors des lieux habités, s'occupe de lui-même, se soucie peu des parures du corps ; le livre fermé, ce sont les secrets de la nature, qui se savent difficilement, et leurs causes, qui se peuvent difficilement saisir"
+    },
+    {
+     "what": "Как изображена Боэцием в «Утешении философией»: женщина стоящая, показывающая своим обликом, что достойна великой чести и почтения, с глазами, обращёнными к небу, с более благородной и более острой живой силой, чем обычно бывает у людей; цвет кожи прекрасный, сверхъестественный; одежды из тончайшей нити, составленные с удивительным искусством, блестящего цвета, однако отчасти туманного и тёмного, в некоторых местах разорванные; на нижнем краю одежды греческая буква P, на верхней части — буква T, между ними ступени наподобие лестницы, по которым с нижней буквы поднимаются к верхней; в правой руке несколько книг, в левой — царский скипетр",
+     "meaning": "В тексте не толкуется",
+     "what_en": "As depicted by Boethius in The Consolation of Philosophy: a woman standing, who shows in her countenance that she is worthy of great honour and reverence, with her eyes turned to heaven, with a nobler and keener living power than the common run of men has; the colour of her complexion lovely and supernatural; garments of the finest thread, made with marvellous artifice, of a lustrous colour, yet somewhat dim and dusky, and torn in some places; on the lowest edge of the garment a Greek P, and on the upper part a T, between them certain steps drawn in the manner of a ladder, by which one climbs from the lower letter to the higher; in her right hand some books, and in her left a royal sceptre",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Telle que la peint Boèce dans la Consolation de Philosophie : une femme debout, qui montre par son aspect qu'elle est digne de grand honneur et de révérence, avec les yeux tournés vers le ciel, avec une puissance vive plus noble et plus aiguë que celle qu'a le cours commun des hommes ; la couleur de sa carnation belle et surnaturelle ; des vêtements d'un fil très fin, composés avec un art admirable, d'une couleur luisante, néanmoins quelque peu nébuleuse et sombre, et déchirés en certains endroits ; à l'extrémité du vêtement un P grec, et dans la partie supérieure un T, entre eux certains degrés dessinés à la manière d'une échelle, par lesquels on monte de la lettre inférieure à la plus haute ; dans la main droite quelques livres, et dans la gauche un sceptre royal",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "book",
+    "mountain",
+    "steps",
+    "sceptre",
+    "raised-eyes"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -25978,6 +26409,21 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Мужчина, одетый в красное, с плетью в правой руке и молнией в левой, воздух мутный, земля, на которой он стоит, полна саранчи",
+     "meaning": "Мужской пол — ради силы и власти над виновными и злодеями; красный цвет — гнев и месть; плеть — наказание для людей, более достойных прощения, чтобы исправить их и вернуть на добрый путь; молния — знак наказания тех, кто упорно пребывает в грехе, полагая, что в конце жизни легко добьётся от Бога прощения, а также падение тех, кто окольными и несправедливыми путями достиг высочайших ступеней славы; саранча, наполняющая воздух и землю, — всеобщее наказание, которое Бог посылает порой на народы, намёк на бичи Египта, посланные из-за упорства фараона",
+     "what_en": "A man dressed in red, with a whip in his right hand and a thunderbolt in his left, the air turbid and the ground where he stands full of locusts",
+     "meaning_en": "The male sex stands for vigour and power over the guilty and the wicked; the colour red signifies anger and vengeance; the whip is the punishment of men most worthy of pardon, to correct them and bring them back to the good way; the thunderbolt is a sign of the punishment of those who obstinately persevere in sin, believing that at the end of their life they will easily obtain pardon from God, and also the fall of those who have reached the highest degrees of glory by crooked and unjust ways; the locusts that fill the air and the earth are the universal punishment that God sometimes sends upon peoples, alluding to the scourges of Egypt, sent on account of the obstinate will of Pharaoh",
+     "what_frtrans": "Un homme vêtu de rouge, avec un fouet dans la main droite et un foudre dans la gauche, l'air étant trouble et la terre où il se trouve pleine de sauterelles",
+     "meaning_frtrans": "Le sexe masculin, pour la vigueur et la puissance sur les coupables et les scélérats ; la couleur rouge signifie la colère et la vengeance ; le fouet est la peine infligée aux hommes les plus dignes de pardon, pour les corriger et les ramener dans le bon chemin ; le foudre est le signe du châtiment de ceux qui persévèrent obstinément dans le péché, croyant obtenir aisément de Dieu le pardon à la fin de leur vie, et aussi la chute de ceux qui, par des voies tortueuses et injustes, sont parvenus aux plus hauts degrés de la gloire ; les sauterelles qui remplissent l'air et la terre, c'est le châtiment universel que Dieu envoie parfois sur les peuples, allusion aux fléaux d'Égypte, envoyés à cause de la volonté obstinée de Pharaon"
+    }
+   ],
+   "motifs": [
+    "scourge",
+    "lightning",
+    "locust"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -26110,6 +26556,45 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина вооружённая, одетая в цвет львиной шкуры, опирающаяся на колонну, с лежащим у ног львом",
+     "meaning": "Цвет львиной шкуры означает силу, потому что похож на цвет льва; колонна — потому что из частей здания она самая прочная, несёт на себе остальные; лев — животное, которое египтяне употребляли для этого смысла",
+     "what_en": "A woman armed and dressed in tawny, leaning on a column, with a lion lying at her feet",
+     "meaning_en": "The tawny colour signifies strength, being similar to that of the lion; the column, because of the parts of a building it is the strongest, which supports the others; the lion is an animal used by the Egyptians for this purpose",
+     "what_frtrans": "Une femme armée et vêtue de fauve, appuyée contre une colonne, avec un lion couché à ses pieds",
+     "meaning_frtrans": "La couleur fauve signifie la force, parce qu'elle ressemble à celle du lion ; la colonne, car de toutes les parties de l'édifice c'est la plus forte, celle qui soutient les autres ; le lion est un animal employé par les Égyptiens à cet effet"
+    },
+    {
+     "what": "Женщина вооружённая, одетая в львиный цвет, с широким телом, прямым ростом, крупными костями, мясистой грудью, тёмным цветом лица, курчавыми и жёсткими волосами, блестящим, не слишком раскрытым глазом; в правой руке копьё с дубовой ветвью, на левой руке щит, посреди которого нарисован лев, схватившийся с кабаном",
+     "meaning": "Доспехи показывают силу тела, а дуб — силу души: первые противостоят мечам и другому оружию, вещественному и твёрдому, а второй — дуновению ветров воздушных и духовных, то есть порокам и недостаткам, которые толкают нас уклониться от добродетели; цвет одежды, похожий на львиную шкуру, показывает, что так должен вести себя в предприятиях мужчина, желающий, чтобы его честь происходила от этой добродетели; копьё означает, что силу надо применять не только для отражения вреда от других, как показывают доспехи и щит, но и для сдерживания чужой гордыни и наглости; копьё обозначает превосходство и власть, которые легко приобретаются посредством Силы; лев, схватившийся с кабаном, означает силу души и силу тела вместе, потому что лев действует с мерой и расчётом, а кабан стремительно бросается вперёд, не думая; женщиной её делают, чтобы приспособить образ к способу речи, или потому, что прекрасное в обиходе приписывают женщинам, а всякая добродетель — вид прекрасного; признаки физиогномики взяты у Аристотеля",
+     "what_en": "A woman armed and dressed in tawny, with a broad body, upright stature, large bones, a fleshy chest, a dark colour of face, curly and hard hair, and a bright eye, not very wide open; in her right hand a spear with an oak branch, and on her left arm a shield, in the middle of which is painted a lion fighting with a boar",
+     "meaning_en": "The armour shows the strength of the body and the oak that of the spirit, the former resisting swords and other material, solid weapons, the latter the blowing of airy and spiritual winds, which are the vices and defects that urge us to decline from virtue; the colour of the dress, like the lion's skin, shows how the man who wishes his honour to derive from this virtue must conduct himself in enterprises; the spear signifies that one must use force not only in repelling the harms that may come from others, as is shown by the armour on the body and by the shield, but also in repressing the pride and arrogance of others; the spear denotes superiority and lordship, which is easily acquired by means of Strength; the lion fighting with the boar signifies the strength of the spirit and that of the body together, because the lion proceeds with method and measure in its actions, while the boar rushes headlong, without thinking; she is depicted as a woman to adapt the figure to the manner of speaking, or because the beautiful is commonly attributed to women, and every virtue is a species of the beautiful; the signs of physiognomy are drawn from Aristotle",
+     "what_frtrans": "Une femme armée et vêtue de fauve, avec le corps large, la stature droite, les os grands, la poitrine charnue, la couleur du visage sombre, les cheveux frisés et durs, l'œil brillant, peu ouvert ; dans la main droite une lance avec un rameau de rouvre, et au bras gauche un bouclier, au milieu duquel est peint un lion qui se bat avec un sanglier",
+     "meaning_frtrans": "L'armure montre la force du corps et le rouvre celle de l'âme, l'une pour résister aux épées et autres armes matérielles et solides, l'autre au souffle des vents aériens et spirituels, qui sont les vices et défauts qui nous poussent à nous écarter de la vertu ; la couleur du vêtement, semblable à la peau du lion, montre comment doit se conduire dans ses entreprises l'homme qui veut que son honneur dérive de cette vertu ; la lance signifie que l'on ne doit pas seulement employer la force à repousser les dommages qui peuvent venir d'autrui, comme le montrent l'armure que l'on porte sur soi et le bouclier, mais aussi à réprimer l'orgueil et l'arrogance d'autrui ; la lance marque la supériorité et la seigneurie, qui s'acquiert aisément au moyen de la Force ; le lion se battant avec le sanglier signifie la force de l'âme et celle du corps réunies, car le lion procède avec mesure et modération dans ses actions, et le sanglier, sans réfléchir, s'avance précipitamment ; on la représente en femme pour accommoder la figure à la manière de parler, ou parce que le beau est communément attribué aux femmes, et que toute vertu est une espèce du beau ; les signes de la physionomie sont tirés d'Aristote"
+    },
+    {
+     "what": "Фигура с прекраснейшей медали: женщина, которая палицей, подобной палице Геркулеса, душит большого льва, а у ног у неё колчан со стрелами и лук",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A figure from a most beautiful medal: a woman who with a club like that of Hercules strangles a great lion, and at her feet the quiver with the arrows, and the bow",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Figure tirée d'une très belle médaille : une femme qui étouffe un grand lion avec une massue semblable à celle d'Hercule, et à ses pieds le carquois avec les flèches, et l'arc",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "armor",
+    "column",
+    "lion",
+    "spear",
+    "oak-branch",
+    "shield",
+    "boar",
+    "club",
+    "quiver",
+    "arrow",
+    "bow"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -26188,6 +26673,25 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, вооружённая панцирем, шлемом, мечом и копьём; на левой руке щит с нарисованной на нём головой льва, над которой палица",
+     "meaning": "Этим понимается сила тела, а львиной головой — благородство души",
+     "what_en": "A woman armed with cuirass, helmet, sword and lance; on her left arm a shield with a lion's head painted on it, above which stands a club",
+     "meaning_en": "By this is meant strength of body, and by the lion's head, generosity of spirit",
+     "what_frtrans": "Une femme armée d'une cuirasse, d'un heaume, d'une épée et d'une lance ; au bras gauche un bouclier sur lequel est peinte une tête de lion, au-dessus de laquelle se trouve une massue",
+     "meaning_frtrans": "Par là on entend la force du corps, et par la tête de lion la générosité de l'âme"
+    }
+   ],
+   "motifs": [
+    "cuirass",
+    "helmet",
+    "sword",
+    "spear",
+    "shield",
+    "lion",
+    "club"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -26252,6 +26756,24 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, вооружённая панцирем, шлемом и щитом; в правой руке у неё обнажённый меч, вокруг которого красивыми кольцами обвита змея; на шлеме лавровый венец, переплетённый с золотом, а вместо навершия — девиз «HIS FRVGIBVS»",
+     "meaning": "Меч означает силу и доблесть тела, а змея — благоразумие и добродетель души; благодаря этим двум добродетелям люди низкого положения часто поднимаются до триумфального лаврового венца, то есть до высоких воинских почестей",
+     "what_en": "A woman armed with cuirass, helmet and shield; in her right hand a bare sword, around which a serpent is wound in fair coils; upon the helmet a crown of laurel interwoven with gold, with a motto for a crest that says: “HIS FRVGIBVS”",
+     "meaning_en": "The sword signifies the strength and valour of the body, and the serpent the prudence and virtue of the spirit, by which two virtues men of base condition are often seen to rise to the triumphal crown of laurel, that is, to the high honours of military life",
+     "what_frtrans": "Une femme armée d'une cuirasse, d'un heaume et d'un bouclier ; dans la main droite une épée nue, autour de laquelle s'enroule en beaux anneaux un serpent ; sur le heaume une couronne de laurier entrelacée d'or, avec une devise en guise de cimier, qui dit : « HIS FRVGIBVS »",
+     "meaning_frtrans": "L'épée signifie la force et la valeur du corps, et le serpent la prudence et la vertu de l'âme, deux vertus par lesquelles on voit souvent des hommes de basse condition s'élever à la couronne triomphale de laurier, c'est-à-dire aux grands honneurs militaires"
+    }
+   ],
+   "motifs": [
+    "cuirass",
+    "helmet",
+    "shield",
+    "sword",
+    "snake",
+    "laurel-crown"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -26315,6 +26837,21 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина вооружённая, как сказано; в правой руке дубина Геркулеса, на голове вместо шлема — львиная голова, как видно на античных статуях",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman armed, as has been said; in her right hand the club of Hercules, and on her head, for a helmet, a lion's head, as is seen in ancient statues",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme armée, comme on l'a dit ; dans la main droite la massue d'Hercule, et sur la tête, en guise de heaume, une tête de lion, comme on le voit dans les statues antiques",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "club",
+    "helmet",
+    "lion"
    ],
    "part": 1,
    "num": "",
@@ -26425,6 +26962,56 @@
     }
    ],
    "note_split": "Скан 0192: «Fortuna.» стоит после Fortuna pacifica (r237), отдельно от основного текста статьи; присоединена как второй отрезок.",
+   "attrs": [
+    {
+     "what": "Как изображает Дони: женщина с завязанными глазами, на дереве, бьющая длинным копьём по его ветвям, с которых падают различные орудия, относящиеся к разным занятиям: скипетры, книги, венцы, драгоценные камни, оружие и тому подобное; вокруг дерева стоящие люди",
+     "meaning": "Фортуна — только случайный исход, который может быть в вещах и очень редко бывает без намерения действующего; слепая — чтобы показать, что она не благоволит одному человеку больше другого, но всех без различия любит и ненавидит, показывая те признаки, какие ей преподносит случай; люди вокруг дерева свидетельствуют об изречении древних «Каждый сам кузнец своей судьбы»",
+     "what_en": "As Doni depicts her: a woman blindfolded, on a tree, striking with a very long spear its branches, from which fall various instruments belonging to various professions, such as sceptres, books, crowns, jewels, arms, etc.; men standing around the tree",
+     "meaning_en": "Fortune is only that chance outcome which may occur in things and which very rarely happens without the intention of the agent; blind, to show that she favours no one man more than another, but loves and hates all indifferently, showing them those signs that chance presents to her; the men around the tree bear witness to the ancient saying “Each man is the maker of his own fortune”",
+     "what_frtrans": "Telle que la dépeint Doni : une femme aux yeux bandés, sur un arbre, frappant d'une lance assez longue ses branches, d'où tombent divers instruments appartenant à diverses professions, comme sceptres, livres, couronnes, joyaux, armes, etc. ; des hommes se tenant autour de l'arbre",
+     "meaning_frtrans": "La Fortune est seulement ce succès fortuit qui peut survenir dans les choses et qui arrive très rarement sans l'intention de l'agent ; aveugle, pour montrer qu'elle ne favorise pas plus un homme qu'un autre, mais les aime et les hait tous indifféremment, en leur montrant les signes que le hasard lui présente ; les hommes autour de l'arbre donnent témoignage de l'ancien dicton « Chacun est l'artisan de sa propre fortune »"
+    },
+    {
+     "what": "Женщина, сидящая на шаре, с крыльями на плечах",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman seated on a ball, with wings at her shoulders",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme assise sur une boule, portant des ailes aux épaules",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "Женщина с небесным шаром на голове и с рогом изобилия в руке",
+     "meaning": "Небесный шар показывает, что как он в непрерывном движении, так и Фортуна всегда движется и меняет лицо для каждого, то возвышая, то унижая; рог изобилия — потому что она кажется распределительницей богатств и благ этого мира, чтобы показать, что они переходят из рук в руки, как вращается небесный шар; шар может также означать, что Фортуна побеждается и превозмогается небесным устроением, направляемым Господином Фортуны и Природы",
+     "what_en": "A woman with the celestial globe on her head and the cornucopia in her hand",
+     "meaning_en": "The celestial globe shows that, just as it is in continual motion, so Fortune is always moving and changes face for each person, now raising and now lowering; the cornucopia, because she seems to be the dispenser of the riches and goods of this world, to show that these pass from hand to hand as the celestial globe turns; the globe may also signify that Fortune is conquered and overcome by the celestial disposition, which is governed by the Lord of Fortune and of Nature",
+     "what_frtrans": "Une femme avec le globe céleste sur la tête et la corne d'abondance à la main",
+     "meaning_frtrans": "Le globe céleste montre que, de même qu'il est en mouvement continuel, ainsi la Fortune se meut toujours et change de visage pour chacun, tantôt en élevant, tantôt en abaissant ; la corne d'abondance, parce qu'elle semble être la dispensatrice des richesses et des biens de ce monde, pour montrer que ceux-ci circulent de main en main comme le fait le globe céleste ; le globe peut aussi signifier que la Fortune est vaincue et surmontée par la disposition céleste, régie par le Seigneur de la Fortune et de la Nature"
+    },
+    {
+     "what": "Женщина, которая в правой руке держит рог изобилия и лавровую ветвь, а левой рукой опирается на руль",
+     "meaning": "Означает, что она дарит торжество любому, кому захочет, и показывается это лавровой ветвью",
+     "what_en": "A woman who holds in her right hand a cornucopia and a laurel branch, and with her left hand leans on a rudder",
+     "meaning_en": "Signifies that she makes anyone she wishes triumph, and the demonstration of this is represented by the laurel branch",
+     "what_frtrans": "Une femme qui tient de la main droite une corne d'abondance et un rameau de laurier, et de la main gauche s'appuie sur un gouvernail",
+     "meaning_frtrans": "Cela signifie qu'elle fait triompher qui elle veut ; et la démonstration en est donnée par le rameau de laurier"
+    }
+   ],
+   "motifs": [
+    "blindfold",
+    "tree",
+    "spear",
+    "sceptre",
+    "book",
+    "crown",
+    "jewel",
+    "ball",
+    "wing",
+    "celestial-sphere",
+    "cornucopia",
+    "laurel-branch",
+    "rudder",
+    "fortuna"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -26505,6 +27092,21 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "На медали Антонина Геты: женщина сидящая, правой рукой опирающаяся на колесо вместо небесного шара, в левой руке рог изобилия",
+     "meaning": "В тексте не толкуется",
+     "what_en": "On the medal of Antoninus Geta: a seated woman, leaning with her right arm on a wheel, in place of the celestial globe, and in her left hand a cornucopia",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Sur la médaille d'Antonin Géta : une femme assise, appuyée du bras droit sur une roue, à la place du globe céleste, et dans la main gauche une corne d'abondance",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "wheel",
+    "cornucopia",
+    "fortuna"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -26574,6 +27176,22 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина на корабле без руля, с мачтой и парусом, сломанными ветром",
+     "meaning": "Корабль — наша смертная жизнь, которую каждый человек стремится привести в тихую гавань покоя; парус, сломанная мачта и остальные разбитые снасти показывают лишение покоя, потому что злая судьба — несчастный исход, лежащий вне намерения того, кто действует по выбору",
+     "what_en": "A woman on a ship without a rudder, with the mast and the sail broken by the wind",
+     "meaning_en": "The ship is our mortal life, which every man seeks to steer to some tranquil port of rest; the sail, the broken mast and the other broken gear show the privation of tranquillity, bad fortune being an unhappy outcome, beyond the intention of the one who acts by choice",
+     "what_frtrans": "Une femme sur un navire sans gouvernail, dont le mât et la voile sont brisés par le vent",
+     "meaning_frtrans": "Le navire est notre vie mortelle, que tout homme cherche à conduire vers quelque port tranquille de repos ; la voile, le mât brisé et les autres agrès rompus montrent la privation du repos, la mauvaise fortune étant un événement malheureux, hors de l'intention de celui qui agit par choix"
+    }
+   ],
+   "motifs": [
+    "ship",
+    "mast",
+    "torn-sails",
+    "fortuna"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -26637,6 +27255,21 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, которая правой рукой держит рог изобилия, а левая у неё положена на голову Купидона, который резвится вокруг её одежды",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman who holds the cornucopia in her right hand, and whose left hand rests on the head of a Cupid who plays around her dress",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme qui tient de la main droite la corne d'abondance, et dont la gauche est posée sur la tête d'un Cupidon qui joue autour de son vêtement",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "cornucopia",
+    "cupid",
+    "fortuna"
    ],
    "part": 1,
    "num": "",
@@ -26716,6 +27349,21 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "На медали Антонина Пия: красивая женщина стоящая, правой рукой опирающаяся на руль, в левой руке рог изобилия, с надписями «COS. IIII» и «FORTVNA OPSEQVEN. ET S. C.»",
+     "meaning": "Эта Фортуна была изображена в Риме в четвёртое консульство Антонина Пия ради его славы и чести: фигурой показывается его успешная и благосклонная Фортуна, что выражают окружающие надписи, означающие, что Фортуна послушна и угодлива этому государю; чтобы показать счастье его правления, на обороте медали ему обозначили добрую и ясную мирную Фортуну",
+     "what_en": "On the medal of Antoninus Pius: a beautiful woman standing, leaning with her right hand on a rudder and holding a cornucopia in her left, with the inscriptions “COS. IIII” and “FORTVNA OPSEQVEN. ET S. C.”",
+     "meaning_en": "This Fortune was represented in Rome in the fourth consulship of Antoninus Pius for his glory and honour: his prosperous and benign Fortune is shown by this figure, as the letters around her express, signifying that Fortune is obedient and compliant to this prince; to show the felicity of his empire, they marked on the reverse of the medal a good and serene, peaceful Fortune",
+     "what_frtrans": "Sur la médaille d'Antonin le Pieux : une belle femme debout, appuyée de la main droite sur un gouvernail et tenant de la main gauche une corne d'abondance, avec les inscriptions « COS. IIII. » et « FORTVNA OPSEQVEN. ET S. C. »",
+     "meaning_frtrans": "Cette Fortune fut représentée à Rome lors du quatrième consulat d'Antonin le Pieux, à seule fin de sa gloire et de son honneur : sa Fortune prospère et bienveillante est montrée par cette figure, ce que les lettres qui l'entourent expriment, signifiant que la Fortune est obéissante et complaisante à ce prince ; pour montrer la félicité de l'empire de ce prince, on lui marqua au revers de la médaille une bonne et sereine Fortune pacifique"
+    }
+   ],
+   "motifs": [
+    "rudder",
+    "cornucopia",
+    "fortuna"
    ],
    "part": 1,
    "num": "",
@@ -26800,6 +27448,21 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "На медали Адриана: прекраснейшая женщина, лежащая на устланном ложе, с рулём у ног",
+     "meaning": "Это Золотая Фортуна, которую обычно ставили в опочивальне императоров, пока они жили и правили империей, как бы их собственную Фортуну",
+     "what_en": "On the medal of Hadrian: a most beautiful woman, lying on a spread bed with a rudder at her feet",
+     "meaning_en": "This is that Golden Fortune which used to be placed in the chamber of the emperors while they lived and ruled the empire, as their Fortune",
+     "what_frtrans": "Sur la médaille d'Hadrien : une très belle femme étendue sur un lit garni avec un gouvernail aux pieds",
+     "meaning_frtrans": "C'est cette Fortune d'or que l'on avait coutume de placer dans la chambre des empereurs tant qu'ils vivaient et gouvernaient l'empire, comme pour leur Fortune"
+    }
+   ],
+   "motifs": [
+    "bed",
+    "rudder",
+    "fortuna"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -26840,7 +27503,7 @@
    "en": "Might",
    "text_ru": [
     "§Мощь",
-    "Женщина крепкого сложения, с бычьими рогами на голове; рядом с ней слон с прямым хоботом, потому что египтяне, желая обозначить сильного мужчину, показывали его этим животным, как читаем у Гораполлона в книге 2 его «Иероглифики». Рога, и особенно сам бык, тоже показывают то же самое. Отсюда Катон у Цицерона в книге «О старости» говорит, что в молодости не желал сил ни быка, ни слона, беря этих двух животных как самых сильных и мощных из всех.",
+    "Женщина крепкого сложения, с бычьими рогами на голове; рядом с ней слон с поднятым хоботом, потому что египтяне, желая обозначить сильного мужчину, показывали его этим животным, как читаем у Гораполлона в книге 2 его «Иероглифики». Рога, и особенно сам бык, тоже показывают то же самое. Отсюда Катон у Цицерона в книге «О старости» говорит, что в молодости не желал сил ни быка, ни слона, беря этих двух животных как самых сильных и мощных из всех.",
     "§Мощь",
     "Женщина, вооружённая панцирем, в шлеме на голове; правой рукой держит обнажённый меч, а левой — зажжённый факел; рядом с ней лев в свирепой позе, который убивает ягнёнка."
    ],
@@ -26897,6 +27560,34 @@
       4
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина крепкого сложения, с бычьими рогами на голове, рядом с ней слон с поднятым хоботом",
+     "meaning": "Египтяне, желая обозначить сильного мужчину, показывали его слоном; рога, и особенно бычьи, показывают то же самое; бык и слон — самые сильные и мощные из животных",
+     "what_en": "A robust woman, with a bull's horns on her head, beside her an elephant with its trunk erect",
+     "meaning_en": "The Egyptians, wishing to signify a strong man, showed him with the elephant; the horns, and especially the bull's, show the same thing; the bull and the elephant are the strongest and most vigorous of animals",
+     "what_frtrans": "Une femme robuste, avec des cornes de taureau sur la tête, auprès d'elle un éléphant, la trompe dressée",
+     "meaning_frtrans": "Les Égyptiens, voulant signifier un homme fort, le montraient par l'éléphant ; les cornes aussi, et spécialement celles du taureau, montrent la même chose ; le taureau et l'éléphant sont les plus forts et les plus vigoureux des animaux"
+    },
+    {
+     "what": "Женщина, вооружённая панцирем, в шлеме на голове; правой рукой держит обнажённый меч, а левой — зажжённый факел; рядом с ней лев в свирепой позе, который убивает ягнёнка",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman armed with a cuirass, with a helmet on her head; in her right hand a bare sword and in her left a lit torch, and beside her a lion, in a fierce attitude, that kills a lamb",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme armée d'une cuirasse et d'un heaume sur la tête ; dans la main droite une épée nue et dans la gauche un flambeau allumé, et à ses côtés un lion dans une attitude fière, qui tue un agneau",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "horns",
+    "elephant",
+    "cuirass",
+    "helmet",
+    "sword",
+    "torch",
+    "lion",
+    "lamb"
    ],
    "part": 1,
    "num": "",
@@ -26967,6 +27658,35 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "В эмблеме Альциато: Купидон с крыльями за плечами, с луком и стрелами в руках и с колчаном у бедра; левая рука поднята к небу, откуда падают языки огня вместе со многими сломанными стрелами, которые сыплются вокруг него со всех сторон",
+     "meaning": "Показывается, что Амур столь могуч, что ломает силу Юпитера и зажигает весь мир; Любовь — огонь более сильный, чем крылатая молния",
+     "what_en": "In an emblem of Alciato: Cupid with wings at his shoulders, with bow and arrows in his hand and with a quiver at his side; his left hand raised towards heaven, from which some flames of fire descend, together with many broken arrows that rain around him from all sides",
+     "meaning_en": "It is shown that Love can do so much that he breaks the force of Jupiter and sets the whole world on fire; Love is a stronger fire than the winged thunderbolt",
+     "what_frtrans": "Dans un emblème d'Alciat : Cupidon avec des ailes aux épaules, un arc et des flèches à la main et un carquois au côté ; la main gauche levée vers le ciel, d'où descendent quelques flammes de feu avec beaucoup de flèches brisées qui pleuvent autour de lui de toutes parts",
+     "meaning_frtrans": "Cela montre qu'Amour a tant de pouvoir qu'il brise la force de Jupiter et embrase tout le monde ; l'Amour est un feu plus fort que la foudre ailée"
+    },
+    {
+     "what": "У того же автора, Альциато: Амур на колеснице, запряжённой львами",
+     "meaning": "Означает то же самое — силу Амура",
+     "what_en": "According to the same author, Alciato: Love in a chariot drawn by lions",
+     "meaning_en": "Signifies the same thing — the strength of Love",
+     "what_frtrans": "Chez le même auteur, Alciat : Amour sur un char tiré par des lions",
+     "meaning_frtrans": "Signifie la même chose — la force d'Amour"
+    }
+   ],
+   "motifs": [
+    "cupid",
+    "wing",
+    "bow",
+    "arrow",
+    "quiver",
+    "raised-hand",
+    "flame",
+    "chariot",
+    "lion"
    ],
    "part": 1,
    "num": "",
@@ -27040,6 +27760,20 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Шкура гиены, а рядом с ней другая — пантеры",
+     "meaning": "Так древние выражали меньшую силу, побеждённую большей: из-за противоположности этих двух животных, когда шкуры лежат рядом, шкура гиены портит и разрушает шкуру пантеры",
+     "what_en": "A hyena's skin with a panther's next to it",
+     "meaning_en": "So the ancients expressed a lesser force overcome by a greater, because of the contrariety of these two animals: when the skins lie close together, the hyena's skin spoils and corrupts the panther's",
+     "what_frtrans": "Une peau de hyène avec une autre de panthère auprès",
+     "meaning_frtrans": "Ainsi les anciens exprimaient une force moindre vaincue par une plus grande, à cause de la contrariété de ces deux animaux : lorsque les peaux sont proches, celle de la hyène gâte et corrompt celle de la panthère"
+    }
+   ],
+   "motifs": [
+    "hyena",
+    "panther"
    ],
    "part": 1,
    "num": "",
@@ -27216,6 +27950,31 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, которая в каждой руке держит цикуту",
+     "meaning": "Вергилий в «Буколиках» называет цикуту хрупкой; ей потом уподобляют все вещи, которые менее известны названием хрупкости",
+     "what_en": "A woman who holds hemlock in each hand",
+     "meaning_en": "Hemlock is called fragile by Virgil in the Eclogues; to it are then likened all the things that are less reputed for frailty",
+     "what_frtrans": "Une femme qui tient de la ciguë dans chaque main",
+     "meaning_frtrans": "La ciguë est appelée fragile par Virgile dans les Bucoliques ; à celle-ci on assimile ensuite toutes les choses qui ont moins le nom de fragilité"
+    },
+    {
+     "what": "Женщина, одетая в тончайшее покрывало; в правой руке ветвь липы, а в левой — большой стеклянный сосуд, подвешенный на нити",
+     "meaning": "Покрывало ей подходит, потому что легко рвётся; липа названа Вергилием хрупкой во второй книге «Георгик»; стеклянный сосуд, подвешенный на нити, не нуждается в ином пояснении, поскольку стекло красиво и легко разбивается; хрупок так же и женский пол",
+     "what_en": "A woman dressed in a very fine veil; in her right hand a branch of lime tree and in her left a large glass vessel hanging from a thread",
+     "meaning_en": "The veil suits her because it tears easily; the lime tree is called fragile by Virgil in the second book of the Georgics; the glass vessel hanging from the thread needs no other explanation, glass being easily beautiful and easy to break; the feminine sex is likewise fragile",
+     "what_frtrans": "Une femme vêtue d'un voile très fin ; dans la main droite un rameau de tilleul et dans la gauche un grand vase de verre suspendu à un fil",
+     "meaning_frtrans": "Le voile lui convient parce qu'il se déchire aisément ; le tilleul est dit fragile par Virgile au livre second des Géorgiques ; le vase de verre suspendu au fil n'a pas besoin d'autre explication, le verre étant aisément beau et facile à briser ; le sexe féminin est semblablement fragile"
+    }
+   ],
+   "motifs": [
+    "hemlock",
+    "veil",
+    "linden-branch",
+    "vessel",
+    "thread"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -27257,7 +28016,7 @@
    "title_printed": "Fragilitd Humana.",
    "text_ru": [
     "§Человеческая бренность",
-    "Женщина с исхудалым и скорбным лицом, бедно одетая, держит обеими руками много тех сосулек[?1], что зимой свисают с крыш домов. Пьерио Валериано говорит, что древние египтяне ставили их как знак хрупкости человеческой жизни. Было бы также уместно изобразить эту фигуру сильно согнутой от тяжести лет, опирающейся на слабую тростниковую трость, потому что и он — истинный символ хрупкости, как и старость: когда человек достигает её, он легко чувствует малейший ущерб и легко бывает им подавлен. Некоторые обозначали человеческую хрупкость также теми пузырями, которые образует вода: они кажутся чем-то в одно мгновение, но тут же исчезают, и не без причины."
+    "Женщина с исхудалым и скорбным лицом, бедно одетая, держит обеими руками много тех сосулек[?1], что зимой свисают с крыш домов. Пьерио Валериано говорит, что древние египтяне ставили их как знак хрупкости человеческой жизни. Было бы также уместно изобразить эту фигуру сильно согнутой от тяжести лет, опирающейся на слабую тростниковую трость, потому что и она — истинный символ хрупкости, как и старость: когда человек достигает её, он легко чувствует малейший ущерб и легко бывает им подавлен. Некоторые обозначали человеческую хрупкость также теми пузырями, которые образует вода: они кажутся чем-то в одно мгновение, но тут же исчезают, и не без причины."
    ],
    "text_en": [
     "§Human Frailty",
@@ -27290,6 +28049,28 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина с исхудалым и скорбным лицом, бедно одетая, держащая обеими руками много тех сосулек, что зимой свисают с крыш домов",
+     "meaning": "Сосульки древние египтяне ставили как знак хрупкости человеческой жизни",
+     "what_en": "A woman with a gaunt and afflicted face, poorly dressed, holding in both hands many of those icicles that hang in winter from the roofs of houses",
+     "meaning_en": "The ancient Egyptians used icicles for the frailty of human life",
+     "what_frtrans": "Une femme au visage émacié et affligé, pauvrement vêtue, tenant à deux mains beaucoup de ces glaçons qui pendent l'hiver des toits des maisons",
+     "meaning_frtrans": "Les anciens Égyptiens posaient les glaçons pour la fragilité de la vie humaine"
+    },
+    {
+     "what": "Можно изобразить и так: та же фигура, сильно согнутая от тяжести лет, опирающаяся на слабую тростниковую трость",
+     "meaning": "Тростник — истинный символ хрупкости, как и старость: когда человек достигает её, он легко чувствует малейший ущерб и легко бывает им подавлен",
+     "what_en": "It could also be done thus: the same figure, much bowed through the heaviness of years, leaning on a weak reed",
+     "meaning_en": "The reed is a true symbol of frailty, like old age, to which when a man arrives he easily feels every slightest injury and is easily overwhelmed by it",
+     "what_frtrans": "On peut aussi la faire ainsi : la même figure, très courbée sous le poids des années, s'appuyant sur un roseau fragile",
+     "meaning_frtrans": "Le roseau est un vrai symbole de la fragilité, comme la vieillesse, à laquelle, quand un homme arrive, il sent facilement la moindre atteinte et en reste facilement accablé"
+    }
+   ],
+   "motifs": [
+    "icicle",
+    "reed"
    ],
    "part": 1,
    "num": "",
@@ -27434,6 +28215,56 @@
    ],
    "bind_method": "надпись у гравюры + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Как его изображает Данте в «Аде»: Обман с лицом справедливого человека, а всё остальное тело змеиное, пёстрое разными пятнами и цветами, с хвостом, загнутым острием скорпиона, скрытым в волнах Коцита, или в мутной и чёрной воде; Данте называет её Герионом",
+     "meaning": "Под лицом справедливого человека понимается внешность обманщиков: они мягки лицом и словами, скромны в одежде, важны в походке, приятны в обычаях и во всём прочем; в делах же, скрытых под притворным рвением к религии и милосердию, они вооружены хитростью и запятнаны пятнами злодейства, так что всякое их действие в конце концов оказывается полным смертоносного яда; Герионом его называют потому, что Герион, царствуя близ Балеарских островов, принимал путников и друзей с добрым лицом и ласковыми словами, а потом убивал их, когда они спали",
+     "what_en": "As Dante depicts her in his Inferno: Fraud with the face of a just man and all the rest of the body that of a serpent, marked with diverse spots and colours, and her tail drawn back to the point of a scorpion, hidden in the waves of Cocytus, or in turbid, black water; Dante calls her Geryon",
+     "meaning_en": "By the face of a just man is understood the outward appearance of fraudulent men, who are benign in face and words, modest in dress, grave in step, pleasant in manners and in everything else; in their works, hidden under a feigned zeal of religion and charity, they are armed with cunning and stained with spots of wickedness, so that every one of their operations is found in the end to be full of deadly poison; she is said to be Geryon because Geryon, reigning near the Balearic Islands, received travellers and friends with a benign face and caressing words, and then killed them while they slept",
+     "what_frtrans": "Telle que la peint Dante dans son Enfer : la Fraude avec le visage d'un homme juste et tout le reste du corps de serpent, distingué de diverses taches et couleurs, avec la queue repliée en pointe de scorpion, cachée dans les ondes du Cocyte, ou bien dans une eau trouble et noire ; Dante l'appelle Géryon",
+     "meaning_frtrans": "Par le visage d'homme juste on comprend l'extérieur des hommes frauduleux, qui sont de visage et de paroles bienveillants, modestes dans leur tenue, graves de démarche, aimables dans leurs mœurs et en toute autre chose ; dans leurs œuvres, cachées sous un faux zèle de religion et de charité, ils sont armés de ruse et teints de taches de scélératesse, de sorte que chacune de leurs opérations se découvre à la fin pleine d'un venin mortel ; on dit que c'est Géryon parce que Géryon, régnant près des îles Baléares, accueillait les voyageurs et les amis avec un visage bienveillant et des paroles caressantes, puis les tuait pendant leur sommeil"
+    },
+    {
+     "what": "Женщина с двумя лицами, одно — красивой девушки, другое — безобразной старухи; обнажённая до груди, одетая в жёлтое до середины ноги, с ногами, как у орла, и скорпионьим хвостом, видным вровень с ногами; в правой руке два сердца, в левой — маска",
+     "meaning": "Два лица: Обман — порок, который означает недостаток должного исполнения долга добра и изобилие выдумок во зле, всегда притворяясь добром, и осуществляется мыслью, словами и делами под разными обманчивыми видами доброты; жёлтый означает предательство, обман и вероломную перемену; два сердца — две видимости: желать и не желать одного и того же; маска — Обман заставляет вещи казаться иными, чем они есть, чтобы исполнить свои желания; хвост скорпиона и ноги орла — скрытый яд, который он непрерывно питает, как хищная птица, чтобы похитить у другого или имущество, или честь",
+     "what_en": "A woman with two faces, one of a beautiful girl, the other of an ugly old woman, naked as far as the breasts, dressed in yellow down to mid-leg, with feet like an eagle's and a scorpion's tail, seen level with the legs; in her right hand two hearts, and a mask in her left",
+     "meaning_en": "The two faces: Fraud is a vice that implies a failing in the due duty of good and an abundance of inventions in evil, always feigning good, and it is carried out with thought, with words and with deeds, under various deceitful colours of goodness; the yellow signifies treachery, deceit and fraudulent change; the two hearts signify the two appearances of wanting and not wanting the same thing; the mask denotes that Fraud makes things appear otherwise than they are, in order to fulfil her desires; the scorpion's tail and the eagle's feet signify the hidden poison, which she continually fosters, like a bird of prey, to seize from others either property or honour",
+     "what_frtrans": "Une femme à deux visages, l'un d'une belle jeune fille, l'autre d'une laide vieille, nue jusqu'aux mamelles, vêtue de jaune jusqu'à mi-jambe, avec les pieds semblables à ceux de l'aigle et la queue de scorpion, qui se voit à hauteur des jambes ; dans la main droite deux cœurs, et un masque dans la gauche",
+     "meaning_frtrans": "Les deux visages : la fraude est un vice qui veut dire défaut du devoir dû au bien et abondance d'inventions dans le mal, en feignant toujours le bien, et elle s'exécute par la pensée, par les paroles et par les œuvres, sous diverses couleurs trompeuses de bonté ; le jaune signifie trahison, tromperie et changement frauduleux ; les deux cœurs signifient les deux apparences, du vouloir et du ne pas vouloir une même chose ; le masque indique que la Fraude fait paraître les choses autrement qu'elles ne sont, pour accomplir ses désirs ; la queue de scorpion et les pieds de l'aigle signifient le venin caché qu'elle entretient continuellement, comme oiseau de proie, pour ravir à autrui soit ses biens, soit son honneur"
+    },
+    {
+     "what": "Женщина, которая держит в руке удочку с крючком, поймав на него рыбу, а другие рыбы уже мёртвыми видны в сосуде",
+     "meaning": "Обман, или хитрость, есть не что иное, как притворство, будто делаешь доброе дело, а вопреки ожиданиям других делаешь дурное, как делает рыбак, который, давая рыбам пищу, ловит их и убивает",
+     "what_en": "A woman who holds in her hand a fishing rod with a hook, with which she has caught a fish, and other fish seen already dead in a vessel",
+     "meaning_en": "Fraud, or deceit, is nothing other than pretending to do a good thing and, contrary to the opinion of others, doing a bad one, as the fisherman does who, offering food to the fish, catches and kills them",
+     "what_frtrans": "Une femme qui tient à la main une canne à pêche avec un hameçon, avec lequel elle a pris un poisson, et d'autres poissons déjà morts, vus dans un vase",
+     "meaning_frtrans": "La fraude, ou tromperie, n'est autre chose que feindre de faire une bonne chose et, contre l'opinion d'autrui, en faire une mauvaise, comme le fait le pêcheur qui, en offrant à manger aux poissons, les prend et les tue"
+    },
+    {
+     "what": "Обман по Ариосто: женщина с приятным лицом, скромной одеждой, смиренным поворотом глаз, важной походкой, речью столь доброй и скромной, что кажется Гавриилом, говорящим «Радуйся»; безобразная и уродливая во всём остальном, скрывающая эти дурные черты длинной и широкой одеждой, под которой всегда отравленный нож",
+     "meaning": "В тексте не толкуется",
+     "what_en": "Fraud, after Ariosto: a woman with a pleasant face, a modest dress, a humble turning of the eyes, a grave gait, a speech so benign and so modest that she seems Gabriel saying Ave; ugly and deformed in all the rest, hiding these vile features with a long and wide garment, beneath which she always has the poisoned knife",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "La Fraude, d'après l'Arioste : une femme au visage plaisant, à la tenue honnête, à l'humble tour des yeux, à la démarche grave, au parler si bienveillant et si modeste qu'elle semble Gabriel disant Ave ; laide et difforme en tout le reste, cachant ces traits mauvais sous un long vêtement, large, et dessous elle a toujours le couteau empoisonné",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "snake",
+    "scorpion",
+    "waves",
+    "geryon",
+    "two-faces",
+    "bare-breast",
+    "eagle",
+    "heart",
+    "mask",
+    "fishing-rod",
+    "hook",
+    "fish",
+    "vessel",
+    "knife"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -27530,6 +28361,29 @@
       8
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина в лёгкой, свободной одежде, растрёпанная, с крыльями за плечами и с мальчиком на руках, в позе бегущей",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman in unencumbered dress, with dishevelled hair, with wings at her shoulders and a boy in her arms, in the act of fleeing",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme vêtue d'un habit dégagé, échevelée, avec des ailes aux épaules et un jeune garçon dans les bras, en train de fuir",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "Женщина, легко одетая, крылатая, в позе бегущей, с распущенными косами, повёрнутая спиной",
+     "meaning": "Крылатая — потому что Бегство не бывает Бегством без проворства; рассыпанные волосы — малая забота о самом себе в случае внезапного бегства; лёгкое платье — потому что у неё не должно быть ничего, что мешало бы ей; спина повёрнута — потому что на латыни «повернуть спину» означает не что иное, как бежать",
+     "what_en": "A woman lightly dressed, winged, in the act of fleeing, with her tresses scattered, turning her back",
+     "meaning_en": "Winged, because Flight is not Flight unless it is done with promptness; the scattered hair is the little care one takes of oneself in a case of sudden flight; the light clothing, because she must have nothing that gives her impediment; the back turned, because in Latin speech to turn the back means nothing other than to flee",
+     "what_frtrans": "Une femme légèrement vêtue, ailée, en train de fuir, les tresses éparses, tournant le dos",
+     "meaning_frtrans": "Ailée, car la Fuite n'est pas Fuite si elle n'est pas prompte ; les cheveux épars, le peu de soin que l'on prend de soi-même en cas de fuite soudaine ; l'habit léger, car elle ne doit avoir aucune chose qui lui donne de l'embarras ; le dos tourné, car, en locution latine, tourner le dos ne veut rien dire d'autre que fuir"
+    }
+   ],
+   "motifs": [
+    "wing",
+    "loose-hair",
+    "child"
    ],
    "part": 1,
    "num": "",
