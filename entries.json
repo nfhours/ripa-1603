@@ -41357,6 +41357,53 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина с красивым венком на голове из льна с его листьями и цветами и из марены, с ветвью пинии с плодом в правой руке и с метёлками проса, чумизы, стручками бобов и фасоли в левой",
+     "meaning": "Венок изо льна — Плиний очень высоко ценит лён Фаэнцы, помещая его в третью степень по тонкости и плотности и во вторую по белизне; марена — Диоскорид весьма хвалит равеннскую марену как нечто замечательное; метёлки проса и чумизы — плодородие страны во всех родах хлебов и бобовых, и особенно проса, чумизы, бобов и фасоли; ветвь пинии с плодом — благороднейший сосновый лес вокруг Равенны и Червии, столь свойственный этой провинции, что ничто не отличает её от других так, как он; Сикст V в булле о сохранении этих сосновых рощ называет его украшением Италии",
+     "what_en": "A woman with a beautiful wreath on her head, of flax with its leaves and flowers and of madder, with a branch of pine with its fruit in her right hand and with ears of millet, of foxtail millet, pods of broad beans and kidney beans in her left",
+     "meaning_en": "The wreath of flax: Pliny holds the flax of Faenza in very high esteem, placing it in the third grade for fineness and density and in the second grade for whiteness; the madder: Dioscorides greatly praises the madder of Ravenna as something remarkable; the ears of millet and of foxtail millet denote the fertility of the country in all sorts of grain and pulses, and especially in millet, foxtail millet, broad beans and kidney beans; the branch of pine with its fruit shows the most noble forest of pines around Ravenna and Cervia, so proper to this province that nothing makes it so different from the others; Sixtus V, in a bull on the preservation of those pinewoods, calls it the glory of Italy",
+     "what_frtrans": "Une femme avec, sur la tête, une belle guirlande de lin avec ses feuilles et ses fleurs et de garance, avec une branche de pin avec son fruit dans la main droite et avec des panicules de millet, de panic, des cosses de fèves et de haricots dans la gauche",
+     "meaning_frtrans": "La guirlande de lin : Pline tient en très grande estime le lin de Faenza, qu'il place au troisième degré pour la finesse et la densité, et au second degré pour la blancheur ; la garance : Dioscoride loue beaucoup la garance de Ravenne comme chose remarquable ; les panicules de millet et de panic désignent la fertilité du pays pour toutes sortes de céréales et de légumes, et spécialement les millets, les panics, la fève et les haricots ; la branche de pin avec son fruit montre la très noble forêt de pins autour de Ravenne et de Cervia, si propre à cette province qu'aucune chose ne la rend autant différente des autres ; Sixte V, dans une bulle sur la conservation de ces pinèdes, l'appelle l'ornement de l'Italie"
+    },
+    {
+     "what": "Тот же венок с несколькими виноградными листьями",
+     "meaning": "Плодородные виноградные лозы Фаэнцы, о которых упоминает Марк Варрон; превосходные, благородные вина Чезены, которые древние отнесли к благородным винам (Плиний) и которые очень ценил Меценат",
+     "what_en": "The same wreath with some vine leaves",
+     "meaning_en": "The fertile vines of Faenza, which Marcus Varro mentions; the excellent, generous wines of Cesena, which the ancients ranked among the generous wines (Pliny) and which Maecenas held in great esteem",
+     "what_frtrans": "La même guirlande avec quelques feuilles de vigne",
+     "meaning_frtrans": "Les vignes fertiles de Faenza, dont fait mention Marcus Varron ; les vins excellents et généreux de Césène, que les anciens ont rangés parmi les vins généreux (Pline) et dont Mécène faisait grand cas"
+    },
+    {
+     "what": "Соль, которую она держит в руке или где-нибудь ещё в сосуде, изображающем майолику",
+     "meaning": "Соль Платон в «Тимее» назвал дорогой и милой богу, Гомер в «Илиаде» назвал божественной, а Плиний записал о ней древнюю пословицу «Нет ничего полезнее соли»; её производят в Червии в таком изобилии, что она поступает и в другие провинции; майолика, которую с особой славой делают в Фаэнце",
+     "what_en": "Salt, which she holds in her hand or elsewhere in a vessel representing majolica",
+     "meaning_en": "Salt, which Plato in the Timaeus called dear and friendly to god, which Homer in the Iliad called divine, and of which Pliny wrote the ancient proverb “Nothing is more useful than salt”; it is produced at Cervia in such abundance that it is shared with other provinces; the majolica which is made with singular renown at Faenza",
+     "what_frtrans": "Du sel, qu'elle tient dans la main ou ailleurs dans un vase qui figurerait la majolique",
+     "meaning_frtrans": "Le sel, que Platon dans le Timée a dit cher et ami de dieu, qu'Homère dans l'Iliade a appelé divin, et dont Pline a écrit l'ancien proverbe « Rien n'est plus utile que le sel » ; on en fait à Cervia une telle quantité qu'il est partagé avec d'autres provinces ; la majolique, que l'on fabrique à Faenza avec une réputation singulière"
+    },
+    {
+     "what": "Она же, представленная вооружённой",
+     "meaning": "Воинская доблесть, потому что она в прошлом и в настоящем дала храбрейших людей и знаменитых полководцев",
+     "what_en": "The same, represented armed",
+     "meaning_en": "Military valour, since she has produced in the past, and produces at present, very brave men and famous captains",
+     "what_frtrans": "La même, représentée armée",
+     "meaning_frtrans": "La vertu militaire, car elle a produit dans le passé, et produit à présent, des hommes très braves et de fameux capitaines"
+    }
+   ],
+   "motifs": [
+    "flax-wreath",
+    "madder",
+    "pine-branch",
+    "millet",
+    "foxtail-millet",
+    "bean-pod",
+    "vine-wreath",
+    "salt",
+    "vessel",
+    "armor",
+    "pine-cone"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -41516,6 +41563,38 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Красивая, полная и весёлая женщина в зелёной одежде, вся отделанной золотом и серебром, с вышивками и другими богатейшими и красивыми украшениями, с императорским серебряным венцом в правой руке и с тазом, упёртым в бок, в левой, в котором лежит много золотых герцогских венцов; у её ног, по правую сторону, река По — нагой старик с длинной бородой и длинными распущенными волосами, увенчанный золотым венцом",
+     "meaning": "Красивая, полная, весёлая, в зелёном — люди этой провинции любезны, общительны и очень предаются радостям жизни, наслаждаясь приятной, плодородной страной; золотые и серебряные работы, вышивки и другие украшения — великолепие, блеск и пышность её народов; императорский серебряный венец — прославленное достоинство и почёт провинции, так как король римлян получает в ней этот венец, когда приходит в Италию короноваться; серебро указывает на чистоту нравов и ясные поступки, которые должны быть у всех государей; золотые герцогские венцы — благородство провинции, объемлющей многие знаменитые герцогства, как Миланское; По — достопримечательность провинции, он течёт посреди неё и приносит ей бесчисленные удобства и радости, и в нём утонул Фаэтон; увенчан он потому, что самая большая река Италии и собирает в своём лоне богатства многих других рек",
+     "what_en": "A beautiful, plump and cheerful woman, her dress green, all trimmed with gold and silver, with embroidery and other very rich and lovely ornaments, with the imperial crown of silver in her right hand and with a basin resting against her hip in her left, in which there are many golden ducal crowns; by her feet, on the right side, the river Po, that is, a naked old man with a long beard and long, spread-out hair, crowned with a golden crown",
+     "meaning_en": "Beautiful, plump, cheerful and in green: the men of this province are loving and sociable and much given to the pleasures of life, enjoying a pleasant, fertile country; the works of gold and silver, the embroideries and other ornaments: the magnificence, splendour and pomp of its peoples; the imperial crown of silver: the illustrious dignity and honour of the province, since the king of the Romans receives in it this crown when he comes to Italy to be crowned; the silver denotes the purity of conduct and the clear deeds that must be found in all princes; the golden ducal crowns: the nobility of the province, which embraces several famous duchies, such as that of Milan; the Po is a notable feature of the province, passing through its middle and bringing it countless comforts and pleasures, and Phaethon was drowned in it; it is crowned because it is the greatest in Italy, gathering into its bosom the riches of many other rivers",
+     "what_frtrans": "Une femme belle, grasse et gaie, son vêtement de couleur verte, tout orné d'or et d'argent, avec des broderies et d'autres parures très riches et gracieuses, avec la couronne impériale d'argent dans la main droite et avec un bassin appuyé contre la hanche dans la gauche, où se trouvent beaucoup de couronnes ducales d'or ; près de ses pieds, du côté droit, le fleuve Pô, c'est-à-dire un homme nu, vieux, à la longue barbe et aux longs cheveux étendus, couronné d'une couronne d'or",
+     "meaning_frtrans": "Belle, grasse, gaie et vêtue de vert : les hommes de cette province sont aimables, sociables et très adonnés aux plaisirs de la vie, jouissant d'un pays agréable et fertile ; les ouvrages d'or et d'argent, les broderies et les autres parures : la magnificence, la splendeur et la pompe de ses peuples ; la couronne impériale d'argent : l'illustre dignité et l'honneur de la province, car le roi des Romains y reçoit cette couronne quand il vient en Italie pour être couronné ; l'argent indique la pureté des mœurs et les actions éclatantes qui doivent se trouver chez tous les princes ; les couronnes ducales d'or : la noblesse de la province, qui embrasse plusieurs duchés fameux, comme celui de Milan ; le Pô est une chose remarquable de la province, il la traverse en son milieu et lui apporte d'innombrables commodités et plaisirs, et Phaéton s'y noya ; il est couronné parce qu'il est le plus grand d'Italie, recueillant dans son sein les richesses de beaucoup d'autres fleuves"
+    },
+    {
+     "what": "Река По в другом виде: с головой быка с венком из тополя; опирающаяся боком или правой рукой на урну, из которой выходит обилие воды, делящейся на семь рукавов, с рогом изобилия в левой руке, в красивой позе",
+     "meaning": "Голова быка с рогами — шум течения этой реки подобен мычанию быков, а берега изогнуты наподобие рогов; рог изобилия — великое обилие, вызванное этой знаменитой рекой: когда на Альпах тает снег, она разливается кругом и оставляет затронутые места плодороднейшими; она разделяет провинцию на две части и семью устьями впадает в Адриатическое море с таким обилием воды, что образует семь морей",
+     "what_en": "The river Po in another form: with the head of a bull with a wreath of poplar, its side or right arm resting on an urn from which a copious flow of water issues and divides into seven branches, and with its left hand holding a cornucopia in a fine pose",
+     "meaning_en": "The head of a bull with horns: the sound made by the course of this river is like the bellowing of oxen, and its banks are curved like horns; the cornucopia: the great abundance caused by this celebrated river, which when the snows melt on the Alps swells, spreads all around and leaves the places it has touched most fertile; dividing the province into two parts, it enters the Adriatic Sea by seven mouths with such a quantity of water that it makes seven seas",
+     "what_frtrans": "Le fleuve Pô sous une autre forme : avec une tête de taureau avec une guirlande de peuplier, le flanc ou le bras droit appuyé sur une urne d'où sort une abondance d'eau qui se divise en sept bras, et tenant de la main gauche, dans une belle attitude, une corne d'abondance",
+     "meaning_frtrans": "La tête de taureau à cornes : le bruit que fait le cours de ce fleuve est semblable au mugissement des bœufs, et ses rives sont recourbées en forme de cornes ; la corne d'abondance : la grande abondance causée par ce fleuve célèbre, qui, quand les neiges fondent sur les Alpes, grossit, se répand alentour et laisse ces lieux qu'il a touchés très fertiles ; divisant la province en deux parties, il entre dans la mer Adriatique par sept bouches, avec une telle abondance d'eau qu'il fait sept mers"
+    }
+   ],
+   "motifs": [
+    "crown",
+    "po",
+    "river",
+    "beard",
+    "loose-hair",
+    "nudity",
+    "bull",
+    "poplar-wreath",
+    "urn",
+    "water",
+    "cornucopia",
+    "basin"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -41675,6 +41754,29 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Прелестная и красивая женщина о трёх лицах; голова украшена, как у Берекинтии, матери древних богов, башенным венцом с восемью башнями по кругу и одной посередине, выше остальных; нижняя одежда лазурная, сверху верхнее платье или мантия из золота, расшитая колосьями и отделанная зеленеющими плодоносными лозами; сидящая на спине крылатого льва, опирающаяся правой рукой на дуб, с которого свисает ростр корабля или галеры, с книгой и ветвью оливы в левой руке, которые она держит с изяществом",
+     "meaning": "Красивая, с тремя лицами — провинция воистину прекраснейшая, и это намёк на имя Тревизи (Treuisi) или Тревизской марки; по такому сходству она подобна образу богини Благоразумия, чья добродетель особенно сияет в венецианском сенате; башенный венец — восемь башен показывают восемь подвластных городов, а башня посередине, выше остальных, — господствующий город; лазурный цвет нижней одежды — внутренний залив Адриатического моря, который её омывает; мантия из золота, расшитая колосьями и отделанная лозами, — от зерна и вина накоплены великие богатства; крылатый лев — намёк на эмблему Республики Венеции; дуб с ростром — провинция сильна и могущественна в Италии: для морских флотов Республика всегда пользовалась ею, беря людей для боя и лес, коноплю и железо для постройки и оснащения судов; книга — люди, знаменитые в науках, и благороднейший университет Падуи; ветвь оливы — мир, который сохраняет ей её государь и владыка",
+     "what_en": "A graceful, beautiful woman who has three faces; her head is adorned, in the manner of Berecynthia, mother of the ancient gods, with a turreted crown with eight towers around it and one in the middle more prominent than the others; dressed beneath in azure, with an overgarment or mantle of gold embroidered with ears of grain and trimmed with green, fruit-bearing vines; sitting on the back of a winged lion, with her right hand resting on an oak from which hangs the rostrum of a ship or of a galley, and with her left hand holding gracefully a book and an olive branch",
+     "meaning_en": "Beautiful, with three faces: the province is truly most beautiful, and this alludes to the name of Treuisi, or Treuigiana March; by this likeness she resembles the image of the goddess Prudence, whose virtue shines particularly in the Venetian Senate; the turreted crown: its eight towers show the eight subject cities, and the tower in the middle, more prominent than the others, represents the dominant city; the azure colour of the dress: the innermost gulf of the Adriatic Sea that bathes her; the mantle of gold embroidered with ears of grain and trimmed with vines: great riches are accumulated from the grain and the wine; the winged lion alludes to the device of the Republic of Venice; the oak with the rostrum: the province is strong and most powerful in Italy, for the Republic has always been served by it for its fleets, drawing from it men of battle and the wood, hemp and iron to build and rig the vessels; the book: the men celebrated in letters and the most noble university of Padua; the olive branch: the peace that her prince and lord keeps for her",
+     "what_frtrans": "Une femme gracieuse et belle qui a trois visages ; sa tête est ornée, à la manière de Bérécynthie, mère des anciens dieux, d'une couronne tourelée avec huit tours tout autour et, au milieu, une plus haute que les autres ; vêtue dessous d'azur, avec un surcot ou manteau d'or brodé d'épis et orné de vignes verdoyantes et fruitières ; assise sur le dos d'un lion ailé, la main droite appuyée sur un chêne d'où pend un rostre de navire ou de galère, et tenant de la main gauche avec une belle grâce un livre et un rameau d'olivier",
+     "meaning_frtrans": "Belle, avec trois visages : la province est vraiment très belle, et c'est une allusion au nom de Trévise (Treuisi), ou Marche trévisane ; par cette ressemblance, elle est semblable à l'image de la déesse Prudence, dont la vertu brille particulièrement dans le Sénat vénitien ; la couronne tourelée : les huit tours montrent les huit villes sujettes, et la tour du milieu, plus haute que les autres, représente la ville dominante ; la couleur azur du vêtement : le golfe le plus intérieur de la mer Adriatique qui la baigne ; le manteau d'or brodé d'épis et orné de vignes : du blé et du vin qu'elle produit, de grandes richesses ont été accumulées ; le lion ailé fait allusion à l'enseigne de la République de Venise ; le chêne avec le rostre : la province est forte et très puissante en Italie, car la République s'en est toujours servie pour ses armées de mer, en tirant d'elle les hommes de combat et le bois, le chanvre et le fer pour construire et équiper les bâtiments ; le livre : les hommes célèbres dans les lettres et la très noble université de Padoue ; le rameau d'olivier : la paix que lui conserve son prince et seigneur"
+    }
+   ],
+   "motifs": [
+    "three-faces",
+    "mural-crown",
+    "mantle",
+    "ears-of-grain",
+    "vine",
+    "lion",
+    "wing",
+    "oak",
+    "rostrum",
+    "book",
+    "olive-branch"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -41845,6 +41947,32 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина, одетая в пышное и пёстрое одеяние, с увенчанной башнями крепостью на голове, как изображают Берекинтию; правая рука вооружена, с копьём в руке, и она же держит несколько грамот с висящими печатями; опирающаяся на большую и плодоносную виноградную лозу и сидящая на двух рогах изобилия — один с одной стороны полон всякого рода колосьев, зерна, риса, проса и подобного, другой с другой стороны полон всякого рода плодов деревьев; с книгой в левой руке, с котурнами на ногах, подобными котурнам Дианы, а возле них тростинки и камыши",
+     "meaning": "Пышное и пёстрое одеяние — разнообразие людей разного звания, населяющих эту область; венец из башен — многие крепости и поселения на горах и холмах края, а также город Удине с большой крепостью на крутом холме; вооружённая рука с копьём и грамоты — обязанность юрисдикций поставлять во время войны коней с вооружёнными людьми на службу государю, за что они имеют привилегии; лоза — обилие вин, главная опора богатств области; два рога изобилия — свойство земли производить все виды хлебов, бобовых, даже рис, и все виды плодов деревьев; книга — плодовитость области на прекрасные умы, знаменитые в прозе, стихах и во всех науках; котурны, как у Дианы, — пригодность края для охоты; тростинки и камыши — южная часть края, оканчивающаяся водами и болотами",
+     "what_en": "A woman dressed in a sumptuous and varied garment, with a turreted castle on her head, as Berecynthia is depicted; her right arm armed, with a spear in the hand, and at the same time holding some privileges with pendant seals; leaning on a large and fruitful vine and sitting upon two cornucopias, one on one side full of every kind of ears of corn, grains, rice, millet and the like, the other on the other side full of every kind of tree fruit; with a book in her left hand, buskins on her feet like those of Diana, and beside them small reeds and rushes",
+     "meaning_en": "The sumptuous and varied garment denotes the diversity of the qualities with which this province is inhabited; the crown of towers, the many castles and towns situated all around on the mountains and hills of the country, and also the city of Udine with its great castle upon a steep hill; the arm armed with the spear, and the privileges, the obligation of the jurisdictions to contribute in time of war horses with armed men for the service of the prince, for which they have privileges; the vine, the abundance of wines, the greatest sinew of its wealth; the two cornucopias, the common condition of this land to produce every sort of grain and pulse, even rice, and every kind of tree fruit; the book, that this province is fertile in fine minds, famous in prose, in verse and in all the faculties; the buskins like those of Diana, that she is suited to hunting; the small reeds and rushes, that in her southern part she ends in waters and marshes",
+     "what_frtrans": "Une femme vêtue d'un vêtement somptueux et varié, portant sur la tête un château à tours, comme on représente Bérécynthie ; le bras droit armé, une lance à la main, et tenant en même temps quelques privilèges aux sceaux pendants ; appuyée à une grande et féconde vigne et assise sur deux cornes d'abondance, l'une, d'un côté, pleine de toutes sortes d'épis, de grains, de riz, de millets et de choses semblables, l'autre, de l'autre côté, pleine de toutes sortes de fruits d'arbres ; avec un livre dans la main gauche, des cothurnes aux pieds semblables à ceux de Diane, et près d'eux des roseaux et des joncs",
+     "meaning_frtrans": "Le vêtement somptueux et varié indique la diversité des qualités dont cette province est peuplée ; la couronne de tours, les nombreux châteaux et bourgs situés tout autour sur les monts et les collines du pays, et aussi la ville d'Udine avec son grand château sur une colline escarpée ; le bras armé avec la lance, et les privilèges, l'obligation des juridictions de fournir en temps de guerre des chevaux avec des hommes armés pour le service du prince, ce pourquoi elles ont des privilèges ; la vigne, l'abondance des vins, le plus grand nerf de ses richesses ; les deux cornes d'abondance, la condition commune à cette terre de produire toutes sortes de blés, de légumes, jusqu'au riz, et toutes sortes de fruits d'arbres ; le livre, que cette province est féconde en beaux talents, célèbres en prose, en vers et dans toutes les disciplines ; les cothurnes, comme ceux de Diane, qu'elle est propice aux chasses ; les roseaux et les joncs, que dans sa partie australe elle se termine en eaux et en marais"
+    }
+   ],
+   "motifs": [
+    "mural-crown",
+    "armor",
+    "spear",
+    "seal",
+    "letter",
+    "vine",
+    "cornucopia",
+    "ears-of-grain",
+    "fruit",
+    "book",
+    "boots",
+    "reed",
+    "rush",
+    "millet"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -41988,6 +42116,24 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина грубого вида на возвышающемся камне, окружённом водой, с венком из виноградных листьев на голове, вооружённая, с корсекой в правой руке; справа от неё корсиканская собака, большая и свирепая на вид",
+     "meaning": "Возвышающийся камень — остров очень плохо расположен для возделывания из-за камней и очень высоких мест; грубый вид — неотёсанные нравы жителей; венок из лозы — остров производит тонкие вина, которые очень ценятся в Риме и во многих других местах Италии; вооружённость и корсека в правой руке — это оружие очень употребительно у корсиканцев, которых считают хорошими и доблестными солдатами; собака — из всех собак Италии здесь самые большие и самые свирепые против животных, их очень ценят за добрые качества, свирепость и красоту",
+     "what_en": "A woman of rough appearance on a lofty rock surrounded by water, with a wreath of vine leaves on her head, armed, with a corsesca in her right hand; on her right side a Corsican dog, large and fierce in appearance",
+     "meaning_en": "The lofty rock, that the island is very ill suited to cultivation because of the rocks and the very high places; the rough appearance, the uncivil manners of the inhabitants; the wreath of vine, that the island produces delicate wines, held in great esteem in Rome and in many other places in Italy; being armed and the corsesca in her right hand, that these arms are very commonly used by the Corsicans, who are esteemed good and valiant soldiers; the dog, that those found there are the largest and fiercest in Italy against animals, much esteemed for their goodness, ferocity and beauty",
+     "what_frtrans": "Une femme d'aspect rude, sur un rocher élevé entouré d'eau, avec une guirlande de feuilles de vigne sur la tête, armée, une corsèque dans la main droite ; du côté droit un chien corse, grand et d'aspect féroce",
+     "meaning_frtrans": "Le rocher élevé, que l'île est très mal disposée à la culture, à cause des pierres et des lieux très hauts ; l'aspect rude, les mœurs peu civilisées des habitants ; la guirlande de vigne, que l'île produit de délicats vins, fort estimés à Rome et en beaucoup d'autres lieux d'Italie ; le fait d'être armée et la corsèque dans la main droite, que ces armes sont très employées par les Corses, qui sont estimés bons et vaillants soldats ; le chien, que ce sont ici les plus grands et les plus féroces de toute l'Italie contre les animaux, fort estimés pour leur bonté, leur férocité et leur beauté"
+    }
+   ],
+   "motifs": [
+    "rock",
+    "water",
+    "vine-wreath",
+    "armor",
+    "corsesca",
+    "dog"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42102,6 +42248,24 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина крепкого сложения и желтоватого цвета на камне в форме ступни человеческой ноги, окружённом водой, с венком из оливы на голове, одетая в зелёное; рядом с ней животное муфало (муфлон), у которого кожа и ноги как у оленей, а рога подобны бараньим, но загнуты назад и закручены, величиной оно с некрупного оленя; в правой руке пучок колосьев пшеницы, в левой трава сардония, или лютик, похожая на дикий сельдерей",
+     "meaning": "Крепкое сложение и камень — сарды люди крепкого сложения, суровых и грубых нравов, расположенные к трудам; камень в форме ступни — остров сделан по подобию следа человеческой ноги (Сандалиотон, Ихнуса); вода — это остров; желтоватый цвет — солнечный жар и всегда плохой воздух, особенно летом; венок из оливы — сарды живут между собой очень мирно, не употребляют оружия и не воюют; зелёное одеяние — земля родит всё; колосья пшеницы — их там в изобилии; сардония — нечто примечательное: кто её съест, умирает словно в смехе, отсюда пословица о сардоническом смехе; муфало — нигде больше в Европе его нет, кроме Корсики и Сардинии; древние сарды употребляли его шкуры как доспехи, из них делают кордовскую кожу, а само животное очень хорошо для еды",
+     "what_en": "A woman of robust body and yellowish colour, on a rock in the shape of the sole of a human foot, surrounded by water, with a wreath of olive on her head, dressed in green; beside her an animal called a mouflon, which has skin and feet like those of deer, and horns like those of a ram but turned backwards and curved round, and is the size of a middling stag; in her right hand a bunch of ears of wheat, in her left some of the herb sardonia or buttercup, similar to wild celery",
+     "meaning_en": "The robust body and the rock, that the Sardinians are men of robust body and of hard and rustic ways, disposed to labour; the rock in the shape of a foot, that the island is made in the likeness of the footprint of the human foot (Sandaliotis, Ichnusa); the water, that this place is an island; the yellowish colour, the heat of the Sun and the always bad air, especially in summer; the wreath of olive, that they live among themselves very peacefully, use no arms and make no war; the green dress, that this place is fertile in all things; the ears of wheat, that there is an abundance of it there; the sardonia, a notable thing: whoever eats it dies as if laughing, whence the proverb of Sardonic laughter; the mouflon, that it is found in no other place in Europe except Corsica and this island, that the ancient Sardinians used its skins for their armour, that cordovan leather is made of them, and that the animals are very good to eat",
+     "what_frtrans": "Une femme de corps robuste et de couleur jaunâtre, sur un rocher en forme de plante d'un pied humain entouré d'eau, avec une guirlande d'olivier sur la tête, vêtue de vert ; à côté d'elle un animal appelé mouflon, qui a la peau et les pieds comme des cerfs, et les cornes semblables à celles du bélier, mais tournées en arrière et recourbées, et est de la grandeur d'un cerf moyen ; dans la main droite une botte d'épis de blé, dans la gauche de l'herbe sardonie ou renoncule, semblable à l'ache sauvage",
+     "meaning_frtrans": "Le corps robuste et le rocher, que les Sardes sont des hommes de corps robuste, de mœurs dures et rustiques, disposés aux fatigues ; le rocher en forme de pied, que l'île est faite à la ressemblance de l'empreinte du pied humain (Sandaliotis, Ichnusa) ; l'eau, que ce lieu est une île ; la couleur jaunâtre, l'ardeur du Soleil et le mauvais air qui y règne toujours, surtout en été ; la guirlande d'olivier, qu'ils vivent entre eux très pacifiquement, n'emploient pas d'armes et ne se font pas la guerre ; le vêtement vert, que ce lieu est fertile en toutes choses ; les épis de blé, qu'il y en a ici en abondance ; la sardonie, chose remarquable : celui qui la mange meurt comme en train de rire, d'où le proverbe du rire sardonique ; le mouflon, qu'on n'en trouve en nul autre lieu d'Europe, excepté en Corse et dans cette île, que les anciens Sardes se servaient de ses peaux pour armure, qu'on en fait des cuirs de Cordoue, et que ces animaux sont très bons à manger"
+    }
+   ],
+   "motifs": [
+    "rock",
+    "water",
+    "olive-crown",
+    "mouflon",
+    "ears-of-grain",
+    "sardonia"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42252,6 +42416,29 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Прекраснейшая женщина, одетая в пышное и богатое одеяние, сидящая на месте треугольной формы, окружённом водой, с головой, украшенной прекраснейшим головным убором из разных и богатых самоцветов; в правой руке кадуцей, в левой пучок разных цветов, среди которых смешаны несколько маков; рядом с ней два больших снопа пшеницы и один — чудесного тростника Эмдосия, ныне называемого сахарным тростником, а с одной стороны гора Этна, из которой выходят дым и языки пламени",
+     "meaning": "Красота и пышное, богатое одеяние — благородство и красота всего острова, богатые и благородные города, поселения, усадьбы, замки; головной убор из самоцветов — сицилийцы острого ума и благородны в изобретениях; кадуцей — красноречие сицилийцев, изобретателей искусства красноречия, буколических и пастушеских стихов; сноп сахарного тростника, маки с разными цветами — величайшее плодородие острова; треугольное место — название Триквестра по треугольной форме; два больших снопа пшеницы — зерна так много, что во многих местах оно умножается с огромным приростом (Цицерон назвал остров житницей римлян); гора Этна — примечательное на острове, достойное упоминания",
+     "what_en": "A very beautiful woman dressed in a sumptuous and rich garment, sitting upon a place of triangular shape surrounded by water, with her head adorned with a very beautiful headdress of various rich gems; in her right hand a caduceus, in her left a bunch of various flowers, among which some poppies are mixed; beside her two great sheaves of wheat and one of the marvellous reed Emdosia, today called sugar cane, and on one side Mount Etna, from which smoke and flames of fire come out",
+     "meaning_en": "Her beauty and the sumptuous and rich garment, the nobility and beauty of the whole island, with its rich and noble cities, towns, villages and castles; the headdress of gems, that the Sicilians are of keen intellect and noble in their inventions; the caduceus, the eloquence of the Sicilians, inventors of the art of oratory and of bucolic and pastoral verse; the bundle of sugar canes, and the poppies with the various flowers, the very great fertility of the island; the place of triangular shape, the name Triquetra from its triangular form; the two great sheaves of wheat, that there is so much of it that in many places it multiplies with very great increase (Cicero called the island the granary of the Romans); Mount Etna, a notable thing of this island, worthy of mention",
+     "what_frtrans": "Une très belle femme vêtue d'un vêtement somptueux et riche, assise sur un lieu de forme triangulaire entouré d'eau, la tête ornée d'une très belle coiffure de gemmes variées et riches ; dans la main droite un caducée, dans la gauche un bouquet de fleurs variées, et parmi elles quelques pavots mêlés ; à côté d'elle deux grandes gerbes de blé et un faisceau de l'admirable canne Emdosia, aujourd'hui appelée canne à sucre, et d'un côté le mont Etna, d'où sortent de la fumée et des flammes de feu",
+     "meaning_frtrans": "Sa beauté et le vêtement somptueux et riche, la noblesse et la beauté de toute l'île, avec ses villes riches et nobles, bourgs, villages et châteaux ; la coiffure de gemmes, que les Siciliens sont d'un talent aigu et nobles dans leurs inventions ; le caducée, l'éloquence des Siciliens, inventeurs de l'art oratoire et des vers bucoliques et pastoraux ; le faisceau de cannes à sucre, et les pavots avec les fleurs variées, la très grande fertilité de l'île ; le lieu de forme triangulaire, le nom de Triquètre d'après sa forme triangulaire ; les deux grandes gerbes de blé, qu'il y en a une telle abondance qu'en beaucoup de lieux il se multiplie à très grand intérêt (Cicéron appela cette île le grenier des Romains) ; le mont Etna, chose notable de cette île, digne d'être mentionnée"
+    }
+   ],
+   "motifs": [
+    "triangle",
+    "water",
+    "jewel",
+    "caduceus",
+    "bouquet",
+    "poppy",
+    "sheaf",
+    "mountain",
+    "smoke",
+    "flame",
+    "sugar-cane"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42342,6 +42529,29 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Молодая женщина, богато одетая, с зеркалом в левой руке, в которое она внимательно смотрится, правой рукой прихорашивающая лицо; рядом с ней несколько воробьёв, птиц похотливых и сладострастных, и горностай",
+     "meaning": "Воробьи — птицы похотливые и сладострастные; горностай, по Альциато, белый и чистый, означает человека, который, чтобы казаться красивым и сластолюбивым, холит волосы, лицо и грудь",
+     "what_en": "A young woman richly dressed, with a mirror in her left hand in which she gazes at herself attentively, and her right hand in the act of beautifying her face; beside her some sparrows, lascivious and lustful birds, and an ermine",
+     "meaning_en": "The sparrows, lascivious and lustful birds; the ermine, white and spotless, signifies, according to Alciato, a man who, to seem handsome and lascivious, tends his hair, his face and his breast",
+     "what_frtrans": "Une jeune femme richement vêtue, avec un miroir dans la main gauche dans lequel elle se regarde avec attention, et la main droite en train de s'embellir le visage ; à côté d'elle quelques moineaux, oiseaux lascifs et luxurieux, et une hermine",
+     "meaning_frtrans": "Les moineaux, oiseaux lascifs et luxurieux ; l'hermine, blanche et nette, désigne, selon Alciat, un homme qui, pour paraître beau et lascif, soigne sa chevelure, son visage et sa poitrine"
+    },
+    {
+     "what": "У древних, как видно у Пьерио Валериано: женщина в варварском убранстве, будто слегка почёсывающая голову одним пальцем",
+     "meaning": "В тексте не толкуется",
+     "what_en": "Among the ancients, as is seen in Pierio Valeriano: a woman in barbarous adornment, appearing to rub her head lightly with one finger",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Chez les anciens, comme on le voit chez Pierio Valeriano : une femme en parure barbare, faisant mine de se frotter légèrement la tête d'un doigt",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "mirror",
+    "sparrow",
+    "ermine"
    ],
    "part": 1,
    "num": "",
@@ -42436,6 +42646,21 @@
       8
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Худая женщина в очень тонком, совсем лёгком одеянии, с обнажённой грудью, левой рукой опирающаяся на посох, с веером в правой руке, показывающая, будто обмахивается",
+     "meaning": "Худоба — вещество тела испаряется от жара, который его растворяет; одеяние и обнажённая грудь — признаки жаркого времени года, когда люди носят очень лёгкие одежды, и жара, который действительно находится в этом изнеможении; опора на посох — нужда в опоре, нет достаточных сил самого по себе, слабость сил человеческого тела; веер — двигая нагретый воздух, он освобождает место более прохладному, что показывает тягость от жара",
+     "what_en": "A thin woman in a very fine, very light garment, with her bosom uncovered, leaning with her left hand on a staff, with a fan in her right hand, appearing to fan herself",
+     "meaning_en": "The thinness, that the substance of the body exhales through the heat that dissolves it; the garment and the bare bosom, signs of the hot season, in which men wear very light clothing, and of the heat actually present in this languor; the leaning on the staff, the need of support and lack of sufficient strength in oneself, a weakness of the strength of the human body; the fan, which by moving the warmed air makes room for cooler air, shows the trouble of the heat",
+     "what_frtrans": "Une femme maigre, d'un vêtement très fin, très légèrement vêtue, la poitrine découverte, s'appuyant de la main gauche sur un bâton, avec un éventail dans la main droite, faisant mine de s'éventer",
+     "meaning_frtrans": "La maigreur, que la substance du corps s'exhale par la chaleur qui la dissout ; le vêtement et la poitrine nue, signes de la saison chaude, où les hommes usent de vêtements très légers, et de la chaleur qui se trouve actuellement dans cette langueur ; l'appui sur le bâton, le besoin de soutien et le manque de forces suffisantes par soi-même, une faiblesse des forces du corps humain ; l'éventail, qui en mouvant l'air échauffé fait place à un air plus frais, montre la gêne de la chaleur"
+    }
+   ],
+   "motifs": [
+    "staff",
+    "fan",
+    "bare-breast"
    ],
    "part": 1,
    "num": "",
@@ -42542,6 +42767,39 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в белое, с правой рукой на груди и с собачкой рядом",
+     "meaning": "Правая рука на груди означает цельность души; собачка по собственной склонности означает также верность и честность",
+     "what_en": "A woman dressed in white, with her right hand on her breast and a little dog beside her",
+     "meaning_en": "The right hand on the breast signifies integrity of spirit; the little dog, by its own natural inclination, likewise signifies fidelity and loyalty",
+     "what_frtrans": "Une femme vêtue de blanc, avec la main droite sur la poitrine et un petit chien auprès d'elle",
+     "meaning_frtrans": "La main droite sur la poitrine signifie l'intégrité de l'âme ; le petit chien, par son inclination propre, signifie de même la fidélité et la loyauté"
+    },
+    {
+     "what": "Женщина, одетая в тончайшее платье, с зажжённым фонарём в одной руке, в который она внимательно смотрит, и с маской, разбитой в нескольких местах, в другой, в позе того, кто бросает её о какую-нибудь стену или камень",
+     "meaning": "Тонкое платье показывает, что в словах честного человека должна открываться искренняя душа без препятствия, поскольку слова для мыслей нашей души — то же, что платье для нагого тела; фонарь означает душу и наше сердце, а свет, который проходит наружу сквозь стекло, — слова и внешние поступки; как фонарь посылает наружу тот самый свет, который рождается внутри него, так и честный человек должен быть внутри и снаружи одного и того же качества; маска, которую она бросает на землю и разбивает, показывает презрение к притворству и двоедушию",
+     "what_en": "A woman dressed in a very fine garment, with a lit lantern in one hand, into which she gazes attentively, and in the other a mask broken in several places, in the act of dashing it against some wall or stone",
+     "meaning_en": "The fine garment shows that in the words of a loyal man the sincere spirit must be revealed, without hindrance, since words are to the thoughts of our spirit what a garment is to a naked body; the lantern stands for the soul and for our heart, and the brightness that shines out through the glass is the words and outward actions; as the lantern sends out the very same light that is born within it, so the loyal man must be of the same quality within and without; the mask that she throws to the ground and breaks shows contempt for pretence and for duplicity of spirit",
+     "what_frtrans": "Une femme vêtue d'un vêtement très fin, avec une lanterne allumée dans une main, dans laquelle elle regarde avec attention, et dans l'autre un masque brisé en plusieurs endroits, dans l'attitude de le jeter contre quelque mur ou quelque pierre",
+     "meaning_frtrans": "Le vêtement fin montre que dans les paroles de l'homme loyal on doit découvrir l'âme sincère et sans obstacle, les paroles étant pour les pensées de notre âme comme le vêtement pour un corps nu ; la lanterne représente l'âme et notre cœur, et l'éclat qui perce à l'extérieur à travers le verre figure les paroles et les actions extérieures ; comme la lanterne envoie au dehors la même lumière qui naît en elle, ainsi l'homme loyal doit être au-dedans et au-dehors de la même qualité ; le masque qu'elle jette à terre et brise montre le mépris de la feinte et de la duplicité de l'âme"
+    },
+    {
+     "what": "Женщина, одетая в белое, раскрывающая грудь и показывающая собственное сердце",
+     "meaning": "Она есть соответствие души словам или делам, чтобы ей полностью верили",
+     "what_en": "A woman dressed in white, opening her breast and showing her own heart",
+     "meaning_en": "She is a correspondence of the spirit with words or with actions, so that complete faith may be placed in her",
+     "what_frtrans": "Une femme vêtue de blanc, s'ouvrant la poitrine et montrant son propre cœur",
+     "meaning_frtrans": "Elle est une correspondance de l'âme avec les paroles ou avec les actions, afin qu'on lui accorde pleinement foi"
+    }
+   ],
+   "motifs": [
+    "dog",
+    "hand-on-chest",
+    "lantern",
+    "mask",
+    "heart"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42605,6 +42863,19 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина с крыльями на руках, на ногах, на плечах и на голове, одетая в тончайший пух",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman with wings on her hands, on her feet, on her shoulders and on her head, dressed in the finest down",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme avec des ailes aux mains, aux pieds, aux épaules et à la tête, vêtue d'un duvet très fin",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "wing"
    ],
    "part": 1,
    "num": "",
@@ -42767,6 +43038,20 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Во Флоренции, в прекраснейшем убранстве: женщина, одетая в скромное и благородное одеяние, с книгой в правой руке и с двумя флейтами в левой",
+     "meaning": "Книга и флейты обозначают мысли и слова: слова — как приятные, мысли — как почётные",
+     "what_en": "In Florence, in a most beautiful pageant display: a woman dressed in a modest and elegant garment, with a book in her right hand and two flutes in her left",
+     "meaning_en": "The book and the flutes signify thoughts and words: the words as delightful, the thoughts as honourable",
+     "what_frtrans": "À Florence, dans un très bel apparat : une femme vêtue d'un habit honnête et gracieux, avec un livre dans la main droite et deux flûtes dans la gauche",
+     "meaning_frtrans": "Le livre et les flûtes signifient les pensées et les paroles : les paroles comme plaisantes, les pensées comme honorables"
+    }
+   ],
+   "motifs": [
+    "book",
+    "flute"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -42892,6 +43177,45 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина с глазами слегка впалыми, с квадратным лбом и с орлиным носом, одетая в белое, с орлом на голове, с рогом изобилия и циркулем в правой руке, высыпающая из рога изобилия драгоценные камни, деньги, ожерелья и другие дорогие вещи, и с другим рогом изобилия, полным плодов и цветов, в левой",
+     "meaning": "Впалые глаза и квадратный лоб — по сходству со львом, щедрейшим среди неразумных животных; орлиный нос — по сходству с орлом, щедрейшим среди всех птиц, который всегда оставляет часть добычи другим птицам; орёл над головой показывает, что щедрость состоит не в случайном поступке, а в навыке и намерении ума; два рога означают, что обилие богатств есть подобающее средство, чтобы вывести щедрость на свет, когда оно сопровождается благородством великодушной души; белый цвет прост и чист, без всякого искусства, как и щедрость — без надежды на низкую корысть; циркуль показывает, что щедрость следует соразмерять с богатствами и с заслугами лица, к которому она применяется",
+     "what_en": "A woman with slightly hollow eyes, a square forehead and an aquiline nose, dressed in white, with an eagle on her head, and a cornucopia and a pair of compasses in her right hand, pouring out from the cornucopia jewels, money, necklaces and other precious things, and in her left another cornucopia, full of fruits and flowers",
+     "meaning_en": "The hollow eyes and square forehead are in likeness to the lion, the most liberal among the unreasoning animals; the aquiline nose is in likeness to the eagle, the most liberal among all birds, which always leaves a part of its prey for the other birds; the eagle above the head shows that liberality does not consist in the chance act of giving, but in habit and in the intention of the mind; the two horns denote that abundance of riches is a fitting means of bringing liberality to light, when it is accompanied by the nobility of a generous spirit; white, because this colour is simple and clean, without artifice, as liberality is without hope of base self-interest; the compasses show that liberality must be measured by the riches one possesses and by the merit of the person towards whom it is exercised",
+     "what_frtrans": "Une femme aux yeux un peu creux, au front carré et au nez aquilin, vêtue de blanc, avec un aigle sur la tête, et une corne d'abondance et un compas dans la main droite, versant de la corne d'abondance des pierreries, de l'argent, des colliers et d'autres choses de prix, et dans la gauche une autre corne d'abondance pleine de fruits et de fleurs",
+     "meaning_frtrans": "Les yeux creux et le front carré sont par similitude avec le lion, très libéral parmi les animaux privés de raison ; le nez aquilin est par similitude avec l'aigle, très libéral parmi tous les oiseaux, qui laisse toujours une part de sa proie aux autres oiseaux ; l'aigle au-dessus de la tête montre que la libéralité ne consiste pas dans l'acte fortuit de donner, mais dans l'habitus et dans l'intention de l'esprit ; les deux cornes indiquent que l'abondance des richesses est un moyen convenable de faire venir à la lumière la libéralité, lorsqu'elle est accompagnée de la noblesse d'une âme généreuse ; le blanc, parce que cette couleur est simple et nette, sans artifice, comme la libéralité est sans espérance d'un vil intérêt ; le compas montre que la libéralité doit se mesurer aux richesses que l'on possède et au mérite de la personne envers laquelle s'exerce cette vertu"
+    },
+    {
+     "what": "Женщина, одетая в белое, с игральной костью в правой руке, левой рассыпающая драгоценные камни и деньги",
+     "meaning": "Игральная кость учит, что одинаково щедр и тот, кто мало даёт, имея мало, и тот, кто много даёт, имея много, лишь бы со всех сторон оставаться на ногах при основном достатке",
+     "what_en": "A woman dressed in white, with a die in her right hand, scattering jewels and money with her left",
+     "meaning_en": "The die teaches that he who gives little, having little, is equally liberal with him who gives much, having much, provided that he remains standing on all sides with his principal means intact",
+     "what_frtrans": "Une femme vêtue de blanc, avec un dé dans la main droite, répandant de la gauche des pierreries et de l'argent",
+     "meaning_frtrans": "Le dé enseigne qu'est également libéral celui qui donne peu, ayant peu, et celui qui donne beaucoup, ayant beaucoup, pourvu qu'on reste debout de tous côtés avec le fonds principal"
+    },
+    {
+     "what": "Девушка с весёлым лицом, богато одетая, с тазом, полным самоцветов и золотых монет, в левой руке, опёртым о левое бедро, и с большой горстью их в другой руке, рассыпающая их нескольким смеющимся и радостным младенцам, которые сами украшают себя ими",
+     "meaning": "Младенцы носят их напоказ из благодарности и из обязанности перед щедростью благодетеля, или чтобы показать, что и принимать милости и богатства надлежащим образом есть часть щедрости; Пьерио Валериано называет один таз древним иероглифом щедрости, а остальные предметы добавлены для завершения фигуры и пояснения изображённой щедрости",
+     "what_en": "A young girl with a cheerful face, richly dressed, with a basin full of gems and gold coins in her left hand, resting against her left hip, and a large handful of them in the other hand, scattering them to some laughing and happy little children, who adorn themselves with them",
+     "meaning_en": "The children carry them on show out of gratitude and out of the obligation owed to the liberality of the benefactor, or to show that even receiving favours and riches in due manner is a part of liberality; Pierio Valeriano assigns the basin alone as the ancient hieroglyph of liberality, and the other things are added to complete the figure and to explain the liberality depicted",
+     "what_frtrans": "Une jeune fille au visage joyeux, richement vêtue, avec un bassin plein de gemmes et de pièces d'or dans la main gauche, appuyé contre le flanc gauche, et une grosse poignée de ces pièces dans l'autre main, les répandant à quelques petits enfants rieurs et joyeux, qui s'en parent eux-mêmes",
+     "meaning_frtrans": "Les enfants les portent en montre par gratitude et par l'obligation que l'on doit à la libéralité du bienfaiteur, ou pour montrer que recevoir aussi des faveurs et des richesses de la manière due est une part de la libéralité ; Pierio Valeriano assigne le bassin seul comme ancien hiéroglyphe de libéralité, et les autres choses sont ajoutées pour l'achèvement de la figure et pour l'explication de la libéralité figurée"
+    }
+   ],
+   "motifs": [
+    "eagle",
+    "cornucopia",
+    "compass",
+    "jewel",
+    "coin",
+    "die",
+    "basin",
+    "child",
+    "necklace",
+    "fruit",
+    "flower"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -43010,6 +43334,39 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина, одетая в белое, со скипетром в правой руке, с колпаком в левой и с кошкой на земле",
+     "meaning": "Скипетр означает власть Свободы и владычество, которое она имеет сама над собой, потому что Свобода есть полное владение душой, телом и имуществом, которые разными путями движутся к благу: душа — с помощью благодати Божией, тело — с помощью добродетели, имущество — с помощью благоразумия; колпак — потому что римляне, давая свободу рабу, обривали ему волосы и давали ему носить колпак, в храме Феронии, покровительницы тех, кто приобретал свободу; кошка очень любит Свободу, и потому аланы, бургундцы и свевы носили её на эмблемах, показывая, что как это животное не терпит, когда его запирают чужой силой, так и они не терпели рабства",
+     "what_en": "A woman dressed in white, with a sceptre in her right hand and a cap in her left, and a cat on the ground",
+     "meaning_en": "The sceptre signifies the authority of Liberty and the dominion she holds over herself, Liberty being an absolute possession of spirit, of body and of goods, which by different means move towards the good: the spirit with the grace of God, the body with virtue, goods with prudence; the cap, because when the Romans wished to give liberty to a slave, after shaving his hair they had him wear the cap, in the temple of Feronia, protectress of those who acquired liberty; the cat loves Liberty greatly, and so the Alans, Burgundians and Suebi bore it on their ensigns, showing that, as this animal cannot bear to be shut up in another's power, so they were most impatient of servitude",
+     "what_frtrans": "Une femme vêtue de blanc, avec un sceptre dans la main droite et un bonnet dans la gauche, et un chat à terre",
+     "meaning_frtrans": "Le sceptre signifie l'autorité de la Liberté et l'empire qu'elle a sur elle-même, la Liberté étant une possession absolue d'âme, de corps et de biens, qui par divers moyens se meuvent vers le bien : l'âme par la grâce de Dieu, le corps par la vertu, les biens par la prudence ; le bonnet, parce que les Romains, quand ils voulaient donner la liberté à un esclave, après lui avoir rasé les cheveux, lui faisaient porter le bonnet, dans le temple de Féronia, protectrice de ceux qui acquéraient la liberté ; le chat aime beaucoup la Liberté, et c'est pourquoi les Alains, les Burgondes et les Suèves le portaient dans leurs enseignes, montrant que, comme cet animal ne peut supporter d'être enfermé dans la force d'autrui, eux aussi étaient très impatients de servitude"
+    },
+    {
+     "what": "На медали Антонина Элагабала: женщина с палицей, подобной палице Геркулеса, в левой руке и с колпаком в правой, с надписью LIBERTAS AVGVSTI ex S. C.",
+     "meaning": "Свобода, приобретённая собственной доблестью и добродетелью",
+     "what_en": "On the medal of Antoninus Elagabalus: a woman with a club, like that of Hercules, in her left hand and a cap in her right, with the inscription LIBERTAS AVGVSTI ex S. C.",
+     "meaning_en": "Liberty acquired through one's own valour and virtue",
+     "what_frtrans": "Sur la médaille d'Antonin Élagabal : une femme avec une massue, comme celle d'Hercule, dans la main gauche et un bonnet dans la droite, avec l'inscription LIBERTAS AVGVSTI ex S. C.",
+     "meaning_frtrans": "La liberté acquise par sa propre valeur et vertu"
+    },
+    {
+     "what": "Женщина с колпаком в правой руке и со сломанным ярмом на земле",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman with a cap in her right hand, and a broken yoke on the ground",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme avec un bonnet dans la main droite, et à terre un joug brisé",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "sceptre",
+    "cap",
+    "cat",
+    "club",
+    "yoke"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -43152,6 +43509,33 @@
     }
    ],
    "note_split": "См. r373: текст «Libidine, ò Lussuria.» (скан 0316) может принадлежать этой статье.",
+   "attrs": [
+    {
+     "what": "Красивая женщина с белым лицом, с волосами густыми и чёрными, взъерошенными кверху и пышными на висках, с глазами полными, блестящими и похотливыми, с вздёрнутым носом, с венком из плюща на голове, похотливо наряженная, со шкурой леопарда через плечо наискось, с пантерой рядом на земле, с левой рукой на голове пантеры",
+     "meaning": "Белое лицо, густые чёрные волосы и блестящие глаза показывают избыток крови, которая при хорошем смешении свойств служит причиной сладострастия; вздёрнутый нос — признак того же, по сходству с козлом, животным весьма сладострастным; плющ — знак сладострастия, вызванного вином (дан Вакху); шкура леопарда также означает сладострастие, потому что это животное весьма склонно к нему, и как шкура пятниста, так запятнан ум сладострастного человека дурными мыслями и желаниями; леопард питается скрытно и высасывает собственную кровь, как и сладострастие старается утолять свои желания скрытно, истощая собственную кровь и отнимая у себя силы; пантера красотой заманивает зверей, пряча голову и показывая спину, а затем пожирает их, как сладострастие красотой и лестью привлекает нас, а затем пожирает, расходуя наше время, деньги, славу, тело и пятная душу; пантеру считают самкой леопарда, и сладострастие с большей силой господствует у самок, чем у самцов",
+     "what_en": "A beautiful woman with a white face, with thick, black hair, bristling upwards and full at the temples, with full, shining and wanton eyes, with an upturned nose, with a wreath of ivy on her head, wantonly adorned, wearing a leopard skin across her body, and on the ground beside her a panther, with her left hand on the panther's head",
+     "meaning_en": "The white face, the thick, black hair and the shining eyes show an abundance of blood, which in good temperament is the cause of lust; the upturned nose is a sign of the same, by similarity to the he-goat, an animal very lustful; ivy is a sign of the lust caused by wine (given to Bacchus); the leopard skin likewise signifies lust, this animal being much inclined to it, and as the skin is spotted, so the mind of the lustful man is stained with evil thoughts and desires; the leopard feeds in hiding and sucks its own blood, as lust seeks to feed its desires in hiding, draining its own blood and taking away its own strength; the panther by its beauty lures the beasts, hiding its head and showing its back, and then devours them, as lust draws us with beauty and flattery and then devours us, consuming our time, money, fame and body and staining the soul; the panther is held to be the female of the leopard, and lust rules with greater violence in females than in males",
+     "what_frtrans": "Une belle femme au visage blanc, aux cheveux épais et noirs, hérissés vers le haut et fournis aux tempes, aux yeux gras, brillants et lascifs, au nez retroussé, avec une guirlande de lierre sur la tête, parée de façon lascive, portant en travers une peau de léopard, et à terre, à côté d'elle, une panthère, la main gauche sur la tête de la panthère",
+     "meaning_frtrans": "Le visage blanc, les cheveux épais et noirs et les yeux brillants montrent l'abondance de sang, qui en bonne complexion est cause de luxure ; le nez retroussé est signe de cela même, à l'image du bouc, animal très libidineux ; le lierre est signe de la luxure causée par le vin (donné à Bacchus) ; la peau de léopard signifie de même la luxure, cet animal y étant très enclin, et comme la peau est tachetée, ainsi est tacheté l'esprit de l'homme libidineux de pensées mauvaises et d'envies ; le léopard se repaît en cachette et suce son propre sang, comme la luxure cherche à repaître ses désirs en cachette, en vidant son propre sang et en s'ôtant les forces ; la panthère par sa beauté attire les bêtes en cachant la tête et en montrant le dos, puis les dévore, comme la luxure par la beauté et la flatterie nous attire, puis nous dévore, nous consumant le temps, l'argent, la renommée, le corps et souillant l'âme ; on tient la panthère pour la femelle du léopard, et la luxure domine avec plus de violence chez les femelles que chez les mâles"
+    },
+    {
+     "what": "Женщина, похотливо наряженная, сидящая, опираясь на левый локоть, со скорпионом в правой руке, рядом с ней козёл, разгорячённый сладострастием, и виноградная лоза с несколькими гроздьями винограда",
+     "meaning": "Скорпион означает сладострастие (по Пьерио Валериано), может быть потому, что срамные части тела астрологи посвящают скорпиону; козёл означает сладострастие, будучи весьма силён в делах Венеры; сидит, опираясь на руку, чтобы показать праздность, которой питается сладострастие; лоза — ясный признак сладострастия, по изречению Теренция: без Цереры и Вакха стынет Венера; и о лозах, которые сильно разрастаются, говорят, что они распутничают, как люди, ослеплённые сладострастием",
+     "what_en": "A woman wantonly adorned, sitting leaning on her left elbow, with a scorpion in her right hand, beside her a he-goat inflamed with lust, and a vine with some bunches of grapes",
+     "meaning_en": "The scorpion signifies lust (according to Pierio Valeriano), perhaps because the private parts of the body are dedicated by astrologers to the scorpion; the he-goat stands for lust, being very powerful in the acts of Venus; she sits leaning on her arm to show idleness, by which lust is fostered; the vine is a clear indication of lust, according to the saying of Terence: without Ceres and Bacchus, Venus grows cold; and vines that grow vigorously are said to “run to lust”, like men blinded by lust",
+     "what_frtrans": "Une femme parée de façon lascive, assise, appuyée sur le coude gauche, avec un scorpion dans la main droite, à côté d'elle un bouc enflammé de luxure, et une vigne avec quelques grappes de raisin",
+     "meaning_frtrans": "Le scorpion signifie la luxure (selon Pierio Valeriano), peut-être parce que les parties honteuses du corps sont dédiées par les astrologues au scorpion ; le bouc figure la luxure, étant très puissant dans les actes de Vénus ; elle est assise et appuyée sur le bras pour montrer l'oisiveté, dont la luxure se nourrit ; la vigne est un signe clair de luxure, selon le mot de Térence : sans Cérès et sans Bacchus, Vénus a froid ; et on dit que les vignes qui croissent avec vigueur « luxurient », comme les hommes aveuglés par la luxure"
+    }
+   ],
+   "motifs": [
+    "ivy-garland",
+    "panther",
+    "scorpion",
+    "goat",
+    "vine",
+    "grapes",
+    "leopard"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -43241,6 +43625,31 @@
     }
    ],
    "note_split": "Скан 0316: перед «Lussuria.» стоит «Libidine, ò Lussuria.» Граница с r372 (Libidine) может проходить и после этого текста; сейчас он отнесён к r373.",
+   "attrs": [
+    {
+     "what": "У древних: Фавн с венцом из руколы и гроздью винограда в руке",
+     "meaning": "Фавн — сладострастный; рукола — чтобы побуждать и сильно подстёгивать дела Венеры; похотливы те, кто чрезмерен в ласках любви, вызванной вином, которое разгорячает",
+     "what_en": "Among the ancients: a Faunus with a crown of rocket and a bunch of grapes in his hand",
+     "meaning_en": "Faunus is lustful; the rocket is to invite and greatly spur on the acts of Venus; lecherous are those who are excessive in the caresses of love caused by wine, which heats",
+     "what_frtrans": "Chez les anciens : un Faune avec une couronne de roquette et une grappe de raisin à la main",
+     "meaning_frtrans": "Le Faune est libidineux ; la roquette sert à inciter et aiguillonner fortement les actes de Vénus ; sont paillards ceux qui sont excessifs dans les caresses de l'amour causé par le vin, qui échauffe"
+    },
+    {
+     "what": "У древних: Венера на баране",
+     "meaning": "Показывает подчинение разума чувству и недозволенным вожделениям",
+     "what_en": "Among the ancients: Venus upon a ram",
+     "meaning_en": "Shows the subjection of reason to sense and to unlawful concupiscence",
+     "what_frtrans": "Chez les anciens : Vénus sur un bélier",
+     "meaning_frtrans": "Montre la sujétion de la raison au sens et aux concupiscences illicites"
+    }
+   ],
+   "motifs": [
+    "faun",
+    "rocket-wreath",
+    "grapes",
+    "venus",
+    "ram"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
