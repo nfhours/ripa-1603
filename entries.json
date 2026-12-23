@@ -62880,6 +62880,32 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина с завешенными глазами, с улыбающимся лицом, с рогом изобилия в обеих руках, которым рассыпает золото и другие очень дорогие вещи",
+     "meaning": "Глаза завязаны, потому что она раздаёт блага без рассуждения тому, кто их не заслуживает, и оставляет без дара более достойных",
+     "what_en": "A woman with veiled eyes and a laughing face, with a cornucopia in both hands, with which she scatters gold and other things of great price",
+     "meaning_en": "The eyes are bandaged because she dispenses goods without judgement to those who do not deserve them, and neglects to give to the more worthy",
+     "what_frtrans": "Une femme aux yeux voilés, au visage rieur, avec une corne d'abondance dans les deux mains, avec laquelle elle répand de l'or et d'autres choses de grand prix",
+     "meaning_frtrans": "Les yeux sont bandés parce qu'elle distribue ses richesses sans jugement à qui ne les mérite pas, et omet de donner à de plus dignes"
+    },
+    {
+     "what": "Женщина распутная, богато одетая, с красивым головным убором, полным драгоценных камней, с мягкими волосами; у бока два больших кошеля с деньгами, из которых бросает прочь большую часть; рядом две гарпии, тайком крадущие у неё деньги",
+     "meaning": "Гарпии: те, кто находится возле расточительного человека, пока он занят выбрасыванием собственного достояния, встречают его приветливо и оказывают почтение, на что указывает женское лицо гарпии; но в намерении презирают его как человека, который унижает самого себя, и их намерение уподобляется остальному телу этого чудовища, которое уродливо и зловонно",
+     "what_en": "A lascivious woman, richly dressed, with a fine headdress full of jewels and with soft hair; beside her two large purses of money, of which she throws away a great part; two harpies, who secretly steal her money",
+     "meaning_en": "The harpies: those who stay close to the prodigal man, while he is busy throwing away his own means, put on a good face for him and pay him reverence, which the female face of the harpy denotes; but in their intention they despise him, as a man who debases himself, their intention being likened to the rest of the body of this monster, which is foul and stinking",
+     "what_frtrans": "Une femme lascive, richement vêtue, avec une belle coiffure ornée de pierreries, les cheveux mous ; à ses côtés deux grandes bourses d'argent, dont elle jette au loin une grande partie ; deux harpies, qui lui dérobent l'argent en cachette",
+     "meaning_frtrans": "Les harpies : ceux qui se tiennent auprès de l'homme prodigue, tandis qu'il s'occupe à jeter au loin ses propres biens, lui font bon visage et lui rendent hommage (ce que note le visage féminin de la harpie), mais le méprisent dans leur intention, comme un homme qui s'avilit lui-même ; leur intention est semblable au reste du corps de ce monstre, qui est laid et puant"
+    }
+   ],
+   "motifs": [
+    "blindfold",
+    "cornucopia",
+    "jewel",
+    "purse",
+    "coin",
+    "harpy"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -62949,6 +62975,19 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, стоящая с вытянутыми правой рукой и кистью, а левую прижимающая к груди",
+     "meaning": "Вытянутая правая рука — знак обещания чего-либо; левая на груди показывает, что человек ручается другим своей честью, давая клятву, ради сохранения самого себя, которое главным образом зависит от груди и сердца",
+     "what_en": "A woman standing with her right arm and hand stretched out, her left held to her breast",
+     "meaning_en": "The right arm stretched out is a sign of promising something; the left at the breast shows that one gives others assurance upon one's own faith, by oath, for the preservation of oneself, which depends chiefly on the breast and the heart",
+     "what_frtrans": "Une femme debout, le bras et la main droite tendus, la gauche tenue contre la poitrine",
+     "meaning_frtrans": "Le bras droit tendu est l'indice qu'on promet quelque chose ; la gauche sur la poitrine montre qu'on assure autrui sur sa propre foi par le serment, pour la conservation de soi-même, laquelle dépend principalement de la poitrine et du cœur"
+    }
+   ],
+   "motifs": [
+    "hand-on-chest"
    ],
    "part": 1,
    "num": "",
@@ -63029,6 +63068,22 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Нагая и крылатая женщина с языком пламени в правой руке и белкой в левой",
+     "meaning": "Нагой её изображают, чтобы она была свободна от всякой помехи в действии; крылатой — из-за быстроты и скорости, признаков готовности; огонь в руке означает живость ума, которая обнаруживается в действиях проворной натуры, и у людей один настолько более готов, чем другой, насколько больше причастен этой стихии; белку изображают потому, что это быстрейшее животное",
+     "what_en": "A naked, winged woman with a flame of fire in her right hand and a squirrel in her left",
+     "meaning_en": "She is depicted naked because she is free of every impediment to action; winged for promptness and speed, which are signs of readiness; the fire in her hand signifies vivacity of wit, which is revealed in the actions of a ready nature, and one man is readier than another in proportion as he partakes more of this element; the squirrel is depicted because it is a very swift animal",
+     "what_frtrans": "Une femme nue et ailée, avec une flamme de feu dans la main droite et un écureuil dans la gauche",
+     "meaning_frtrans": "On la représente nue pour être libre de tout empêchement à l'action ; ailée, pour la célérité et la vitesse, signes de la promptitude ; le feu dans la main signifie la vivacité d'esprit, qui se découvre dans les opérations d'une nature prompte, et parmi les hommes l'un est plus prompt que l'autre dans la mesure où il participe davantage de cet élément ; on représente l'écureuil parce que c'est un animal très rapide"
+    }
+   ],
+   "motifs": [
+    "nudity",
+    "wing",
+    "flame",
+    "squirrel"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -63102,6 +63157,21 @@
       4
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "На медали Александра Севера: женщина с пучком колосьев пшеницы в правой руке и рогом изобилия в левой; на земле сосуд, также полный колосьев",
+     "meaning": "Фигура подобна изображениям Изобилия, описанным в начале труда; это добродетель, которая происходит от благоразумия и ограничивается обеспечением необходимого для жизни, либо себя самого, либо многих; эта хвала приписывается и Богу, как тому, кто безупречно обеспечивает все наши нужды",
+     "what_en": "On the medal of Alexander Severus: a woman with a bunch of ears of wheat in her right hand and a cornucopia in her left, with a vase on the ground likewise full of ears of wheat",
+     "meaning_en": "The figure is similar to those of Abundance described at the beginning of the work; it is a virtue deriving from prudence and restricted to providing the things necessary for living, either for oneself or for many; this praise is attributed also to God, as the one who irreproachably provides for all our needs",
+     "what_frtrans": "Sur la médaille d'Alexandre Sévère : une femme avec une botte d'épis de blé dans la main droite et une corne d'abondance dans la gauche, avec un vase à terre, également plein d'épis",
+     "meaning_frtrans": "La figure est semblable à celles de l'Abondance décrites au commencement de l'ouvrage ; c'est une vertu qui dérive de la prudence et se restreint à la provision des choses nécessaires à la vie, soit de soi-même, soit de beaucoup d'autres ; cet éloge s'attribue aussi à Dieu, comme à celui qui pourvoit sans reproche à tous nos besoins"
+    }
+   ],
+   "motifs": [
+    "ears-of-grain",
+    "cornucopia",
+    "vessel"
    ],
    "part": 1,
    "num": "",
@@ -63248,6 +63318,80 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина с двумя головами наподобие Януса: одна голова увенчана венком из колосьев пшеницы, другая — венком из лозы с плодами; в одной руке два ключа, в другой руль",
+     "meaning": "Две головы — потому что никто не может быть предусмотрительным без знания прошлого и будущего времени; ключи показывают, что недостаточно предусматривать вещи, но нужно ещё действовать, чтобы быть совершенным в добродетельных поступках, и обозначают все вещи, которые служат орудиями действий, относящихся к земле, и открывают нам лабиринты, возведённые на трудностях человеческой жизни; руль показывает, что на море провидение применяется во многих случаях, чтобы приобрести богатство и славу, а нередко и только чтобы спасти жизнь, и что провидение правит рулём нас самих и даёт надежду нашей жизни, которая, словно корабль в открытом море, поднимается и сотрясается со всех сторон ветрами судьбы",
+     "what_en": "A woman with two heads like Janus, one head wreathed with ears of wheat and the other with vine with its fruit; in one hand two keys and in the other a rudder",
+     "meaning_en": "Two heads, since no man can be provident without knowledge of the time past and of the future; the keys show that it is not enough to provide for things, but one must also act in order to be perfect in virtuous deeds, and denote all the things that are instruments of the actions belonging to the earth, and open for us the labyrinths built upon the difficulty of human living; the rudder shows that at sea providence is employed on many occasions, to acquire riches and fame, and very often only to save one's life, and that providence steers the rudder of ourselves and gives hope to our life, which, as if it were a ship on the high sea, is lifted and shaken from every side by the winds of fortune",
+     "what_frtrans": "Une femme à deux têtes, à la ressemblance de Janus, une tête ceinte d'une guirlande d'épis de blé et l'autre de vigne avec son fruit ; dans une main deux clefs, dans l'autre un gouvernail",
+     "meaning_frtrans": "Deux têtes, car aucun homme ne peut être prévoyant sans la connaissance du temps passé et du futur ; les clefs montrent qu'il ne suffit pas de pourvoir aux choses, mais qu'il faut encore agir pour être parfait dans les actes vertueux, et désignent toutes les choses qui sont des instruments des actions appartenant à la terre, et nous ouvrent les labyrinthes bâtis sur la difficulté de la vie humaine ; le gouvernail montre qu'on emploie la providence sur mer en bien des occasions, pour acquérir richesses et renommée, et très souvent seulement pour sauver sa vie, et que la providence tient le gouvernail de nous-mêmes et donne espoir à notre vie, qui, comme un navire en haute mer, est soulevée et secouée de toutes parts par les vents de la fortune"
+    },
+    {
+     "what": "На медали Проба: женщина, одетая в столу, со скипетром в правой руке и рогом изобилия в левой, с шаром у ног",
+     "meaning": "Провидение особенно присуще магистратам",
+     "what_en": "On the medal of Probus: a woman wearing a stola, with a sceptre in her right hand and a cornucopia in her left, with a globe at her feet",
+     "meaning_en": "Providence belongs particularly to magistrates",
+     "what_frtrans": "Sur la médaille de Probus : une femme vêtue d'une stola, avec un sceptre dans la main droite et une corne d'abondance dans la gauche, avec un globe à ses pieds",
+     "meaning_frtrans": "La providence appartient particulièrement aux magistrats"
+    },
+    {
+     "what": "На медали Максимина: женщина с пучком колосьев пшеницы в правой руке и копьём в левой",
+     "meaning": "Разными предметами показывает то же, что сказано о другой: провидение особенно присуще магистратам",
+     "what_en": "On the medal of Maximinus: a woman with a bunch of ears of wheat in her right hand and a spear in her left",
+     "meaning_en": "With different things she shows the same as has been said of the other: providence belongs particularly to magistrates",
+     "what_frtrans": "Sur la médaille de Maximin : une femme avec une botte d'épis de blé dans la droite et une lance dans la gauche",
+     "meaning_frtrans": "Par diverses choses, elle montre la même chose que ce qui a été dit de l'autre : la providence appartient particulièrement aux magistrats"
+    },
+    {
+     "what": "На медали Тита: женщина с рулём и с шаром",
+     "meaning": "В тексте не толкуется",
+     "what_en": "On the medal of Titus: a woman with a rudder and a globe",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Sur la médaille de Titus : une femme avec un gouvernail et un globe",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "На медали Флориана: женщина с шаром и с копьём",
+     "meaning": "В тексте не толкуется",
+     "what_en": "On a medal of Florianus: a woman with a globe and a spear",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Sur une médaille de Florien : une femme avec un globe et une lance",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "На медали Элия Пертинакса: женщина, поднимающая обе руки к небу и словно со сложенными руками обращающаяся к звезде, с надписью «Prouidentia Deorum» («Провидение богов»)",
+     "meaning": "Провидение — непосредственно от Бога, который есть податель всех благ и знаток всех вещей; если Он не обеспечивает нас необходимым, наше провидение мало или вовсе ничего не стоит",
+     "what_en": "On the medal of Helvius Pertinax: a woman raising both arms towards heaven and turning, as if with joined hands, towards a star, with the inscription “Prouidentia Deorum” (“The providence of the gods”)",
+     "meaning_en": "Providence is immediately from God, who is the giver of all goods and the knower of all things; if He does not provide us with the things necessary, our providence is worth little or nothing",
+     "what_frtrans": "Sur la médaille de Pertinax : une femme levant les deux bras vers le ciel et se tournant, presque les mains jointes, vers une étoile, avec l'inscription « Prouidentia Deorum » (« La providence des dieux »)",
+     "meaning_frtrans": "La providence vient immédiatement de Dieu, qui est le dispensateur de tous les biens et le connaisseur de toutes choses ; s'Il ne nous pourvoit pas des choses nécessaires, notre providence ne vaut que peu ou rien"
+    },
+    {
+     "what": "На медали Бальбина: женщина с рогом изобилия в левой руке и дубиной в правой, с миром у ног, с надписями «Prouidentia Deorum» («Провидение богов») и «S. C.» («по постановлению Сената»)",
+     "meaning": "В тексте не толкуется",
+     "what_en": "On the medal of Balbinus: a woman with a cornucopia in her left hand and a club in her right, with the world at her feet, with the inscriptions “Prouidentia Deorum” (“The providence of the gods”) and “S. C.” (“by decree of the Senate”)",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Sur la médaille de Balbin : une femme avec une corne d'abondance dans la main gauche et une massue dans la droite, avec le monde à ses pieds, avec les inscriptions « Prouidentia Deorum » (« La providence des dieux ») et « S. C. » (« par décret du Sénat »)",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "two-heads",
+    "wheat-wreath",
+    "vine-wreath",
+    "key",
+    "rudder",
+    "sceptre",
+    "cornucopia",
+    "globe",
+    "ears-of-grain",
+    "spear",
+    "raised-hand",
+    "joined-hands",
+    "star",
+    "club"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -63296,10 +63440,10 @@
     "Смотреться в зеркало означает познание самого себя, поскольку никто не может направлять свои поступки, если не знает собственных недостатков.",
     "Змея, когда на неё нападают, подставляет под удары всё тело, защищая голову многими витками. Этим она даёт нам понять, что ради добродетели, которая есть как бы наша голова и наше совершенство, мы должны подставлять под удары судьбы всё остальное наше, сколь бы дорого оно ни было; и это истинное благоразумие. Потому сказано в Священном Писании: «Будьте благоразумны, как змеи».",
     "§Благоразумие",
-    "Женщина с золотым шлемом на голове, окружённым венком из листьев тутового дерева. У неё два лица, как сказано выше. В правой руке держит стрелу, вокруг которой обвита рыба, называемая экнеида, или ремора, как её называют латиняне; Плиний пишет о ней, что, прикрепляясь к кораблю, она способна его остановить, и потому она поставлена как знак медлительности. В левой руке держит зеркало, глядя в него, созерцает самоё себя, а у ног у неё олень с длинными рогами, жующий жвачку.",
+    "Женщина с позолоченным шлемом на голове, окружённым венком из листьев тутового дерева. У неё два лица, как сказано выше. В правой руке держит стрелу, вокруг которой обвита рыба, называемая экнеида, или ремора, как её называют латиняне; Плиний пишет о ней, что, прикрепляясь к кораблю, она способна его остановить, и потому она поставлена как знак медлительности. В левой руке держит зеркало, глядя в него, созерцает самоё себя, а у ног у неё олень с длинными рогами, жующий жвачку.",
     "Благоразумие, по Аристотелю, есть деятельный навык с истинным разумом в отношении возможного, чтобы достигать добра и избегать зла ради цели счастливой жизни. Под счастливой жизнью следует понимать, по мнению богословов, ту, что ожидается после странствия нынешней жизни, а по мнению части философов — ту, какую можно иметь и в какой можно участвовать во время соединения души с телом. Для обеих этих целей можно и должно применять благоразумие, как, кажется, показывает Христос, Господь наш, говоря в Евангелии: «Сыны этого века благоразумнее сынов света». Качество действия не различается разнообразием целей, когда они приведены в порядок вместе, как гражданское счастье: живя в нём упорядоченно, можно сделать из него ступень, чтобы подняться к счастью, приготовленному нам на небе. Это счастье познаётся больше или меньше в зависимости от того, меньше или больше дары природы или благодати.",
     "Для объяснения лиц достаточно того, что было сказано прежде.",
-    "Золотой шлем, который у неё на голове, означает ум человека благоразумного и осмотрительного, вооружённый мудрыми советами, который легко защищается от всего, что может причинить ему вред, и весь сияет в прекрасных и достойных делах, которые совершает.",
+    "Позолоченный шлем, который у неё на голове, означает ум человека благоразумного и осмотрительного, вооружённый мудрыми советами, который легко защищается от всего, что может причинить ему вред, и весь сияет в прекрасных и достойных делах, которые совершает.",
     "Венок из листьев тутового дерева, который окружает шлем, означает, что человек мудрый и благоразумный не должен делать дела раньше времени, но должен упорядочивать их с рассудком; и потому Альциато сказал: ¶Не распускается никогда позднее тутовое дерево, / пока холод не прошёл и не угас, / и мудрый не делает дел раньше времени, / но упорядочивает их мерой и благопристойностью / (Альциато)",
     "Рыба, обвитая вокруг стрелы, указывает на то же самое. Сверх того она напоминает, что не следует быть слишком медлительным в обращении к познанному благу; Альциато выразил и это, и мне кажется не лишним записать его слова здесь ниже: ¶Что во всяком деле надо быть весьма / мудрым в речи и сосредоточенным в действии, / показывает рыба, обвитая вокруг стрелы, / которая обыкновенно останавливает корабль при сильнейшем ветре; / летит с лука, пущенный из руки, / дротик, а другая, слишком вялая и медлительная; / вредит промедление, как и быстрота и лёгкость, / средней дорогой следует идти / (Альциато)",
     "Зеркало означает познание: благоразумный не может направлять свои поступки, если не познаёт и не исправляет собственных недостатков. Это имел в виду Сократ, когда побуждал своих учеников смотреть на самих себя каждое утро в зеркало.",
@@ -63414,6 +63558,43 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина с двумя лицами, подобная Янусу, смотрящаяся в зеркало, со змеёй, обвитой вокруг руки",
+     "meaning": "Два лица означают, что благоразумие есть знание истинное и достоверное, которое распоряжается тем, что должно делать, и рождается из рассмотрения вещей прошлых и будущих вместе; смотреться в зеркало означает познание самого себя, поскольку никто не может направлять свои поступки, если не знает собственных недостатков; змея, когда на неё нападают, подставляет под удары всё тело, защищая голову многими витками, и этим даёт понять, что ради добродетели, которая есть как бы наша голова и наше совершенство, мы должны подставлять под удары судьбы всё остальное наше, сколь бы дорого оно ни было; и это истинное благоразумие",
+     "what_en": "A woman with two faces like Janus, looking at herself in a mirror, with a serpent coiled round one arm",
+     "meaning_en": "The two faces signify that prudence is a true and certain knowledge, which orders what is to be done and arises from the consideration of past and future things together; looking at oneself in a mirror signifies knowledge of oneself, since no one can regulate his actions if he does not know his own faults; the serpent, when attacked, opposes its whole body to the blows, arming its head with many coils, and gives us to understand that for the sake of virtue, which is as it were our head and our perfection, we must oppose all our other possessions, however dear, to the blows of fortune; and this is true prudence",
+     "what_frtrans": "Une femme à deux visages, semblable à Janus, se regardant dans un miroir, avec un serpent enroulé autour d'un bras",
+     "meaning_frtrans": "Les deux visages signifient que la prudence est une connaissance vraie et certaine, qui ordonne ce qu'on doit faire, et naît de la considération des choses passées et futures ensemble ; se regarder dans un miroir signifie la connaissance de soi-même, nul ne pouvant régler ses actions s'il ne connaît ses propres défauts ; le serpent, quand on le combat, oppose tout son corps aux coups, armant sa tête de nombreux replis, et nous donne à entendre que, pour la vertu, qui est comme notre tête et notre perfection, nous devons opposer aux coups de la fortune toutes nos autres choses, si chères soient-elles ; et telle est la vraie prudence"
+    },
+    {
+     "what": "Женщина с позолоченным шлемом на голове, окружённым венком из листьев тутового дерева; с двумя лицами; в правой руке стрела, вокруг которой обвита рыба, называемая экнеида, или ремора; в левой руке зеркало, глядя в которое она созерцает самоё себя; у ног олень с длинными рогами, жующий жвачку",
+     "meaning": "Два лица объясняются сказанным прежде; позолоченный шлем означает ум человека благоразумного и осмотрительного, вооружённый мудрыми советами, который легко защищается от всего, что может причинить ему вред, и весь сияет в прекрасных и достойных делах, которые совершает; венок из листьев тутового дерева означает, что человек мудрый и благоразумный не должен делать дела раньше времени, но должен упорядочивать их с рассудком; рыба, способная остановить корабль, поставлена как знак медлительности; обвитая вокруг стрелы, она указывает на то же самое и напоминает, что не следует быть слишком медлительным в обращении к познанному благу; зеркало означает познание: благоразумный не может направлять свои поступки, если не познаёт и не исправляет собственных недостатков, и это имел в виду Сократ, когда побуждал своих учеников смотреть на самих себя каждое утро в зеркало; олень показывает то же, что дротик и рыба: насколько его длинные и стройные ноги побуждают его к бегу, настолько же его замедляют тяжкий вес рогов и опасность запутаться в них среди лесов и кустарника; то, что он жуёт жвачку, отвечает рассуждению, которое предшествует решению добрых мыслей",
+     "what_en": "A woman with a gilded helmet on her head, surrounded by a wreath of mulberry leaves; with two faces; in her right hand an arrow, around which is coiled a fish called echeneis, or remora; in her left hand the mirror, in which, looking, she contemplates herself; at her feet a stag with long antlers, chewing the cud",
+     "meaning_en": "The two faces are explained by what has been said before; the gilded helmet signifies the wit of the prudent and shrewd man, armed with wise counsels, who easily defends himself from whatever may do him harm, and shines wholly in the fine and worthy works that he does; the wreath of mulberry leaves denotes that the wise and prudent man must not do things before their time, but order them with judgement; the fish, which has the power to stop a ship, is placed for slowness; coiled round the arrow, it is a sign of this same thing, and warns that one must not be too slow in applying oneself to a good that is known; the mirror signifies the prudent man's knowledge that he cannot regulate his actions if he does not know and correct his own faults, and this is what Socrates meant when he exhorted his pupils to look at themselves in the mirror every morning; the stag shows the same as the dart and the fish: for as much as its long and well-set legs urge it to run, so much does the heavy weight of its antlers slow it, and the danger of getting entangled with them among the woods and brushwood; the chewing of the cud is apt to the reasoning that precedes the resolution of good thoughts",
+     "what_frtrans": "Une femme avec un heaume doré sur la tête, entouré d'une guirlande de feuilles de mûrier ; à deux visages ; dans la main droite une flèche, autour de laquelle est enroulé un poisson appelé échénéis, ou rémora ; dans la gauche le miroir, où, en se regardant, elle se contemple elle-même ; à ses pieds un cerf aux longues cornes, qui rumine",
+     "meaning_frtrans": "Les deux visages s'expliquent par ce qui a été dit plus haut ; le heaume doré signifie l'esprit de l'homme prudent et avisé, armé de sages conseils, qui se défend aisément de tout ce qui pourrait lui faire du mal, et resplendit tout entier dans les belles et dignes œuvres qu'il accomplit ; la guirlande de feuilles de mûrier indique que l'homme sage et prudent ne doit pas faire les choses avant le temps, mais les ordonner avec jugement ; le poisson, qui a la force d'arrêter un navire, est mis pour signifier la lenteur ; enroulé autour de la flèche, il est l'indice de cette même chose, et avertit qu'on ne doit pas être trop lent à s'appliquer au bien connu ; le miroir signifie la connaissance du prudent : il ne peut régler ses actions s'il ne connaît et ne corrige ses propres défauts, et c'est ce que Socrate entendait lorsqu'il exhortait ses élèves à se regarder eux-mêmes chaque matin dans le miroir ; le cerf montre la même chose que le dard et le poisson, car autant ses jambes longues et bien disposées l'incitent à la course, autant le lourd poids des cornes le retarde, ainsi que le danger de s'y empêtrer parmi les forêts et les broussailles ; la rumination convient à la réflexion qui précède la résolution des bonnes pensées"
+    },
+    {
+     "what": "Женщина с черепом в левой руке и змеёй в правой",
+     "meaning": "Череп показывает, что для приобретения благоразумия очень полезно смотреть на конец и исход вещей; а поскольку благоразумие в значительной мере есть следствие философии, которая, по лучшим философам, есть непрерывное размышление о смерти, из этого узнают, что мысль о наших бедствиях — царская дорога к его приобретению; змея объясняется сказанным выше",
+     "what_en": "A woman with a skull in her left hand and a serpent in her right",
+     "meaning_en": "The skull shows that for the acquisition of prudence it is very helpful to look at the end and outcome of things; and since prudence is in great part an effect of philosophy, which is, according to the best philosophers, a continual meditation on death, one learns that thinking of our miseries is the royal road to acquiring it; the serpent is explained by what has been said",
+     "what_frtrans": "Une femme avec une tête de mort dans la main gauche et un serpent dans la droite",
+     "meaning_frtrans": "La tête de mort montre que, pour acquérir la prudence, il est très utile de regarder la fin et l'issue des choses ; et comme la prudence est en grande partie un effet de la philosophie, laquelle est, selon les meilleurs philosophes, une méditation continuelle de la mort, on apprend que penser à nos misères est le chemin royal pour l'acquérir ; le serpent s'explique par ce qui a été dit"
+    }
+   ],
+   "motifs": [
+    "two-faces",
+    "mirror",
+    "snake",
+    "helmet",
+    "mulberry-wreath",
+    "arrow",
+    "remora",
+    "deer",
+    "skull"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -63487,6 +63668,24 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина с лицом, закрытым покрывалом; в правой руке обнажённый меч и труба, левой берёт цепь, которая выходит из солнца и свисает с него; солнце над ней с левой стороны, а над головой фигуры голубь",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman with her face veiled; in her right hand a bare sword and a trumpet, with her left taking a chain, which comes out of a sun above her on the left side and hangs from it; above the head of the figure a dove",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme au visage voilé ; dans la main droite une épée nue et une trompette, de la gauche saisissant une chaîne, qui sort et pend d'un soleil situé au-dessus d'elle du côté gauche ; au-dessus de la tête de cette figure une colombe",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "veil",
+    "sword",
+    "trumpet",
+    "chain",
+    "sun",
+    "dove"
    ],
    "part": 1,
    "num": "",
@@ -63586,6 +63785,34 @@
       9
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина прекраснейшего и приятного вида; на шее у неё золотая цепь с подвеской в виде человеческого глаза; в правой руке циркуль, линейка, угольник, висящий отвес и зеркало, в левой две книги с надписями снаружи: на одной «Ptolomei» («Птолемея»), на другой «Vitellionis» («Вителлиона»); в одежде внизу цвет тёмный, и по мере подъёма он становится всё светлее, так что наверху светлейший",
+     "meaning": "Прекрасный и приятный вид — потому что перспектива приятна и в высшей степени радостна; подвеска с глазом — потому что она получает название от видения, так как вся основана на видимых образах и на действии зрения; орудия показывают её свойства и действия; в зеркале прямые образы отражаются, и эта наука, пользуясь светом прямым и отражённым, показывает прекрасные чудеса; книги — труды двух авторов, которые превосходно о ней писали и ею весьма прославлены, так что благодаря авторам эта наука делается очень ясной; цвета в одеждах, меняющиеся от тёмного к светлому, показывают, что действия перспективы совершаются светлотой света и темнотой тени, с некоторой постепенностью, в зависимости от расстояний и отражений",
+     "what_en": "A woman of most beautiful and graceful appearance; round her neck a gold necklace with a human eye as its pendant; in her right hand compasses, a ruler with a square, a hanging plumb line and a mirror, and in her left two books with inscriptions on the outside, “Ptolomei” (“Of Ptolemy”) on one and “Vitellionis” (“Of Witelo”) on the other; in the lower part of her dress the colour is dark, and as it rises step by step it becomes lighter, until at the top it is the lightest",
+     "meaning_en": "The beautiful and graceful appearance, because perspective is delightful and most pleasant; the pendant with the eye, because she takes her name from seeing, as the one that rests wholly on visible species and the act of vision; by the instruments her condition and operations are shown; in the mirror straight figures are reflected, and this science, making use of straight and of reflected light, makes fine marvels seen; the books are the works of two authors who, for having treated of it excellently, are much celebrated for it, so that through the authors this science is made very manifest; the colours varied in the dress from dark to light show that the operations of perspective are done with the brightness of light and the darkness of shadow in a certain gradation, according to distances and reflections",
+     "what_frtrans": "Une femme d'un aspect très beau et gracieux ; au cou un collier d'or qui a pour pendentif un œil humain ; dans la main droite un compas, une règle avec une équerre, un fil à plomb pendant et un miroir, et dans la gauche deux livres portant des inscriptions à l'extérieur : l'un « Ptolomei » (« de Ptolémée »), l'autre « Vitellionis » (« de Witelo ») ; dans le vêtement, en bas, la couleur est sombre, et, en montant de proche en proche, elle devient plus claire, de sorte qu'elle est très claire à la tête",
+     "meaning_frtrans": "L'aspect beau et gracieux, parce que la perspective est délectable et très agréable ; le pendentif avec l'œil, parce qu'elle tire son nom du voir, comme celle qui est tout entière appuyée sur les espèces visibles et l'action visuelle ; par les instruments se montrent sa condition et ses opérations ; dans le miroir, les figures droites se reflètent, et cette science, se servant de la lumière directe et de la réfléchie, fait voir de belles merveilles ; les livres sont les ouvrages de deux auteurs qui, pour en avoir fort bien traité, sont très célébrés à son sujet, de sorte que, par les auteurs, cette science se rend très manifeste ; les couleurs du vêtement, variées du sombre au clair, montrent que les opérations de la perspective se font avec la clarté de la lumière et avec l'obscurité de l'ombre, selon une certaine gradation, suivant les distances et les reflets"
+    },
+    {
+     "what": "Женщина с перспективным изображением в обеих руках, с угольниками, циркулями и другими орудиями, подходящими этому искусству, у ног",
+     "meaning": "Предметы сами дают знать о том, что в этом деле нужно",
+     "what_en": "A woman with a perspective in both hands, with squares, compasses and other instruments suited to this art at her feet",
+     "meaning_en": "The things themselves make known as much as is necessary on the subject",
+     "what_frtrans": "Une femme avec une perspective dans les deux mains, avec des équerres, des compas et d'autres instruments convenant à cet art à ses pieds",
+     "meaning_frtrans": "Les choses elles-mêmes font connaître ce qui est nécessaire à ce sujet"
+    }
+   ],
+   "motifs": [
+    "eye",
+    "compass",
+    "ruler",
+    "square",
+    "plumb-line",
+    "mirror",
+    "book",
+    "chain"
    ],
    "part": 1,
    "num": "",
@@ -63706,6 +63933,40 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в белое, с горностаем в правой руке и с лицом, закрытым покрывалом",
+     "meaning": "Белая одежда и горностай — потому что всякий грех — пятно на душе, но собственно запятнанными и нечистыми люди называются, кажется, только от любовных дел; горностай настолько чистоплотен, что, будучи заперт в нечистом месте, откуда не может выйти не запачкавшись, предпочитает умереть, чем потерять хоть в чём-либо свою белизну; закрытое покрывалом лицо означает скромность и целомудрие, и обычай покрывать голову ради целомудрия начался с памяти о Пенелопе",
+     "what_en": "A woman dressed in white, with an ermine in her right hand and her face veiled",
+     "meaning_en": "The white dress and the ermine, because every sin is a stain of the soul, but properly it seems that men are said to be stained and unclean only by venereal things; the ermine is an animal so clean that, if shut in some place of filth such that it cannot leave without soiling itself, it chooses rather to die than to lose its whiteness in any part; the veiled face signifies modesty and chastity, and the custom of veiling the head for chastity began from the memory of Penelope",
+     "what_frtrans": "Une femme vêtue de blanc, avec une hermine dans la main droite et le visage voilé",
+     "meaning_frtrans": "Le vêtement blanc et l'hermine, parce que tout péché est une tache de l'âme, mais que, semble-t-il, les hommes ne sont proprement dits tachés et impurs que par les choses vénériennes ; l'hermine est un animal si net que, enfermé en quelque lieu d'immondices, de sorte qu'il ne puisse en sortir sans se salir, il choisit plutôt de mourir que de perdre en aucune partie sa blancheur ; le visage voilé signifie la modestie et la pudicité, et l'usage de voiler la tête à la pudicité commença du souvenir de Pénélope"
+    },
+    {
+     "what": "Девочка, одетая в зелёное, с горностаем в руке, у которого на шее ошейник из золота и топазов",
+     "meaning": "Зелёная одежда означает, что целомудрие имеет целью надежду на вещи, обещанные ему в награду Христом, Господом нашим",
+     "what_en": "A girl dressed in green, with an ermine in her hand, which has round its neck a gold collar and topazes",
+     "meaning_en": "The green dress signifies that chastity has as its end the hope of the things promised to it in reward by Christ our Lord",
+     "what_frtrans": "Une fillette vêtue de vert, avec une hermine à la main, qui a au cou un collier d'or et de topazes",
+     "meaning_frtrans": "Le vêtement vert signifie que la pudicité a pour fin l'espérance des choses qui lui sont promises en récompense par le Christ Notre-Seigneur"
+    },
+    {
+     "what": "Женщина с прозрачным покрывалом, которое закрывает ей лицо, в длинной и строгой одежде; держащая левой рукой край мантии, а правой готовая взять горлицу, которая небольшим движением показывает, что летит к ней; под правой ногой черепаха",
+     "meaning": "Черепаха обозначает, что женщины целомудренные и чистые должны как можно больше оставаться в своих домах и редко ходить в места общественные и людные; горлица, потеряв подругу, как пишут, всё оставшееся ей время живёт целомудреннейшей, и потому она ставится как знак целомудрия; покрывалом дают понять, насколько женщина целомудренная и чистая должна пренебрегать украшением своей особы",
+     "what_en": "A woman with a transparent veil that covers her face, in a long and grave dress; holding a corner of her mantle with her left hand, and with her right in the act of taking a turtle dove, which seems to fly towards her with a slight movement; under her right foot a tortoise",
+     "meaning_en": "The tortoise denotes that chaste and modest women should stay as much as they can in their own houses and rarely go to public and frequented places; the turtle dove, having lost her mate, according to what they write, remains most chaste for all the time that is left to her to live, and so she is placed as a sign of chastity; by the veil it is given to understand how much the chaste and modest woman should despise the adornment of her person",
+     "what_frtrans": "Une femme avec un voile transparent qui lui couvre le visage, avec un vêtement long et grave ; tenant de la main gauche un pan du manteau, et de la droite dans l'attitude de saisir une tourterelle, qui, par un léger mouvement, semble voler vers elle ; sous le pied droit une tortue",
+     "meaning_frtrans": "La tortue signifie que les femmes pudiques et chastes doivent rester autant qu'elles peuvent dans leurs maisons, et aller rarement dans les lieux publics et fréquentés ; la tourterelle, ayant perdu sa compagne, selon ce qu'on écrit, reste très chaste tout le temps qui lui reste à vivre, c'est pourquoi on la met pour signe de pudicité ; par le voile on donne à entendre combien la femme chaste et pudique doit mépriser la parure de sa personne"
+    }
+   ],
+   "motifs": [
+    "ermine",
+    "veil",
+    "jewel",
+    "mantle",
+    "turtledove",
+    "tortoise"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -63779,6 +64040,19 @@
       4
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Младенец, одетый в разные цвета, верхом на тростнике",
+     "meaning": "Разнообразие цветов подходит детству, и тростник тоже, потому что и тот и другие показывают разнообразие и лёгкость",
+     "what_en": "An infant dressed in various colours, astride a reed",
+     "meaning_en": "The variety of colours suits childhood, and the reed too, because both show variety and lightness",
+     "what_frtrans": "Un petit enfant vêtu de diverses couleurs, à cheval sur un roseau",
+     "meaning_frtrans": "La variété des couleurs convient à l'enfance, et aussi le roseau, car celui-ci et celles-là montrent variété et légèreté"
+    }
+   ],
+   "motifs": [
+    "reed"
    ],
    "part": 1,
    "num": "",
@@ -63878,6 +64152,32 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Сияющая женщина, стоящая на колесе, с рулём рядом; в правой руке мерный локоть, в левой узда",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A radiant woman standing upright on a wheel, with a rudder beside her; in her right hand a measuring ell, in her left a bridle",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme resplendissante, debout sur une roue, avec un gouvernail à côté ; dans la main droite une aune, dans la gauche un frein",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "Женщина, одетая в белое, крылатая; в правой руке мерный шаг, или мерная палка, в левой узда",
+     "meaning": "Эта фигура представляет богиню Немесиду, потому о ней говорят, что она дочь Справедливости, и одета она в белое по сказанной причине; крылья показывают быстроту и скорость, с какой следует наказывать злодеев и награждать достойных; узда и мерный шаг означают, что она сдерживает языки и злые дела, соразмеряя так, чтобы ни наказание, ни вина не превышали чрезмерно, но чтобы вместе сохраняли подобающую меру и соразмерность, как в древнем законе: око за око, нога за ногу и жизнь за жизнь",
+     "what_en": "A woman dressed in white and winged; in her right hand a pace, or measuring rod, and in her left a bridle",
+     "meaning_en": "This figure is represented as the goddess Nemesis, and so she is said to be the daughter of Justice, and she is dressed in white for the reason stated; the wings show the speed and promptness that must be employed in punishing the wicked and in rewarding the deserving; the bridle and the measuring pace signify that she curbs tongues and evil deeds, measuring the manner so that neither the penalty nor the fault exceeds the other excessively, but they keep together a fitting measure and proportion, as in the old law: an eye for an eye, a foot for a foot, and a life for a life",
+     "what_frtrans": "Une femme vêtue de blanc et ailée ; dans la main droite un pas, ou bâton à mesurer, et dans la gauche un frein",
+     "meaning_frtrans": "On représente cette figure comme la déesse Némésis, d'où l'on dit qu'elle est fille de la Justice, et on la vêt de blanc pour la raison dite ; les ailes montrent la vitesse et la promptitude qu'on doit employer à punir les méchants et à récompenser les méritants ; le frein et le pas à mesurer signifient qu'elle retient les langues et les mauvaises œuvres, en mesurant de manière que ni la peine ni la faute ne dépassent excessivement la mesure, mais qu'elles gardent ensemble une mesure et une proportion convenables, comme dans l'ancienne loi : œil pour œil, pied pour pied et vie pour vie"
+    }
+   ],
+   "motifs": [
+    "wheel",
+    "rudder",
+    "ruler",
+    "bridle",
+    "wing",
+    "nemesis"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -63970,6 +64270,19 @@
       6
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Девушка, одетая в белое, с голубем в руке",
+     "meaning": "Чистоту изображают девушкой, потому что она пребывает в нежных сердцах, где ещё не укоренилась злоба; белая одежда подобает такому состоянию ума, так как белизна более всякого другого цвета причастна свету, чище и совершеннее которого нет ни одного ощутимого свойства, и этим показывается, что чистота более всех других добродетелей подобна божеству; белый голубь показывает простоту и чистоту жизни: и цветом, который он сохраняет со всей нежностью, и природным обычаем — с единственной чистотой наслаждаться своим спутником, не желая и не ища ничего иного как цели природных желаний любви",
+     "what_en": "A young girl, dressed in white, with a dove in her hand",
+     "meaning_en": "Purity is depicted as a young girl because it dwells in tender hearts, where malice has not yet taken root; the white garment is fitting to such a disposition of mind, as whiteness, more than any other colour, partakes of light, than which no sensible accident is purer or more perfect, and in this way it is shown that purity, more than all the other virtues, resembles the divinity; the white dove shows the simplicity and purity of life, both by the colour, which it maintains with every delicacy, and by its natural habit, which is to enjoy its mate with singular purity, without desiring or wishing for anything else, as the end of the natural desires of love",
+     "what_frtrans": "Une jeune fille, vêtue de blanc, avec une colombe à la main",
+     "meaning_frtrans": "On représente la pureté comme une jeune fille, parce qu'elle réside dans les cœurs tendres, où la malice n'a pas encore pris racine ; le vêtement blanc convient à une telle disposition d'esprit, comme la blancheur, plus que toute autre couleur, participe de la lumière, dont nul accident sensible n'est plus pur ni plus parfait, et il se montre aussi de cette manière que la pureté, plus que toutes les autres vertus, ressemble à la divinité ; la colombe blanche montre la simplicité et la pureté de la vie, par la couleur qu'elle conserve avec toute délicatesse et par la coutume naturelle qu'elle a de jouir avec une singulière pureté de son compagnon, sans désirer ni vouloir rien d'autre, pour fin des désirs naturels d'amour"
+    }
+   ],
+   "motifs": [
+    "dove"
    ],
    "part": 1,
    "num": "",
@@ -64070,6 +64383,19 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в белое, с изяществом держащая петуха",
+     "meaning": "Белая одежда — по причине, сказанной в других местах; петух у древних означал чистоту и искренность души, как сообщает Пьерио Валериано в 24-й книге; потому Пифагор приказал своим ученикам кормить петуха, то есть чистоту и искренность их душ, и Сократ у Платона, когда должен был умереть, оставил в завещании петуха Эскулапу, желая показать, что отдаёт божественной благости, исцеляющей все недуги, свою душу чистой и искренней, какой она была прежде",
+     "what_en": "A woman dressed in white, holding a cock with fine grace",
+     "meaning_en": "The white dress is for the reason given in other places; the cock, as Pierio Valeriano reports in book 24, signified among the ancients the purity and sincerity of the soul; so Pythagoras commanded his pupils that they should feed the cock, that is, the purity and sincerity of their souls, and Socrates in Plato, when he was about to die, left in his will a cock to Aesculapius, wishing to show that he rendered to the divine goodness, healer of all ills, his soul pure and sincere as it had been before",
+     "what_frtrans": "Une femme vêtue de blanc, tenant avec belle grâce un coq",
+     "meaning_frtrans": "Le vêtement blanc, pour la raison dite en d'autres lieux ; le coq, comme le rapporte Pierio Valeriano, livre 24, signifiait chez les anciens la pureté et la sincérité de l'âme ; c'est pourquoi Pythagore commanda à ses élèves de nourrir le coq, c'est-à-dire la pureté et la sincérité de leurs âmes, et Socrate, chez Platon, sur le point de mourir, laissa dans son testament un coq à Esculape, voulant montrer qu'il rendait à la bonté divine, guérisseuse de tous les maux, son âme pure et sincère comme elle était auparavant"
+    }
+   ],
+   "motifs": [
+    "rooster"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -64160,6 +64486,23 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина, одетая в белое покрывало, с печальным и заплаканным лицом, обращённым к небу, и с правой рукой на груди; показывающая другую руку, искусанную лютыми и ядовитыми змеями",
+     "meaning": "Печаль лица показывает, каково чувство жалобы; глаза заплаканные, обращённые к небу, потому что жалоба обращается к Богу, «Живущему на небесах»; рука, искусанная змеями, обозначает, что жалоба имеет своими основаниями обиды и несправедливости, обозначенные змеями; белая одежда и рука на груди показывают невинность и безупречность, благодаря которым эта жалоба действенна",
+     "what_en": "A woman dressed in a white veil, with a sad and tearful face turned to heaven and her right hand at her breast; showing her other hand bitten by fierce and venomous serpents",
+     "meaning_en": "The sadness of the face shows what the feeling of complaint is; the tearful eyes are turned to heaven because complaint is addressed to God, “who dwells in the heavens”; the hand bitten by serpents denotes that complaint has as its grounds the offences and injuries signified by the serpents; the white dress and the hand on the breast show innocence and integrity, through which this complaint has efficacy",
+     "what_frtrans": "Une femme vêtue d'un voile blanc, avec le visage triste et baigné de larmes tourné vers le ciel et la main droite sur la poitrine ; montrant l'autre main mordue par de cruels et venimeux serpents",
+     "meaning_frtrans": "La tristesse du visage montre quelle est l'affection de la plainte ; les yeux baignés de larmes sont tournés vers le ciel parce que la plainte s'adresse à Dieu, « celui qui habite dans les cieux » ; la main mordue par des serpents dénote que la plainte a pour raisons les offenses et les injures, signifiées par les serpents ; le vêtement blanc et la main sur la poitrine montrent l'innocence et l'intégrité, par lesquelles cette plainte a de l'efficacité"
+    }
+   ],
+   "motifs": [
+    "veil",
+    "raised-eyes",
+    "tears",
+    "hand-on-chest",
+    "snake"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -64224,6 +64567,19 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в рыжевато-коричневое, с одиноким воробьём на голове",
+     "meaning": "Рыжевато-коричневое — потому что древние на похоронах и в своих несчастьях одевались в этот цвет; воробей — птица с меланхоличным и печальным пением",
+     "what_en": "A woman dressed in tawny, with a solitary sparrow on her head",
+     "meaning_en": "Tawny, because the ancients in funerals and in their adversities dressed in that colour; the sparrow, a bird with a melancholy and sad song",
+     "what_frtrans": "Une femme vêtue de tanné, avec un passereau solitaire sur la tête",
+     "meaning_frtrans": "Le tanné, parce que les anciens, dans les deuils et dans leurs adversités, se vêtaient de cette couleur ; le passereau, oiseau qui a un chant mélancolique et triste"
+    }
+   ],
+   "motifs": [
+    "sparrow"
    ],
    "part": 1,
    "num": "",
@@ -64337,6 +64693,30 @@
       10
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, стоящая на основании кубической формы, с отвесом в правой руке",
+     "meaning": "Кубическая фигура означает землю, которая с трудом приходит в движение, так как находится на своём собственном месте; куб означает покой и отдых, потому что одинаково устойчиво стоит при любом положении; отвес показывает, что покой и отдых всех вещей — их цель и совершенство: человек обретает покой, когда движения его мысли и поступков упорядочены и направлены к иной жизни, как отвес, который висит прямо, чтобы достичь места своего покоя",
+     "what_en": "A woman standing upon a base of cubic shape, with a plumb line in her right hand",
+     "meaning_en": "The cubic figure signifies the earth, which moves with difficulty because it is in its own proper place; the cube signifies quiet and rest, being equally settled in every position; the plumb line shows that the quiet and rest of all things is their end and perfection: man is quiet when the movements of his thought and of his actions are regulated and directed to the other life, like the plumb line, which hangs straight in order to reach the place of its quiet",
+     "what_frtrans": "Une femme debout sur une base de forme cubique, avec un fil à plomb dans la main droite",
+     "meaning_frtrans": "Le cube signifie la terre, qui se meut difficilement parce qu'elle est dans son lieu propre ; le cube signifie repos et quiétude, puisqu'il est posé également de toutes les façons ; le fil à plomb montre que le repos et la quiétude de toutes choses sont leur fin et leur perfection : l'homme se repose lorsque les mouvements de sa pensée et de ses actions sont réglés et dirigés vers l'autre vie, comme le fil à plomb, qui pend droit pour arriver au lieu de son repos"
+    },
+    {
+     "what": "Женщина строгого и почтенного вида, одетая в чёрное, с каким-нибудь знаком религии при себе; на головном уборе у неё гнездо, в котором аист, совсем облезлый от старости, отдыхающий в гнезде и питаемый заботой детей",
+     "meaning": "Религиозное одеяние — потому что только ради религии стоит оставить всякий другой интерес; строгий и почтенный вид — потому что такому образу жизни нужны здравый рассудок и твёрдое намерение, заметные в выражении лица и в складе тела; чёрная одежда показывает твёрдость мыслей и покой ума, а ещё — что человек, заботящийся о собственном покое, остаётся неизвестным миру; аист учит, что в старости прежде всего следует добиваться того малого покоя, какой можно найти, когда, утомлённые земным и бренным, мы стремимся к небесному и вечному",
+     "what_en": "A woman of grave and venerable aspect, dressed in black, with some sign of religion about her; upon her headdress a nest, in which a stork, completely bare of feathers through old age, resting in the nest and fed by the piety of its children",
+     "meaning_en": "The religious dress, because religion alone deserves that every other interest be set aside; the grave and venerable aspect, because such a kind of life needs sound judgement and firm purpose, noted in the look of the face and in the composition of the body; the black garment shows firmness of thoughts and quiet of the mind, and also that the man who attends to his own quiet is obscure in the eyes of the world; the stork teaches that in old age above all we should seek that little quiet which can be found, when, weary of earthly and perishable things, we aspire to heavenly and everlasting ones",
+     "what_frtrans": "Une femme d'aspect grave et vénérable, vêtue de noir, avec quelque signe de religion sur elle ; sur sa coiffure un nid, dans lequel une cigogne toute déplumée par la vieillesse, qui se repose dans le nid et est nourrie par la piété de ses enfants",
+     "meaning_frtrans": "L'habit religieux, parce que la religion seule mérite qu'on laisse de côté tout autre intérêt ; l'aspect grave et vénérable, parce que cette sorte de vie a besoin d'un jugement entier et d'une intention ferme, remarquée dans l'aspect du visage et dans la composition du corps ; le vêtement noir montre la fermeté des pensées et le repos de l'esprit, et encore que l'homme qui s'applique à son propre repos est obscur aux yeux du monde ; la cigogne apprend que c'est surtout dans la vieillesse qu'on doit rechercher ce peu de repos qu'on peut trouver, quand, las des choses terrestres et caduques, nous aspirons aux choses célestes et perpétuelles"
+    }
+   ],
+   "motifs": [
+    "plumb-line",
+    "cube",
+    "nest",
+    "stork"
    ],
    "part": 1,
    "num": "",
@@ -64608,6 +64988,57 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина, одетая в небесный цвет, стоящая ногами на нескольких крылатых и чудовищных змеях, которых она держит связанными уздой",
+     "meaning": "Одежда небесного цвета — потому что разум всегда должен сообразоваться с небом и иметь блеск и ясность; узда — знак рассуждения и разума, которым обуздываются и укрощаются все низшие желания; их представляют в виде змей, потому что они кусают душу, побуждая её к греху",
+     "what_en": "A woman dressed in sky-blue, standing with her feet upon some winged and monstrous serpents, which she holds bound with a bridle",
+     "meaning_en": "The sky-blue dress, because reason must always conform to heaven and have splendour and clarity; the bridle is a sign of discourse and of reason, by which all the lower appetites are held in check and subdued; they are represented in the form of serpents because they bite the soul, urging it to sin",
+     "what_frtrans": "Une femme vêtue de bleu céleste, les pieds posés sur quelques serpents ailés et monstrueux, qu'elle tient liés avec un frein",
+     "meaning_frtrans": "Le vêtement de couleur bleu céleste, parce que la raison doit toujours se conformer au ciel et avoir éclat et clarté ; le frein est l'indice du raisonnement et de la raison, par laquelle tous les appétits inférieurs, qui se représentent sous la figure de serpents, sont tenus en bride et domptés ; ils sont des serpents parce qu'ils mordent l'âme en l'incitant à pécher"
+    },
+    {
+     "what": "Девушка, вооружённая, с золотым венцом на голове и обнажёнными руками, с мечом в правой руке и с уздой в левой, которой она обуздывает льва, опоясанная белой повязкой, сплошь расписанной знаками арифметики",
+     "meaning": "Её изображают юной и вооружённой, потому что её защищает и поддерживает сила мудрости; золотой венец показывает, что один лишь разум способен открывать людей доблестных и придавать им блеск, славу, цену и ясность; обнажённые руки — дела, начало которых истинный разум, без пятна и подозрения; меч — строгость, которую необходимо применять разуму, чтобы сохранять поле добродетелей чистым от пороков; узда во рту льва — чувство, подчинённое разуму, само по себе весьма свирепое и неукротимое; знаки арифметики — потому что ими составляются расчёты, доказывающие действительные вещи, как разумом доказывается всё, что относится к нашему благу",
+     "what_en": "A girl, armed, with a crown of gold on her head and bare arms, with a sword in her right hand and a bridle in her left, with which she curbs a lion, girded with a white band painted all over with notes of arithmetic",
+     "meaning_en": "She is depicted young and armed because she is defended and maintained by the vigour of wisdom; the crown of gold shows that reason alone suffices to bring men of worth to light and to give them splendour, fame, esteem and clarity; the bare arms are the works which take their beginning from true reason, without stain or suspicion; the sword is the rigour that reason must use to keep the field of the virtues clean of the vices; the bridle in the lion's mouth is the sense subjugated to reason, in itself most fierce and untamed; the notes of arithmetic, because with them reckonings are made which prove real things, just as by reason everything that belongs to our good is proved and known",
+     "what_frtrans": "Une jeune fille, armée, avec la couronne d'or sur la tête et les bras nus, avec une épée dans la main droite et un frein dans la gauche, avec lequel elle bride un lion, ceinte d'un bandeau blanc, peint tout entier de notes d'arithmétique",
+     "meaning_frtrans": "On la représente jeune et armée, parce qu'elle est défendue et maintenue par la vigueur de la sagesse ; la couronne d'or montre que la raison seule suffit à faire découvrir les hommes de valeur et à leur donner éclat, renommée, prix et clarté ; les bras nus sont les œuvres qui ont leur principe dans la vraie raison, sans tache ni soupçon ; l'épée est la rigueur que la raison doit employer pour maintenir net le champ des vertus des vices ; le frein dans la bouche du lion est le sens soumis à la raison, lui qui est en soi très féroce et indompté ; les notes d'arithmétique, parce que par elles se font les calculs qui prouvent les choses réelles, comme par la raison on prouve et on connaît tout ce qui appartient à notre bien"
+    },
+    {
+     "what": "Девушка, одетая в небесный цвет, с небольшой золотой хламидой, с копьём в правой руке, обнимающая левой лавр, на котором висит щит с головой Медузы, нарисованной посередине, со шлемом на голове, с пламенем в качестве навершия",
+     "meaning": "Причина одежды и золотой хламиды сказана в фигурах выше; копьё означает власть: разум — царица, которая повелевает во всём царстве устроения человека; лавр с висящей головой Медузы показывает победу разума над врагами, противными добродетели, которых он делает оцепенелыми; шлем означает силу и мудрость разума; пламя показывает, что свойство разума — возноситься к небу и уподобляться Богу",
+     "what_en": "A girl, dressed in sky-blue, with a small chlamys of gold, with a spear in her right hand, embracing with her left a laurel from which hangs a shield with the head of Medusa painted in the middle of it, with a helmet on her head with a flame for a crest",
+     "meaning_en": "The reason for the dress and the chlamys of gold has been given in the figures above; the spear signifies authority: reason is the queen who commands in the whole kingdom of the composition of man; the laurel tree with the head of Medusa hanging from it shows the victory that reason has over the enemies contrary to virtue, which makes them stupefied; the helmet notes the fortitude and the wisdom of reason; the flame shows that it is the property of reason to raise itself towards heaven and to make itself like God",
+     "what_frtrans": "Une jeune fille, vêtue de bleu céleste, avec une petite chlamyde d'or, avec une lance dans la main droite, embrassant de la gauche un laurier auquel est suspendu un bouclier avec la tête de Méduse peinte au milieu, avec un heaume sur la tête, avec une flamme pour cimier",
+     "meaning_frtrans": "La raison du vêtement et de la chlamyde d'or a été dite dans les figures ci-dessus ; la lance signifie l'empire : la raison est la reine qui commande dans tout le royaume de la composition de l'homme ; l'arbre de laurier avec la tête de Méduse qui y est suspendue montre la victoire que la raison remporte sur les ennemis contraires à la vertu, qu'elle rend stupéfaits ; le heaume note la force et la sagesse de la raison ; la flamme montre que c'est le propre de la raison de s'élever vers le ciel et de se rendre semblable à Dieu"
+    },
+    {
+     "what": "Женщина, матрона прекраснейшего вида, с плетью в правой руке и с уздой в левой",
+     "meaning": "Как коня укрощают уздой, а детей плетью, так разум управляет дурными страстями человека и укрощает их",
+     "what_en": "A woman, a matron of most beautiful aspect, with a whip in her right hand and a bridle in her left",
+     "meaning_en": "Just as a horse is tamed with the bridle and children with the whip, so reason governs and tames the evil passions of man",
+     "what_frtrans": "Une matrone d'un très bel aspect, avec un fouet dans la main droite et un frein dans la gauche",
+     "meaning_frtrans": "De même que le cheval se dompte avec le frein et les petits enfants avec le fouet, ainsi la raison gouverne et dompte les mauvaises affections de l'homme"
+    }
+   ],
+   "motifs": [
+    "snake",
+    "wing",
+    "bridle",
+    "crown",
+    "sword",
+    "lion",
+    "numbers",
+    "spear",
+    "laurel-tree",
+    "shield",
+    "medusa-head",
+    "helmet",
+    "flame",
+    "scourge",
+    "belt"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -64728,6 +65159,27 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина, вооружённая панцирем, шлемом и кривой саблей, с передником синего цвета под доспехами, сплошь вышитым глазами и ушами, с прутом в правой руке, которым она словно наносит удар наотмашь справа по нескольким макам, самые большие из которых сломаны, а головки брошены на землю, и остаётся целым только стебель, с левой рукой, опёртой на голову льва, у ног которого лежит в стороне книга с надписью «IVS»",
+     "meaning": "Вооружённая — потому что человек, пользующийся таким интересом, желает, будь у него силы, всем овладеть оружием или иным средством; синяя одежда, затканная глазами и ушами, означает ревность, с которой хранят своё владычество: желание повсюду иметь глаза и уши соглядатаев; прут — знак, что этот интерес свойствен тому, кто имеет власть и господство; сломанные маки — тот, кто им пользуется, никогда не позволяет подняться человеку, который мог бы ему досаждать; лев подобен тем, кто ради государственного интереса стремится быть выше всех, и означает бдительную охрану, которую следует нести с мужеством; книга, отложенная в сторону, — что порой гражданское право откладывают ради общественной пользы",
+     "what_en": "A woman armed with a cuirass, helmet and scimitar, with an apron of blue colour under the armour, embroidered all over with eyes and ears, with a rod in her right hand with which she appears to deal a backhand blow on the right side to some poppies, the largest of which are broken, with their heads thrown to the ground, only the stem remaining whole, with her left hand resting upon the head of a lion, at whose feet a book is set aside, with the inscription “IVS”",
+     "meaning_en": "She is armed to show that the man who makes use of such reason wishes, if the forces were there, to dominate everything with arms or by other means; the blue garment woven with eyes and ears signifies the jealousy that he has for his dominion, wishing to have everywhere the eyes and ears of spies; the rod shows that this reason of state belongs to one who has dominion and lordship; the broken poppies signify that he who makes use of reason of state never lets anyone rise who could trouble him; the lion is like those who, for reasons of state, seek to be continually superior to all others, and denotes the vigilant guard kept with fortitude; the book set aside shows that sometimes civil law is set aside for public benefit",
+     "what_frtrans": "Une femme armée d'une cuirasse, d'un heaume et d'un cimeterre, avec un tablier de couleur bleue sous l'armure, tout brodé d'yeux et d'oreilles, avec une baguette dans la main droite, avec laquelle elle semble donner un revers du côté droit à quelques pavots, dont les plus grands sont rompus, leurs têtes jetées à terre, la tige seule restant entière, avec la main gauche appuyée sur la tête d'un lion, aux pieds duquel est un livre mis de côté, avec l'inscription « IVS »",
+     "meaning_frtrans": "Elle est armée pour montrer que l'homme qui se sert de cette raison veut, si ses forces le permettaient, tout dominer par les armes ou par quelque autre moyen ; le vêtement bleu tissé d'yeux et d'oreilles signifie la jalousie qu'elle a de sa domination : vouloir avoir partout des yeux et des oreilles d'espions ; la baguette montre que cette raison d'État est propre à celui qui a domination et seigneurie ; les pavots rompus signifient que celui qui se sert de la raison d'État ne laisse jamais s'élever personne qui puisse le molester ; le lion est semblable à ceux qui, par raison d'État, cherchent à être continuellement supérieurs à tous les autres, et marque la garde vigilante qu'on doit exercer avec force ; le livre mis de côté montre que parfois on met de côté le droit civil pour l'utilité publique"
+    }
+   ],
+   "motifs": [
+    "cuirass",
+    "helmet",
+    "scimitar",
+    "eye",
+    "ear",
+    "stick",
+    "poppy",
+    "lion",
+    "book"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -64827,6 +65279,21 @@
       7
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Исхудавшая женщина, одетая в чёрное, с растрёпанными волосами, вырывающая себе волосы правой рукой, со змеёй, прицепившейся к левой груди, и с тощим коршуном у ног",
+     "meaning": "Чёрная одежда — потому что мысли, склоняющиеся ко вреду ближнего, печальны и смертоносны; она вырывает волосы, так как её мысли оборваны и обращены дурно, к её собственной скорби; змея, прицепившаяся к груди, ещё яснее показывает: как она посылает к сердцу леденящий яд и гасит тепло, так эта печаль терзает душу и убивает её; поэтому её изображают и исхудавшей; коршун так скорбит о чужом благе, что это простирается до ненависти к собственным детям",
+     "what_en": "A gaunt woman, dressed in black, with dishevelled hair, tearing out her hair with her right hand, with a serpent fastened to her left breast and a lean kite at her feet",
+     "meaning_en": "The black dress, because thoughts that incline to the harm of one's neighbour are mournful and deadly; she tears her hair, her thoughts being cut short and turned awry, to her own grief; the serpent fastened to her breast shows it more clearly: as it sends coldest poison to the heart and extinguishes the warmth, so this sadness afflicts the soul and kills it; therefore she is also depicted gaunt; the kite has so much grief at another's good that it extends even to hatred of its own children",
+     "what_frtrans": "Une femme amaigrie, vêtue de noir, échevelée, s'arrachant les cheveux de la main droite, avec un serpent attaché au sein gauche et un milan maigre à ses pieds",
+     "meaning_frtrans": "Le vêtement noir, parce que les pensées qui penchent vers le dommage du prochain sont funèbres et mortelles ; elle s'arrache les cheveux, ses pensées étant tronquées et tournées de travers, à sa propre douleur ; le serpent attaché au sein le montre plus clairement : de même qu'il envoie au cœur un venin très froid et éteint la chaleur, ainsi cette tristesse afflige l'âme et la tue ; c'est pourquoi on la représente aussi amaigrie ; le milan a tant de douleur du bien d'autrui qu'elle s'étend jusqu'à la haine de ses propres enfants"
+    }
+   ],
+   "motifs": [
+    "loose-hair",
+    "snake",
+    "kite"
    ],
    "part": 1,
    "num": "",
@@ -64935,6 +65402,25 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, вооружённая, с коршуном в качестве навершия шлема, с обнажённым мечом в правой руке, со щитом в левой, посередине которого нарисован Плутон, похищающий Прозерпину, а рядом с одной стороны волк",
+     "meaning": "Грабёж — это отнимать силой чужое имущество, и потому фигуру изображают вооружённой, с обнажённым мечом в руке; коршун — хищнейшая птица, которая всегда живёт за чужой счёт, и потому представляет Грабёж; Прозерпина на руках у Плутона означает то же самое, как и волк",
+     "what_en": "A woman armed, with a kite for a crest, with a bare sword in her right hand, with a shield in her left, in the middle of which Pluto is depicted carrying off Proserpina, and beside her, on one side, a wolf",
+     "meaning_en": "Rapine is taking another's goods by force, and so she is depicted armed with a bare sword in her hand; the kite is a most rapacious bird, which always lives on what belongs to others, and therefore represents Rapine; Proserpina in the arms of Pluto signifies the same thing, as does the wolf",
+     "what_frtrans": "Une femme armée, avec un milan pour cimier, avec l'épée nue dans la main droite, avec un bouclier dans la gauche, au milieu duquel est peint Pluton ravissant Proserpine, et à côté, d'un côté, un loup",
+     "meaning_frtrans": "La rapine est prendre de force le bien d'autrui, c'est pourquoi on la représente armée, l'épée nue en main ; le milan est un oiseau très rapace, qui vit toujours du bien d'autrui, et il représente donc la Rapine ; Proserpine dans les bras de Pluton signifie la même chose, comme aussi le loup"
+    }
+   ],
+   "motifs": [
+    "kite",
+    "sword",
+    "shield",
+    "pluto",
+    "proserpine",
+    "wolf",
+    "helmet"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -64999,6 +65485,19 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, раскрывающая грудь и показывающая сердце",
+     "meaning": "Человека называют прямодушным тогда, когда у него в делах и на языке то же, что он носит в сердце и в намерении",
+     "what_en": "A woman opening her breast and showing her heart",
+     "meaning_en": "A man is said to be candid when he has in his works and in his tongue the same things that he carries in his heart and in his intention",
+     "what_frtrans": "Une femme s'ouvrant la poitrine et montrant son cœur",
+     "meaning_frtrans": "On dit d'un homme qu'il est franc lorsqu'il a dans ses œuvres et dans sa langue les mêmes choses qu'il porte dans le cœur et dans l'intention"
+    }
+   ],
+   "motifs": [
+    "heart"
    ],
    "part": 1,
    "num": "",
@@ -65069,6 +65568,20 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Молодая женщина, весёлая, в изящной позе протягивающая правой рукой золотую чашу, с орлом рядом",
+     "meaning": "Её изображают юной и протягивающей золотую чашу, потому что юным свойственно дарить и одаривать других, имея душу великую и благородную; то же показывает и орёл, который среди птиц великодушен и щедр",
+     "what_en": "A young woman, cheerful, in a graceful attitude of offering a cup of gold with her right hand, with an eagle beside her",
+     "meaning_en": "She is depicted young and offering the cup of gold because it is proper to the young to give and to bestow gifts on others, having a great and generous spirit; the eagle likewise shows this same thing, being magnanimous and liberal among birds",
+     "what_frtrans": "Une jeune femme, joyeuse, dans une attitude gracieuse, offrant de la main droite une coupe d'or, avec un aigle près d'elle",
+     "meaning_frtrans": "On la représente jeune et offrant la coupe d'or parce qu'il est propre aux jeunes de donner et de faire des présents aux autres, ayant l'âme grande et généreuse ; l'aigle le montre aussi, étant, parmi les oiseaux, magnanime et libéral"
+    }
+   ],
+   "motifs": [
+    "cup",
+    "eagle"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -65133,6 +65646,22 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, одетая в альбу, столу и плювиал, стоящая на квадратном камне, с большим изяществом держащая в левой руке прекраснейший храм; на земле аист со змеёй в клюве",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman dressed in an alb, stole and cope, standing upon a square stone, holding with fine grace a most beautiful temple in her left hand; on the ground a stork with a serpent in its beak",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme vêtue d'une aube, d'une étole et d'une chape, debout sur une pierre carrée, tenant avec belle grâce un très beau temple dans la main gauche ; à terre une cigogne avec un serpent dans le bec",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "stone",
+    "temple",
+    "stork",
+    "snake"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -65196,6 +65725,27 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина прекрасного вида, окружённая со всех сторон сияющими лучами, с белой и обнажённой грудью, с крыльями за плечами, одетая в рваную и убогую одежду, с крестом рядом, с раскрытой книгой в правой руке, поднятой к небу, так что кажется, будто она в неё смотрится как в зеркало (в книге написано: «Diliges Dominum Deum tuum ex toto corde tuo, & ex tota anima tua, & ex omnibus viribus tuis. Hoc est primum, & maximum mandatum, secundum autem simile huic. Diliges proximum sicut te ipsum. In his duobus mandatis tota lex pendet, & Prophetæ»), опирающаяся левой рукой так, что кажется, будто отдыхает на правой стороне поперечной перекладины креста, с уздой, висящей с левой стороны этой перекладины, и с ногами, попирающими смерть, распростёртую на земле так, что череп её лежит у подножия креста",
+     "meaning": "Рипа даёт толкование эпиграммой: рваная одежда — презрение к бренным пышностям; книга — достойный почитания закон Отца; обнажённая грудь подобает другу чистоты; крест — отрадный покой; крылья — учит людей взлетать выше звёзд; сияние — рассеивает мрак ума; узда — сдерживает безумства ума; попираемая смерть — потому что она смерть смерти",
+     "what_en": "A woman of beautiful aspect, surrounded all about by shining rays, with her breast white and uncovered, with wings at her shoulders, dressed in a torn and mean garment, with a cross at her side, with an open book in her right hand raised towards heaven, in such a way that she seems to be mirrored in it (in it is written “Diliges Dominum Deum tuum ex toto corde tuo, & ex tota anima tua, & ex omnibus viribus tuis. Hoc est primum, & maximum mandatum, secundum autem simile huic. Diliges proximum sicut te ipsum. In his duobus mandatis tota lex pendet, & Prophetæ”), leaning with her left hand in such a way that she seems to rest upon the right side of the transverse beam of the cross, with a bridle hanging from the left side of that beam, and with her feet treading upon a death prostrated on the ground in such a way that its skull is at the foot of the cross",
+     "meaning_en": "Ripa explains by the epigram: the torn garment, scorn for perishable pomps; the book, the venerable law of the Father; the bare breast befits the friend of purity; the cross, a welcome rest; the wings, she teaches men to fly above the stars; the radiance, she drives away the darkness of the mind; the bridle, to restrain the frenzies of the mind; death trodden under her, because she is the death of death",
+     "what_frtrans": "Une femme d'un bel aspect, entourée tout autour de rayons resplendissants, avec la poitrine blanche et découverte, avec des ailes aux épaules, vêtue d'une robe déchirée et vile, avec une croix à son côté, avec un livre ouvert dans la main droite, levée vers le ciel, de manière qu'elle paraisse s'y mirer (il y est écrit : « Diliges Dominum Deum tuum ex toto corde tuo, & ex tota anima tua, & ex omnibus viribus tuis. Hoc est primum, & maximum mandatum, secundum autem simile huic. Diliges proximum sicut te ipsum. In his duobus mandatis tota lex pendet, & Prophetæ »), s'appuyant de la main gauche de manière qu'elle paraisse se reposer sur le côté droit du bras transversal de la croix, avec un frein pendant du côté gauche de ce bras, et foulant aux pieds une mort étendue à terre de manière que son crâne soit au pied de la croix",
+     "meaning_frtrans": "Ripa explique par l'épigramme : la robe déchirée, mépris des pompes caduques ; le livre, la loi vénérable du Père ; la poitrine nue convient à l'amie de la candeur ; la croix, un repos agréable ; les ailes, elle enseigne aux hommes à voler au-dessus des astres ; le rayonnement, elle dissipe les ténèbres de l'esprit ; le frein, contenir les fureurs de l'esprit ; la mort foulée, parce qu'elle est la mort de la mort"
+    }
+   ],
+   "motifs": [
+    "rays",
+    "bare-breast",
+    "wing",
+    "cross",
+    "book",
+    "raised-hand",
+    "bridle",
+    "skeleton",
+    "skull"
    ],
    "part": 1,
    "num": "",
@@ -65348,6 +65898,50 @@
    ],
    "bind_method": "две статьи Religione; покрывало, крест с книгой, пламя и слон описаны у r536",
    "bind_conf": "по описанию",
+   "attrs": [
+    {
+     "what": "Женщина с лицом, закрытым тонким покрывалом, с книгой и крестом в правой руке, с пламенем огня в левой, со слоном рядом с этой фигурой",
+     "meaning": "Лицо закрыто, потому что религия в людях взирает на Бога «через зеркало, в загадке» и потому что религия всегда была тайной, словно скрытой под покровами; крест — славный знак христианской религии; книга — божественные Писания, откровения и предания, из которых в душах образуется религия; огонь — благочестие нашего чистого и искреннего ума, устремлённого к Богу; слон религиознее всякого другого животного и есть иероглиф Религии",
+     "what_en": "A woman with a thin veil covering her face, with a book and a cross in her right hand and a flame of fire in her left, with an elephant beside this figure",
+     "meaning_en": "The face is veiled because religion in men looks towards God “through a glass, in a riddle”, and because religion has always been secret, as if hidden under veils; the cross is the glorious device of the Christian religion; the book is the divine Scriptures, revelations and traditions, by which religion is formed in souls; the fire is the devotion of our pure and sincere mind tending towards God; the elephant is more religious than any other animal and is the hieroglyph of Religion",
+     "what_frtrans": "Une femme dont un voile léger couvre le visage, avec un livre et une croix dans la main droite, avec une flamme de feu dans la gauche, avec un éléphant près de cette figure",
+     "meaning_frtrans": "Le visage est voilé parce que la religion chez les hommes regarde Dieu « dans un miroir, en énigme », et parce que la religion a toujours été secrète, comme cachée sous des voiles ; la croix est l'enseigne glorieuse de la religion chrétienne ; le livre est les divines Écritures, les révélations et les traditions, dont la religion est formée dans les âmes ; le feu est la dévotion de notre esprit pur et sincère tendant vers Dieu ; l'éléphant est plus religieux que tout autre animal et est le hiéroglyphe de la Religion"
+    },
+    {
+     "what": "Матрона почтенного вида, одетая в белое льняное полотно, с открытой правой рукой и с левой на алтаре, на котором горит пламя огня",
+     "meaning": "Огонь на алтаре был в употреблении при жертвоприношении у многих древнейших народов до пришествия Христа; белое льняное полотно — чтобы показать чистоту, которой требуют в делах религии; эту фигуру с открытой рукой и с алтарём видят на древней медали Элия Антонина",
+     "what_en": "A matron of venerable appearance, dressed in white linen cloth, with her right hand open and her left on an altar, on which a flame of fire burns",
+     "meaning_en": "The fire on the altar was in use for sacrifice among many very ancient nations until the coming of Christ; the white linen cloth is to show the whiteness that is required in matters of religion; this figure with the open hand and the altar is seen on an ancient medal of Aelius Antoninus",
+     "what_frtrans": "Une matrone d'aspect vénérable, vêtue de toile de lin blanche, avec la main droite ouverte et la gauche sur un autel, sur lequel brûle une flamme de feu",
+     "meaning_frtrans": "Le feu sur l'autel a été en usage de sacrifice chez de nombreuses et très anciennes nations jusqu'à la venue du Christ ; la toile de lin blanche montre la blancheur qu'exige la matière de la religion ; on voit cette figure avec la main ouverte et avec l'autel sur une médaille antique d'Élius Antonin"
+    },
+    {
+     "what": "Женщина величественная и важная, одетая в богатую мантию на манер плювиала, с покрытой головой, над которой Святой Дух в виде голубя сияет светом своих лучей, стоящая на квадратном камне, с мальчиком с одной стороны со скрижалями Моисея, с несколькими розами и несколькими сухими ветвями, и с другим мальчиком с другой стороны, который держит книгу Евангелий, с жезлом священника Аарона в левой руке и с ключами церковной власти в правой",
+     "meaning": "Квадратный камень обозначает Христа, истинный краеугольный камень, отвергнутый строителями старого Закона; скрижали Моисея, розы и сухие ветви показывают прошедшие церемонии древних жертвоприношений; книга Евангелий — потому что во Христе завершились все пророчества и церемонии старого закона; ключи церковной власти — чтобы открывать и запирать Небо людям соразмерно их заслугам",
+     "what_en": "A woman of majesty and gravity, dressed in a rich mantle made in the manner of a cope, with her head veiled, above which the Holy Spirit shines with the light of His rays in the form of a dove, standing on a squared stone, with a boy on one side with the tablets of Moses, with some roses and some dry branches, and with another boy on the other side who holds the book of the Gospels, with the rod of the priest Aaron in her left hand and the keys of the ecclesiastical power in her right",
+     "meaning_en": "The squared stone denotes Christ, the true cornerstone rejected by the builders of the old Law; the tablets of Moses, the roses and the dry branches show the past ceremonies of the ancient sacrifices; the book of the Gospels, because in Christ all the prophecies and ceremonies of the old law came to an end; the keys of the ecclesiastical power are to open and to shut Heaven to men according to their merits",
+     "what_frtrans": "Une femme de majesté et de gravité, vêtue d'un manteau riche fait à la manière d'une chape, avec la tête voilée, au-dessus de laquelle l'Esprit saint resplendit de la lumière de Ses rayons sous la forme d'une colombe, debout sur une pierre carrée, avec un jeune garçon d'un côté avec les tables de Moïse, avec quelques roses et quelques rameaux secs, et avec un autre jeune garçon de l'autre côté qui soutient le livre des Évangiles, avec la baguette du prêtre Aaron dans la main gauche et les clefs de la puissance ecclésiastique dans la droite",
+     "meaning_frtrans": "La pierre carrée désigne le Christ, la vraie pierre angulaire que rejetèrent les constructeurs de l'ancienne Loi ; les tables de Moïse, les roses et les rameaux secs montrent les cérémonies passées des anciens sacrifices ; le livre des Évangiles, parce que dans le Christ s'achevèrent toutes les prophéties et les cérémonies de l'ancienne loi ; les clefs de la puissance ecclésiastique servent à ouvrir et fermer le Ciel aux hommes selon leurs mérites"
+    }
+   ],
+   "motifs": [
+    "veil",
+    "book",
+    "cross",
+    "flame",
+    "elephant",
+    "altar",
+    "mantle",
+    "dove",
+    "rays",
+    "stone",
+    "child",
+    "tablet",
+    "rose",
+    "branch",
+    "wand",
+    "key"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -65413,6 +66007,27 @@
       2
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина в строгом и длинном одеянии, сидящая на золотом кресле на семиглавой гидре, с венцом на голове, полным сияющих драгоценных камней, со многими украшениями из покрывал и золота, с золотой чашей со змеёй внутри в правой руке; перед ней многие стоят на коленях в позе поклонения, а некоторые лежат мёртвыми на земле",
+     "meaning": "Ложные наставления нечестивых привлекают некоторой видимостью удовольствия или мнимой земной выгоды, но в конце готовят ад в другой жизни и бедствия в нынешней, которые по тайным судам Божиим приходят в неожиданное время",
+     "what_en": "A woman in a grave, long dress, seated on a golden chair, upon a hydra of seven heads, with a crown on her head full of resplendent jewels, with many ornaments of veils and of gold, with a golden cup with a serpent in it in her right hand; before her many are kneeling in the act of adoring her, and some of them lie dead on the ground",
+     "meaning_en": "The false teachings of the impious entice with some appearance of pleasure or of feigned earthly comfort, but in the end they prepare hell in the other life and calamities in the present one, which, by the secret judgements of God, come at an unexpected time",
+     "what_frtrans": "Une femme vêtue d'un habit grave et long, assise sur un siège d'or, sur une hydre à sept têtes, avec une couronne sur la tête, pleine de pierreries resplendissantes, avec de nombreux ornements de voiles et d'or, avec une coupe d'or contenant un serpent dans la main droite ; devant elle, beaucoup sont agenouillés en train de l'adorer, et quelques-uns gisent morts par terre",
+     "meaning_frtrans": "Les faux enseignements des impies attirent par quelque apparence de plaisir ou de feinte commodité terrestre, mais finissent par préparer l'enfer dans l'autre vie, et les calamités dans la présente, qui, par les jugements secrets de Dieu, arrivent à un moment inattendu"
+    }
+   ],
+   "motifs": [
+    "chair",
+    "hydra",
+    "crown",
+    "jewel",
+    "veil",
+    "cup",
+    "snake",
+    "kneeling",
+    "corpse"
    ],
    "part": 1,
    "num": "",
@@ -65489,6 +66104,21 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, которая считает деньги правой рукой на своей левой, а рядом с ней сундук и мешочек с деньгами",
+     "meaning": "Пересчитывание денег из одной руки в другую показывает, что тот, кто возмещает не своё добро, ничего не теряет, а умножает в себе самом достаток, располагая так заимодавца к щедрости; или же показывает, что возмещение должно быть добровольным и каждый должен делать его сам, без посредничества; сундук и мешочек — знак, что и малое, и многое следует возвращать их собственным хозяевам",
+     "what_en": "A woman who counts money with her right hand upon her left, and beside her a chest and a small bag of money",
+     "meaning_en": "Counting the money from one hand into the other shows that a person who makes restitution of goods not his own deprives himself of nothing but multiplies his own means, thus disposing the creditor to be generous towards him; or it shows that restitution must be free, and that everyone must make it of his own accord, without any other intermediary; the chest and the small bag are a sign that both little and much must be restored to the rightful owners",
+     "what_frtrans": "Une femme qui compte de l'argent avec la main droite sur sa gauche, et à côté d'elle un coffre et un petit sac d'argent",
+     "meaning_frtrans": "Compter l'argent d'une main dans l'autre montre que celui qui restitue le bien qui n'est pas à lui ne se prive de rien, mais multiplie plutôt en lui-même ses ressources, disposant ainsi le créancier à être libéral envers lui ; ou bien cela montre que la restitution doit être libre, et que chacun doit la faire de lui-même, sans autre intermédiaire ; le coffre et le petit sac indiquent que le peu comme le beaucoup doit être restitué à ses propres maîtres"
+    }
+   ],
+   "motifs": [
+    "coin",
+    "chest",
+    "purse"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -65562,6 +66192,30 @@
       4
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Нагая женщина, которая выходит из гробницы",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A naked woman who comes out of a tomb",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme nue, qui sort d'un sépulcre",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "Нагая женщина, у которой наискось перекинуто покрывало, с фениксом в левой руке",
+     "meaning": "Феникс — по мнению некоторых писателей, птица, которая водится в Аравии; когда она стара, то крыльями разжигает огонь на солнечном жаре и сгорает, затем из её пепла рождается яйцо, и из него она восстаёт молодой, чтобы жить ещё раз",
+     "what_en": "A naked woman who has a veil across her, with a phoenix in her left hand",
+     "meaning_en": "The phoenix is, according to the opinion of some writers, a bird found in Arabia; when it is old it kindles a fire with its wings in the heat of the Sun and burns, and then from its ashes an egg is born, and from this it rises again young to live another time",
+     "what_frtrans": "Une femme nue, qui a un voile en travers, avec un phénix dans la main gauche",
+     "meaning_frtrans": "Le phénix est, de l'opinion de certains écrivains, un oiseau que l'on trouve en Arabie ; quand il est vieux, il allume le feu avec ses ailes à la chaleur du Soleil et se brûle, puis de ses cendres naît un œuf, et de celui-ci il ressuscite jeune pour vivre une autre fois"
+    }
+   ],
+   "motifs": [
+    "nudity",
+    "tomb",
+    "veil",
+    "phoenix"
    ],
    "part": 1,
    "num": "",
@@ -65666,6 +66320,28 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Красивая женщина, богато одетая, с благородным головным убором, весёлая и приятная на вид, со скипетром в правой руке и с книгой в левой, с написанными по краю одежды словами «Ornatus persuasiq;» («Украшение и убеждение»), с румяным цветом лица",
+     "meaning": "Её изображают красивой, благородной и приятной, потому что нет человека столь грубого, чтобы он не ощущал сладость искусного рассуждения в устах красноречивого; книга показывает, что это искусство изучается усердием, поскольку никто не получает его в совершенстве как дар природы; слова «Ornatus» и «persuasio» учат обязанности ритора — наставлять других говорить подобающим образом, чтобы убеждать; скипетр — знак того, что Риторика — царица душ: она подстёгивает, сдерживает и склоняет их так, как ей больше нравится",
+     "what_en": "A beautiful woman, richly dressed, with a noble headdress, cheerful and pleasant in appearance, with a sceptre in her right hand and a book in her left, with the words “Ornatus persuasiq;” (“Ornament and persuasion”) written on the hem of her dress, with a ruddy colour of the face",
+     "meaning_en": "She is depicted beautiful, noble and pleasant because there is no man so rustic that he does not feel the sweetness of an artful speech in the mouth of an eloquent person; the book shows that this art is learned by study, since no one has it in perfection as a gift of nature; the words “Ornatus” and “persuasio” teach the office of the rhetorician, which is to instruct others to speak fittingly in order to persuade; the sceptre is a sign that Rhetoric is queen of souls, and spurs them on, reins them in and bends them in the way that pleases her most",
+     "what_frtrans": "Une belle femme, richement vêtue, avec une noble coiffure, joyeuse et aimable d'aspect, avec un sceptre dans la main droite et un livre dans la gauche, avec ces paroles écrites sur le bord de son vêtement : « Ornatus persuasiq ; » (« L'ornement et la persuasion »), avec la couleur du visage rubiconde",
+     "meaning_frtrans": "On la représente belle, noble et aimable parce qu'il n'est pas d'homme si rustique qu'il ne sente la douceur d'un discours artificieux dans la bouche d'une personne éloquente ; le livre montre que cet art s'apprend par l'étude, car nul ne l'a en perfection par un don de la nature ; les paroles « Ornatus » et « persuasio » enseignent la charge du rhéteur, qui est d'instruire autrui à parler convenablement pour persuader ; le sceptre est le signe que la Rhétorique est la reine des âmes, et qu'elle les éperonne, les retient et les plie de la manière qui lui plaît le plus"
+    },
+    {
+     "what": "Женщина с правой рукой открытой и вытянутой, а с левой сжатой и собранной",
+     "meaning": "Намёк на изречение философа Зенона, рассказанное в другом месте",
+     "what_en": "A woman with her right hand open and outstretched, and her left closed and drawn in",
+     "meaning_en": "An allusion to the saying of the philosopher Zeno, recounted elsewhere",
+     "what_frtrans": "Une femme avec la main droite ouverte et étendue, et la gauche fermée et repliée",
+     "meaning_frtrans": "Allusion à la sentence du philosophe Zénon rapportée en un autre lieu"
+    }
+   ],
+   "motifs": [
+    "sceptre",
+    "book"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -65769,6 +66445,31 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Старуха, слепая, одетая в золотую ткань",
+     "meaning": "Слепой Богатство изображает Аристофан, потому что оно по большей части идёт в дома малодостойных людей, а также потому, что оно делает людей слепыми к познанию добра ложным лучом, не давая увидеть истинный свет добродетели; старой — потому что оно старит одних мыслью о его приобретении, других страхом потерять его; одежда из золота показывает, что богатства — внешние блага и не служат внутреннему покою и отдыху человека",
+     "what_en": "An old woman, blind, and dressed in cloth of gold",
+     "meaning_en": "Aristophanes depicts Wealth as blind because for the most part she goes to the houses of men of little merit, and also because she makes men blind to the knowledge of the good with a false ray, without letting them see the true light of virtue; she is depicted old because she makes some grow old with the thought of acquiring her, and others with the fear of losing her; the garment of gold shows that riches are external goods and do not contribute to the inner quiet and the repose of man",
+     "what_frtrans": "Une vieille femme, aveugle et vêtue de drap d'or",
+     "meaning_frtrans": "Aristophane représente aveugle la Richesse parce que le plus souvent elle va chez des hommes peu méritants, et aussi parce qu'elle rend les hommes aveugles à la connaissance du bien par un faux rayon, sans leur laisser voir la vraie lumière de la vertu ; on la représente vieille parce qu'elle fait vieillir certains par la pensée de l'acquérir, d'autres par la crainte de la perdre ; le vêtement d'or montre que les richesses sont des biens extérieurs et qu'elles ne servent pas à la quiétude intérieure ni au repos de l'homme"
+    },
+    {
+     "what": "Женщина в царском одеянии, расшитом разными очень дорогими драгоценными камнями, с императорским венцом в правой руке и со скипетром в левой, с золотым сосудом у ног",
+     "meaning": "Венец в руке, скипетр и сосуд у ног показывают, что первое и главное богатство — владеть волей людей, как делают короли; второе — деньги",
+     "what_en": "A woman in royal dress embroidered with various jewels of great value, with an imperial crown in her right hand and a sceptre in her left, with a golden vase at her feet",
+     "meaning_en": "The crown in her hand, the sceptre and the vase at her feet show that the first and principal wealth is to possess the will of men, as kings do; the second is money",
+     "what_frtrans": "Une femme en habit royal brodé de diverses pierreries de grand prix, avec une couronne impériale dans la main droite et un sceptre dans la gauche, avec un vase d'or à ses pieds",
+     "meaning_frtrans": "La couronne dans la main, le sceptre et le vase aux pieds montrent que la première et principale richesse est de posséder la volonté des hommes, comme le font les rois ; la seconde est l'argent"
+    }
+   ],
+   "motifs": [
+    "blind",
+    "jewel",
+    "crown",
+    "sceptre",
+    "vessel"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -65842,6 +66543,20 @@
       4
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Мужчина суровый и устрашающий, с железным прутом в правой руке и со страусом рядом",
+     "meaning": "Его изображают суровым и устрашающим, потому что строгость всегда неприятна и вселяет страх в души подданных; железный жезл полагается ради суровости наказания, делами или словами; страус — чтобы показать, что Строгость — служитель карающей Справедливости и сама по себе преодолевает всякое сопротивление",
+     "what_en": "A rigid and frightening man, with an iron rod in his right hand and an ostrich beside him",
+     "meaning_en": "He is depicted rigid and frightening because rigour is always unpleasant and instils fear in the souls of subjects; the iron rod is put there for the harshness of punishment, whether in deeds or in words; the ostrich is to show that Rigour is the minister of punitive Justice and that of itself it overcomes any opposition",
+     "what_frtrans": "Un homme rigide et effrayant, avec une baguette de fer dans la main droite et une autruche à côté de lui",
+     "meaning_frtrans": "On le représente rigide et effrayant parce que la rigueur est toujours déplaisante et habituée à induire la crainte dans les âmes des sujets ; la verge de fer est posée pour l'âpreté du châtiment, par les actes ou par les paroles ; l'autruche, pour montrer que la Rigueur est ministre de la Justice punitive et qu'elle surmonte par elle-même n'importe quelle résistance"
+    }
+   ],
+   "motifs": [
+    "stick",
+    "ostrich"
    ],
    "part": 1,
    "num": "",
@@ -65921,6 +66636,23 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина грозная и вооружённая панцирем, шлемом и мечом у бока, с сосудом с огнём в правой руке и с рогом в левой, словно трубит в него",
+     "meaning": "Её изображают грозной и вооружённой, потому что порицание порождает страх, и как человек вооружается мечом, чтобы ранить тело, так порицание словами ранит душу; огонь в руке — чтобы зажечь в виновном румянец стыда; рог — знак неприятного звука, порождаемого словами порицания",
+     "what_en": "A fearsome woman, armed with a cuirass, a helmet and a sword at her side, with a vessel of fire in her right hand and a horn in her left, in the act of sounding it",
+     "meaning_en": "She is depicted fearsome and armed because fear is generated by reprehension, and just as a man arms himself with a sword to wound the body, so reprehension with words wounds the spirit; the fire in her hand is to kindle in the guilty man the blush of shame; the horn is a sign of the unpleasant sound generated by the voices of reprehension",
+     "what_frtrans": "Une femme effrayante, armée d'une cuirasse, d'un heaume, avec une épée à son côté, avec un vase de feu dans la main droite et un cor dans la gauche, en train de le sonner",
+     "meaning_frtrans": "On la représente effrayante et armée parce que la répréhension engendre la crainte, et de même que l'homme s'arme d'une épée pour blesser le corps, de même la répréhension par les paroles blesse l'âme ; le feu à la main sert à allumer chez l'homme coupable la rougeur de la honte ; le cor est le signe du son déplaisant engendré par les voix de répréhension"
+    }
+   ],
+   "motifs": [
+    "cuirass",
+    "helmet",
+    "sword",
+    "fire-vessel",
+    "horn"
    ],
    "part": 1,
    "num": "",
@@ -66042,6 +66774,30 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Старуха, одетая в простое, короткое одеяние без всякого украшения, с садовым ножом или парой ножниц в правой руке и с раскрытой книгой в левой, в которой написаны слова: «Pereunt discrimine nullo. Ammissæ leges» («Гибнут без всякого различия / утраченные законы»)",
+     "meaning": "Её изображают старой, потому что этому возрасту больше подобает исправлять других и править ими; простое и короткое одеяние — потому что богато украшенные одеяния знак излишества, а порой и распущенных нравов; садовый нож — ясный знак исправления: как им срезают разросшиеся ветви деревьев, так исправление устраняет злоупотребления людей, зашедших дальше, чем допускают законы; то же — ножницы, которые срезают излишнее; книга означает законы и установления, по которым следует жить и исправлять нарушителей; слова Лукана — что законы, утраченные для тех, кто их не соблюдает, всё же не погибают; посредством книги оставленные законы возвращаются к древнему употреблению",
+     "what_en": "An old woman, dressed in a simple, short dress without any ornament, with a pruning-knife or a pair of shears in her right hand and an open book in her left, in which the words are written: “Pereunt discrimine nullo. Ammissæ leges” (“They perish without any distinction / the laws that are lost”)",
+     "meaning_en": "She is depicted old because this age is more fitting to reform and to govern others; the simple and short dress, because richly trimmed dresses are a mark of superfluity and sometimes also of licentious habits; the pruning-knife is a clear signification of reformation: as trees whose branches have grown superfluously are cut with it, so reformation removes the abuses of men who have run further than the laws allow; the same can be said of the shears, which cut away superfluities; the book denotes the laws and constitutions according to which one must live and reform transgressors; the words of Lucan show that the laws, though lost for those who do not observe them, do not perish; through the book the neglected laws are brought back to ancient use",
+     "what_frtrans": "Une vieille femme, vêtue d'un habit simple, court et sans aucun ornement, avec une serpette ou une paire de ciseaux dans la main droite et un livre ouvert dans la gauche, où sont écrites les paroles : « Pereunt discrimine nullo. Ammissæ leges » (« Elles périssent sans aucune distinction, / les lois perdues »)",
+     "meaning_frtrans": "On la représente vieille parce que cet âge convient davantage à réformer autrui et à le diriger ; l'habit simple et court, parce que les habits richement garnis sont une marque de superfluité et parfois aussi de mœurs licencieuses ; la serpette est un signe clair de réforme : de même qu'on réforme avec elle les arbres dont les branches ont crû avec excès, de même la réforme ôte les abus des hommes qui sont allés plus loin que les lois ne le permettent ; il en va de même des ciseaux, qui coupent les superfluités ; le livre désigne les lois et les constitutions selon lesquelles on doit vivre et réformer les transgresseurs ; les paroles de Lucain montrent que les lois, bien que perdues pour ceux qui ne les observent pas, ne périssent pourtant pas ; par le livre on ramène à l'usage ancien les lois laissées de côté"
+    },
+    {
+     "what": "Старая матрона, одетая в строгое, но простое одеяние без всякого украшения, с плетью в правой руке и с раскрытой книгой в левой, с девизом «Argue» («Обличай») на одной странице и «Obsecra» («Умоляй») на другой",
+     "meaning": "Исправление достигается двумя главными средствами: увещеванием, показанным раскрытой книгой, и порицанием и наказанием, показанным плетью; оба лучше выражены двумя словами девиза, взятыми у святого Павла; если увещевания не хватает, можно прибегнуть к плети, смягчая строгость кротостью; изображена в возрасте матроны, потому что всё делается со зрелым размышлением",
+     "what_en": "An old matron, dressed in a grave but simple dress without any ornament, with a whip in her right hand and an open book in her left, with the motto “Argue” (“Rebuke”) on one page and “Obsecra” (“Entreat”) on the other",
+     "meaning_en": "Reformation is brought about by two principal means: exhorting, shown by the open book, and reproving and chastising, shown by the whip; both are better signified by the two words of the motto, taken from Saint Paul; if exhortation is not enough, one may come to the whip, tempering rigour with gentleness; she is depicted at the age of a matron because everything is done with mature counsel",
+     "what_frtrans": "Une vieille matrone, vêtue d'un habit grave, mais simple et sans aucun ornement, avec un fouet dans la main droite et un livre ouvert dans la gauche, avec la devise « Argue » (« Reprends ») sur une page et « Obsecra » (« Supplie ») sur l'autre",
+     "meaning_frtrans": "La réforme se fait par deux moyens principaux : l'exhortation, montrée par le livre ouvert, et la réprimande et le châtiment, montrés par le fouet ; les deux sont mieux signifiés par les deux mots de la devise tirés de saint Paul ; si l'exhortation ne suffit pas, on pourra en venir au fouet, en tempérant la rigueur par la douceur ; on la représente à l'âge de matrone parce que le tout se fait avec un conseil mûr"
+    }
+   ],
+   "motifs": [
+    "pruning-hook",
+    "shears",
+    "book",
+    "scourge"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
