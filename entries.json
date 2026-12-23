@@ -33040,6 +33040,49 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина, вооружённая панцирем, шлемом и мечом, с распущенными окровавленными волосами и окровавленными руками, с красным передником под доспехами, на вооружённом коне, с копьём в правой руке, которое она собирается метнуть, и с зажжённым факелом в левой, рядом с колонной",
+     "meaning": "Красный передник означает гнев и неистовство; вооружённый конь — по древнеегипетскому обычаю и по свидетельству Вергилия: кони вооружаются для войны и грозят войной; копьё в правой руке в позе броска у колонны — перед храмом Беллоны стояла военная колонна, и консул, открыв храм Януса, бросал от неё копьё в сторону вражеского народа, чем объявлялась война; зажжённый факел в левой руке — по слову Силия Италика (древние до изобретения труб посылали перед битвой вперёд войск людей с зажжёнными факелами)",
+     "what_en": "A woman armed with a cuirass, helmet and sword, with loose bloodied hair and bloodied hands, with a red apron under the armour, on an armoured horse, with a spear in her right hand, in the act of hurling it, and a lit torch in her left, beside a column",
+     "meaning_en": "The red apron represents anger and fury; the armoured horse, according to the ancient Egyptian custom and the authority of Virgil: horses are armed for war and threaten war; the spear in her right hand, in the act of hurling it, by the column: in front of the temple of Bellona stood a war column, and a consul, after opening the temple of Janus, hurled a spear from it towards the enemy people, whereby war was proclaimed; the lit torch in her left hand, according to Silius Italicus (before trumpets were invented, the ancients sent men with lit torches ahead of the armies before battle)",
+     "what_frtrans": "Une femme armée d'une cuirasse, d'un heaume et d'une épée, les cheveux épars et ensanglantés et les mains ensanglantées, avec un tablier rouge sous l'armure, sur un cheval armé, une lance dans la main droite, dans l'attitude de la lancer, et un flambeau allumé dans la gauche, près d'une colonne",
+     "meaning_frtrans": "Le tablier rouge représente la colère et la fureur ; le cheval armé, selon l'ancienne coutume égyptienne et l'autorité de Virgile : les chevaux s'arment pour la guerre et menacent de guerre ; la lance dans la main droite, dans l'attitude de la lancer, près de la colonne : devant le temple de Bellone se trouvait une colonne guerrière, et un consul, après avoir ouvert le temple de Janus, lançait de là une lance vers le peuple ennemi, ce par quoi la guerre était proclamée ; le flambeau allumé dans la main gauche, selon Silius Italicus (avant l'invention des trompettes, les anciens envoyaient devant les armées, avant la bataille, des hommes avec des flambeaux allumés)"
+    },
+    {
+     "what": "Женщина вооружённая, с дятлом в качестве навершия, с обнажённым мечом в правой руке и щитом в левой, на середине которого нарисована волчья голова",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman in armour, with a woodpecker as her crest, with a bare sword in her right hand and a shield in her left, with a wolf's head painted in the middle of it",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme armée, avec un pic pour cimier, une épée nue dans la main droite et un bouclier dans la gauche, avec une tête de loup peinte au milieu de celui-ci",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "Женщина, устрашающая видом, вооружённая, с зажжённым факелом в руке, идущая; рядом с ней множество золотых и серебряных сосудов и самоцветов, беспорядочно брошенных на землю, среди них совершенно разбитое изображение Плутоса, бога богатств",
+     "meaning": "Брошенные сосуды, самоцветы и разбитое изображение Плутоса, бога богатств, показывают, что война расточает, разрушает и истребляет все богатства не только там, где останавливается, но и там, где идёт и проходит",
+     "what_en": "A woman terrifying to look at, and armed, with a lit torch in her hand, walking; beside her many vessels of gold and silver, and gems thrown in confusion on the ground, among them an image of Plutus, god of riches, all broken",
+     "meaning_en": "The vessels, gems and the broken image of Plutus, god of riches, show that war scatters, ruins and consumes all riches, not only where it halts, but where it walks and passes through",
+     "what_frtrans": "Une femme effrayante à voir, armée, avec un flambeau allumé à la main, en marche ; près d'elle beaucoup de vases d'or et d'argent et de gemmes jetés pêle-mêle à terre, parmi lesquels une image de Ploutos, dieu des richesses, toute brisée",
+     "meaning_frtrans": "Les vases, les gemmes et l'image brisée de Ploutos, dieu des richesses, montrent que la guerre dissipe, ruine et consume toutes les richesses, non seulement là où elle s'arrête, mais là où elle marche et court"
+    }
+   ],
+   "motifs": [
+    "cuirass",
+    "helmet",
+    "sword",
+    "loose-hair",
+    "horse",
+    "spear",
+    "torch",
+    "column",
+    "woodpecker",
+    "shield",
+    "wolf",
+    "vessel",
+    "jewel",
+    "statue",
+    "plutus"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -33128,6 +33171,21 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина корпулентная, с оливковой ветвью, на которой одни плоды, без листьев, в правой руке и с морским раком в левой",
+     "meaning": "Олива — истинный иероглиф тучности не только у поэтов и историков, но и в Священном Писании, и собственный эпитет оливы — быть жирной; рак весьма подвержен тучности, когда Луна прибывает: либо по особой склонности, получаемой от свойств Луны, либо потому, что при полной и светлой Луне ему легче добывать пищу",
+     "what_en": "A corpulent woman, with an olive branch that has only fruit and no leaves in her right hand, and a sea crab in her left",
+     "meaning_en": "The olive is the true hieroglyph of fatness, not only among poets and historians, but also in Holy Scripture, and the proper epithet of the olive is to be fat; the crab is very prone to fatness when the Moon waxes, either through a particular disposition drawn from the qualities of the Moon, or because, when she is full and bright, it can procure its food more easily",
+     "what_frtrans": "Une femme corpulente, avec un rameau d'olivier qui n'a que des fruits, sans feuilles, dans la main droite et un crabe de mer dans la gauche",
+     "meaning_frtrans": "L'olivier est le véritable hiéroglyphe de l'embonpoint, non seulement chez les poètes et les historiens, mais aussi dans l'Écriture sainte, et l'épithète propre de l'olivier est d'être gras ; le crabe est très sujet à l'embonpoint quand la Lune croît, soit par une disposition particulière tirée des qualités de la Lune, soit parce que, quand elle est pleine et lumineuse, il peut se procurer plus facilement sa nourriture"
+    }
+   ],
+   "motifs": [
+    "olive-branch",
+    "crayfish",
+    "olive"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -33163,7 +33221,7 @@
    ],
    "text_en": [
     "§Sure Guide to True Honours",
-    "A woman dressed as we have described Virtue in its place, with a shield on her arm, on which are carved the two Temples of M. Marcellus, the one of Honour and the other of Virtue. This woman sits under an oak, with her right hand raised on high. She shows some military crowns, with sceptres, imperial ensigns, hats, mitres and other ornaments of dignity, which are placed upon the branches of the said tree, where there is a scroll with the motto: “Hinc omnia” (“From this, all things”). Above the head of the figure there is another motto, which says “Me Duce” (“With me as guide”).",
+    "A woman such as we have described Virtue in its place, with a shield on her arm, on which are carved the two Temples of M. Marcellus, the one of Honour and the other of Virtue. This woman sits under an oak, with her right hand raised on high. She shows some military crowns, with sceptres, imperial ensigns, hats, mitres and other ornaments of dignity, which are placed upon the branches of the said tree, where there is a scroll with the motto: “Hinc omnia” (“From this, all things”). Above the head of the figure there is another motto, which says “Me Duce” (“With me as guide”).",
     "The whole shows that from Jupiter, the giver of graces, to whom this tree is dedicated, or, to put it better, from God Himself, all worldly honours and dignities can be had, under the escort and guidance of the virtues. This is what the two Temples built mystically by M. Marcellus teach, because the one dedicated to Honour had no entrance except through that of Virtue itself."
    ],
    "text_fr": [
@@ -33196,6 +33254,27 @@
       3
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина, такая, какой описана Добродетель, со щитом на руке, на котором вырезаны два храма М. Марцелла, Чести и Добродетели, сидящая под дубом, с поднятой вверх правой рукой, показывающая воинские венцы, скипетры, императорские знаки, шляпы, митры и другие украшения достоинства на ветвях дерева, где свиток с девизом «Hinc omnia»; над её головой другой девиз «Me Duce»",
+     "meaning": "Всё это показывает, что от Юпитера, подателя милостей, которому посвящено дерево, или, лучше сказать, от самого Бога можно получить все мирские почести и достоинства под охраной и руководством добродетелей; этому учат два храма М. Марцелла: храм Чести имел вход только через храм Добродетели",
+     "what_en": "A woman such as Virtue is described, with a shield on her arm, on which are carved the two Temples of M. Marcellus, of Honour and of Virtue, sitting under an oak, with her right hand raised on high, showing military crowns, sceptres, imperial ensigns, hats, mitres and other ornaments of dignity on the branches of the tree, where there is a scroll with the motto “Hinc omnia”; above her head another motto “Me Duce”",
+     "meaning_en": "The whole shows that from Jupiter, the giver of graces, to whom the tree is dedicated, or, to put it better, from God Himself, all worldly honours and dignities can be had, under the escort and guidance of the virtues; this is what the two Temples of M. Marcellus teach: the one dedicated to Honour had no entrance except through that of Virtue",
+     "what_frtrans": "Une femme telle que la Vertu est décrite, avec un bouclier au bras, sur lequel sont sculptés les deux temples de M. Marcellus, de l'Honneur et de la Vertu, assise sous un chêne, la main droite levée en haut, montrant des couronnes militaires, des sceptres, des enseignes impériales, des chapeaux, des mitres et d'autres ornements de dignité sur les branches de l'arbre, où se trouve un cartouche avec la devise « Hinc omnia » ; au-dessus de sa tête une autre devise « Me Duce »",
+     "meaning_frtrans": "Le tout montre que de Jupiter, dispensateur des grâces, auquel l'arbre est consacré, ou, pour mieux dire, de Dieu Lui-même, on peut recevoir tous les honneurs et toutes les dignités du monde, sous l'escorte et la conduite des vertus ; c'est ce qu'enseignent les deux temples de M. Marcellus : celui qui était dédié à l'Honneur n'avait d'entrée que par celui de la Vertu"
+    }
+   ],
+   "motifs": [
+    "shield",
+    "temple",
+    "oak",
+    "raised-hand",
+    "crown",
+    "sceptre",
+    "hat",
+    "mitre",
+    "scroll"
    ],
    "part": 1,
    "num": "",
@@ -33271,6 +33350,23 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина с прокажённым лицом и руками, одетая в шкуру белой овцы, с зелёным тростником в руке, у которого есть листья и султан, с прокажёнными босыми ногами, с волком, выходящим из-под её одежды, и с лебедем рядом",
+     "meaning": "Прокажённая женщина — лицемерие есть притворство добра и святости у злых (как гробы, красивые снаружи и полные костей и смрада внутри); цвет белой одежды означает добродетельный нрав, искусно прикрывающий проказу греха, укоренившуюся в плоти и душе; зелёный тростник — символ лицемерия: он вырастает прямым и красивым, с обилием листьев, но не приносит плода, кроме пуха, а внутри пуст и полон ветра; лебедь даёт знак того же: у него белые перья и чёрное мясо; волк под одеждой из чужой шкуры ясен по словам Христа в Евангелии",
+     "what_en": "A woman with leprous face and hands, dressed in the skin of a white sheep, with a green reed in her hand, which has its leaves and plume, with leprous and bare feet, with a wolf coming out from under her garment, and a swan close by",
+     "meaning_en": "The leprous woman: hypocrisy is a feigning of goodness and holiness in the wicked (like sepulchres, beautiful outside and full of bones and stench within); the colour of the white garment signifies the virtuous habit, which artfully covers the leprosy of sin rooted in the flesh and in the soul; the green reed is a symbol of hypocrisy: it grows upright and beautiful with an abundance of leaves, but bears no fruit except down, and inside is hollow and full of wind; the swan gives an indication of the same, having white feathers and black flesh; the wolf beneath the garment of a skin different from his own is clear from the words of Christ in the Gospel",
+     "what_frtrans": "Une femme au visage et aux mains lépreux, vêtue d'une peau de brebis blanche, avec un roseau vert à la main, qui a ses feuilles et son panache, aux pieds lépreux et nus, avec un loup qui sort de dessous son vêtement et un cygne près d'elle",
+     "meaning_frtrans": "La femme lépreuse : l'hypocrisie est une feinte de bonté et de sainteté chez les méchants (comme des sépulcres beaux au-dehors et pleins d'ossements et de puanteur au-dedans) ; la couleur du vêtement blanc signifie l'habitus vertueux, qui recouvre avec art la lèpre du péché, enracinée dans la chair et dans l'âme ; le roseau vert est le symbole de l'hypocrisie : il naît droit et beau, avec abondance de feuilles, mais ne porte aucun fruit, sinon du duvet, et il est vide au-dedans et plein de vent ; le cygne en donne l'indication : il a les plumes blanches et la chair noire ; le loup sous le vêtement, d'une peau différente de la sienne, est clair par les paroles du Christ dans l'Évangile"
+    }
+   ],
+   "motifs": [
+    "reed",
+    "barefoot",
+    "wolf",
+    "swan",
+    "sheep"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -33324,7 +33420,7 @@
     "§Hypocrisie",
     "Une femme maigre et pâle, vêtue d'un habit de mi-laine, de couleur grise[?1], déchiré en plusieurs endroits, la tête penchée vers l'épaule gauche, a sur la tête un voile qui lui couvre presque tout le front. Elle tient de la main gauche un gros et long chapelet et un livre d'heures, et de la main droite, le bras découvert, elle tend dans une attitude publique une pièce de monnaie à un pauvre. Ses jambes et ses pieds sont semblables à ceux du loup.",
     "L'hypocrisie, selon saint Thomas, Secunda secundæ, question 3, article 2, est un vice qui pousse l'homme à simuler et à feindre ce qu'il n'est pas, dans ses actes, ses paroles et ses œuvres extérieures, avec la vaine ambition d'être tenu pour bon alors qu'il est méchant.",
-    "On la représente maigre et pâle, parce que, comme le dit saint Ambroise au livre 4 de ses Morales, les hypocrites ne se soucient pas d'amaigrir leur corps pour être tenus et estimés bons ; et saint Matthieu, au chapitre 6 : « Quand vous jeûnez, ne prenez pas un air triste comme les hypocrites, car ils défigurent leur visage pour que les hommes voient qu'ils jeûnent ».",
+    "On la représente maigre et pâle, parce que, comme le dit saint Ambroise au livre 4 de ses Morales, les hypocrites ne craignent pas d'amaigrir leur corps pour être tenus et estimés bons ; et saint Matthieu, au chapitre 6 : « Quand vous jeûnez, ne prenez pas un air triste comme les hypocrites, car ils défigurent leur visage pour que les hommes voient qu'ils jeûnent ».",
     "Le vêtement, comme nous l'avons dit, étant composé de lin et de laine, montre (comme le dit le même saint Ambroise au chapitre 8 des Morales) l'œuvre de ceux qui, par des paroles et des actions d'hypocrisie, couvrent la finesse de la malice intérieure et montrent au-dehors la simplicité de l'innocence. Celle-ci est signifiée par la laine, et la malice par le lin.",
     "La tête penchée, avec le voile qui lui couvre le front, le chapelet et le livre d'heures, indiquent que l'hypocrite se montre éloigné des choses mondaines et tourné vers la contemplation des œuvres divines.",
     "Tendre la pièce de monnaie à un pauvre, de la manière que l'on a dite, montre la vaine gloire des hypocrites, qui, pour acquérir renom et gloire du monde, font l'aumône publiquement, comme en témoigne saint Matthieu au chapitre 6, en disant ainsi : « Quand donc tu fais l'aumône, ne fais pas sonner la trompette[?2] devant toi, comme font les hypocrites dans les synagogues et dans les rues, afin d'être honorés des hommes, etc. ».",
@@ -33379,6 +33475,25 @@
    ],
    "bind_method": "две статьи Hippocresia подряд; чётки, книжечка и монета нищему описаны у r293",
    "bind_conf": "по описанию",
+   "attrs": [
+    {
+     "what": "Женщина худая и бледная, в полушерстяном платье серого цвета, разорванном во многих местах, с головой, склонённой к левому плечу, с покрывалом на голове, закрывающим почти весь лоб, с большими и длинными чётками и часословом в левой руке, подающая обнажённой правой рукой прилюдно монету бедному, с голенями и ступнями как у волка",
+     "meaning": "Худая и бледная — лицемеры не боятся истощать тело, чтобы их считали добрыми; платье из льна и шерсти показывает поведение тех, кто словами и действием лицемерия прикрывает тонкость внутреннего злонравия и показывает снаружи простоту невинности (простота — шерсть, злонравие — лён); склонённая голова, покрывало на лбу, чётки и часослов означают, что лицемер показывает себя далёким от мирских вещей и обращённым к созерцанию божественных дел; подаяние монеты бедному показывает тщеславие лицемеров, которые подают милостыню публично ради славы в мире; голени и ступни волка означают, что лицемеры снаружи ягнята, а внутри хищные волки",
+     "what_en": "A thin and pale woman, in a garment of linsey-woolsey, of a grey colour, torn in many places, with her head bowed towards the left shoulder, with a veil on her head that covers almost her whole forehead, with a large and long rosary and a book of hours in her left hand, offering with her right hand, the arm bare, a coin to a poor man in a public act, with legs and feet like a wolf's",
+     "meaning_en": "Thin and pale: hypocrites do not mind wasting the body in order to be held good; the garment composed of linen and wool shows the work of those who, with the words and action of hypocrisy, cover the subtlety of inner malice and show outwardly the simplicity of innocence (simplicity is the wool, malice the linen); the bowed head, the veil on the forehead, the rosary and the book of hours signify that the hypocrite shows himself to be far from worldly things and turned to the contemplation of divine works; the offering of the coin to a poor man shows the vainglory of hypocrites, who give alms publicly to acquire glory in the world; the legs and feet like a wolf's signify that hypocrites on the outside are lambs, and within ravening wolves",
+     "what_frtrans": "Une femme maigre et pâle, dans un habit de mi-laine, de couleur grise, déchiré en plusieurs endroits, la tête penchée vers l'épaule gauche, avec un voile sur la tête qui lui couvre presque tout le front, avec un gros et long chapelet et un livre d'heures dans la main gauche, tendant de la main droite, le bras découvert, une pièce de monnaie à un pauvre dans une attitude publique, avec des jambes et des pieds semblables à ceux du loup",
+     "meaning_frtrans": "Maigre et pâle : les hypocrites ne craignent pas d'amaigrir leur corps pour être tenus pour bons ; le vêtement composé de lin et de laine montre l'œuvre de ceux qui, par des paroles et des actions d'hypocrisie, couvrent la finesse de la malice intérieure et montrent au-dehors la simplicité de l'innocence (la simplicité est la laine, la malice le lin) ; la tête penchée, le voile sur le front, le chapelet et le livre d'heures indiquent que l'hypocrite se montre éloigné des choses mondaines et tourné vers la contemplation des œuvres divines ; tendre la pièce de monnaie à un pauvre montre la vaine gloire des hypocrites, qui font l'aumône publiquement pour acquérir la gloire du monde ; les jambes et les pieds semblables à ceux du loup signifient que les hypocrites sont, à l'extérieur, des agneaux et, au-dedans, des loups rapaces"
+    }
+   ],
+   "motifs": [
+    "bowed-head",
+    "veil",
+    "rosary",
+    "book",
+    "coin",
+    "wolf",
+    "alms"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -33467,6 +33582,23 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Мужчина безобразнейший, вооружённый, в мантии красного цвета, с тигриной головой в качестве навершия, бледный, с человеческой головой, отсечённой от туловища, в левой руке (за волосы) и с обнажённым окровавленным мечом в правой",
+     "meaning": "Безобразнейшим убийство изображают потому, что оно отвратительно не только людям, но прежде всего великому Богу, который запрещает его и повелевает не подпускать убийцу к своему алтарю; вооружённый — потому что убийство порождает опасность мести, против которой принимают меры охраной самого себя; тигр означает дикость и жестокость, подстрекающие убийцу; бледность — следствие гнева, ведущего к убийству, и страха, призывающего к раскаянию (Каин, убив брата, бежал)",
+     "what_en": "A most ugly man in armour, with a mantle of red colour, wearing a tiger's head as his crest, pale, with a human head cut off from the trunk in his left hand (by the hair) and a bare bloodstained sword in his right",
+     "meaning_en": "He is most ugly because homicide is abominable not only to people but above all to God Almighty, who forbids it and commands that the murderer not be allowed to approach His altar; in armour because homicide generates the danger of vengeance, which is guarded against by watching over oneself; the tiger signifies fierceness and cruelty, which give incitement and spur on the murderer; the pallor is an effect of the anger that leads to homicide and of the fear that calls to penance (Cain, having killed his brother, went fleeing)",
+     "what_frtrans": "Un homme très laid, armé, avec un manteau de couleur rouge, portant pour cimier une tête de tigre, pâle, avec une tête humaine tranchée du buste dans la main gauche (par les cheveux) et une épée nue ensanglantée dans la droite",
+     "meaning_frtrans": "Il est très laid parce que l'homicide est abominable non seulement aux personnes mais surtout au Dieu souverain, qui l'interdit et commande de ne pas laisser approcher de Son autel le meurtrier ; armé parce que l'homicide engendre le danger de la vengeance, à laquelle on pourvoit par la garde de soi-même ; le tigre signifie la férocité et la cruauté, qui incitent et aiguillonnent le meurtrier ; la pâleur est l'effet de la colère qui conduit à l'homicide et de la crainte qui appelle à la pénitence (Caïn, ayant tué son frère, s'en alla fuyant)"
+    }
+   ],
+   "motifs": [
+    "armor",
+    "mantle",
+    "tiger",
+    "severed-head",
+    "sword"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -33554,6 +33686,20 @@
       5
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Женщина с опущенными глазами, благородно одетая, с покрывалом на голове, которое закрывает ей глаза",
+     "meaning": "Строгость одежды — признак благопристойной души; опущенные глаза — признак благопристойности: в глазах дышит распутство и любовь идёт через них к сердцу, а опущенные к земле, они показывают, что ни дух распутства, ни сила любви не могут проникнуть в грудь; покрывало на голове — признак благопристойности по древнему и новому обычаю, добровольная помеха распутному блужданию глаз",
+     "what_en": "A woman with lowered eyes, nobly dressed, with a veil on her head that covers her eyes",
+     "meaning_en": "The gravity of dress is a sign of a decent spirit; lowered eyes are a sign of decency: lasciviousness breathes in the eyes and love goes through them to the heart, so lowered towards the ground they show that neither spirits of lasciviousness nor the force of love can penetrate the breast; the veil on the head is a sign of decency, by ancient and modern custom, a voluntary obstacle to the lascivious roving of the eyes",
+     "what_frtrans": "Une femme aux yeux baissés, vêtue noblement, avec un voile sur la tête qui lui couvre les yeux",
+     "meaning_frtrans": "La gravité du vêtement est l'indice d'une âme honnête ; les yeux baissés sont l'indice de l'honnêteté : la lascivité respire dans les yeux et l'amour va par eux au cœur, de sorte que, baissés vers la terre, ils donnent le signe que ni esprits de lascivité ni force d'amour ne peuvent pénétrer dans la poitrine ; le voile sur la tête est l'indice de l'honnêteté, selon une coutume ancienne et moderne, un obstacle volontaire au mouvement lascif des yeux"
+    }
+   ],
+   "motifs": [
+    "lowered-eyes",
+    "veil"
    ],
    "part": 1,
    "num": "",
@@ -33690,6 +33836,55 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Юноша красивый, одетый в пурпур и увенчанный лавром, с копьём в правой руке, а в левой с рогом изобилия, полным плодов, цветов и листвы",
+     "meaning": "Юным и красивым Честь изображают потому, что сама по себе, без доводов и силлогизмов, она привлекает каждого и вызывает желание; пурпур — царское украшение и признак высшей чести; копьё, рог изобилия и лавровый венец означают три главные причины, по которым людей обычно чтят: знание, богатство и оружие; лавр означает знание: его листья вечно зелёные, но горькие на вкус, так и знание делает славу бессмертной, но достаётся с большим трудом и потом (по Гесиоду, Музы подарили ему скипетр из лавра)",
+     "what_en": "A handsome young man, dressed in purple and crowned with laurel, with a spear in his right hand and in his left a cornucopia full of fruits, flowers and leaves",
+     "meaning_en": "Honour is depicted young and handsome because by himself, without arguments or syllogisms, he attracts everyone and makes himself desired; purple is a royal ornament and a sign of supreme honour; the spear, the cornucopia and the laurel crown signify the three principal causes by which men are usually honoured: knowledge, wealth and arms; the laurel signifies knowledge: its leaves are perpetually green but bitter to the taste, so knowledge makes fame immortal but is not acquired without much toil and sweat (according to Hesiod, the Muses gave him a sceptre of laurel)",
+     "what_frtrans": "Un beau jeune homme, vêtu de pourpre et couronné de laurier, avec une lance dans la main droite et, dans la gauche, une corne d'abondance pleine de fruits, de fleurs et de feuillage",
+     "meaning_frtrans": "L'Honneur est représenté jeune et beau parce que, de lui-même, sans raisons ni syllogismes, il attire chacun et se fait désirer ; le pourpre est un ornement royal et l'indice de l'honneur suprême ; la lance, la corne d'abondance et la couronne de laurier signifient les trois causes principales pour lesquelles les hommes ont coutume d'être honorés : la science, la richesse et les armes ; le laurier signifie la science : ses feuilles sont perpétuellement vertes, mais amères au goût, et de même la science rend la renommée immortelle, mais ne s'acquiert pas sans beaucoup de peine et de sueur (selon Hésiode, les Muses lui donnèrent un sceptre de laurier)"
+    },
+    {
+     "what": "Мужчина почтенного вида, увенчанный пальмой, с золотым ожерельем на шее и золотыми браслетами на руках, с копьём в правой руке и щитом в левой, на котором нарисованы два храма с девизом «Hic terminus heret»",
+     "meaning": "Пальма — знак победы (если положить на её древесину груз, она не гнётся, а поднимается), а Честь — дитя Победы и украшена знаками матери; копьё и щит были знаком древних царей вместо венца; два храма на щите: в храм Чести входили только через храм Добродетели, поэтому истинна лишь та честь, которая рождается от Добродетели; браслеты на руках и золотое ожерелье на шее — древние знаки чести, которые римляне давали в награду за доблесть на войне",
+     "what_en": "A man of venerable aspect, crowned with palm, with a gold collar at his neck and gold bracelets on his arms, with a spear in his right hand and a shield in his left, on which are painted two temples with the motto “Hic terminus heret”",
+     "meaning_en": "The palm is a sign of victory (a weight placed upon its wood does not bend it, but it rises), and Honour is the son of Victory, adorned with the insignia of his mother; the spear and the shield were the insignia of the ancient kings in place of the crown; the two temples on the shield: the Temple of Honour could be entered only through the Temple of Virtue, so only that honour is true which is born of Virtue; the bracelets on the arms and the gold collar at the neck were ancient signs of honour, given by the Romans as a reward for valour in wars",
+     "what_frtrans": "Un homme d'aspect vénérable, couronné de palmes, avec un collier d'or au cou et des bracelets d'or aux bras, avec une lance dans la main droite et un bouclier dans la gauche, sur lequel sont peints deux temples avec la devise « Hic terminus heret »",
+     "meaning_frtrans": "Le palmier est un signe de victoire (un poids posé sur son bois ne le fait pas plier, il se dresse), et l'Honneur étant fils de la Victoire, il est orné des enseignes de sa mère ; la lance et le bouclier furent l'enseigne des anciens rois à la place de la couronne ; les deux temples sur le bouclier : dans le temple de l'Honneur on ne pouvait entrer que par le temple de la Vertu, aussi seul est vrai honneur celui qui naît de la Vertu ; les bracelets aux bras et le collier d'or au cou étaient d'anciens signes d'honneur, que les Romains donnaient en récompense de la vaillance dans les guerres"
+    },
+    {
+     "what": "На медали Антонина Пия: юноша, одетый в длинную и лёгкую одежду, с лавровым венком в одной руке, а в другой с рогом изобилия, полным листвы, цветов и плодов",
+     "meaning": "В тексте не толкуется",
+     "what_en": "On the medal of Antoninus Pius: a young man dressed in a long, light garment, with a laurel wreath in one hand and in the other a cornucopia full of leaves, flowers and fruits",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Sur la médaille d'Antonin le Pieux : un jeune homme vêtu d'un long vêtement léger, avec une guirlande de laurier dans une main et, dans l'autre, une corne d'abondance pleine de feuillage, de fleurs et de fruits",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "На медали Вителлия: юноша с копьём в правой руке, с полуобнажённой грудью и с рогом изобилия в левой, со шлемом у левой ноги, с головой, украшенной красивой причёской из собственных волос",
+     "meaning": "Копьё и обнажённая грудь показывают, что честь следует защищать силой, а чистотой сохранять; рог изобилия и шлем показывают две вещи, дающие почёт: имущество и военное дело; первое рождает честь благосклонностью, возможностью делать добро и надеждой, второе — высокомерием, угрозой вреда и страхом; одно ведёт честь за руку ласково, другое тянет её за собой силой",
+     "what_en": "On the medal of Vitellius: a young man with a spear in his right hand, his chest half bare, and with the cornucopia in his left, with a helmet at his left foot, his head adorned with a fine hairstyle made of his own hair",
+     "meaning_en": "The spear and the bared breasts show that honour must be defended with strength and preserved with purity; the cornucopia and the helmet show two things that win honour: possessions and military exercise; the former generates honour through kindness, the ability to do good and hope, the latter through haughtiness, the danger of causing harm and fear; the one leads honour by the hand, pleasantly, the other drags it along behind by force",
+     "what_frtrans": "Sur la médaille de Vitellius : un jeune homme avec une lance dans la main droite, la poitrine à demi nue, et la corne d'abondance dans la gauche, avec un heaume au pied gauche, la tête ornée d'une belle coiffure de ses propres cheveux",
+     "meaning_frtrans": "La lance et les seins découverts montrent que l'on doit défendre l'honneur par la force et le conserver par la candeur ; la corne d'abondance et le heaume montrent deux choses qui font honorer : le bien matériel et l'exercice militaire ; le premier engendre l'honneur par la bienveillance, la possibilité de faire du bien et l'espérance, le second par la hauteur, le danger de nuire et la crainte ; l'un mène l'honneur par la main, avec douceur, l'autre le tire derrière lui par force"
+    }
+   ],
+   "motifs": [
+    "laurel-crown",
+    "spear",
+    "cornucopia",
+    "palm-crown",
+    "necklace",
+    "bracelet",
+    "shield",
+    "temple",
+    "helmet",
+    "bare-breast",
+    "fruit",
+    "flower",
+    "leaf"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -33805,7 +34000,7 @@
     "Many times an occasion may arise to depict the Hours, and although the design may be taken from those who have been described by many writers, nevertheless I too have wanted to depict them differently from those, because variety is wont to delight scholars.",
     "I say, then, that the Hours are ministers of the Sun, divided into 24, and each is the guide of the helm of the solar chariot for her stretch of the way, hence Ovid in book 2 of the Metamorphoses speaks thus: ¶On the right and on the left stand day, and month, and year, / and the ages, and the hours set at equal intervals / (Ovid)",
     "And the same author, further below: ¶Titan orders the swift Hours to yoke the horses; / the goddesses quickly carry out the command, and lead the fire-breathing horses, / fed full with the juice of ambrosia, from the high stalls, / and fit on them the ringing bridles / (Ovid)",
-    "And Boccaccio, in the fourth book of the Genealogy of the Gods, says that the Hours are daughters of the Sun and of Croni, who is called time by the Greeks. This is because the Hours are formed along the path of the Sun in a certain span of time and, one after the other in succession, bring it about that the night passes and the day arrives. Into this day the Sun enters through their succession, the gates of heaven being opened to him by the Hours of the day, that is, the birth of light. Homer mentions this office of the Hours and says that they preside over the gates of heaven and have charge of them, with these verses: ¶Of their own accord the gates of heaven opened, which the Hours guarded, / to whom the great heaven and Olympus[?1] are entrusted / Of their own accord the doors of heaven opened, which the Hours guarded, whom the great heaven and Olympus are charged to care for / (Homer)",
+    "And Boccaccio, in the fourth book of the Genealogy of the Gods, says that the Hours are daughters of the Sun and of Croni, who is called time by the Greeks. This is because the Hours are formed along the path of the Sun in a certain span of time and, one after the other in succession, bring it about that the night passes and the day arrives. Into this day the Sun enters through their succession, the gates of heaven being opened to him by the Hours of the day, that is, the birth of light. Homer mentions this office of the Hours and says that they preside over the gates of heaven and have charge of them, with these verses: ¶Of their own accord the gates of heaven opened, which the Hours guarded, / to whom the great heaven and Olympus[?1] are entrusted / Of their own accord the doors of heaven opened, which the Hours guarded, who have charge of the great heaven and Olympus / (Homer)",
     "Imitating this passage of Homer, Ovid says that the Hours have charge of the gates of heaven together with Janus: ¶I preside over the doors of heaven with the gentle Hours / (Ovid)",
     "Wishing, then, to begin this picture, we shall have the first hour be at the appearance of the Sun.",
     "§The First Hour",
@@ -34104,6 +34299,122 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Первый час: девочка, красивая, смеющаяся, с чубом белокурых, как золото, волос, развеваемых ветром спереди, а сзади волосы вытянуты и седые, в подобранной одежде телесно-розового цвета, с крыльями на плечах, в изящной и красивой позе полёта, со знаком Солнца, прямым и возвышающимся, большим и хорошо видимым, в правой руке (или там, где искусному живописцу покажется уместным) и с красивым пучком красных и жёлтых цветов, готовых начать раскрываться, в левой",
+     "meaning": "Юная, красивая, смеющаяся и с цветами — потому что при появлении лучей Солнца вся природа радуется: смеются луга, раскрываются цветы, поют птицы; белокурые волосы спереди и вытянутые седые сзади означают, что часы в короткий промежуток времени начинаются и кончаются, возвращаясь к привычному ходу; телесно-розовый цвет одежды — покраснение, которое производят лучи Солнца на востоке; подобранная одежда и крылья на плечах в позе полёта — быстрота Ор; знак Солнца — потому что древние делили день на двенадцать часов и ночь на двенадцать, и эти часы называются планетными, ибо каждым управляет одна из планет; первому часу дано Солнце, как тому, что различает часы и есть мера времени",
+     "what_en": "The First Hour: a girl, beautiful and laughing, with a forelock of hair blond as gold, blown by the wind at the front, while the hair at the back is stretched out and white, in a girt-up dress of flesh-pink colour, with wings at the shoulders, in a graceful and beautiful attitude of flying, with the sign of the Sun, upright and prominent, large and visible, in her right hand (or wherever it seems proper to the skilful painter) and a fine bunch of flowers, red and yellow, about to begin to open, in her left",
+     "meaning_en": "Young, beautiful, laughing and with flowers, because at the springing forth of the rays of the Sun all nature rejoices: the meadows laugh, the flowers open, the birds sing; the blond hair at the front and the stretched-out white hair at the back signify that the hours begin and end in a short span of time, returning to their usual course; the flesh-pink colour of the dress is the reddening that the rays of the Sun make in the east; the girt-up dress and the wings at the shoulders in the attitude of flying signify the swiftness of the Hours; the sign of the Sun, because the ancients gave the day twelve hours and the night twelve, which are called planetary, since each is ruled by one of the planets; the first hour is given the Sun as that which distinguishes the hours and is the measure of time",
+     "what_frtrans": "Première heure : une fillette belle, riante, avec un toupet de cheveux blonds comme l'or, répandus au vent sur le devant, tandis que ceux de derrière sont étendus et blancs, dans un habit retroussé de couleur incarnat, avec des ailes aux épaules, dans une attitude gracieuse et belle de voler, avec le signe du Soleil, dressé et saillant, grand et visible, dans la main droite (ou là où il paraîtra convenable à l'habile peintre) et un beau bouquet de fleurs rouges et jaunes sur le point de commencer à s'ouvrir dans la gauche",
+     "meaning_frtrans": "Jeune, belle, riante et avec des fleurs, parce qu'à l'apparition des rayons du Soleil toute la nature se réjouit : les prés rient, les fleurs s'ouvrent, les oiseaux chantent ; les cheveux blonds sur le devant et ceux de derrière étendus et blancs signifient que les heures commencent et finissent en peu de temps, tout en revenant à leur cours accoutumé ; la couleur incarnat du vêtement est le rougeoiement que produisent les rayons du Soleil à l'orient ; l'habit retroussé et les ailes aux épaules, dans l'attitude de voler, signifient la rapidité des Heures ; le signe du Soleil, parce que les anciens donnaient au jour douze heures et douze à la nuit, qui se disent planétaires, chacune étant dominée par l'une des planètes ; on donne le Soleil à la première heure, comme à celui qui distingue les heures et qui est la mesure du temps"
+    },
+    {
+     "what": "Второй час: девочка с раскрытыми крыльями в позе полёта, с волосами той же формы и цвета, как у первой, но передние не такие белокурые, в подобранной одежде золотого цвета, окружённой маленькими облачками и дымкой, со знаком Венеры ♀ в правой руке в красивой позе и с пучком гелиотропа или цикория с цветами в левой",
+     "meaning": "Облачка и дымка — в этот час Солнце тянет к себе испарения земли, больше или меньше, смотря по влажности прошедшего времени; цветы гелиотропа или цикория — по древнему наблюдению, они непрерывно следуют за кругом, который описывает Солнце; волосы и крылья означают то же, что у первого часа",
+     "what_en": "The Second Hour: a girl with open wings in the attitude of flying, with hair of the same form and colour as the first, but that in front not so blond, in a girt-up golden dress surrounded by some small clouds and mist, with the sign of Venus ♀ in her right hand in a beautiful attitude and a bunch of heliotrope or chicory with its flowers in her left",
+     "meaning_en": "The clouds and mist: in this hour the Sun draws the vapours up from the earth, more or less, according to the dampness of the preceding weather; the flowers of heliotrope or chicory, which by ancient observation follow continuously the course that the Sun makes; the hair and the wings signify the same as at the first hour",
+     "what_frtrans": "Deuxième heure : une fillette aux ailes ouvertes dans l'attitude de voler, avec des cheveux de la même forme et de la même couleur que la première, mais ceux de devant moins blonds, dans un habit retroussé de couleur d'or, entouré de quelques petits nuages et de brume, avec le signe de Vénus ♀ dans la main droite, dans une belle attitude, et un bouquet d'héliotrope ou de chicorée avec ses fleurs dans la gauche",
+     "meaning_frtrans": "Les nuages et la brume : à cette heure le Soleil attire à lui les vapeurs de la terre, plus ou moins, selon l'humidité du temps passé ; les fleurs d'héliotrope ou de chicorée, qui, d'après une ancienne observation, suivent continuellement la rotation que fait le Soleil ; les cheveux et les ailes signifient la même chose qu'à la première heure"
+    },
+    {
+     "what": "Третий час: девочка с волосами такой формы, как уже сказано, но передние — между белокурым и чёрным, крылатая, в изящной позе полёта, в подобранной и свободной одежде переливчатого цвета, то есть две части белого и одна красного, со знаком Меркурия ☿ в правой руке с прекраснейшим жестом и с солнечными часами в левой, тень которых должна показывать 3-й час",
+     "meaning": "Переливчатая одежда, две части белого и одна красного: чем выше Солнце поднимается с востока, тем больше становится свет; солнечные часы — их изобретателем, по рассказу Плиния, был Анаксимен Милетский, ученик Фалеса",
+     "what_en": "The Third Hour: a girl with the form of hair already described, but that in front between blond and black, winged, in a graceful attitude of flying, with a girt-up and unhampered dress of shot colour, that is, two parts white and one of red, with the sign of Mercury ☿ in her right hand, with a most beautiful gesture, and a sundial in her left, the shadow of which must show the 3rd hour",
+     "meaning_en": "The shot dress, two parts white and one of red: the higher the Sun rises from the east, the greater the light becomes; the sundial: its inventor, as Pliny relates, was Anaximenes of Miletus, a pupil of Thales",
+     "what_frtrans": "Troisième heure : une fillette avec la forme de cheveux déjà dite, mais ceux de devant entre le blond et le noir, ailée, dans une gracieuse attitude de voler, avec un habit retroussé et dégagé, de couleur changeante, c'est-à-dire deux parts de blanc et une de rouge, avec le signe de Mercure ☿ dans la main droite, avec un très beau geste, et un cadran solaire dans la gauche, dont l'ombre doit montrer la 3e heure",
+     "meaning_frtrans": "L'habit changeant, deux parts de blanc et une de rouge : plus le Soleil s'élève de l'orient, plus la lumière devient grande ; le cadran solaire : son inventeur, d'après ce que raconte Pline, fut Anaximène de Milet, disciple de Thalès"
+    },
+    {
+     "what": "Четвёртый час: девочка, как остальные, с крыльями и с волосами так, как сказано выше, в подобранной одежде белого цвета, со знаком Луны ☽ в правой руке, изображённым так, чтобы знак узнавался с первого взгляда, и с цветком гиацинтом, который она в изящной и красивой позе протягивает в левой руке",
+     "meaning": "Белая одежда — когда Солнце уже распространилось и прогнало испарения, день яснее; гиацинт — по Овидию, мальчик, любимый Аполлоном, который по несчастью убил его и превратил в цветок; он показывает, что сила Солнца утром очищает в лекарственных травах излишнюю влажность ночи, поэтому в этот час собирают лекарственные травы, не слишком мягкие от влажности и не слишком сухие от жара лучей Солнца",
+     "what_en": "The Fourth Hour: a girl, like the others, with wings and with hair in the way described above, in a girt-up dress of white colour, with the sign of the Moon ☽ in her right hand, represented in such a way that the sign is recognised at first sight, and a hyacinth flower, which she holds out in her left hand in a graceful and beautiful attitude",
+     "meaning_en": "The white dress: the Sun having by now spread and driven away the vapours, the day is clearer; the hyacinth, according to Ovid, was a boy loved by Apollo, who killed him by misfortune and changed him into a flower; it shows that the power of the Sun in the morning purges the excessive moisture of the night from the simples, so that in this hour the simples are gathered, being neither too soft from moisture nor too dry from the heat of the rays of the Sun",
+     "what_frtrans": "Quatrième heure : une fillette, comme les autres, avec les ailes et les cheveux de la manière dite plus haut, dans un habit retroussé de couleur blanche, avec le signe de la Lune ☽ dans la main droite, représenté de façon que le signe se reconnaisse au premier regard, et une fleur de jacinthe qu'elle tend de la main gauche, dans une attitude gracieuse et belle",
+     "meaning_frtrans": "L'habit blanc : le Soleil s'étant déjà répandu et ayant chassé les vapeurs, le jour est plus clair ; la jacinthe, selon Ovide, fut un petit enfant aimé d'Apollon, qui le tua par malheur et le changea en fleur ; elle montre que la vertu du Soleil, le matin, purge dans les simples l'humidité excessive de la nuit, de sorte qu'à cette heure on cueille les simples, qui ne sont ni trop mous par l'humidité ni trop secs par l'ardeur des rayons du Soleil"
+    },
+    {
+     "what": "Пятый час: девочка крылатая, в позе полёта, с волосами так же, как у остальных, в подобранной одежде переливчатого цвета, в белом и оранжевом, со знаком Сатурна ♄ в одной из рук и с гелиотропом в другой",
+     "meaning": "Переливчатая одежда, белая и оранжевая: чем ближе Солнце к полудню, тем больше оно сияет; гелиотроп — эта трава (цветы) всегда во все часы смотрит на Солнце и поворачивается вместе с ним даже в облачную погоду (по Плинию и Варрону); по Овидию, это нимфа Клития, любимая Солнцем: она превратилась в эту траву и, удерживаемая корнем, поворачивается к своему солнцу и хранит любовь",
+     "what_en": "The Fifth Hour: a winged girl in the attitude of flying, with hair like the others, in a girt-up dress of shot colour, white and orange, with the sign of Saturn ♄ in one hand and the heliotrope in the other",
+     "meaning_en": "The shot dress, white and orange: the nearer the Sun comes to midday, the more it shines; the heliotrope: this plant (its flowers) always at all hours looks at the Sun and turns with it, even when a cloud overshadows it (according to Pliny and Varro); according to Ovid, it is the nymph Clytie, loved by the Sun: she was turned into this plant and, held by the root, turns towards her sun and keeps her love",
+     "what_frtrans": "Cinquième heure : une fillette ailée dans l'attitude de voler, avec les cheveux à la manière des autres, dans un habit retroussé de couleur changeante, en blanc et orangé, avec le signe de Saturne ♄ dans l'une des mains et l'héliotrope dans l'autre",
+     "meaning_frtrans": "L'habit changeant, blanc et orangé : plus le Soleil s'approche de midi, plus il resplendit ; l'héliotrope : cette herbe (ses fleurs) regarde toujours, à toutes les heures, le Soleil et se tourne avec lui, même quand un nuage l'ombrage (d'après Pline et Varron) ; selon Ovide, c'est la nymphe Clytie, aimée du Soleil : elle fut changée en cette herbe et, retenue par sa racine, se tourne vers son soleil et garde l'amour"
+    },
+    {
+     "what": "Шестой час: девочка более сурового вида, с голыми руками и ногами, в изящных красивых сапожках, в одежде пылающего красного цвета, со знаком Юпитера ♃ в правой руке и с пучком цветущей травы лотоса в левой",
+     "meaning": "Пылающий красный цвет одежды и голые руки и ноги — когда Солнце находится посреди неба, оно сияет гораздо сильнее и даёт больший жар; лотос растёт на дне реки Евфрат: утром при появлении Солнца он начинает показываться из воды, по мере подъёма Солнца поднимается, в полдень стоит прямо с раскрытыми цветами, а затем, подражая Орам, следует за Солнцем до заката, входя в воды, и до полуночи погружается всё глубже",
+     "what_en": "The Sixth Hour: a girl with a fiercer look, with her arms and legs bare, in graceful and beautiful buskins, in a dress of flaming red colour, with the sign of Jupiter ♃ in her right hand and a bunch of a flowering herb, the lotus, in her left",
+     "meaning_en": "The flaming red colour of the dress and the bare arms and legs: the Sun, being in the middle of heaven, shines much more and gives out greater heat; the lotus grows on the bed of the river Euphrates: in the morning at the appearance of the Sun it begins to appear out of the water, as the Sun rises so it rises, at midday it stands upright with its flowers opened, and then, in imitation of the Hours, it follows the Sun until its setting, entering its waters, and until midnight it sinks deeper",
+     "what_frtrans": "Sixième heure : une fillette d'aspect plus farouche, les bras et les jambes nus, avec de gracieux et beaux brodequins, dans un vêtement de couleur rouge enflammé, avec le signe de Jupiter ♃ dans la main droite et un bouquet d'herbe fleurie, le lotus, dans la gauche",
+     "meaning_frtrans": "La couleur rouge enflammé du vêtement et les bras et les jambes nus : le Soleil se trouvant au milieu du ciel resplendit beaucoup plus et rend une plus grande ardeur ; le lotus pousse au fond du fleuve Euphrate : le matin, à l'apparition du Soleil, il commence à sortir de l'eau, à mesure que le Soleil s'élève il s'élève aussi, à midi il est debout, droit, avec ses fleurs ouvertes, puis, à l'imitation des Heures, il suit le Soleil jusqu'au coucher, rentrant dans ses eaux, et jusqu'à minuit il s'enfonce"
+    },
+    {
+     "what": "Седьмой час: одетая в оранжевое, со знаком Марса ♂ в одной из рук и с ветвью люпина со стручками в другой",
+     "meaning": "Оранжевое показывает начало склонения предыдущего часа; люпин обращается к Солнцу и даже в облачную погоду показывает часы земледельцам (по Плинию)",
+     "what_en": "The Seventh Hour: dressed in orange colour, with the sign of Mars ♂ in one hand and a branch of lupin with its pods in the other",
+     "meaning_en": "The orange shows the beginning of the decline of the preceding hour; the lupin turns towards the Sun and, even when it is cloudy, shows the hours to the farmers (according to Pliny)",
+     "what_frtrans": "Septième heure : vêtue de couleur orangé, avec le signe de Mars ♂ dans l'une des mains et un rameau de lupin avec ses gousses dans l'autre",
+     "meaning_frtrans": "L'orangé montre le début du déclin de l'heure précédente ; le lupin se tourne vers le Soleil et, même par temps nuageux, montre les heures aux paysans (d'après Pline)"
+    },
+    {
+     "what": "Восьмой час: девочка в переливчатой одежде белого и оранжевого цвета, со знаком Солнца и солнечными часами, тень которых показывает, что это восьмой час; жест отличен от третьего часа",
+     "meaning": "Цвет одежды показывает, что чем больше проходит часов, тем больше день склоняется и теряет свет; знак Солнца — как у первого часа; часы обозначают также различие часов дня и часов ночи; иной жест, чем у третьего часа, — не по значению, а чтобы сделать жест разнообразным и картину красивой",
+     "what_en": "The Eighth Hour: a girl dressed in shot white and orange, with the sign of the Sun and a sundial, the shadow of which shows that this is the eighth hour; the gesture different from that of the third hour",
+     "meaning_en": "The colour of the dress shows that the more the hours increase, the more the day declines and goes on losing its light; the sign of the Sun, as at the first hour; the clock also denotes the distinction of the hours of the day from those of the night; the gesture differs from that of the third hour not in meaning but to make the gesture varied and the picture beautiful",
+     "what_frtrans": "Huitième heure : une fillette vêtue de changeant blanc et orangé, avec le signe du Soleil et un cadran solaire dont l'ombre montre que c'est la huitième heure ; le geste différent de celui de la troisième heure",
+     "meaning_frtrans": "La couleur du vêtement montre que plus les heures avancent, plus le jour décline et perd sa lumière ; le signe du Soleil, comme à la première heure ; le cadran indique aussi la distinction des heures du jour d'avec celles de la nuit ; le geste diffère de celui de la troisième heure non pour le sens, mais pour varier le geste et rendre la peinture belle"
+    },
+    {
+     "what": "Девятый час: крылатая девочка в одежде соломенно-жёлтого цвета, со знаком Венеры в правой руке и с ветвью оливы в другой",
+     "meaning": "Олива поворачивает свои листья в солнцестояние, как видели по наблюдению многих (о чём свидетельствует и Плиний)",
+     "what_en": "The Ninth Hour: a winged girl in a dress of straw-yellow colour, with the sign of Venus in her right hand and a branch of olive in the other",
+     "meaning_en": "The olive turns its leaves at the solstice, as has been seen from the observation of many (to which Pliny also bears witness)",
+     "what_frtrans": "Neuvième heure : une fillette ailée dans un vêtement de couleur jaune paille, avec le signe de Vénus dans la main droite et un rameau d'olivier dans l'autre",
+     "meaning_frtrans": "L'olivier retourne ses feuilles au solstice, comme on l'a vu par l'observation de beaucoup (Pline en fait foi aussi)"
+    },
+    {
+     "what": "Десятый час: крылатая девочка в одежде жёлтого цвета с некоторым уклоном в чёрное, со знаком Меркурия в правой руке и с ветвью тополя в левой",
+     "meaning": "Тополь имеет то же значение, что олива, поэтому Понтано в своих стихах называет его деревом Солнца",
+     "what_en": "The Tenth Hour: a winged girl in a dress of yellow tending somewhat to black, with the sign of Mercury in her right hand and a branch of poplar in her left",
+     "meaning_en": "The poplar has the same meaning as the olive, so that Pontano in his verses calls it the tree of the Sun",
+     "what_frtrans": "Dixième heure : une fillette ailée dans un vêtement jaune tirant quelque peu sur le noir, avec le signe de Mercure dans la main droite et un rameau de peuplier dans la gauche",
+     "meaning_frtrans": "Le peuplier a le même sens que l'olivier, c'est pourquoi Pontano, dans ses vers, l'appelle l'arbre du Soleil"
+    },
+    {
+     "what": "Одиннадцатый час: крылатая девочка в переливчатой одежде жёлтого и чёрного цвета, со знаком Луны, который она держит с красивым изяществом, и с клепсидрой, водяными часами",
+     "meaning": "Клепсидры, водяные часы: ими в древности заранее отмеряли время ораторам (по Цицерону); Сципион Натика в 595 году от основания Рима разделил водой часы ночи и дня поровну, потому что солнечные часы в облачную погоду часто не служили (по Плинию); изобретатель — Ктесибий Александрийский, сын цирюльника (по Витрувию)",
+     "what_en": "The Eleventh Hour: a winged girl in a dress of shot yellow and black, with the sign of the Moon, which she holds with fine grace, and a clepsydra, a water clock",
+     "meaning_en": "The clepsydras, water clocks: with them the time was anciently fixed beforehand for orators (according to Cicero); Scipio Nasica, in the year 595 after the founding of Rome, divided the hours of the night and of the day equally by means of water, since the sundial often did not serve when it was cloudy (according to Pliny); the inventor was Ctesibius of Alexandria, the son of a barber (according to Vitruvius)",
+     "what_frtrans": "Onzième heure : une fillette ailée dans un vêtement changeant de jaune et de noir, avec le signe de la Lune, qu'elle tient avec une belle grâce, et une clepsydre, horloge à eau",
+     "meaning_frtrans": "Les clepsydres, horloges à eau : avec elles on fixait jadis d'avance le temps aux orateurs (d'après Cicéron) ; Scipion Nasica, l'an 595 de la fondation de Rome, divisa avec l'eau les heures également de la nuit et du jour, parce que bien souvent l'horloge solaire, quand il y avait des nuages, ne servait pas (d'après Pline) ; l'inventeur fut Ctésibios d'Alexandrie, fils d'un barbier (d'après Vitruve)"
+    },
+    {
+     "what": "Двенадцатый час: крылатая девочка в подобранной одежде фиалкового цвета, с волосами, как сказано об остальных, со знаком Сатурна в правой руке и с ветвью ивы в другой",
+     "meaning": "Тополь, олива и ива поворачивают листья в солнцестояние (по Плинию)",
+     "what_en": "The Twelfth Hour: a winged girl in a girt-up dress of violet colour, with hair as described for the others, with the sign of Saturn in her right hand and a branch of willow in the other",
+     "meaning_en": "The poplar, the olive and the willow turn their leaves at the solstice (according to Pliny)",
+     "what_frtrans": "Douzième heure : une fillette ailée dans un habit retroussé de couleur violette, avec les cheveux comme dit des autres, avec le signe de Saturne dans la main droite et un rameau de saule dans l'autre",
+     "meaning_frtrans": "Le peuplier, l'olivier et le saule retournent leurs feuilles au solstice (d'après Pline)"
+    }
+   ],
+   "motifs": [
+    "wing",
+    "bouquet",
+    "planet-sign",
+    "cloud",
+    "heliotrope",
+    "chicory",
+    "sundial",
+    "hyacinth",
+    "boots",
+    "lupin-branch",
+    "olive-branch",
+    "poplar-branch",
+    "willow-branch",
+    "clepsydra",
+    "fog",
+    "lotus-branch"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -34254,7 +34565,7 @@
     "A girl dressed in violet, winged like the others, who is in the act of flying. She holds in one hand the sign of Mars, and an owl, as a bird proper to the night.",
     "§The Tenth Hour",
     "A winged girl; the colour of her dress is somewhat lighter than that of the hour above.",
-    "She holds the sign of the Sun, in the manner we have described for the first hour of the night, for the same reason, and in the other hand a clock in the form of a fine little temple, with the sphere showing the tenth hour, and on top the bell for sounding the hours, since the sound disposes and calls everyone to his occupation, as Gieroaldo, commentator on Apuleius, says in book 5, and especially at the tenth hour, the time for sleeping being already past.",
+    "She holds the sign of the Sun, in the manner we have described for the first hour of the night, for the same reason, and in the other hand a clock in the form of a fine little temple, with the hand showing the tenth hour, and on top the bell for sounding the hours, since the sound disposes and calls everyone to his occupation, as Gieroaldo, commentator on Apuleius, says in book 5, and especially at the tenth hour, the time for sleeping being already past.",
     "§The Eleventh Hour",
     "A winged girl, dressed in blue. She holds in her right hand the sign of Venus, and in the other hand an hourglass, in which the division of the hour is seen, with the sign, and shows that the sand has reached the eleventh hour.",
     "§The Twelfth Hour",
@@ -34303,7 +34614,7 @@
     "Une fillette vêtue de violet et, comme les autres, ailée ; elle se tient dans l'attitude de voler. Elle tient dans une main le signe de Mars, et un hibou, comme oiseau propre à la nuit.",
     "§Dixième heure",
     "Une fillette ailée ; la couleur du vêtement est un peu plus claire que celle de l'heure précédente.",
-    "Elle tient le signe du Soleil, de la manière que nous avons dite pour la première heure de la nuit, pour la même raison, et de l'autre main une horloge en forme de joli petit temple, avec la sphère qui montre la dixième heure, et au-dessus la cloche pour sonner les heures, parce que le son dispose chacun à son occupation et l'y appelle, comme le dit Gieroaldo, commentateur d'Apulée, livre 5, et surtout à la dixième heure, le temps de dormir étant déjà passé.",
+    "Elle tient le signe du Soleil, de la manière que nous avons dite pour la première heure de la nuit, pour la même raison, et de l'autre main une horloge en forme de joli petit temple, avec l'aiguille qui montre la dixième heure, et au-dessus la cloche pour sonner les heures, parce que le son dispose chacun à son occupation et l'y appelle, comme le dit Gieroaldo, commentateur d'Apulée, livre 5, et surtout à la dixième heure, le temps de dormir étant déjà passé.",
     "§Onzième heure",
     "Une fillette ailée, vêtue de bleu. Elle tient dans la main droite le signe de Vénus, et dans l'autre main un sablier, où l'on voie la division de l'heure, avec le signe, et qui montre que le sable est parvenu à la onzième heure.",
     "§Douzième heure",
@@ -34425,6 +34736,117 @@
       47
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Первый час: крылатая девочка с волосами, спереди чёрными, в подобранной одежде разных цветов, со знаком Юпитера в правой руке и нетопырем (vespertilio) в левой",
+     "meaning": "Одежда разных цветов — потому что, когда Солнце зашло на Западе, оно кажется таким из-за отражения своих лучей во многих цветах; нетопырь назван так от вечернего времени (vespertino tempore): это вечер, когда эти животные начинают появляться",
+     "what_en": "The First Hour: a winged girl with hair, black at the front, in a tucked-up dress of various colours, with the sign of Jupiter in her right hand and a bat (vespertilio) in her left",
+     "meaning_en": "Dress of various colours, because when the Sun has set in the West it appears so, through the reflection of its rays in many colours; the bat is so called from the evening time (vespertino tempore): that is, the evening, when these animals begin to appear",
+     "what_frtrans": "Première heure : une fillette ailée avec des cheveux, noirs sur le devant, dans un vêtement retroussé de diverses couleurs, avec le signe de Jupiter dans la main droite et une chauve-souris (vespertilio) dans la gauche",
+     "meaning_frtrans": "Vêtement de diverses couleurs, parce que le Soleil étant couché à l'Occident, il apparaît ainsi, par la réverbération de ses rayons, en maintes couleurs ; la chauve-souris est ainsi nommée d'après le temps du soir (vespertino tempore) : c'est le soir, quand ces animaux commencent à paraître"
+    },
+    {
+     "what": "Второй час: крылатая девочка в сером, со знаком Марса в правой руке и совой в левой",
+     "meaning": "Серый цвет — потому что чем дальше Солнце уходит от нашего полушария и проходит по Западу, тем больше по смене часов темнеет воздух (этого, по Рипе, достаточно и для цветов одежды следующих часов); сова — образ ночи, и получает от неё имя (noctua, от ночи)",
+     "what_en": "The Second Hour: a winged girl dressed in grey, with the sign of Mars in her right hand and an owl in her left",
+     "meaning_en": "Grey, because the further the Sun moves away from our hemisphere and passes through the West, the more, as the hours succeed one another, the air grows dark (this, Ripa says, will suffice also for the colours of the garments of the hours that follow); the owl is a figure of night, and takes its name from night (noctua, from night)",
+     "what_frtrans": "Deuxième heure : une fillette ailée vêtue de gris, avec le signe de Mars dans la main droite et une chouette dans la gauche",
+     "meaning_frtrans": "Gris, parce que plus le Soleil s'éloigne de notre hémisphère et passe par l'Occident, plus l'air s'obscurcit par la succession des heures (cela, dit Ripa, suffira aussi pour les couleurs des vêtements des heures qui suivent) ; la chouette est une figure de la nuit, et elle en prend le nom (noctua, d'après la nuit)"
+    },
+    {
+     "what": "Третий час: крылатая девочка в сером, более тёмном, чем у предыдущей, со знаком Солнца в правой руке, опущенной как можно ниже, и с филином, или сипухой, ночной птицей, в левой",
+     "meaning": "Рука со знаком Солнца опущена как можно ниже, чтобы показать, что Солнце зашло; филин — животное, которое всегда приносит дурные вести; по Плинию, филин — погребальная птица, чудовище ночи",
+     "what_en": "The Third Hour: a winged girl dressed in grey, darker than the preceding one, with the sign of the Sun in her right hand, held as low as possible, and an eagle owl, or barn owl, a nocturnal bird, in her left",
+     "meaning_en": "The hand with the sign of the Sun is held as low as possible, to show that the Sun has set; the eagle owl is an animal which always tends to bring bad news; according to Pliny, it is a funereal bird, a monster of the night",
+     "what_frtrans": "Troisième heure : une fillette ailée vêtue de gris plus foncé que la précédente, avec le signe du Soleil dans la main droite, tenue aussi basse que possible, et un grand-duc, ou effraie, oiseau nocturne, dans la gauche",
+     "meaning_frtrans": "La main avec le signe du Soleil est tenue aussi basse que possible, pour montrer que le Soleil est couché ; le grand-duc est un animal qui a coutume d'apporter toujours de mauvaises nouvelles ; selon Pline, c'est un oiseau funeste, monstre de la nuit"
+    },
+    {
+     "what": "Четвёртый час: крылатая девочка в рыжей одежде, в позе летящей, со знаком Венеры в правой руке и песочными часами в левой",
+     "meaning": "В тексте не толкуется",
+     "what_en": "The Fourth Hour: a winged girl in a tawny dress, in the act of flying, with the sign of Venus in her right hand and an hourglass in her left",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Quatrième heure : une fillette ailée dans un vêtement fauve, dans l'attitude de voler, avec le signe de Vénus dans la main droite et un sablier dans la gauche",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "Пятый час: крылатая девочка в одежде рыжего цвета, переходящего в чёрный, со знаком Меркурия в одной руке и пучком мака в другой",
+     "meaning": "Мак — потому что этим растением увенчивается ночь; он обладает свойством усыплять, как ночное действие",
+     "what_en": "The Fifth Hour: a winged girl in a dress of tawny colour verging on black, with the sign of Mercury in one hand and a bunch of poppy in the other",
+     "meaning_en": "Poppy, since with this plant the night is crowned; it has the property of causing sleep, as a nocturnal action",
+     "what_frtrans": "Cinquième heure : une fillette ailée dans un vêtement d'un fauve tirant sur le noir, avec le signe de Mercure dans l'une des mains et une botte de pavot dans l'autre",
+     "meaning_frtrans": "Pavot, parce que de cette plante la nuit se couronne ; il a la propriété de faire dormir, comme opération nocturne"
+    },
+    {
+     "what": "Шестой час: крылатая девочка в чёрной одежде, со знаком Луны в правой руке и кошкой на левой руке",
+     "meaning": "Чёрный цвет — теперь во всём один цвет, и всё скрыто тьмой; кошка означает Луну (боги, спасаясь от гнева Тифона, приняли в Египте облик животных, и Луна превратилась в кошку); кошка очень изменчива, видит ночью, и свет её глаз растёт или убывает по мере того, как убывает или растёт свет Луны",
+     "what_en": "The Sixth Hour: a winged girl dressed in black, with the sign of the Moon in her right hand and a cat on her left arm",
+     "meaning_en": "Black, because now one colour is on things and all is covered by darkness; the cat signifies the Moon (the gods, fleeing the wrath of Typhon, took animal forms in Egypt, and the Moon changed into a cat); the cat is very changeable, sees by night, and the light of its eyes grows or diminishes according as the light of the Moon wanes or waxes",
+     "what_frtrans": "Sixième heure : une fillette ailée vêtue de noir, avec le signe de la Lune dans la main droite et une chatte sur le bras gauche",
+     "meaning_frtrans": "Noir, parce que déjà une seule couleur est dans les choses et que tout est couvert de ténèbres ; la chatte signifie la Lune (les dieux, fuyant la colère de Typhon, prirent en Égypte la forme d'animaux, et la Lune se changea en chatte) ; la chatte est très changeante, voit la nuit, et la lumière de ses yeux croît ou diminue selon que la lumière de la Lune décroît ou croît"
+    },
+    {
+     "what": "Седьмой час: крылатая девочка в переливчатой одежде, лазурной и чёрной, со знаком Сатурна в правой руке и барсуком на левой руке",
+     "meaning": "Барсук — чтобы показать, что, поскольку этот час приходится на глубину ночи, ни о чём другом не заботятся, кроме сна, как делает это животное",
+     "what_en": "The Seventh Hour: a winged girl in a dress of shot colour, cerulean and black, with the sign of Saturn in her right hand and a badger on her left arm",
+     "meaning_en": "The badger, to show that, this hour being in the depth of the night, one attends to nothing else but sleeping, as this animal does",
+     "what_frtrans": "Septième heure : une fillette ailée dans un vêtement de couleur changeante, céruléen et noir, avec le signe de Saturne dans la main droite et un blaireau sur le bras gauche",
+     "meaning_frtrans": "Le blaireau, pour montrer que, cette heure étant au plus profond de la nuit, on ne s'occupe de rien d'autre que de dormir, comme le fait cet animal"
+    },
+    {
+     "what": "Восьмой час: крылатая девочка в позе летящей, в тёмно-лазурной одежде, со знаком Юпитера в одной руке и соней в другой",
+     "meaning": "Соня — потому что этот час приходится на самый глубокий сон, а соня — сонливое животное",
+     "what_en": "The Eighth Hour: a winged girl in the act of flying, in a dark cerulean dress, with the sign of Jupiter in one hand and a dormouse in the other",
+     "meaning_en": "The dormouse, since this is among the hours of deepest sleep, and the dormouse is a sleepy animal",
+     "what_frtrans": "Huitième heure : une fillette ailée dans l'attitude de voler, dans un vêtement céruléen sombre, avec le signe de Jupiter dans l'une des mains et un loir dans l'autre",
+     "meaning_frtrans": "Le loir, comme cette heure est parmi celles du plus profond sommeil, et que le loir est un animal somnolent"
+    },
+    {
+     "what": "Девятый час: девочка в фиолетовой одежде, крылатая, в позе летящей, со знаком Марса и филином в одной руке",
+     "meaning": "Филин — птица, свойственная ночи",
+     "what_en": "The Ninth Hour: a girl dressed in violet, winged, in the act of flying, with the sign of Mars and an owl in one hand",
+     "meaning_en": "The owl, as a bird proper to the night",
+     "what_frtrans": "Neuvième heure : une fillette vêtue de violet, ailée, dans l'attitude de voler, avec le signe de Mars et un hibou dans une main",
+     "meaning_frtrans": "Le hibou, comme oiseau propre à la nuit"
+    },
+    {
+     "what": "Десятый час: крылатая девочка в одежде несколько светлее, чем у предыдущего часа, со знаком Солнца, как у первого часа ночи, и с часами в виде красивого храмика в другой руке, со стрелкой, показывающей десятый час, и колоколом сверху, в который бьют часы",
+     "meaning": "Знак Солнца держится так же и по той же причине, что в первом часе ночи; колокол — потому что звук располагает каждого к своему занятию и зовёт к нему, и особенно в десятый час, когда время сна уже прошло",
+     "what_en": "The Tenth Hour: a winged girl in a dress somewhat lighter than that of the preceding hour, with the sign of the Sun, as for the first hour of the night, and in the other hand a clock in the form of a fine little temple, with the hand showing the tenth hour, and on top the bell for sounding the hours",
+     "meaning_en": "The sign of the Sun is held in the same manner and for the same reason as for the first hour of the night; the bell, since the sound disposes and calls everyone to his occupation, and especially at the tenth hour, the time for sleeping being already past",
+     "what_frtrans": "Dixième heure : une fillette ailée dans un vêtement un peu plus clair que celui de l'heure précédente, avec le signe du Soleil, comme pour la première heure de la nuit, et de l'autre main une horloge en forme de joli petit temple, avec l'aiguille qui montre la dixième heure, et au-dessus la cloche pour sonner les heures",
+     "meaning_frtrans": "Le signe du Soleil est tenu de la même manière et pour la même raison que pour la première heure de la nuit ; la cloche, parce que le son dispose chacun à son occupation et l'y appelle, et surtout à la dixième heure, le temps de dormir étant déjà passé"
+    },
+    {
+     "what": "Одиннадцатый час: крылатая девочка в синей одежде, со знаком Венеры в правой руке и песочными часами в другой, в которых видно деление часа со знаком и то, что песок дошёл до одиннадцатого часа",
+     "meaning": "В тексте не толкуется",
+     "what_en": "The Eleventh Hour: a winged girl dressed in blue, with the sign of Venus in her right hand and in the other hand an hourglass, in which the division of the hour is seen, with the sign, and which shows that the sand has reached the eleventh hour",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Onzième heure : une fillette ailée vêtue de bleu, avec le signe de Vénus dans la main droite et dans l'autre main un sablier, où l'on voit la division de l'heure, avec le signe, et qui montre que le sable est parvenu à la onzième heure",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "Двенадцатый час: крылатая девочка в позе летящей, в лазурной и белой одежде, со знаком Меркурия в правой руке и лебедем под левой рукой",
+     "meaning": "Лазурный и белый цвет — потому что с приближением дня темнота ночи идёт на убыль; лебедь — чтобы показать первые светлые проблески утра перед приходом Солнца, которое, приходя к нам, делает день подобным белизне лебедя, а уходя, так же делает ночь чёрной",
+     "what_en": "The Twelfth Hour: a winged girl in the act of flying, in a dress of cerulean and white, with the sign of Mercury in her right hand and a swan under her left arm",
+     "meaning_en": "Cerulean and white, because as day approaches the darkness of night is in decline; the swan, to show the first glimmers of morning before the Sun arrives, which makes the day like the whiteness of the swan when it comes to us, and on departing likewise makes the night black",
+     "what_frtrans": "Douzième heure : une fillette ailée, dans l'attitude de voler, dans un vêtement céruléen et blanc, avec le signe de Mercure dans la main droite et un cygne sous le bras gauche",
+     "meaning_frtrans": "Céruléen et blanc, parce que, le jour approchant, l'obscurité de la nuit est en déclin ; le cygne, pour montrer les premières blancheurs du matin, avant que le Soleil arrive, lequel fait le jour semblable à la blancheur du cygne quand il vient à nous, et, en partant, fait pareillement la nuit noire"
+    }
+   ],
+   "motifs": [
+    "wing",
+    "bat",
+    "owl",
+    "hourglass",
+    "poppy",
+    "cat",
+    "badger",
+    "dormouse",
+    "bell",
+    "swan",
+    "planet-sign"
    ],
    "part": 1,
    "num": "",
@@ -34595,6 +35017,56 @@
    ],
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Женщина в белой одежде, с опущенными глазами, с ягнёнком на руках",
+     "meaning": "Белая одежда — белизна и чистота ума порождают в человеке, хорошо расположенном и подчинённом разуму, то смирение, которого довольно, чтобы делать его поступки приятными Богу; ягнёнок — истинный образ человека кроткого и смиренного (Христос назван ягнёнком во многих местах Евангелия и Пророков)",
+     "what_en": "A woman in a white garment, with lowered eyes, with a lamb in her arms",
+     "meaning_en": "White garment: the whiteness and purity of the mind give birth, in a man well disposed and ordered to reason, to that humility which is sufficient to make his actions pleasing to God; the lamb is the true portrait of the meek and humble man (Christ is called a lamb in many places, both of the Gospel and of the Prophets)",
+     "what_frtrans": "Une femme dans un vêtement blanc, les yeux baissés, avec un agneau dans les bras",
+     "meaning_frtrans": "Vêtement blanc : la candeur et la pureté de l'esprit produisent chez l'homme bien disposé et ordonné à la raison cette humilité qui suffit à rendre ses actions agréables à Dieu ; l'agneau est le vrai portrait de l'homme doux et humble (le Christ est appelé agneau en maints endroits, et de l'Évangile et des Prophètes)"
+    },
+    {
+     "what": "Женщина в мешковине, с полным мешочком на правом плече и корзиной с хлебом в левой руке, попирающая разные дорогие одежды",
+     "meaning": "Смирение — добровольная приниженность мыслей о самом себе ради любви к Богу, с презрением к выгодам и почестям; имея возможность одеваться богато, она избирает мешковину; хлеб — знак того, что пропитание добывают скудно, без изысканности многих лакомств, считая себя недостойной удобств этой жизни; мешочек, который отягощает, — память о грехах, которая принижает дух смиренных",
+     "what_en": "A woman in sackcloth, with a full little sack on her right shoulder and a basket of bread in her left hand, trampling on various garments of value",
+     "meaning_en": "Humility is a voluntary lowliness of thoughts about oneself for the love of God, despising profits and honours; though she could dress richly, she chooses sackcloth; the bread is a sign that she procures her sustenance wretchedly, without the refinement of many delicacies, considering herself unworthy of the comforts of this life; the little sack that weighs her down is the memory of sins, which lowers the spirit of the humble",
+     "what_frtrans": "Une femme vêtue d'un sac, avec un petit sac plein sur l'épaule droite et une corbeille de pain dans la main gauche, foulant aux pieds divers vêtements de prix",
+     "meaning_frtrans": "L'humilité est un abaissement volontaire des pensées envers soi-même par amour de Dieu, méprisant les avantages et les honneurs ; pouvant se vêtir richement, elle choisit le sac ; le pain est l'indice qu'elle se procure misérablement sa nourriture, sans la recherche de beaucoup de délicatesses, se tenant pour indigne des commodités de cette vie ; le petit sac qui pèse est la mémoire des péchés, qui abaisse l'esprit des humbles"
+    },
+    {
+     "what": "Женщина с левой рукой на груди и правой, простёртой и раскрытой, с лицом, обращённым к Небу, одной ногой попирающая полумёртвую гадюку, обвившуюся вокруг совсем разбитого и расколотого зеркала, и голову раненого льва, также под ногами",
+     "meaning": "Рука на груди показывает, что сердце — истинное обиталище смирения; раскрытая правая рука — знак того, что смирение должно быть настоящим и терпеливым, а не подобным смирению волка, одетого в овечью шкуру, чтобы пожирать ягнят; гадюка означает ненависть и зависть, зеркало — любовь к самому себе, лев — гордость; любовь к самому себе мало ценит смирение, ненависть и гнев отнимают силы, а гордость гасит его; эти три вещи следует держать под ногами с твёрдой и святой решимостью",
+     "what_en": "A woman with her left hand on her breast and her right extended and open, with her face turned towards Heaven, treading with one foot on a half-dead viper coiled around a mirror all broken and shattered, and also under her feet a head of a wounded lion",
+     "meaning_en": "The hand on the breast shows that the heart is the true dwelling of humility; the open right hand is a sign that humility must be real and patient, and not like that of the wolf clothed in sheepskin to devour the lambs; the viper means hatred and envy, the mirror love of oneself, the lion pride; love of oneself makes humility little prized, hatred and anger take away strength, and pride extinguishes it; these three things must be kept under the feet, with a firm and holy resolution",
+     "what_frtrans": "Une femme avec la main gauche sur la poitrine et la droite étendue et ouverte, le visage tourné vers le Ciel, foulant d'un pied une vipère à demi morte, enroulée autour d'un miroir tout brisé et fracassé, et, aussi sous les pieds, une tête de lion blessé",
+     "meaning_frtrans": "La main sur la poitrine montre que le cœur est la vraie demeure de l'humilité ; la main droite ouverte est signe que l'humilité doit être réelle et patiente, et non semblable à celle du loup vêtu de peau de brebis pour dévorer les agneaux ; la vipère signifie la haine et l'envie, le miroir l'amour de soi-même, le lion l'orgueil ; l'amour de soi-même fait peu estimer l'humilité, la haine et la colère ôtent les forces, et l'orgueil l'éteint ; ces trois choses doivent être tenues sous les pieds, avec une résolution ferme et sainte"
+    },
+    {
+     "what": "Женщина в сером, со скрещёнными на груди руками, с шаром в одной из рук, с поясом на шее, со склонённой головой и золотым венцом под правой ногой",
+     "meaning": "Всё это — знаки внутреннего познания низости собственных заслуг, в чём главным образом и состоит эта добродетель; шар — символ смирения, потому что чем сильнее его бьют о землю, тем выше он поднимается; золотой венец под ногой показывает, что смирение не ценит величия и богатства, но презирает их",
+     "what_en": "A woman dressed in grey, with her arms crossed on her breast, holding a ball in one of her hands, with a girdle around her neck, her head bowed, and a crown of gold under her right foot",
+     "meaning_en": "All are signs of the inner knowledge of the lowliness of one's own merits, in which this virtue chiefly consists; the ball is a symbol of humility, because the harder it is struck to the ground the higher it rises; the gold crown under the foot shows that humility does not prize greatness and riches, but rather is a contempt for them",
+     "what_frtrans": "Une femme vêtue de gris, les bras croisés sur la poitrine, tenant dans l'une des mains une boule, avec une ceinture au cou, la tête inclinée, et une couronne d'or sous le pied droit",
+     "meaning_frtrans": "Ce sont tous des signes de la connaissance intérieure de la bassesse de ses propres mérites, en quoi consiste principalement cette vertu ; la boule est le symbole de l'humilité, parce que plus elle est frappée contre terre, plus elle s'élève ; la couronne d'or sous le pied montre que l'humilité n'estime pas les grandeurs et les richesses, mais qu'elle en est le mépris"
+    }
+   ],
+   "motifs": [
+    "lamb",
+    "lowered-eyes",
+    "sack",
+    "basket",
+    "bread",
+    "hand-on-chest",
+    "raised-eyes",
+    "snake",
+    "mirror",
+    "lion",
+    "ball",
+    "belt",
+    "bowed-head",
+    "crown"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -34705,6 +35177,30 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Красивая женщина с разными цветами на груди и золотой цепью в левой руке",
+     "meaning": "Человечность, которую обычно называют учтивостью, — расположение души, проявляющееся в желании угодить другим; цветы всегда приятны на вид; золотой цепью она благородно связывает души людей, ощущающих на себе чужую дружелюбную учтивость",
+     "what_en": "A beautiful woman with various flowers in her bosom and a golden chain in her left hand",
+     "meaning_en": "Humanity, which we commonly call courtesy, is a certain inclination of the soul that shows itself in order to please others; the flowers are always pleasant to the sight; with the golden chain she nobly binds the souls of persons who feel in themselves the friendly courtesy of others",
+     "what_frtrans": "Une belle femme avec diverses fleurs dans son sein et une chaîne d'or dans la main gauche",
+     "meaning_frtrans": "L'humanité, que nous appelons communément courtoisie, est une certaine inclination de l'âme, qui se montre pour complaire à autrui ; les fleurs sont toujours d'aspect agréable ; avec la chaîne d'or elle lie noblement les âmes des personnes qui sentent en elles-mêmes l'amicale courtoisie d'autrui"
+    },
+    {
+     "what": "Женщина в одежде нимфы, со смеющимся лицом, с собачкой на руках, которая с множеством ласк лижет ей лицо языком, а рядом с ней слон",
+     "meaning": "Человечность состоит в том, чтобы скрывать своё величие и высокое положение ради угождения и удовлетворения людей низшего круга; одежда нимфы — ради смеющейся приятности и ради одобрения благородства; собачка, которую она ласкает, — чтобы одобрить дела соответственно желанию их творца; слон забывает о своём величии, чтобы услужить человеку, от которого желает, чтобы его принимали в расчёт, потому древние показали его как знак человечности",
+     "what_en": "A woman in the dress of a nymph, with a laughing face, with a little dog in her arms which with many caresses goes licking her face with its tongue, and beside her the elephant",
+     "meaning_en": "Humanity consists in dissembling one's greatness and rank, out of complaisance towards, and to satisfy, persons of lower station; the dress of a nymph, for the laughing pleasantness, for the applause of gentleness; the little dog, to which she gives caresses, in order to welcome the works in conformity with the wishes of their authors; the elephant forgets its greatness to serve man, by whom it wishes to be held in regard, and so by the ancients it was shown as a sign of humanity",
+     "what_frtrans": "Une femme en habit de nymphe, au visage riant, avec un petit chien dans les bras qui avec force caresses lui lèche le visage de la langue, et près d'elle l'éléphant",
+     "meaning_frtrans": "L'humanité consiste à dissimuler les grandeurs et les rangs par complaisance et pour la satisfaction des personnes plus basses ; l'habit de nymphe, pour l'agrément riant, pour l'applaudissement de la gentillesse ; le petit chien, auquel elle fait des caresses, pour agréer les œuvres conformément au désir de leur auteur ; l'éléphant oublie sa grandeur pour rendre service à l'homme, par lequel il désire être tenu en compte, et c'est pourquoi il a été montré par les anciens comme indice d'humanité"
+    }
+   ],
+   "motifs": [
+    "flower",
+    "chain",
+    "dog",
+    "elephant"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -34738,7 +35234,7 @@
     "Старуха, измождённая, страшного вида, изрыгает изо рта дымное пламя; волосы у неё в беспорядке разбросаны и торчат, грудь обнажена, как почти и всё остальное тело, груди высохшие и сильно обвисшие; в левой руке она держит полузакрытую книгу, из которой, как видно, выходят наружу змеи, а правой как бы разбрасывает разные виды[?1].",
     "Ересь, по словам святого Фомы в комментарии к четвёртой книге «Сентенций» и других Учителей, — заблуждение разума, к которому упорно пристаёт воля в том, что касается того, во что должно верить согласно Святой Католической Римской Церкви.",
     "Её изображают старухой, чтобы обозначить последнюю степень закоренелой порочности еретика.",
-    "И страшного вида, потому что она лишена красоты и ясного света Веры и христианской истины, по недостатку которой человек безобразнее самого демона.",
+    "И страшного вида, потому что она лишена красоты и яснейшего света Веры и христианской истины, по недостатку которой человек безобразнее самого демона.",
     "Дышит изо рта дымным пламенем, чтобы обозначить нечестивые убеждения и порочное стремление уничтожить всё, что ей противно.",
     "Разбросанные, торчащие волосы — злые мысли, которые всегда готовы к её защите.",
     "Тело почти нагое, как мы сказали, показывает, что она нага всякой добродетели.",
@@ -34782,7 +35278,7 @@
     "I crini sparsi, & erti, sono i rei pensieri, i quali sono sempre pronti in sua difesa.",
     "Il corpo quasi nudo, come dicemmo, ne dimostra, che ella è nuda di ogni virtù.",
     "Le mammelle asciutte, & assai pendenti, dimostrano, l'auidità di vigore, senza il quale non si possono nutrire opere, che siano degne di vita eterna.",
-    "Il libro succhiuso con i serpi, significa la falsa dottrina, & le sentenze più nocie, & abomineuoli, che i più velenosi serpenti.",
+    "Il libro succhiuso con i serpi, significa la falsa dottrina, & le sentenze più nociue, & abomineuoli, che i più velenosi serpenti.",
     "Il spargere i serpi dinota l'effetto di seminare false operationi."
    ],
    "text_it_dipl": [
@@ -34795,7 +35291,7 @@
     "I crini sparsi, & erti, sono i rei pensieri, i quali sono sempre pronti in sua difesa.",
     "Il corpo quasi nudo, come dicemmo, ne dimostra, che ella è nuda di ogni virtù.",
     "Le mammelle asciutte, & assai pendenti, dimostrano, l'auidità di vigore, senza il quale non si possono nutrire opere, che siano degne di vita eterna.",
-    "Il libro succhiuso con i serpi, significa la falsa dottrina, & le sentenze più nocie, & abomineuoli, che i più velenosi serpenti.",
+    "Il libro succhiuso con i serpi, significa la falsa dottrina, & le sentenze più nociue, & abomineuoli, che i più velenosi serpenti.",
     "Il spargere i serpi dinota l'effetto di seminare false operationi."
    ],
    "text_src": [
@@ -34826,6 +35322,25 @@
    ],
    "bind_method": "заголовок над гравюрой + описание фигуры",
    "bind_conf": "однозначно",
+   "attrs": [
+    {
+     "what": "Измождённая старуха страшного вида, изрыгающая изо рта дымное пламя, с беспорядочно разбросанными и торчащими волосами, обнажённой грудью, как почти и всё остальное тело, с высохшими и сильно обвисшими грудями, с полузакрытой книгой в левой руке, из которой, как видно, выходят наружу змеи, и правой рукой как бы разбрасывающая разные виды змей",
+     "meaning": "Старуха — последняя степень закоренелой порочности еретика; страшный вид — она лишена красоты и яснейшего света Веры и христианской истины; дымное пламя — нечестивые убеждения и порочное стремление уничтожить всё, что ей противно; разбросанные, торчащие волосы — злые мысли, которые всегда готовы к её защите; почти нагое тело — она нага всякой добродетели; высохшие и сильно обвисшие груди — жажда силы, без которой нельзя питать дела, достойные вечной жизни; полузакрытая книга со змеями — ложное учение и положения, более вредные и отвратительные, чем самые ядовитые змеи; разбрасывание змей — действие сеять ложные дела",
+     "what_en": "A gaunt old woman of frightening aspect, throwing smoky flame from her mouth, with her hair scattered in disorder and bristling, her breast bare, as is almost all the rest of her body, with dry, greatly drooping breasts, holding in her left hand a half-closed book from which snakes appear to come out, and with her right hand making as if to scatter various kinds of snakes",
+     "meaning_en": "Old woman: the last degree of the inveterate perversity of the heretic; frightening aspect: she is deprived of the beauty and most clear light of the Faith and of Christian truth; smoky flame: impious persuasions and the depraved desire to consume everything that is contrary to her; scattered and bristling locks: the wicked thoughts, which are always ready in her defence; almost naked body: she is naked of every virtue; dry and greatly drooping breasts: the craving for vigour, without which works worthy of eternal life cannot be nourished; half-closed book with the snakes: false doctrine and tenets more harmful and abominable than the most venomous snakes; scattering of the snakes: the effect of sowing false actions",
+     "what_frtrans": "Une vieille femme décharnée, d'aspect effrayant, jetant par la bouche une flamme fumeuse, avec les cheveux épars en désordre et hérissés, la poitrine découverte, comme presque tout le reste du corps, les mamelles sèches et fort pendantes, tenant dans la main gauche un livre entrouvert d'où l'on voit sortir des serpents, et de la main droite faisant mine de répandre diverses sortes de serpents",
+     "meaning_frtrans": "Vieille femme : le dernier degré de la perversité invétérée de l'hérétique ; aspect effrayant : elle est privée de la beauté et de la très claire lumière de la Foi et de la vérité chrétienne ; flamme fumeuse : les persuasions impies et l'affection dépravée de consumer toute chose qui lui est contraire ; cheveux épars et hérissés : les pensées mauvaises, qui sont toujours prêtes à sa défense ; corps presque nu : elle est nue de toute vertu ; mamelles sèches et fort pendantes : l'avidité de vigueur, sans laquelle on ne peut nourrir des œuvres qui soient dignes de la vie éternelle ; livre entrouvert avec les serpents : la fausse doctrine et les opinions plus nuisibles et abominables que les plus venimeux serpents ; le fait de répandre les serpents : l'effet de semer de fausses opérations"
+    }
+   ],
+   "motifs": [
+    "flame",
+    "smoke",
+    "loose-hair",
+    "nudity",
+    "bare-breast",
+    "book",
+    "snake"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -34940,6 +35455,34 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Крылатая женщина в белом, оглядывающаяся назад, с овалом или книгой в левой руке, на которой как бы пишет, ставящая левую ногу на квадратный камень; рядом с ней Сатурн, на плечи которого она кладёт овал или книгу, где пишет",
+     "meaning": "Крылья — она память о случившихся вещах, достойных того, чтобы их знать, которая распространяется по частям мира и переходит от времени ко времени к пастухам; взгляд назад — История есть память о прошлых вещах, рождённая для потомства; пишущая — написанные истории суть памятники душ, а статуи — тела; нога на квадратном камне — История должна стоять всегда твёрдо, не позволять себя искажать и не поддаваться ни с какой стороны лжи из корысти, потому она и одета в белое; Сатурн рядом — Марк Туллий называет историю свидетельницей времён, учительницей жизни, светом памяти и душой деяний",
+     "what_en": "A winged woman dressed in white, looking backward, holding in her left hand an oval, or a book, on which she appears to write, resting her left foot on a square stone; beside her there is a Saturn, on whose shoulders she places the oval, or the book in which she writes",
+     "meaning_en": "Wings: she is a memory of things that have happened, worthy of being known, which spreads through the parts of the world and runs from age to age to the shepherds; gaze turned backward: History is the memory of past things, born for posterity; writing: written histories are memorials of souls, and statues of the body; foot on the square stone: History must always stand firm, and neither let herself be corrupted nor yield on any side to falsehood for the sake of interest, and for this reason she is dressed in white; Saturn beside her: history is called by Marcus Tullius the witness of the times, mistress of life, light of memory, and spirit of actions",
+     "what_frtrans": "Une femme ailée et vêtue de blanc, regardant en arrière, tenant de la main gauche un ovale, ou un livre, sur lequel elle fait mine d'écrire, posant le pied gauche sur une pierre carrée ; à côté d'elle se trouve un Saturne, sur les épaules duquel elle pose l'ovale, ou le livre où elle écrit",
+     "meaning_frtrans": "Ailes : elle est une mémoire de choses advenues, dignes d'être sues, qui se diffuse par les parties du monde et court d'âge en âge aux bergers ; regard tourné en arrière : l'Histoire est la mémoire des choses passées, née pour la postérité ; écrivant : les histoires écrites sont les mémoires des âmes, et les statues celles du corps ; pied posé sur la pierre carrée : l'Histoire doit toujours rester ferme, sans se laisser corrompre ni fléchir d'aucun côté par le mensonge pour intérêt, et c'est pourquoi elle se vêt de blanc ; Saturne à côté d'elle : l'histoire est appelée par Marcus Tullius témoin des temps, maîtresse de la vie, lumière de la mémoire et esprit des actions"
+    },
+    {
+     "what": "Женщина, повернувшая голову и смотрящая назад через плечи, с наполовину свёрнутыми связками рукописей на земле там, куда она смотрит; с пером в руке, в зелёной одежде, вытканной целиком из цветов, называемых вечноживущими; с другой стороны — извилистая река, подобная Меандру во Фригии, который вился сам вокруг себя",
+     "meaning": "В тексте не толкуется",
+     "what_en": "A woman who, turning her head, looks behind her shoulders, with bundles of writings half rolled up on the ground where she looks; a pen in her hand, dressed in green, a garment woven wholly of those flowers which are called everlasting flowers; on the other side a winding river, such as the Maeander in Phrygia, which wound round upon itself",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Une femme qui, tournant la tête, regarde derrière ses épaules, avec des liasses d'écrits à demi enroulées sur le sol, là où elle regarde ; une plume à la main, vêtue de vert, vêtement tout tissé de ces fleurs que l'on appelle immortelles ; de l'autre côté un fleuve sinueux, tel que le Méandre en Phrygie, qui tournait sur lui-même",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    }
+   ],
+   "motifs": [
+    "wing",
+    "book",
+    "stone",
+    "saturn",
+    "papers",
+    "pen",
+    "flower",
+    "river"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -35018,6 +35561,21 @@
      ]
     }
    ],
+   "attrs": [
+    {
+     "what": "Женщина надменного вида, одетая в павлиньи перья, с трубой в левой руке и поднятой вверх правой рукой",
+     "meaning": "Павлиньи перья — хвастовство спутница или, как говорят некоторые богословы, дочь Гордости, которая показана павлином: как он высоко ценит себя за красивое разнообразие перьев, которые покрывают его без пользы, так и гордецы питают честолюбие особыми дарами Божьими, которыми обладают без собственных заслуг; как павлин раскрывает свою гордость хвалами других, так Хвастовство — собственными хвалами, которые обозначены трубой, получающей дыхание и звук из самого рта; поднятая рука показывает утверждающее свидетельство",
+     "what_en": "A woman of proud appearance, dressed in peacock feathers, with a trumpet in her left hand and her right hand raised aloft",
+     "meaning_en": "Peacock feathers: boastfulness is the companion, or as some theologians say the daughter, of Pride, which is shown by the peacock; for as the peacock thinks much of itself for the fine variety of the feathers that cover it without use, so the proud foster ambition with the particular graces of God that they possess without merit of their own; as the peacock displays its pride with the praises of others, so Boastfulness does with its own praises, which are signified by the trumpet, which takes breath and sound from the very mouth; the raised hand shows assertive testimony",
+     "what_frtrans": "Une femme d'apparence orgueilleuse, vêtue de plumes de paon, avec une trompette dans la main gauche et la main droite levée en l'air",
+     "meaning_frtrans": "Plumes de paon : la jactance est compagne, ou, comme disent certains théologiens, fille de l'Orgueil, qui est montré par le paon ; de même que le paon s'estime beaucoup pour la belle variété des plumes qui le couvrent sans utilité, ainsi les orgueilleux nourrissent l'ambition avec les grâces particulières de Dieu qu'ils possèdent sans mérite propre ; de même que le paon déploie son orgueil par les louanges d'autrui, ainsi la Jactance le fait par ses propres louanges, qui sont signifiées par la trompette, laquelle prend souffle et son de la bouche même ; la main levée montre un témoignage affirmatif"
+    }
+   ],
+   "motifs": [
+    "peacock",
+    "trumpet",
+    "raised-hand"
+   ],
    "part": 1,
    "num": "",
    "flag": "",
@@ -35092,6 +35650,24 @@
       4
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "Слепая женщина, стоящая на коленях на земле и воскуряющая кадилом ладан статуе бронзового быка",
+     "meaning": "Колени на земле — действие и знак религии, которым признают покорность и смирение перед величием Бога, которому одному подобает поклонение; кадило, которое испускает благовонные дымы, — правильное намерение оказывать почести как подобает: доброе намерение, прямо склонённое, источает запах пламенных и угодных молитв; бык из металла понимается как вещи сотворённые и сделанные природой или искусством, которым слепота народов не раз глупо отдавала ту честь, которую обязана была хранить для одного Бога",
+     "what_en": "A blind woman, with her knees on the ground, offering incense with a censer to the statue of a bronze bull",
+     "meaning_en": "Knees on the ground: an effect and sign of religion, by which submission and humility are professed with regard to the greatness of God, to whom alone adoration properly belongs; the censer, which sends out fragrant fumes: the right intention of giving the honours fittingly, for good intention, rightly directed, sends forth the scent of fervent and acceptable prayers; the metal bull is taken for created things, made either by nature or by art, to which the blindness of peoples has many times foolishly given that honour which it was bound to keep for God alone",
+     "what_frtrans": "Une femme aveugle, à genoux sur la terre, offrant de l'encens avec un encensoir à la statue d'un taureau de bronze",
+     "meaning_frtrans": "Genoux à terre : un effet et un signe de religion, par lequel on confesse la soumission et l'humilité en regard de la grandeur de Dieu, à qui seul convient proprement l'adoration ; l'encensoir, qui envoie des fumées odoriférantes : l'intention droite de rendre les honneurs convenablement, car la bonne intention, droitement inclinée, envoie une odeur de prières ferventes et agréées ; le taureau de métal se prend pour les choses créées et faites, ou par la nature ou par l'art, auxquelles l'aveuglement des peuples a donné bien des fois, stupidement, cet honneur qu'il était tenu de réserver à Dieu seul"
+    }
+   ],
+   "motifs": [
+    "blind",
+    "kneeling",
+    "censer",
+    "incense",
+    "statue",
+    "bull"
    ],
    "part": 1,
    "num": "",
@@ -35205,6 +35781,42 @@
       10
      ]
     }
+   ],
+   "attrs": [
+    {
+     "what": "На медалях Антонина Пия: сидящая женщина с жезлом в левой руке, который она держит немного поодаль от себя, и с патерой, или патеной, в правой руке, протянутой, чтобы подать ею что-нибудь",
+     "meaning": "Жезл она держит поодаль, потому что снисходительность отдаляет строгость Справедливости; патену протягивает вперёд из-за щедрости, проявляемой с почти божественной мощью",
+     "what_en": "On the medals of Antoninus Pius: a seated woman with a staff in her left hand, which she holds a little away from herself, and in her right hand a patera, or patena, extended to offer something with it",
+     "meaning_en": "She holds the staff away, because indulgence keeps away the rigour of Justice; she holds out the patena for the liberality which she shows with almost divine power",
+     "what_frtrans": "Sur les médailles d'Antonin le Pieux : une femme assise, avec un bâton dans la main gauche, qu'elle tient un peu éloigné d'elle, et dans la main droite une patère, ou patène, tendue pour offrir avec elle quelque chose",
+     "meaning_frtrans": "Elle tient le bâton éloigné, parce que l'indulgence éloigne la rigueur de la Justice ; elle tend en avant la patène, par la libéralité qu'elle exerce avec une puissance presque divine"
+    },
+    {
+     "what": "На медали Севера: Кибела в башенном венце, стоящая на льве, с копьём в левой руке и молнией в правой, которую она как бы не бросает, а отшвыривает, с надписью «Indulgentia Augustorum»",
+     "meaning": "В тексте не толкуется",
+     "what_en": "On the medal of Severus: Cybele turreted, standing upon a lion, with a spear in her left hand and a lightning bolt in her right, which she appears not to hurl but to cast away, with the inscription “Indulgentia Augustorum”",
+     "meaning_en": "Not explained in the text",
+     "what_frtrans": "Sur la médaille de Sévère : Cybèle couronnée de tours, se tenant sur un lion, avec une lance dans la main gauche et un foudre dans la droite, qu'elle fait mine de ne pas lancer mais de jeter au loin, avec l'inscription « Indulgentia Augustorum »",
+     "meaning_frtrans": "Non expliqué dans le texte"
+    },
+    {
+     "what": "На медали Гордиана: женщина между львом и быком",
+     "meaning": "Снисходительность приручает животных и свирепые души, или смягчает строгость",
+     "what_en": "On the medal of Gordian: a woman between a lion and a bull",
+     "meaning_en": "Indulgence tames animals and fierce spirits, or softens rigour",
+     "what_frtrans": "Sur la médaille de Gordien : une femme au milieu d'un lion et d'un taureau",
+     "meaning_frtrans": "L'indulgence apprivoise les animaux et les âmes féroces, ou adoucit la rigueur"
+    }
+   ],
+   "motifs": [
+    "staff",
+    "patera",
+    "cybele",
+    "mural-crown",
+    "lion",
+    "spear",
+    "lightning",
+    "bull"
    ],
    "part": 1,
    "num": "",
