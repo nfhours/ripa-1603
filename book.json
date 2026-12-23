@@ -61,15 +61,5 @@
   "ru": "Сканы: экземпляр Библиотеки Гейдельбергского университета (C 5456 A RES; Public Domain Mark 1.0). Текст каждой страницы сверен с экземпляром Университета Дьюка в Internet Archive.\nИтальянский текст расшифрован по сканам. Перевод на русский готов, английский и французский готовятся.",
   "en": "Scans: the copy of Heidelberg University Library (C 5456 A RES; Public Domain Mark 1.0). The text of every page has been checked against the Duke University copy in the Internet Archive.\nThe Italian text is transcribed from the scans. The Russian translation is complete; the English and French translations are in preparation.",
   "fr": "Numérisations : exemplaire de la bibliothèque de l'université de Heidelberg (C 5456 A RES ; Public Domain Mark 1.0). Le texte de chaque page a été collationné avec l'exemplaire de l'université Duke sur Internet Archive.\nLe texte italien est transcrit d'après les numérisations. La traduction russe est achevée ; les traductions anglaise et française sont en préparation."
- },
- "trPending": {
-  "en": {
-   "head": "Italian original",
-   "note": "The English translation is in preparation; the original Italian text of 1603 is shown below."
-  },
-  "fr": {
-   "head": "Original italien",
-   "note": "La traduction française est en préparation ; le texte italien original de 1603 est donné ci-dessous."
-  }
  }
 }
