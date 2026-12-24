@@ -10,7 +10,7 @@
  "year": 1603,
  "place": "Roma",
  "publisher": "Lepido Facii (Lepido Facij)",
- "status": "wip",
+ "status": "ready",
  "libAuthor": {
   "ru": "Чезаре Рипа",
   "en": "Cesare Ripa",
@@ -25,7 +25,7 @@
  "cover": "cover.webp",
  "dataBase": "https://nfhours.github.io/ripa-1603/",
  "frIsTranslation": true,
- "stage": "Этап 2: транскрипция, статьи, привязка гравюр и названия готовы; перевода пока нет",
+ "stage": "Готово: расшифровка, переводы RU/EN/FR, описания фигур, мотивы, гравюры",
  "source": {
   "primary": {
    "name": "Universitätsbibliothek Heidelberg, Digitale Bibliothek, шифр C 5456 A RES",
