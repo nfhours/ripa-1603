@@ -3094,11 +3094,11 @@
    "title_printed": "ANIMA RAGIONEVOLE E BEATA.",
    "text_scan": 47,
    "fr": "Anima ragioneuole, e beata",
-   "name_fr": "Âme bienheureuse",
-   "ru": "Блаженная душа",
-   "en": "Blessed Soul",
+   "name_fr": "Âme raisonnable et bienheureuse",
+   "ru": "Разумная и блаженная душа",
+   "en": "Rational and Blessed Soul",
    "text_ru": [
-    "§Блаженная душа",
+    "§Разумная и блаженная душа",
     "Прелестнейшая девица с лицом, закрытым тончайшим и прозрачным покрывалом; одежда на ней светлая и сияющая, на плечах пара крыльев, а на макушке звезда.",
     "Хотя душа, как говорят богословы, есть бестелесная и бессмертная сущность, её всё же изображают наилучшим из способов, каким человек, привязанный к телесным чувствам, может охватить её воображением, и не иначе, чем принято изображать Бога и ангелов, хотя они чистые бестелесные сущности.",
     "Её изображают прелестнейшей девицей, потому что она создана Творцом, который есть источник всякой красоты и совершенства, по Его подобию.",
@@ -3108,7 +3108,7 @@
     "Крылья на плечах означают как её подвижность и духовность, так и две способности: разум и волю."
    ],
    "text_en": [
-    "§Blessed Soul",
+    "§Rational and Blessed Soul",
     "A most graceful maiden, with her face covered by a very fine and transparent veil, her dress bright and shining, a pair of wings on her shoulders, and a star on the top of her head.",
     "Although the soul, as the theologians say, is an incorporeal and immortal substance, it is nonetheless represented in the best way in which man, bound to those bodily senses, can grasp it with the imagination, and in no other way than God and the angels are usually represented, even though these too are incorporeal substances.",
     "She is depicted as a most graceful maiden, because she was made by the Creator, who is the source of all beauty and perfection, in His own likeness.",
@@ -3118,7 +3118,7 @@
     "The wings on her shoulders denote both her agility and spirituality, and also the two powers, intellect and will."
    ],
    "text_fr": [
-    "§Âme bienheureuse",
+    "§Âme raisonnable et bienheureuse",
     "Une demoiselle très gracieuse a le visage couvert d'un voile très fin et transparent, le vêtement clair et brillant, aux épaules une paire d'ailes et au sommet de la tête une étoile.",
     "Bien que l'âme, comme le disent les théologiens, soit une substance incorporelle et immortelle, on la représente néanmoins de la meilleure manière que l'homme, lié à ces sens corporels, puisse la comprendre par l'imagination, et non autrement que l'on a coutume de représenter Dieu et les anges, bien qu'ils soient eux aussi des substances incorporelles.",
     "On la représente demoiselle très gracieuse parce qu'elle a été faite à Sa ressemblance par le Créateur, qui est la source de toute beauté et de toute perfection.",
@@ -5420,12 +5420,12 @@
    "has_img": null,
    "img_scan": null,
    "fr": "Beatitudini",
-   "name_fr": "Les huit Béatitudes",
-   "ru": "Восемь блаженств",
-   "en": "The Eight Beatitudes",
+   "name_fr": "Les Béatitudes enseignées par le Christ",
+   "ru": "Блаженства, преподанные нам Христом",
+   "en": "The Beatitudes Taught to Us by Christ",
    "title_printed": "BEATITVDINI INSEGNATECI DA CHRISTO S. N.",
    "text_ru": [
-    "§Восемь блаженств, преподанных нам Христом, Господом нашим",
+    "§Блаженства, преподанные нам Христом, Господом нашим",
     "§Первое блаженство",
     "Это нищета духа.",
     "«Блаженны нищие духом», святой Матфей, 5.",
@@ -5478,7 +5478,7 @@
     "Изображают одну женщину, а остальных — детьми, как более чуждых вредным мыслям, из-за которых могло бы показаться, что перенесённые мучения заслужены собственной виной."
    ],
    "text_en": [
-    "§The Eight Beatitudes taught to us by Christ our Lord",
+    "§The Beatitudes taught to us by Christ our Lord",
     "§The first Beatitude",
     "It is poverty of spirit.",
     "“Blessed are the poor in spirit”, Saint Matthew, 5.",
@@ -5531,7 +5531,7 @@
     "The one is depicted as a woman and the others as children, as being more remote from harmful thoughts, through which the merit of the torments endured might appear to be due to their own error."
    ],
    "text_fr": [
-    "§Les huit Béatitudes qui nous ont été enseignées par le Christ Notre-Seigneur",
+    "§Les Béatitudes qui nous ont été enseignées par le Christ Notre-Seigneur",
     "§Première béatitude",
     "C'est la pauvreté d'esprit.",
     "« Bienheureux les pauvres en esprit », saint Matthieu, 5.",
@@ -11781,18 +11781,18 @@
    ],
    "note_img": "на странице начинается 2 статей — привязка к статье неоднозначна",
    "fr": "Complessioni",
-   "name_fr": "Les 4. complexions de l'homme",
-   "ru": "Четыре темперамента человека",
-   "en": "The Four Temperaments of Man",
+   "name_fr": "Les complexions",
+   "ru": "Темпераменты",
+   "en": "The Temperaments",
    "title_printed": "COMPLESSIONI.",
    "text_ru": [
-    "§Четыре темперамента человека"
+    "§Темпераменты"
    ],
    "text_en": [
-    "§The Four Temperaments of Man"
+    "§The Temperaments"
    ],
    "text_fr": [
-    "§Les 4. complexions de l'homme"
+    "§Les complexions"
    ],
    "text_it": [
     "§COMPLESSIONI."
@@ -18726,14 +18726,14 @@
    "title_printed": "ELEMENTI.",
    "text_scan": 145,
    "fr": "Elementi",
-   "name_fr": "Des quatre Éléments",
-   "ru": "Четыре стихии",
-   "en": "The Four Elements",
+   "name_fr": "Les Éléments",
+   "ru": "Стихии",
+   "en": "The Elements",
    "text_ru": [
-    "§Четыре стихии",
-    "§Четыре стихии",
+    "§Стихии",
+    "§Стихии",
     "Четыре стихии, из соединения которых происходят природные рождения, в высшей степени причастны четырём первым качествам. В этом отношении в человеке находятся четыре сложения, четыре добродетели, четыре главные науки, четыре самых благородных искусства в мире, четыре времени года, четыре положения, четыре ветра, четыре местных различия и четыре причины, или основания, человеческих наук. И эти четыре стихии будут хорошо и приятно представлены своими видимыми действиями, без метафорического иероглифа, как много раз делали это и древние, чтобы представить взору сами видимые вещи. Потому с помощью одного лишь вещественного определения первой будет изображена земля.",
-    "§Четыре стихии",
+    "§Стихии",
     "§Стихии по Эмпедоклу",
     "Философ Эмпедокл сказал, что начала — это четыре стихии, то есть огонь, воздух, вода и земля, но при двух главных силах — дружбе и раздоре, из которых одна соединяет, а другая разделяет; другие называют их сочетаниями возможными и невозможными. Его греческие слова, затем переведённые на латынь, у Диогена Лаэртского таковы: ¶Зевс сияющий и Гера животворная, и Аидоней, / и Нести, что слезами орошает смертный источник. / Юпитер белый и благая сестра Юнона, и могущественный Дит, / и Нести, что слезами наполняет глаза людей. / (Эмпедокл)",
     "Они были переложены на народный язык Сельваджо, членом Академии Сокровенных, таким образом, хотя во втором и последнем стихе он несколько отходит от греческого и латинского текста: ¶Слушай о четырёх корнях вещей[?1]: / Юпитер высокий, благая Юнона и богатый Плутон, / и Нести, что слезами наполняет реки. / (Сельваджо)",
@@ -18742,11 +18742,11 @@
     "Нести, наконец, принимается за реки, то есть за порождение вод. Я не хочу пропустить здесь эпиграмму Джованни Заратино Кастеллини, уже упомянутого прежде, в которой со смыслами таинственными, из Эмпедокла, в виде загадки он излагает, как при смерти соловья участвовали все стихии, пока он пел на верху лавра, у подножия которого бежал ручей воды. ¶Пока на вершине Дафны нежная Филомела, / печальная, жалобным горлом оплакивала древний обман, / Плутон неосторожную поразил жестокой раной, / её же Юнона не смогла долго удержать. / В слёзы близкой Нести[?2] упала умирающая, / в слёзы Нести, и в слезах совсем погибла. / Умершую Юпитер сжёг медленным жаром: / так она была погребена в живой могиле. / (Джованни Заратино Кастеллини)"
    ],
    "text_en": [
-    "§The Four Elements",
-    "§The Four Elements",
+    "§The Elements",
+    "§The Elements",
     "The four elements, from whose composition natural generations come about, share in the highest degree in the four first qualities. In this respect there are found in man four complexions, four virtues, four principal sciences, four of the noblest arts in the world, four seasons of the year, four positions, four winds, four local differences, and four causes, or grounds, of the human sciences. And these four elements will be well and pleasingly represented by their visible effects, without a metaphorical hieroglyph, as the ancients also often did, in order to represent visible things themselves to the sight. So with the help of the material definition alone, earth will be made first.",
-    "§The Four Elements",
-    "§The Four Elements, according to Empedocles",
+    "§The Elements",
+    "§The Elements according to Empedocles",
     "The philosopher Empedocles said that the principles are the four elements, namely fire, air, water and earth, but with two principal powers, friendship and discord, of which one unites and the other separates, called by others possible and impossible combinations. His Greek words, translated afterwards into Latin, are these in Diogenes Laertius: ¶Bright Zeus and life-giving Hera, and Aidoneus, / and Nestis, who with tears moistens the mortal spring. / White Jupiter, and kindly sister Juno, and mighty Dis, / and Nestis, who fills the eyes of men with tears. / (Empedocles)",
     "These were rendered into the vernacular by Selvaggio, member of the Accademia degli Occulti, in this way, although in the second and last line he is somewhat far from the Greek and Latin text: ¶Hear[?1] of the four roots of things: / high Jupiter, kindly Juno, and rich Pluto, / and Nestis, who fills the rivers with tears. / (Selvaggio)",
     "So he understands Jupiter likewise as the fire that is above the air, and calls him in the natural sense Jupiter (Gioue), because no greater benefit (giouamento) is received from anywhere else than from fire. Kindly Juno he understands as the air, and in this the poets agree much with him, feigning Juno to be wife and sister of that same Jupiter, given the almost identical quality and very slight difference of the one and the other. So Homer said in his own language: ¶I sing of Juno golden-throned, whom Rhea bore, / the immortal queen, with a lofty form, / sister and wife of loud-sounding Jupiter, / renowned, whom all the blessed along long Olympus / joyfully honour together with Jupiter, who delights in thunderbolts. / (Homer)",
@@ -18754,11 +18754,11 @@
     "Nestis lastly is put for the rivers, that is, for the generation of waters. I do not wish to omit in this place an epigram by Giovanni Zaratino Castellini, mentioned elsewhere. In it, with mystical meanings, from Empedocles, in the form of a riddle, he sets out how at the death of a nightingale all the elements played their part, while it was singing on the top of a laurel, at the foot of which ran a stream of water: ¶While tender Philomela on the top of Daphne, / sad, with plaintive throat, bewailed an ancient deceit, / Pluto struck her, heedless, with a cruel wound, / whom Juno could not long have sustained. / Dying, she fell into the tears of neighbouring[?2] Nestis, / Nestis, and in tears she utterly perished. / Jupiter burned her, dead, with a slow heat: / thus she was entombed in a living tomb. / (Giovanni Zaratino Castellini)"
    ],
    "text_fr": [
-    "§Des quatre Éléments",
-    "§Des quatre Éléments",
+    "§Les Éléments",
+    "§Les Éléments",
     "Les quatre éléments, de la composition desquels se font les générations naturelles, participent au plus haut degré des quatre premières qualités. À ce titre, on trouve dans l'homme quatre complexions, quatre vertus, quatre sciences principales, quatre arts parmi les plus nobles du monde, quatre saisons de l'année, quatre situations, quatre vents, quatre différences de lieux, et quatre causes, ou raisons, des sciences humaines. Et ces quatre éléments seront bien et agréablement représentés par leurs effets visibles, sans hiéroglyphe métaphorique, les anciens ayant souvent fait ainsi aussi, pour représenter à la vue les choses visibles elles-mêmes. C'est pourquoi, avec la seule aide de la définition matérielle, on fera d'abord la terre.",
-    "§Des quatre Éléments",
-    "§Des quatre Éléments selon Empédocle",
+    "§Les Éléments",
+    "§Les Éléments selon Empédocle",
     "Le philosophe Empédocle dit que les principes sont les quatre éléments, c'est-à-dire le feu, l'air, l'eau et la terre, mais avec deux puissances principales, l'amitié et la discorde, dont l'une unit, l'autre sépare, appelées par d'autres combinaisons possibles et impossibles. Ses paroles grecques, traduites ensuite en latin, sont celles-ci chez Diogène Laërce : ¶Zeus brillant et Héra qui donne la vie, et Aïdoneus, / et Nestis, qui de ses larmes mouille la source des mortels. / Jupiter blanc et Junon nourricière, sa sœur, et le puissant Dis, / et Nestis, qui de larmes emplit les yeux des hommes. / (Empédocle)",
     "Elles furent mises en langue vulgaire par Selvaggio, académicien des Occulti, de cette façon, bien que dans le deuxième et dernier vers il s'éloigne quelque peu du texte grec et latin : ¶Écoute[?1] parler des quatre racines des choses : / Jupiter haut, Junon nourricière, et Pluton riche, / et Nestis, qui de pleurs emplit les fleuves. / (Selvaggio)",
     "C'est pourquoi il entend aussi Jupiter comme le feu, qui est au-dessus de l'air, et il l'appelle Jupiter au sens physique, parce qu'on ne reçoit d'ailleurs aucun plus grand profit que du feu. Il entend la nourricière Junon comme l'air, et en cela les poètes s'accordent beaucoup avec lui, eux qui feignent Junon épouse et sœur de ce même Jupiter, en raison de la qualité presque identique et de la très petite différence de l'un et de l'autre. C'est pourquoi Homère dit dans sa langue : ¶Je chante Junon au trône d'or, que Rhéa enfanta, / reine immortelle, à la haute stature, / sœur et épouse de Jupiter au grand tonnerre, / illustre, que tous les bienheureux, le long du grand Olympe, / honorent avec joie en même temps que Jupiter qui se plaît aux foudres. / (Homère)",
@@ -26730,19 +26730,19 @@
    "title_printed": "Fortezza, & valore del corpo congionto con la prudenza, & virtù dell'animo.",
    "text_scan": 190,
    "fr": "Fortezza, e valore del corpo congiunto con la prudenza, & virtù dell'animo",
-   "name_fr": "Force et Prudence",
-   "ru": "Сила и благоразумие",
-   "en": "Strength and Prudence",
+   "name_fr": "Force et valeur du corps jointes à la prudence et à la vertu de l'âme",
+   "ru": "Сила и доблесть тела, соединённые с благоразумием и добродетелью души",
+   "en": "Strength and Valour of the Body Joined with Prudence and Virtue of the Soul",
    "text_ru": [
-    "§Сила и благоразумие",
+    "§Сила и доблесть тела, соединённые с благоразумием и добродетелью души",
     "Женщина, вооружённая панцирем, шлемом и щитом; в правой руке у неё обнажённый меч, вокруг которого красивыми кольцами обвита змея; на шлеме у неё лавровый венец, переплетённый с золотом, а вместо навершия — девиз: «HIS FRVGIBVS» («Этими плодами»). Меч означает силу и доблесть тела, а змея — благоразумие и добродетель души; благодаря этим двум добродетелям люди низкого положения часто поднимаются до триумфального лаврового венца, то есть до высоких воинских почестей."
    ],
    "text_en": [
-    "§Strength and Prudence",
+    "§Strength and Valour of the Body Joined with Prudence and Virtue of the Soul",
     "A woman armed with cuirass, helmet and shield has in her right hand a bare sword, around which a serpent is wound in fair coils, and upon the helmet she has a crown of laurel interwoven with gold, with a motto for a crest that says: “HIS FRVGIBVS” (“With these fruits”). The sword signifies the strength and valour of the body, and the serpent the prudence and virtue of the spirit, by which two virtues men of base condition are often seen to rise to the triumphal crown of laurel, that is, to the high honours of military life."
    ],
    "text_fr": [
-    "§Force et Prudence",
+    "§Force et valeur du corps jointes à la prudence et à la vertu de l'âme",
     "Une femme armée d'une cuirasse, d'un heaume et d'un bouclier a dans la main droite une épée nue, autour de laquelle s'enroule en beaux anneaux un serpent ; et sur le heaume elle a une couronne de laurier entrelacée d'or, avec une devise en guise de cimier, qui dit : « HIS FRVGIBVS » (« Par ces fruits »). L'épée signifie la force et la valeur du corps, et le serpent la prudence et la vertu de l'âme, deux vertus par lesquelles on voit souvent des hommes de basse condition s'élever à la couronne triomphale de laurier, c'est-à-dire aux grands honneurs militaires."
    ],
    "text_it": [
@@ -27230,19 +27230,19 @@
    "title_printed": "Fortuna gioueuole ad Amore.",
    "text_scan": 191,
    "fr": "Fortuna gioueuole ad amore",
-   "name_fr": "Fortune d'amour",
-   "ru": "Фортуна любви",
-   "en": "Fortune of Love",
+   "name_fr": "Fortune favorable à l'Amour",
+   "ru": "Фортуна, благоприятная любви",
+   "en": "Fortune Favourable to Love",
    "text_ru": [
-    "§Фортуна любви",
+    "§Фортуна, благоприятная любви",
     "Женщина, которая правой рукой держит рог изобилия, а левая у неё положена на голову Купидона, который резвится вокруг её одежды."
    ],
    "text_en": [
-    "§Fortune of Love",
+    "§Fortune Favourable to Love",
     "A woman who holds the cornucopia in her right hand, and whose left hand rests on the head of a Cupid who plays around her dress."
    ],
    "text_fr": [
-    "§Fortune d'amour",
+    "§Fortune favorable à l'Amour",
     "Une femme qui tient de la main droite la corne d'abondance, et dont la gauche est posée sur la tête d'un Cupidon qui joue autour de son vêtement."
    ],
    "text_it": [
@@ -27814,11 +27814,11 @@
    "title_printed": "Forza d'Amore si nell'acqua come in terra .",
    "text_scan": 192,
    "fr": "Forza d'amore, sì nell'acqua, come in terra",
-   "name_fr": "Force d'Amour par mer & par terre",
-   "ru": "Сила любви на море и на суше",
-   "en": "Strength of Love by Sea and Land",
+   "name_fr": "Force d'Amour dans l'eau et sur terre",
+   "ru": "Сила любви в воде и на земле",
+   "en": "Strength of Love in Water and on Land",
    "text_ru": [
-    "§Сила любви на море и на суше",
+    "§Сила любви в воде и на земле",
     "Нагой мальчик с крыльями на плечах, в правой руке держит рыбу, а в левой пучок цветов; так Альциато перевёл это с греческого: ¶Видишь, как нагой Амур смеётся и смотрит безмятежно? / Нет у него ни факелов, ни лука, который он сгибал бы, / но одна из рук несёт цветы, другая — рыбу, / чтобы, разумеется, давать законы земле и морю / (Альциато)"
    ],
    "text_it": [
@@ -27859,11 +27859,11 @@
    "bind_method": "надпись у гравюры + описание фигуры",
    "bind_conf": "однозначно",
    "text_en": [
-    "§Strength of Love by Sea and Land",
+    "§Strength of Love in Water and on Land",
     "A naked boy, with wings on his shoulders, holds a fish in his right hand and a bunch of flowers in his left; so Alciato translated it from the Greek: ¶Do you see how naked Cupid laughs and gazes serenely? / He has neither torches nor a bow that he might bend, / but one of his hands bears flowers, the other a fish, / to give laws, of course, to the land and to the sea. / (Alciato)"
    ],
    "text_fr": [
-    "§Force d'Amour par mer & par terre",
+    "§Force d'Amour dans l'eau et sur terre",
     "Un jeune garçon nu, avec des ailes aux épaules, tient dans la main droite un poisson et dans la gauche un bouquet de fleurs, ainsi qu'Alciat l'a traduit du grec : ¶Vois-tu comme Amour nu rit et regarde avec sérénité ? / Il n'a ni flambeaux ni arc dont il plierait les cornes, / mais l'une de ses mains porte des fleurs, l'autre un poisson, / pour donner, bien sûr, des lois à la terre et à la mer. / (Alciat)"
    ],
    "attrs": [
@@ -28872,21 +28872,21 @@
    "title_printed": "Furore superbo , & indomito .",
    "text_scan": 198,
    "fr": "Furore superbo, & indomito",
-   "name_fr": "Fureur indomptable",
-   "ru": "Неукротимое неистовство",
-   "en": "Indomitable Fury",
+   "name_fr": "Fureur orgueilleuse et indomptable",
+   "ru": "Гордое и неукротимое неистовство",
+   "en": "Proud and Indomitable Fury",
    "text_ru": [
-    "§Неукротимое неистовство",
+    "§Гордое и неукротимое неистовство",
     "Мужчина, вооружённый панцирем и шлемом, с лицом свирепым и кровавым, с мечом в правой руке, а в левой щит, на котором нарисован или вырезан лев, который в гневе и ярости убивает, разрывая собственных детёнышей; а навершием шлема служит живая змея, свёрнутая во много колец.",
     "Лев в упомянутом виде, по мнению египтян, есть истинный и собственный иероглиф неукротимого неистовства; змея, которая выпускает трепещущие три языка, в Священном Писании считается неумолимой в неистовстве. Причина в том, что змея, как только чувствует себя чем-либо оскорблённой, впадает в такую ярость и неистовство, что не успокаивается, пока не изольёт весь яд во вред тому, кто её оскорбил. Рассказывают, что не раз видели, как она умирала от ярости лишь оттого, что не могла отомстить в своём неистовстве."
    ],
    "text_en": [
-    "§Indomitable Fury",
+    "§Proud and Indomitable Fury",
     "An armed man in a cuirass and helmet, with a fierce and bloody face, with a sword in his right hand and in his left a shield, on which there is painted or carved a lion that in anger and rage kills his own young by tearing them apart; and for the crest of the helmet there is a lively serpent coiled in many rings.",
     "The lion in the manner described above is, according to the Egyptians, the true and proper hieroglyph of indomitable fury. The serpent that darts its three tongues is held by Holy Scripture to be implacable in fury. The reason is that the serpent, as soon as it feels offended in any way, rises to such rage and fury that it never rests until it has vomited all its venom to the harm of the one who offended it; and many times it is reported to have been seen to die of rage solely because it could not take vengeance in its fury."
    ],
    "text_fr": [
-    "§Fureur indomptable",
+    "§Fureur orgueilleuse et indomptable",
     "Un homme armé d'une cuirasse et d'un heaume, au visage farouche et ensanglanté, avec l'épée dans la main droite et, dans la gauche, un bouclier sur lequel est peint ou sculpté un lion qui, de colère et de rage, tue en les déchirant ses propres petits ; et, pour cimier du heaume, un serpent vif, enroulé en de nombreux anneaux.",
     "Le lion, de la manière dite plus haut, est selon les Égyptiens le véritable et propre hiéroglyphe de la fureur indomptée. Le serpent, qui brandit les trois langues, est tenu par l'Écriture sainte pour implacable dans sa fureur. La raison en est que le serpent, dès qu'il se sent offensé de quelque manière, entre dans une telle rage et fureur qu'il ne s'arrête jamais avant d'avoir vomi tout son venin au préjudice de celui qui l'a offensé, et l'on rapporte qu'on l'a vu souvent mourir de rage, seulement parce qu'il ne pouvait se venger dans sa fureur."
    ],
@@ -31216,23 +31216,23 @@
    "title_printed": "Giustitia retta, che non si pieghi per amicitia, né per odio.",
    "text_scan": 210,
    "fr": "Giustitia retta, che non si pieghi per amicitia, ne per odio",
-   "name_fr": "Justice inviolable",
-   "ru": "Нерушимое правосудие",
-   "en": "Inviolable Justice",
+   "name_fr": "Justice droite",
+   "ru": "Прямое правосудие",
+   "en": "Upright Justice",
    "text_ru": [
-    "§Нерушимое правосудие, которое не склоняется ни из дружбы, ни из ненависти",
+    "§Прямое правосудие, которое не склоняется ни из дружбы, ни из ненависти",
     "Женщина с поднятым мечом, увенчанная царским венцом, с весами; она посередине[?1]: с одной стороны у неё собака, означающая дружбу, а с другой — змея, означающая ненависть.",
     "Поднятый меч указывает, что Правосудие не должно склоняться ни в какую сторону ни из дружбы, ни из ненависти к какому-либо лицу; и тогда оно похвально и поддерживает державу.",
     "Что до весов, нам послужит то, что мы сказали для их пояснения в четвёртом блаженстве."
    ],
    "text_en": [
-    "§Inviolable Justice, who does not bend for friendship or for hatred",
+    "§Upright Justice, who does not bend for friendship or for hatred",
     "A woman with a raised sword, crowned in the middle[?1] with a royal crown, and with the scales; on one side of her is a dog, signifying friendship, and on the other a serpent, placed for hatred.",
     "The raised sword notes that Justice must not bend to either side, neither for friendship nor for hatred of any person, and then she is praiseworthy and the support of the empire.",
     "As for the scales, what we said by way of explanation in the fourth beatitude will serve us."
    ],
    "text_fr": [
-    "§Justice inviolable, qui ne fléchit ni par amitié ni par haine",
+    "§Justice droite, qui ne fléchit ni par amitié ni par haine",
     "Une femme avec l'épée levée, couronnée, au milieu[?1], d'une couronne royale, et avec la balance ; d'un côté il y a un chien qui signifie l'amitié, et de l'autre un serpent placé pour la haine.",
     "L'épée levée note que la Justice ne doit pencher d'aucun côté, ni par amitié ni par haine envers quelque personne que ce soit, et alors elle est louable et soutien de l'empire.",
     "Pour la balance, nous servira ce que nous avons dit pour l'éclaircir dans la quatrième béatitude."
@@ -32873,15 +32873,15 @@
    "en": "Gravity of Speech",
    "text_ru": [
     "§Степенность речи",
-    "Смотри «Твёрдость речи»."
+    "Смотри «Твёрдость и степенность речи»."
    ],
    "text_en": [
     "§Gravity of Speech",
-    "See “Firmness of Speech”."
+    "See “Firmness and Gravity of Speech”."
    ],
    "text_fr": [
     "§Gravité du discours",
-    "Voir « Fermeté de langage »."
+    "Voir « Fermeté et gravité du discours »."
    ],
    "text_it": [
     "§Grauità dell'oratione .",
@@ -32919,7 +32919,7 @@
    "links_ru": [
     [
      "Смотри «",
-     "Твёрдость речи",
+     "Твёрдость и степенность речи",
      "r208"
     ]
    ],
@@ -32933,14 +32933,14 @@
    "links_en": [
     [
      "See “",
-     "Firmness of Speech",
+     "Firmness and Gravity of Speech",
      "r208"
     ]
    ],
    "links_fr": [
     [
      "Voir « ",
-     "Fermeté de langage",
+     "Fermeté et gravité du discours",
      "r208"
     ]
    ]
@@ -40590,11 +40590,11 @@
    "title_printed": "ITALIA CON LE SVE PROVINCIE, E PARTI DE L' ISOLE.",
    "text_scan": 268,
    "fr": "Italia con le sue Prouincie, & parti dell'Isole",
-   "name_fr": "Italie avec ses provinces et ses îles",
-   "ru": "Италия с её провинциями и островами",
-   "en": "Italy with Its Provinces and Islands",
+   "name_fr": "Italie avec ses provinces et parties des îles",
+   "ru": "Италия с её провинциями и частями островов",
+   "en": "Italy with Its Provinces and Parts of the Islands",
    "text_ru": [
-    "§Италия с её провинциями и островами",
+    "§Италия с её провинциями и частями островов",
     "Как изображена на медалях Коммода, Тита и Антонина.",
     "Прекраснейшая женщина в пышном и богатом одеянии сидит на шаре, голова у неё увенчана венцом из башен и стен; в правой руке она держит скипетр или копьё (то и другое показано на упомянутых медалях), а в левой — рог изобилия, полный разных плодов. Кроме того, над головой у неё мы изображаем прекраснейшую звезду.",
     "Италия — часть Европы, и сперва её называли Гесперией по Гесперу, брату Атланта, который, изгнанный братом, дал имя и Испании, и Италии. Или же её назвали Гесперией (по Макробию, книга 1, глава 2) по звезде Венеры, которую вечером зовут Геспером, потому что Италия лежит под закатом этой звезды. Называли её также Энотрией, или от доброты вина, которое там родится, потому что греки называют вино οἶνον, или от Энотрия, который был царём сабинян. Наконец её назвали Италией по Италу, царю Сицилии, который научил итальянцев способу возделывать землю и дал им также законы. Ведь он пришёл в ту часть, где потом царствовал Турн, и назвал её так по своему имени, как утверждает Вергилий в 1-й книге «Энеиды»: ¶Есть место, которое греки зовут Гесперией, / земля древняя, сильная оружием и плодородием почвы; / жили там мужи-энотры, ныне, по молве, потомки / назвали народ Италией по имени вождя. / (Вергилий)",
@@ -40612,7 +40612,7 @@
     "Она сидит на шаре (как мы сказали), чтобы показать, что Италия — госпожа и царица всего мира, как ясно показали древние римляне, а теперь более чем когда-либо — Верховный Понтифик, больший и высший, чем любое лицо."
    ],
    "text_en": [
-    "§Italy with Its Provinces and Islands",
+    "§Italy with Its Provinces and Parts of the Islands",
     "As represented on the medals of Commodus, Titus and Antoninus.",
     "A most beautiful woman dressed in a sumptuous and rich garment, who sits on a globe, has her head crowned with a crown of towers and walls. In her right hand she holds a sceptre or a spear, both of which are shown on the aforesaid medals, and in her left hand a cornucopia full of various fruits. In addition we also place a most beautiful star above her head.",
     "Italy is a part of Europe, and was first called Hesperia after Hesperus, brother of Atlas, who, driven out by his brother, gave his name both to Spain and to Italy. Or else it was called Hesperia (according to Macrobius, book 1, chapter 2) after the star of Venus, which in the evening is called Hesperus, because Italy lies beneath the setting of this star. It was also called Oenotria, either from the goodness of the wine that grows there, because the Greeks call wine οἶνον, or from Oenotrius, who was king of the Sabines. Finally it was called Italy after Italus, king of Sicily, who taught the Italians the way of cultivating the land and also gave them laws there, since he came to that part where Turnus later reigned, and named it so after himself, as Virgil affirms in book 1 of the Aeneid: ¶There is a place, which the Greeks call Hesperia, / an ancient land, mighty in arms and in the richness of its soil. / Oenotrian men dwelt there; now, rumour has it, their descendants / have called the nation Italy, after the name of a leader. / (Virgil)",
@@ -40630,7 +40630,7 @@
     "She sits on the globe (as we said) to show how Italy is lady and queen of the whole world, as the ancient Romans clearly showed, and now more than ever the supreme pontiff, greater and higher than any other personage."
    ],
    "text_fr": [
-    "§Italie avec ses provinces et ses îles",
+    "§Italie avec ses provinces et parties des îles",
     "Comme elle est représentée sur les médailles de Commode, de Titus et d'Antonin.",
     "Une très belle femme vêtue d'un vêtement somptueux et riche, assise sur un globe, la tête couronnée de tours et de murailles, tient dans la main droite un sceptre ou une lance (l'un et l'autre lui sont donnés sur les médailles susdites) et, dans la main gauche, une corne d'abondance pleine de fruits divers. En outre, nous lui mettons aussi au-dessus de la tête une très belle étoile.",
     "L'Italie est une partie de l'Europe, et elle fut d'abord appelée Hespérie d'après Hespérus, frère d'Atlas, qui, chassé par son frère, donna son nom à l'Espagne et à l'Italie. Ou bien elle fut appelée Hespérie (selon Macrobe, livre 1, chapitre 2) d'après l'étoile de Vénus, qui le soir est appelée Hespérus, parce que l'Italie est soumise au couchant de cette étoile. Elle s'appela aussi Œnotrie, soit à cause de la bonté du vin qui y croît, parce que les Grecs appellent le vin οἶνον, soit d'après Œnotrius, qui fut roi des Sabins. Enfin elle fut appelée Italie d'après Italus, roi de Sicile, qui enseigna aux Italiens la manière de cultiver la terre et leur donna aussi des lois. Il vint en effet dans cette partie où régna ensuite Turnus, et il l'appela ainsi de son propre nom, comme l'affirme Virgile au livre 1 de l'Énéide : ¶Il est un lieu que les Grecs nomment Hespérie, / terre antique, puissante par les armes et par la fécondité du sol ; / des hommes œnotriens l'ont habitée ; maintenant, dit-on, leurs descendants / ont appelé Italie la nation, du nom de leur chef. / (Virgile)",
@@ -47485,11 +47485,11 @@
    "title_printed": "MESI.",
    "text_scan": 345,
    "fr": "Mesi",
-   "name_fr": "Les douze mois de l'année",
-   "ru": "Двенадцать месяцев",
-   "en": "The Twelve Months of the Year",
+   "name_fr": "Les mois",
+   "ru": "Месяцы",
+   "en": "The Months",
    "text_ru": [
-    "§Двенадцать месяцев",
+    "§Месяцы",
     "§Март",
     "Юноша с грозным видом, на голове у него шлем, одет он в рыжевато-коричневое, близкое к чёрному, а на плечах у него крылья. В правой руке он с изяществом держит знак Овна, украшенный цветами миндаля, а в левой — красивую чашу, полную майских рядовок, спаржи и побегов хмеля[?1].",
     "Месяцы мы изображаем юношами, потому что, желая разделить время на часы, дни, месяцы и годы, мы отнесём часы к детству, день — к отрочеству, месяц — к юности, год — к зрелости, а время, которое есть всё это вместе, мы изобразим стариком.",
@@ -47558,7 +47558,7 @@
     "Нума Помпилий назвал этот месяц Февралём либо от лихорадок, которые в это время легко приходят, либо от латинского слова Februus, то есть очищения februe, что означало жертвоприношения, совершаемые за мёртвых, потому что римляне в этом месяце справляли память о душах и намеревались очищать их, отправляя погребальные обряды по умершим.",
     "Он одет в серое, потому что в этом месяце часто идут дожди, и потому по большей части небо покрыто облаками, которые представляют упомянутый цвет.",
     "Он несёт (как мы сказали) рыбу, потому что Солнце, проходя по этому небесному знаку, обозначает этот месяц; и как рыба — животное водяное, так и это время из-за многих дождей весьма влажно; или потому, что воды растаяли и пришло время ловли рыбы.",
-    "§Двенадцать месяцев",
+    "§Месяцы",
     "Как они изображены философом Евстафием.",
     "§Март, начало года, по мнению древних",
     "Воин, весь одетый в железо, с копьём и щитом — это намёк на название месяца, образованное от Марса, потому что в этом месяце, как говорит Евстафий, заканчиваются зимние стоянки[?4] войска и с силой возвращаются к упражнениям войны.",
@@ -47599,7 +47599,7 @@
     "Эта фигура показывает не только суровость зимы, но и холод самой старости, как принято говорить: ¶Холодная пора и любовные радости, / лишая его природной силы, / довели его до того, что он сидит возле огня"
    ],
    "text_en": [
-    "§The Twelve Months of the Year",
+    "§The Months",
     "§March",
     "A young man of fierce aspect, wearing a helmet on his head, dressed in a tawny colour verging on black, and with wings on his shoulders. With his right hand he gracefully holds the sign of Aries, adorned with almond blossoms, and with his left hand a fine cup full of St George's mushrooms, asparagus and hop shoots[?1].",
     "We shall depict the Months as young men. For, wishing to divide time into hours, days, months and years, we shall make the hours belong to childhood, the day to adolescence, the month to youth and the year to manhood, and time, which is the whole of these together, we shall make old.",
@@ -47668,7 +47668,7 @@
     "Numa Pompilius called this month February either from fevers, which then easily come, or from this Latin word Februus, that is, purifications, februe, which meant sacrifices made for the dead, because the Romans in this month made remembrance of the souls and intended to purify them by celebrating the funeral rites of the dead.",
     "He is dressed in grey because in this month the rains greatly prevail, so that for the most part the sky is covered with clouds, which present the aforesaid colour.",
     "He carries (as we said) the fish, because the Sun, passing through this heavenly sign, denotes this month by it, and just as the fish is an aquatic animal, so this season, because of the many rains, is very wet; or because, the waters having thawed, it is the time for fishing.",
-    "§The Twelve Months of the Year",
+    "§The Months",
     "As depicted by Eustathius the Philosopher.",
     "§March, the beginning of the year according to the ancients",
     "A soldier all clad in iron, with lance and shield, alluding to the name of the month, formed from Mars, because in this month, as Eustathius says, the winter quarters[?4] of the army come to an end and men return vigorously to the exercises of war.",
@@ -47709,7 +47709,7 @@
     "This figure shows not only the harshness of winter but the cold of old age itself, as one is accustomed to say: ¶The cold season and amorous pleasures, / stripping him of his natural vigour, / have brought him to sit near the fire"
    ],
    "text_fr": [
-    "§Les douze mois de l'année",
+    "§Les mois",
     "§Mars",
     "Un jeune homme à l'aspect fier, avec un heaume sur la tête, vêtu de tanné tirant sur le noir, avec des ailes aux épaules. Dans la main droite, il tient avec grâce le signe du Bélier, orné de fleurs d'amandier, et dans la main gauche une belle coupe pleine de mousserons de la Saint-Georges, d'asperges et de jets de houblon[?1].",
     "Nous représentons les mois sous les traits de jeunes hommes, car, voulant diviser le temps en heures, jours, mois et années, nous placerons les heures dans l'enfance, le jour dans l'adolescence, le mois dans la jeunesse, l'année dans l'âge viril, et le temps, qui est tout cela ensemble, nous le ferons vieillard.",
@@ -47778,7 +47778,7 @@
     "Numa Pompilius appela ce mois Février, soit d'après les fièvres, qui alors viennent facilement, soit d'après ce mot latin Februus, c'est-à-dire purgations februes, qui signifiaient des sacrifices faits pour les morts, parce que les Romains en ce mois faisaient la mémoire des âmes et entendaient les purger en célébrant les obsèques des morts.",
     "Il est vêtu de gris parce qu'en ce mois les pluies règnent beaucoup, et c'est pourquoi le ciel est le plus souvent couvert de nuages, qui représentent la couleur susdite.",
     "Il porte (comme nous l'avons dit) le poisson, parce que le Soleil, en passant par ce signe céleste, désigne par lui ce mois. Et de même que le poisson est un animal aquatique, ainsi ce temps, à cause des nombreuses pluies, est fort humide. Ou bien c'est parce que, les eaux ayant dégelé, c'est le temps de la pêche.",
-    "§Les douze mois de l'année",
+    "§Les mois",
     "Tels que les a représentés le philosophe Eustathe.",
     "§Mars, début de l'année selon les anciens",
     "Un soldat tout vêtu de fer, avec la lance et le bouclier, en allusion au nom du mois formé sur Mars, parce qu'en ce mois, comme le dit Eustathe, prennent fin les quartiers d'hiver[?4] de la milice et l'on retourne vigoureusement aux exercices de la guerre.",
@@ -49342,7 +49342,7 @@
    "en": "Mercy",
    "text_ru": [
     "§Милосердие",
-    "Смотри «Восемь блаженств».",
+    "Смотри «Блаженства, преподанные нам Христом».",
     "§Милосердие",
     "Женщина с белой кожей, с полными глазами и слегка орлиным носом, с оливковым венком на голове, стоит с раскинутыми руками, но в правой руке держит ветвь цитрона[?1] с плодом, а рядом с ней птица галка[?2], или ворона.",
     "Милосердие — это сострадательное чувство души к чужому горю, как говорит святой Иоанн Дамаскин, книга 2, глава 24.",
@@ -49353,7 +49353,7 @@
    ],
    "text_en": [
     "§Mercy",
-    "See “The Eight Beatitudes”.",
+    "See “The Beatitudes Taught to Us by Christ”.",
     "§Mercy",
     "A woman of white complexion, with full eyes and a somewhat aquiline nose, with an olive wreath on her head, standing with her arms open, but holding in her right hand a branch of citron[?1] with its fruit, and beside her is a jackdaw[?2], or else a crow.",
     "Mercy is an affection of the soul, compassionate towards another's ill, as Saint John Damascene says, book 2, chapter 24.",
@@ -49364,7 +49364,7 @@
    ],
    "text_fr": [
     "§Miséricorde",
-    "Voir « Les huit Béatitudes ».",
+    "Voir « Les Béatitudes enseignées par le Christ ».",
     "§Miséricorde",
     "Une femme à la carnation blanche, qui a les yeux gros et le nez quelque peu aquilin, avec une guirlande d'olivier sur la tête, se tenant les bras ouverts, mais tenant de la main droite un rameau de cédratier[?1] avec son fruit ; à côté d'elle il y a l'oiseau choucas[?2], ou bien la corneille.",
     "La miséricorde est une affection de l'âme compatissante envers le mal d'autrui, comme le dit saint Jean Damascène, livre 2, chapitre 24.",
@@ -49451,7 +49451,7 @@
    "links_ru": [
     [
      "Смотри «",
-     "Восемь блаженств",
+     "Блаженства, преподанные нам Христом",
      "r48"
     ]
    ],
@@ -49469,7 +49469,7 @@
    "links_en": [
     [
      "See “",
-     "The Eight Beatitudes",
+     "The Beatitudes Taught to Us by Christ",
      "r48"
     ]
    ],
@@ -49480,7 +49480,7 @@
    "links_fr": [
     [
      "Voir « ",
-     "Les huit Béatitudes",
+     "Les Béatitudes enseignées par le Christ",
      "r48"
     ]
    ]
@@ -51690,11 +51690,11 @@
    "title_printed": "MVSE.",
    "text_scan": 372,
    "fr": "Muse",
-   "name_fr": "Les neuf Muses",
-   "ru": "Девять муз",
-   "en": "The Nine Muses",
+   "name_fr": "Les Muses",
+   "ru": "Музы",
+   "en": "The Muses",
    "text_ru": [
-    "§Девять муз",
+    "§Музы",
     "Древние изображали Муз юными, изящными и девственными; таковыми они описаны в эпиграмме Платона, которую приводит Диоген Лаэртский, в таком смысле: ¶Так Венера говорит Музам: бойтесь Венеры, нимфы, / не то вооружённый Амур набросится на вас. / Тогда Музы Венере: убери, просим, эти милые шутки, / крылатый мальчик не прилетает сюда к нам. / (Платон)",
     "И Евсевий в книге «Евангельское приготовление» говорит, что Музы названы от греческого слова μυέω, что значит «наставлять в честном и добром учении»; потому Орфей в своих гимнах воспевает, как Музы показали людям религию и добрую жизнь. Имена этих Муз таковы: Клио, Эвтерпа, Талия, Мельпомена, Полигимния, Эрато, Терпсихора, Урания и Каллиопа.",
     "§Клио",
@@ -51753,7 +51753,7 @@
     "Лавровые венцы показывают, что она создаёт поэтов, так как венцы — их награда и символ поэзии.",
     "Книги — это сочинения самых прославленных поэтов героическим стихом, и этот стих приписывается этой Музе из-за стиха Вергилия в небольшом сочинении: ¶Каллиопа поручает книгам героические песни / (Вергилий)",
     "Этим стихам Вергилия, которые мы привели, соответствуют изображения Муз, оттиснутые в книге Фульвио Орсини «О римских родах» на медалях рода Помпониев.",
-    "§Девять муз",
+    "§Музы",
     "Срисованы с некоторых древних медалей синьором Винченцо делла Порта, превосходнейшим знатоком древностей[?9].",
     "§Клио",
     "Держит трубу, чтобы показать хвалы, которые она возглашает за деяния знаменитых людей.",
@@ -51773,7 +51773,7 @@
     "С циркулем, чертящим круг; но гораздо лучше, чтобы она держала сферу, поскольку ей приписывается астрология.",
     "§Каллиопа",
     "С томом, чтобы записывать деяния знаменитых людей.",
-    "§Девять муз",
+    "§Музы",
     "Написаны с величайшим тщанием; картины с ними имеет синьор Франческо Бонавентура, флорентийский дворянин, любитель и большой знаток изящной словесности.",
     "§Клио",
     "С трубой в руке.",
@@ -51793,7 +51793,7 @@
     "С небесным глобусом.",
     "§Каллиопа",
     "С книгой.",
-    "§Девять муз",
+    "§Музы",
     "Как они изображены светлейшим кардиналом Феррарским на Монте-Кавалло, в его саду.",
     "§Клио",
     "Правой рукой держит трубу, а левой — том; с той же стороны младенец, который в каждой руке держит зажжённый факел, а на голове у него венок.",
@@ -51815,7 +51815,7 @@
     "Правой рукой держит белую табличку, опирающуюся на бедро, а левой — зеркало."
    ],
    "text_en": [
-    "§The Nine Muses",
+    "§The Muses",
     "The Muses were represented by the ancients as young, graceful and virgin, as they are described in the epigram of Plato reported by Diogenes Laertius, to this effect: ¶Thus Venus to the Muses: Fear Venus, nymphs, / or armed Love will leap upon you. / Then the Muses to Venus: Take away, we pray, these charming jests, / that winged boy does not fly here to us. / (Plato)",
     "And Eusebius, in the book of the Preparation for the Gospel, says that the Muses are named from the Greek word μυέω, which means “to instruct in honest and good discipline”; hence Orpheus in his hymns sings how the Muses showed religion and good living to men. The names of these Muses are as follows: Clio, Euterpe, Thalia, Melpomene, Polyhymnia, Erato, Terpsichore, Urania and Calliope.",
     "§Clio",
@@ -51874,7 +51874,7 @@
     "The laurel wreaths show that she makes poets, these wreaths being their reward and the symbol of poetry.",
     "The books are the works of the most illustrious poets in heroic verse, which verse is attributed to this Muse by the verse of Virgil in the short work: ¶Calliope entrusts heroic songs to books / (Virgil)",
     "To these verses of Virgil that we have cited correspond the images of the Muses that are impressed in the book of Fulvio Orsini On the Roman Families, on the medals of the gens Pomponia.",
-    "§The Nine Muses",
+    "§The Muses",
     "Copied from certain ancient medals by Signor Vincenzo della Porta, most excellent in antiquities[?9].",
     "§Clio",
     "She holds a trumpet, to show the praises that she makes resound for the deeds of illustrious men.",
@@ -51894,7 +51894,7 @@
     "With compasses, drawing a circle; but it is much better that she hold a sphere, since astrology is attributed to her.",
     "§Calliope",
     "With a volume, to write the deeds of illustrious men.",
-    "§The Nine Muses",
+    "§The Muses",
     "Painted with very great diligence; the paintings of them are owned by Signor Francesco Bonaventura, a Florentine gentleman, a lover of fine letters and very knowledgeable in them.",
     "§Clio",
     "With a trumpet in her hand.",
@@ -51914,7 +51914,7 @@
     "With a celestial globe.",
     "§Calliope",
     "With a book.",
-    "§The Nine Muses",
+    "§The Muses",
     "As painted by the most illustrious cardinal of Ferrara at Monte Cavallo in his garden.",
     "§Clio",
     "In her right hand she holds a trumpet, and in her left a volume, and on the same side there is a little child who holds a lit torch in each hand, with a wreath on his head.",
@@ -51936,7 +51936,7 @@
     "In her right hand she holds a white tablet, resting against her thigh, and in her left a mirror."
    ],
    "text_fr": [
-    "§Les neuf Muses",
+    "§Les Muses",
     "Les anciens représentaient les Muses jeunes, gracieuses et vierges, telles qu'on les décrit dans l'épigramme de Platon rapportée par Diogène Laërce, en ce sens : ¶Vénus dit aux Muses : redoutez Vénus, nymphes, / sinon Amour armé s'élancera sur vous. / Alors les Muses à Vénus : retire, nous t'en prions, ces plaisanteries charmantes, / cet enfant ailé ne vole pas jusqu'à nous. / (Platon)",
     "Et Eusèbe, dans le livre de la Préparation évangélique, dit que les Muses sont appelées d'après le mot grec μυέω, qui signifie instruire dans une discipline honnête et bonne ; c'est pourquoi Orphée, dans ses hymnes, chante comment les Muses ont montré aux hommes la religion et la bonne manière de vivre. Les noms de ces Muses sont les suivants : Clio, Euterpe, Thalie, Melpomène, Polymnie, Érato, Terpsichore, Uranie et Calliope.",
     "§Clio",
@@ -51995,7 +51995,7 @@
     "Les couronnes de laurier montrent qu'elle fait les poètes, celles-ci étant leur récompense et le symbole de la poésie.",
     "Les livres sont les œuvres des plus illustres poètes en vers héroïque, vers qui est attribué à cette Muse par le vers de Virgile dans le petit ouvrage : ¶Calliope confie aux livres les chants héroïques / (Virgile)",
     "À ces vers de Virgile que nous avons cités conviennent les simulacres des Muses qui sont imprimés dans le livre de Fulvio Orsini sur les familles romaines, sur les médailles de la gens Pomponia.",
-    "§Les neuf Muses",
+    "§Les Muses",
     "Tirées de certaines médailles antiques par le seigneur Vincenzo della Porta, très éminent dans les antiquités[?9].",
     "§Clio",
     "Elle tient une trompette, pour montrer les louanges qu'elle fait résonner pour les actions des hommes illustres.",
@@ -52015,7 +52015,7 @@
     "Avec un compas traçant un cercle ; mais il vaut bien mieux qu'elle tienne une sphère, puisqu'on lui attribue l'astrologie.",
     "§Calliope",
     "Avec un volume, pour écrire les actions des hommes illustres.",
-    "§Les neuf Muses",
+    "§Les Muses",
     "Peintes avec un très grand soin ; les peintures en sont possédées par le seigneur Francesco Bonaventura, gentilhomme florentin, amateur et très connaisseur des belles lettres.",
     "§Clio",
     "Avec une trompette à la main.",
@@ -52035,7 +52035,7 @@
     "Avec un globe céleste.",
     "§Calliope",
     "Avec un livre.",
-    "§Les neuf Muses",
+    "§Les Muses",
     "Telles que les a peintes l'Illustrissime cardinal de Ferrare à Monte Cavallo, dans son jardin.",
     "§Clio",
     "De la main droite elle tient une trompette, et de la gauche un volume, et du même côté se trouve un petit enfant qui tient dans chaque main un flambeau allumé et porte sur la tête une guirlande.",
@@ -53805,7 +53805,7 @@
    "en": "Iris",
    "text_ru": [
     "§Ирида",
-    "Девочка с распростёртыми крыльями в форме полукруга, на которых каёмки разных цветов, а именно: пурпурные, фиолетовые, лазурные, зелёные; волосы у неё рассыпаны перед лицом, грудь в виде тумана и мелких капель воды, которые падают по всему её телу, и среди них видны разные смешанные цвета одежды; от колена вниз она покрыта облаками и мглистым воздухом; в правой руке держит лазурную лилию.",
+    "Девочка с распростёртыми крыльями в форме полукруга, на которых каёмки разных цветов, а именно: пурпурные, фиолетовые, лазурные, зелёные; волосы у неё рассыпаны перед лицом, грудь в виде тумана и мелких капель воды, которые падают по всему её телу, и среди них видны разные смешанные цвета одежды; от колена вниз она покрыта облаками и мглистым воздухом; в правой руке держит синюю лилию.",
     "Ирида — это дуга, которую в народе называют радугой.",
     "Её изображают крылатой девочкой, потому что, как сообщает Форнут в первой книге «О природе богов», поэты называют её быстрой и вестницей богов, и особенно Юноны, нимфой которой её называют, ведь Вергилий в пятой книге «Энеиды» показывает, как Юнона посылает её послом: ¶Ириду с неба послала Сатурния Юнона[?1] / к илионскому флоту и посылает ветры вслед идущей, / много замышляя и всё ещё не утолив давнюю скорбь; / та, ускоряя путь, по дуге тысячи цветов, / никем не виденная, быстро сбегает по тропе дева. / (Вергилий)",
     "Или можно сказать, что она вестница, так как предвозвещает будущий дождь или ясную погоду. Полосы цветов на крыльях служат для того, чтобы представить те, что видны на радуге. Волосы, изображённые туманом и мелкими каплями, показывают тот мелкий дождь, без которого не получилась бы радуга. Эту фигуру не видно от колен вниз, потому что радуга никогда не бывает совершенным кругом.",
@@ -53866,7 +53866,7 @@
    ],
    "attrs": [
     {
-     "what": "Девочка с распростёртыми крыльями в форме полукруга, с каёмками разных цветов — пурпурными, фиолетовыми, лазурными, зелёными, с волосами, рассыпанными перед лицом, с грудью в виде тумана и мелких капель воды, которые падают по всему её телу, и среди них видны разные смешанные цвета одежды, от колена вниз покрытая облаками и мглистым воздухом, с лазурной лилией в правой руке",
+     "what": "Девочка с распростёртыми крыльями в форме полукруга, с каёмками разных цветов — пурпурными, фиолетовыми, лазурными, зелёными, с волосами, рассыпанными перед лицом, с грудью в виде тумана и мелких капель воды, которые падают по всему её телу, и среди них видны разные смешанные цвета одежды, от колена вниз покрытая облаками и мглистым воздухом, с синей лилией в правой руке",
      "meaning": "Крылатой её изображают потому, что поэты называют её быстрой и вестницей богов, особенно Юноны, нимфой которой её называют; она вестница, так как предвозвещает будущий дождь или ясную погоду; полосы цветов на крыльях представляют те, что видны на радуге; волосы, изображённые туманом и мелкими каплями, показывают тот мелкий дождь, без которого не получилась бы радуга; от колен вниз её не видно, потому что радуга никогда не бывает совершенным кругом; лилия подобает ей из-за разных цветов радуги",
      "what_en": "A girl with wings spread out in the shape of a semicircle, bordered in different bands, namely of purple, violet, azure and green, with her hair spread loose in front of her face, with her breast in the form of mist and of fine drops of water that fall over her person, among which the various mingled colours of her dress can be seen, covered from the knee downwards by clouds and misty air, with a cerulean lily in her right hand",
      "meaning_en": "She is depicted winged because the poets call her swift and messenger of the gods, and above all of Juno, of whom she is said to be a nymph; she is a messenger because she announces the rain to come, or fair weather; the bands of colour on the wings represent those that are seen in the rainbow; the hair shown as mist and fine drops represents the fine rain without which no rainbow would be made; she is not seen from the knees downwards, because the rainbow is never a perfect circle; the lily is fitting for her because of the various colours that the rainbow has",
@@ -54767,24 +54767,24 @@
    "has_img": true,
    "img_scan": 381,
    "fr": "Notte con le sue 4. parti",
-   "name_fr": "Nuit avec ses quatre parties",
-   "ru": "Ночь и четыре её части",
-   "en": "Night with Its Four Parts",
+   "name_fr": "Nuit",
+   "ru": "Ночь",
+   "en": "Night",
    "title_printed": "NOTTE.",
    "text_ru": [
-    "§Ночь и четыре её части",
+    "§Ночь",
     "Женщина, одетая в лазурную мантию, сплошь усеянную звёздами; за плечами у неё два больших крыла, словно в полёте; цвет кожи у неё смуглый; на голове у неё венок из мака, на правой руке она держит белого мальчика, а на левой другого мальчика, чёрного; ступни кривые[?1]; и оба мальчика спят. Почти всё это пишет Гесиод; а одежду цвета неба с украшением из звёзд изображают потому, что звёзды появляются только ночью.",
     "Венок из мака, по его особому свойству усыплять, означает сон, сына и следствие ночи; это обозначено подробнее в мальчике, которого она держит на левой руке[?2] спящим, тогда как другой, дурно сложённый и искривлённый, поставлен как смерть. Так рассказывает Павсаний, греческий писатель, в «Элиде», что в их время нашли статую внутри храма в стране элейцев.",
     "§Четыре части ночи"
    ],
    "text_en": [
-    "§Night with Its Four Parts",
+    "§Night",
     "A woman dressed in an azure mantle all full of stars, and she has on her shoulders two great wings in the act of flying. Her complexion is dark, and on her head she has a wreath of poppy; in her right arm she holds a white boy and in her left another, black boy, and she has crooked feet[?1]; and both the said boys are asleep. Hesiod writes almost all of this; and the dress of the colour of the sky with the ornament of the stars is depicted because it appears only at night.",
     "The wreath of poppy, through its singular property of causing sleep, signifies sleep, the child and effect of night; this is denoted more particularly in the boy held by the left hand[?2], sleeping, while the other, ill-made and distorted, is placed for death. So Pausanias, a Greek writer, relates in his Elis that in their time a statue was found inside a temple in the province of the Eleans.",
     "§The Four Parts of the Night"
    ],
    "text_fr": [
-    "§Nuit avec ses quatre parties",
+    "§Nuit",
     "Une femme vêtue d'un manteau azur tout plein d'étoiles, qui a dans le dos deux grandes ailes dans l'attitude de voler ; elle est de carnation sombre et a sur la tête une guirlande de pavot, et dans le bras droit elle tient un jeune garçon blanc, et dans le gauche un autre jeune garçon noir, et elle a les pieds tordus[?1] ; et les deux jeunes garçons dorment. Presque tout cela, Hésiode l'écrit ; et l'on représente le vêtement de la couleur du ciel avec l'ornement des étoiles parce que cela n'apparaît que la nuit.",
     "La guirlande de pavot, par sa propriété singulière de faire dormir, signifie le sommeil, fils et effet de la nuit ; celui-ci est noté plus particulièrement dans le jeune garçon tenu de la main gauche[?2], endormi, tandis que l'autre, mal fait et tordu, est placé pour la mort. Ainsi raconte Pausanias, écrivain grec, dans l'Élide, qu'on trouva de leur temps une statue à l'intérieur d'un temple dans la province des Éléens.",
     "§Les quatre parties de la nuit"
@@ -57414,15 +57414,15 @@
    "en": "The Peacemaker",
    "text_ru": [
     "§Миротворец",
-    "Смотри «Восемь блаженств», седьмое."
+    "Смотри «Блаженства, преподанные нам Христом», седьмое."
    ],
    "text_en": [
     "§The Peacemaker",
-    "See “The Eight Beatitudes”, the seventh."
+    "See “The Beatitudes Taught to Us by Christ”, the seventh."
    ],
    "text_fr": [
     "§Pacifique",
-    "Voir « Les huit Béatitudes », la septième."
+    "Voir « Les Béatitudes enseignées par le Christ », la septième."
    ],
    "text_it": [
     "§PACIFICO.",
@@ -57460,7 +57460,7 @@
    "links_ru": [
     [
      "Смотри «",
-     "Восемь блаженств",
+     "Блаженства, преподанные нам Христом",
      "r48"
     ]
    ],
@@ -57474,14 +57474,14 @@
    "links_en": [
     [
      "See “",
-     "The Eight Beatitudes",
+     "The Beatitudes Taught to Us by Christ",
      "r48"
     ]
    ],
    "links_fr": [
     [
      "Voir « ",
-     "Les huit Béatitudes",
+     "Les Béatitudes enseignées par le Christ",
      "r48"
     ]
    ]
@@ -58326,11 +58326,11 @@
    "title_printed": "PARSIMONIA.",
    "text_scan": 406,
    "fr": "Parsimonia",
-   "name_fr": "Parsimonie, ou Épargne",
-   "ru": "Бережливость, или экономия",
-   "en": "Parsimony, or Thrift",
+   "name_fr": "Parsimonie",
+   "ru": "Бережливость",
+   "en": "Parsimony",
    "text_ru": [
-    "§Бережливость, или экономия",
+    "§Бережливость",
     "Женщина зрелого возраста, одетая в простую одежду без всякого украшения; в правой руке держит циркуль, а в левой — полный денег завязанный кошель со свитком, красиво обвившимся изгибами, с девизом, который гласит: «IN MELIVS SERVAT» («Сберегает к лучшему»).",
     "Бережливость — одна из двух главных частей щедрости; она состоит в том, чтобы воздерживаться от трат, не согласных с разумом и преступающих середину.",
     "Её изображают зрелого возраста, потому что в этом состоянии человек становится способен к разуму и действует по пользе и чести.",
@@ -58340,7 +58340,7 @@
     "И Овидий в книге 2 «Науки любви»: ¶Не меньше доблесть — сберегать добытое, чем добывать: / там есть случай, здесь будет дело искусства / (Овидий)"
    ],
    "text_en": [
-    "§Parsimony, or Thrift",
+    "§Parsimony",
     "A woman of mature age, dressed in a simple garment without any ornament; she holds a pair of compasses in her right hand and in her left a purse full of money, tied up, with a scroll wound in handsome coils bearing a motto that says “IN MELIVS SERVAT” (“It keeps for the better”).",
     "Parsimony is one of the two principal parts of liberality, and consists in holding back from expenses that are not in accord with reason and transgress the mean.",
     "She is depicted of mature age because in this state man is made capable of reason and acts according to what is useful and honourable.",
@@ -58350,7 +58350,7 @@
     "And Ovid in book 2 of the Art of Love: ¶It is no lesser virtue to guard what is won than to seek it: / chance has a part there; here the work will be one of skill / (Ovid)"
    ],
    "text_fr": [
-    "§Parsimonie, ou Épargne",
+    "§Parsimonie",
     "Une femme d'âge mûr, vêtue d'un habit simple et sans aucun ornement, tient de la main droite un compas, et dans la gauche une bourse pleine d'argent, liée, avec un cartouche enroulé en beaux replis, portant une devise qui dit « IN MELIVS SERVAT » (« Il conserve pour le mieux »).",
     "La parsimonie est l'une des deux parties principales de la libéralité ; elle consiste à se retenir des dépenses qui ne sont pas conformes à la raison et qui dépassent le milieu.",
     "On la représente d'âge mûr, car en cet état l'homme est rendu capable de raison et agit selon l'utile et l'honneur.",
@@ -60216,11 +60216,11 @@
    "title_printed": "PIACERE.",
    "text_scan": 420,
    "fr": "Piacere",
-   "name_fr": "Plaisir, ou Volupté",
-   "ru": "Удовольствие, или сладострастие",
-   "en": "Pleasure, or Voluptuousness",
+   "name_fr": "Plaisir",
+   "ru": "Удовольствие",
+   "en": "Pleasure",
    "text_ru": [
-    "§Удовольствие, или сладострастие",
+    "§Удовольствие",
     "Юноша лет шестнадцати или около того, прекрасного вида и смеющийся, с венком из роз на голове, одетый в зелёное и очень нарядный; радуга от одного плеча до другого огибает ему голову. В правой руке он держит зелёную нить, к которой привязано много крючков, а в левой — пучок цветов.",
     "Юность этого возраста более всех других предана удовольствиям, потому что она словно новый и чистый кристалл, сквозь который просвечивают красивыми и ясными все мирские радости.",
     "Прекрасное и смеющееся лицо показывает, что удовольствие происходит от красоты.",
@@ -60243,7 +60243,7 @@
     "Золотые сапожки подобают удовольствию, чтобы показать, что оно мало ценит золото, если оно не служит удовлетворению его желаний. Или же потому, что ноги часто означают непостоянство, согласно псалму: «А у меня едва не сдвинулись ноги». Отсюда обнаруживается, что оно охотно занимается новизной и никогда не ценит высоко одну и ту же вещь."
    ],
    "text_en": [
-    "§Pleasure, or Voluptuousness",
+    "§Pleasure",
     "A young man of about sixteen, of fine appearance and smiling, with a wreath of roses on his head, dressed in green and richly adorned, with a rainbow that encircles his head from one shoulder to the other. In his right hand he holds a green thread with many hooks tied to it, and in his left a bunch of flowers.",
     "Youth of this age is more given to pleasures than all the others, being like a new and clean crystal through which all the delights of the world show beautiful and clear.",
     "By the beautiful and smiling face it is shown that pleasure derives from beauty.",
@@ -60266,7 +60266,7 @@
     "The golden buskins suit pleasure, to show that it holds gold in little account if gold does not serve to satisfy its appetites. Or else, feet being often taken for inconstancy, according to the Psalm “But as for me, my feet were almost moved”, it is revealed that pleasure gladly busies itself with novelties and never greatly esteems one and the same thing."
    ],
    "text_fr": [
-    "§Plaisir, ou Volupté",
+    "§Plaisir",
     "Un jeune homme d'environ seize ans, d'aspect agréable et riant, avec une guirlande de roses sur la tête, vêtu de vert et très paré, avec un arc-en-ciel qui lui entoure la tête d'une épaule à l'autre. De la main droite il tient un fil vert auquel sont attachés de nombreux hameçons, et dans la gauche un bouquet de fleurs.",
     "La jeunesse de cet âge est plus que toutes les autres adonnée aux plaisirs, car elle est comme un cristal neuf et pur à travers lequel apparaissent, beaux et clairs, tous les délices mondains.",
     "Par le visage beau et riant on montre que du beau dérive le plaisir.",
@@ -60691,7 +60691,7 @@
    "en": "Weeping",
    "text_ru": [
     "§Плач",
-    "Смотри «Восемь блаженств», третье блаженство.",
+    "Смотри «Блаженства, преподанные нам Христом», третье блаженство.",
     "§Плач",
     "Женщина, одетая в чёрное, с распущенными волосами; правой рукой она рвёт себе волосы, увенчанные венком из сельдерея, а левой держит ветку боба с цветами и плодом, и рядом с ней ласточка.",
     "Чёрная одежда всегда была знаком печали и плача; распущенные и вырванные волосы, а также венок из сельдерея означают плач, потому что древние употребляли его для устройства ложа мёртвым.",
@@ -60700,7 +60700,7 @@
    ],
    "text_en": [
     "§Weeping",
-    "See “The Eight Beatitudes”, the third Beatitude.",
+    "See “The Beatitudes Taught to Us by Christ”, the third Beatitude.",
     "§Weeping",
     "A woman dressed in black, dishevelled, who with her right hand tears her hair, crowned with a wreath of celery, and with her left holds a branch of bean with flowers and fruit, and beside her there is a swallow.",
     "The black dress was always a sign of sorrow and weeping. The loosened and torn hair, and likewise the wreath of celery, signify weeping, because the ancients used celery to make the bed for the dead.",
@@ -60709,7 +60709,7 @@
    ],
    "text_fr": [
     "§Pleurs",
-    "Voir « Les huit Béatitudes », la troisième.",
+    "Voir « Les Béatitudes enseignées par le Christ », la troisième.",
     "§Pleurs",
     "Une femme vêtue de noir, échevelée, qui de la main droite s'arrache les cheveux, couronnés d'une guirlande d'ache, et de la gauche tient un rameau de fève avec fleurs et fruit ; et près d'elle il y a une hirondelle.",
     "Le vêtement noir fut toujours signe de tristesse et de pleurs. Les cheveux épars et arrachés, et de même la guirlande d'ache, signifient les pleurs, parce que les anciens l'employaient pour faire le lit aux morts.",
@@ -60779,7 +60779,7 @@
    "links_ru": [
     [
      "Смотри «",
-     "Восемь блаженств",
+     "Блаженства, преподанные нам Христом",
      "r48"
     ]
    ],
@@ -60793,14 +60793,14 @@
    "links_en": [
     [
      "See “",
-     "The Eight Beatitudes",
+     "The Beatitudes Taught to Us by Christ",
      "r48"
     ]
    ],
    "links_fr": [
     [
      "Voir « ",
-     "Les huit Béatitudes",
+     "Les Béatitudes enseignées par le Christ",
      "r48"
     ]
    ]
@@ -62194,15 +62194,15 @@
    "en": "Poverty of Spirit",
    "text_ru": [
     "§Нищета духа",
-    "Смотри «Восемь блаженств», первое."
+    "Смотри «Блаженства, преподанные нам Христом», первое."
    ],
    "text_en": [
     "§Poverty of Spirit",
-    "See “The Eight Beatitudes”, the first."
+    "See “The Beatitudes Taught to Us by Christ”, the first."
    ],
    "text_fr": [
     "§Pauvreté d'esprit",
-    "Voir « Les huit Béatitudes », la première."
+    "Voir « Les Béatitudes enseignées par le Christ », la première."
    ],
    "text_it": [
     "§POVERTA' DI SPIRITO.",
@@ -62240,7 +62240,7 @@
    "links_ru": [
     [
      "Смотри «",
-     "Восемь блаженств",
+     "Блаженства, преподанные нам Христом",
      "r48"
     ]
    ],
@@ -62254,14 +62254,14 @@
    "links_en": [
     [
      "See “",
-     "The Eight Beatitudes",
+     "The Beatitudes Taught to Us by Christ",
      "r48"
     ]
    ],
    "links_fr": [
     [
      "Voir « ",
-     "Les huit Béatitudes",
+     "Les Béatitudes enseignées par le Christ",
      "r48"
     ]
    ]
@@ -68544,17 +68544,17 @@
    "title_printed": "SENTIMENTI.",
    "text_scan": 468,
    "fr": "Sentimenti",
-   "name_fr": "Les cinq sens de Nature",
-   "ru": "Пять чувств",
-   "en": "The Five Senses of Nature",
+   "name_fr": "Les sens",
+   "ru": "Чувства",
+   "en": "The Senses",
    "text_ru": [
-    "§Пять чувств"
+    "§Чувства"
    ],
    "text_en": [
-    "§The Five Senses of Nature"
+    "§The Senses"
    ],
    "text_fr": [
-    "§Les cinq sens de Nature"
+    "§Les sens"
    ],
    "text_it": [
     "§SENTIMENTI."
@@ -69646,15 +69646,15 @@
    "en": "Thirst for Justice",
    "text_ru": [
     "§Жажда справедливости",
-    "Смотри «Восемь блаженств», четвёртое блаженство."
+    "Смотри «Блаженства, преподанные нам Христом», четвёртое блаженство."
    ],
    "text_en": [
     "§Thirst for Justice",
-    "See “The Eight Beatitudes”, the fourth beatitude."
+    "See “The Beatitudes Taught to Us by Christ”, the fourth beatitude."
    ],
    "text_fr": [
     "§Soif de justice",
-    "Voir « Les huit Béatitudes », la quatrième."
+    "Voir « Les Béatitudes enseignées par le Christ », la quatrième."
    ],
    "text_it": [
     "§SETE DI GIVSTITIA.",
@@ -69692,7 +69692,7 @@
    "links_ru": [
     [
      "Смотри «",
-     "Восемь блаженств",
+     "Блаженства, преподанные нам Христом",
      "r48"
     ]
    ],
@@ -69706,14 +69706,14 @@
    "links_en": [
     [
      "See “",
-     "The Eight Beatitudes",
+     "The Beatitudes Taught to Us by Christ",
      "r48"
     ]
    ],
    "links_fr": [
     [
      "Voir « ",
-     "Les huit Béatitudes",
+     "Les Béatitudes enseignées par le Christ",
      "r48"
     ]
    ]
@@ -71755,15 +71755,15 @@
    "title_printed": "SORTE.",
    "text_scan": 487,
    "fr": "Sorte",
-   "name_fr": "Sort, ou Destin",
-   "ru": "Жребий, или судьба",
-   "en": "Lot, or Destiny",
+   "name_fr": "Sort",
+   "ru": "Жребий",
+   "en": "Lot",
    "text_ru": [
-    "§Жребий, или судьба",
+    "§Жребий",
     "Женщина, одетая в пёстрое, в правой руке держит золотой венец и полный кошель, а в левой — верёвку.",
     "Пёстрый цвет означает разнообразие жребиев.",
     "Золотой венец и петля — знак того, что по жребию одному достаётся счастье, другому несчастье; а рассуждать, существует ли жребий и что он такое, — дело, которое следует рассматривать в другой раз. Достаточно лишь того, что мы называем жребием редкие случаи в делах, которые находятся вне намерения действующего. Это было прекрасно выражено, в согласии с этой фигурой, в тех четырёх стихах, переведённых Авсонием с греческого таким образом: ¶Найдя сокровище, тот, кто шёл к порогу смерти, / радостно оставил петлю, которой собирался погибнуть. / А тот, кто не нашёл золото, которое зарыл в землю, / петлю, которую нашёл, завязал и погиб. / (Авсоний)",
-    "§Жребий, или судьба",
+    "§Жребий",
     "Девушка слепая, но в цветущем возрасте; ветер, дующий с одной стороны, словно надувает на ней одежду, а в подоле она несёт несколько драгоценных камней и украшений знатности.",
     "Между жребием и Фортуной различают мало, и потому и ту и другую изображают слепой, потому что они не следуют заслугам людей, напротив, обе почти по природе стараются благоприятствовать заслуге меньшей цены; потому мы говорим, что цветущий и юный возраст обычно бывает матерью немногих заслуг.",
     "Ветры, которые надувают одежду, показывают, что жребию помогают речи и расположение людей влиятельных, или дуновение народной благосклонности; и подол у неё полон самоцветов, потому что она занимается тем, чтобы люди изобиловали неожиданными благами; и жребием иногда называют ещё исход дурных событий."
@@ -71810,21 +71810,21 @@
    "bind_method": "колонтитул + описание фигуры",
    "bind_conf": "однозначно",
    "text_en": [
-    "§Lot, or Destiny",
+    "§Lot",
     "A woman dressed in a mixed colour, who holds in her right hand a golden crown and a full purse, and in her left a rope.",
     "The mixed colour signifies the variety of lots.",
     "The golden crown and the noose are a sign that by lot happiness falls to one person and misfortune to another; and to discuss whether lot exists, or what it is, is a task for another occasion. It is enough to say that we call lot the rare occurrences of things that lie outside the intention of the agent. This was expressed very well, in keeping with this figure, in those four verses translated from the Greek by Ausonius, in this way: ¶Having found a treasure, he who was entering the threshold of death / left the noose joyfully, by which he was about to perish. / But he who did not find the gold he had hidden in the earth / tied the noose he found, and perished. / (Ausonius)",
-    "§Lot, or Destiny",
+    "§Lot",
     "A young girl, blind, but of fresh age, on whom the wind, blowing from one side, seems to swell her dress, and who carries in her lap some jewels and ornaments of nobility.",
     "Little distinction is made between lot and Fortune, and so both are depicted blind, because they do not follow the merit of men; rather, almost by nature, both are inclined to favour the merit of lesser worth; so we say that fresh, youthful age tends to be the mother of few merits.",
     "The winds that swell the dress show that lot is helped by the words and favour of influential men, or by popular favour; and she carries her lap full of gems because she busies herself in making men abound in unexpected goods; and sometimes the outcome of bad events is also called lot."
    ],
    "text_fr": [
-    "§Sort, ou Destin",
+    "§Sort",
     "Une femme vêtue de couleur mêlée, qui tient dans la main droite une couronne d'or et une bourse pleine, et dans la gauche une corde.",
     "La couleur mêlée signifie la variété des sorts.",
     "La couronne d'or et le lacet sont le signe que, par le sort, à l'un échoit le bonheur, à d'autres le malheur. Discuter si le sort existe, ou ce qu'il est, est matière à traiter en une autre occasion. Il suffit que nous appelions sort les rares événements des choses qui sont en dehors de l'intention de l'agent. Cela fut très bien exprimé, conformément à cette figure, dans ces quatre vers d'Ausone, traduits du grec de cette manière : ¶Ayant trouvé un trésor, celui qui allait franchir le seuil de la mort / laissa avec joie le lacet par lequel il allait périr. / Mais celui qui ne retrouva pas l'or qu'il avait caché en terre / noua le lacet qu'il trouva, et mourut. / (Ausone)",
-    "§Sort, ou Destin",
+    "§Sort",
     "Une jeune fille aveugle, mais d'âge tendre, sur laquelle le vent, soufflant d'un côté, semble gonfler le vêtement, et qui porte dans son giron quelques pierreries et ornements de noblesse.",
     "On fait peu de distinction entre le sort et la Fortune, c'est pourquoi on les représente tous deux aveugles, parce qu'ils ne suivent pas le mérite des hommes ; bien plus, presque naturellement, tous deux s'attachent à favoriser le mérite de moindre prix. C'est pourquoi nous disons que l'âge tendre et juvénile est d'ordinaire mère de peu de mérites.",
     "Les vents qui gonflent le vêtement montrent que le sort est aidé par les paroles et par la faveur des hommes influents, ou bien par la faveur populaire ; et elle porte le giron plein de gemmes, parce que le sort s'exerce à combler les hommes de biens inattendus. Et l'on appelle parfois aussi sort l'issue d'événements fâcheux."
@@ -72916,11 +72916,11 @@
    "title_printed": "STAGIONI DELL'ANNO.",
    "text_scan": 494,
    "fr": "Stagioni dell'anno",
-   "name_fr": "Les quatre Saisons de l'année",
-   "ru": "Четыре времени года",
-   "en": "The Four Seasons of the Year",
+   "name_fr": "Les saisons de l'année",
+   "ru": "Времена года",
+   "en": "The Seasons of the Year",
    "text_ru": [
-    "§Четыре времени года",
+    "§Времена года",
     "§Времена года. Четыре времени года на медали Антонина Каракаллы",
     "Названные времена года изображают четырьмя прекраснейшими фигурами мальчиков, один больше другого.",
     "Первый несёт на плечах корзину, полную цветов.",
@@ -72981,7 +72981,7 @@
    ],
    "note_split": "Скан 0497–0498: серии «STAGIONI» (медаль Каракаллы; Флоренция). Общие вступления отнесены сюда; четыре времени года флорентийской серии – к r598–r601.",
    "text_en": [
-    "§The Four Seasons of the Year",
+    "§The Seasons of the Year",
     "§Seasons. The Four Seasons of the Year on the medal of Antoninus Caracalla",
     "The seasons mentioned above are represented by four very beautiful figures of boys, each one bigger than the other.",
     "The first carries on his shoulders a basket full of flowers.",
@@ -72991,7 +72991,7 @@
     "§Seasons. As represented in Florence by Francesco, grand duke of Tuscany, in a most beautiful pageant display"
    ],
    "text_fr": [
-    "§Les quatre Saisons de l'année",
+    "§Les saisons de l'année",
     "§Les saisons. Les quatre saisons de l'année sur la médaille d'Antonin Caracalla",
     "On représente les saisons susdites par quatre très beaux jeunes garçons, l'un plus grand que l'autre.",
     "Le premier porte sur les épaules une corbeille pleine de fleurs.",
@@ -74056,10 +74056,10 @@
    "text_scan": 499,
    "fr": "Studio",
    "name_fr": "Étude",
-   "ru": "Учение, занятия",
+   "ru": "Учение",
    "en": "Study",
    "text_ru": [
-    "§Учение, занятия",
+    "§Учение",
     "Юноша с бледным лицом, одетый в скромное одеяние, сидит; в левой руке он держит раскрытую книгу, в которую внимательно смотрит, в правой — перо для письма, а рядом с ним зажжённый светильник и петух.",
     "Юношей его изображают, потому что юноша пригоден к трудам учения:",
     "бледным — потому что эти труды обычно изнуряют и ослабляют тело, как показывает Ювенал в сатире V: ¶А тебе нравится[?1] бледнеть над ночными листами / (Ювенал)",
@@ -76820,10 +76820,10 @@
    "text_scan": 514,
    "fr": "Vanità",
    "name_fr": "Vanité",
-   "ru": "Тщеславие, суета",
+   "ru": "Тщеславие",
    "en": "Vanity",
    "text_ru": [
-    "§Тщеславие, суета",
+    "§Тщеславие",
     "Девушка, нарядно одетая, с подкрашенным лицом, несёт на голове чашу с сердцем,",
     "Тщеславием называют в человеке всё, что не направлено к цели совершенной и устойчивой, так как лишь цель есть правило наших действий, как говорят философы. А поскольку пышно наряжаться и подкрашивать лицо делают ради того, чтобы понравиться другим, с намерением вещи низкой и недолговечной, потому они по справедливости ставятся знаком тщеславия.",
     "Тщеславие также — открывать всем своё сердце и свои мысли, потому что это дело, у которого нет никакой цели и которое легко может навредить без надежды на пользу; и потому сердце изображают на виду, на голове."
@@ -77403,12 +77403,12 @@
    "title_printed": "VENTI.",
    "text_scan": 517,
    "fr": "Venti",
-   "name_fr": "Les quatre Vents",
-   "ru": "Четыре ветра",
-   "en": "The Four Winds",
+   "name_fr": "Les vents",
+   "ru": "Ветры",
+   "en": "The Winds",
    "text_ru": [
-    "§Четыре ветра",
-    "§Четыре ветра",
+    "§Ветры",
+    "§Ветры",
     "Хотя упоминают о многих ветрах, всё же главных четыре, и их мы изобразим; они дуют с четырёх сторон света, каждый со своей стороны. И Овидий в первой книге «Метаморфоз» так говорит о них, помещая каждого на своё место: ¶Эвр взял царство к Авроре, / что подставлено утреннему лучу. / Фавоний избрал обитель на закате, / напротив богатого дома Титона. / К холодной и жестокой Скифии обратился / ужасный Борей, на севере. / Австр держал землю, ему противоположную, / что облаками и дождями наполняет воздух. / (Овидий)"
    ],
    "text_it": [
@@ -77453,13 +77453,13 @@
    ],
    "note_split": "Скан 0516–0517: «VENTI.» напечатано дважды – перед Эолом (только заголовок) и после него (с текстом); оба отрезка здесь.",
    "text_en": [
-    "§The Four Winds",
-    "§The Four Winds",
+    "§The Winds",
+    "§The Winds",
     "Although many winds are mentioned, nevertheless four are the principal ones, and these we shall depict. They blow from the four parts of the world, each from its own part. Ovid in the first book of the Metamorphoses speaks of them in this way, assigning each to his place: ¶Eurus took the kingdom towards Aurora, / which lies beneath the morning ray. / Favonius chose his seat in the west, / opposite the rich dwelling of Tithonus. / Towards cold and cruel Scythia / dreadful Boreas turned, in the north. / Auster held the land opposite to him, / who burdens the air with cloud and rain. / (Ovid)"
    ],
    "text_fr": [
-    "§Les quatre Vents",
-    "§Les quatre Vents",
+    "§Les vents",
+    "§Les vents",
     "Bien que l'on mentionne beaucoup de vents, quatre sont cependant les principaux, et c'est eux que nous représenterons ; ils soufflent des quatre parties du monde, chacun de la sienne. Et Ovide, dans les Métamorphoses, en parle ainsi, plaçant chacun à son lieu, au livre premier : ¶Eurus prit le royaume vers l'Aurore, / qui est exposé au rayon du matin. / Favonius choisit son siège au couchant, / opposé à la riche demeure de Tithon. / Vers la Scythie froide et cruelle se tourna / l'horrible Borée, dans le septentrion. / L'Auster tint la terre qui lui est contraire, / qui d'une nuée et de pluies encombre l'air. / (Ovide)"
    ],
    "part": 1,
